@@ -1,7 +1,7 @@
 # 蓝猫淘气3000问
 
 
-> <u>**[蓝猫淘气3000问](https://bgm.tv/subject/10220)**</u>，又名：蓝猫淘气3000问 幽默系列、蓝猫淘气3000问 幽默舞台、蓝猫淘气三千问、藍貓淘氣3000問、3000 Whys of Blue Cat
+> <u>**[蓝猫淘气3000问](https://bgm.lat/subject/10220)**</u>，又名：蓝猫淘气3000问 幽默系列、蓝猫淘气3000问 幽默舞台、蓝猫淘气三千问、藍貓淘氣3000問、3000 Whys of Blue Cat
 
 ## 简介
 
@@ -15,14 +15,14 @@
 此外，三辰影库还以蓝猫为品牌，开发了一系列产品，包括文具，饮料，服装，图书等。
 
 **制作人员：**
-- 脚本：[王宏](https://bgm.tv/person/33281)
-- 总导演：[王宏](https://bgm.tv/person/33281)
+- 脚本：[王宏](https://bgm.lat/person/33281)
+- 总导演：[王宏](https://bgm.lat/person/33281)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [蓝猫](https://bgm.tv/character/13032) |  | 公 | [葛平](https://bgm.tv/person/6728) |
+| 1 | [蓝猫](https://bgm.lat/character/13032) |  | 公 | [葛平](https://bgm.lat/person/6728) |
 
 {{< slide "32/f9/13032_crt_873mm" >}}
 
@@ -30,6 +30,6 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[蓝猫淘气3000问](https://bgm.tv/subject/10220)| 1999-10-08 | 424 | [bilibili](https://www.bilibili.com/bangumi/play/ss1817) |
+| 1 |[蓝猫淘气3000问](https://bgm.lat/subject/10220)| 1999-10-08 | 424 | [bilibili](https://www.bilibili.com/bangumi/play/ss1817) |
 
 

@@ -1,7 +1,7 @@
 # 蓝皮鼠和大脸猫
 
 
-> <u>**[蓝皮鼠和大脸猫](https://bgm.tv/subject/25714)**</u>
+> <u>**[蓝皮鼠和大脸猫](https://bgm.lat/subject/25714)**</u>
 
 ## 简介
 
@@ -34,7 +34,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[蓝皮鼠和大脸猫](https://bgm.tv/subject/25714)| 1998-01-01| 39 | [bilibili](https://www.bilibili.com/video/BV1Ux411i7Kr)  |
+| 1 |[蓝皮鼠和大脸猫](https://bgm.lat/subject/25714)| 1998-01-01| 39 | [bilibili](https://www.bilibili.com/video/BV1Ux411i7Kr)  |
 
 
 

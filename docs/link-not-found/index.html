@@ -130,29 +130,54 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
                 <div class="container"><div class="page" id="content-404">
-    <h1 id="error-emoji"></h1>
-    <p class="error-text">没有找到对应的链接或页面，它可能已被移除或从未存在。</p>
-    <p class="error-text" id="missing-link-path"></p>
-    <p class="error-text">
-        <a href="/">返回首页</a>&nbsp;·&nbsp;
-        <a href="javascript:void(0);" title="返回上一页" onclick="window.history.back();">返回上一页</a>
-    </p>
+    <div class="link-missing-card">
+        <div class="link-missing-code">404</div>
+        <p class="link-missing-desc">
+            <span id="missing-link-first">没有找到对应的链接或页面</span><br>
+            <span>它可能已被移除或从未存在。</span>
+        </p>
+        <div class="link-missing-actions">
+            <a class="link-missing-btn primary" href="javascript:void(0);" title="返回上一页" onclick="window.history.back();"><i class="fas fa-arrow-left fa-fw"></i>返回上一页</a>
+            <a class="link-missing-btn" href="/"><i class="fas fa-home fa-fw"></i>返回首页</a>
+        </div>
+    </div>
 </div>
 <script type="text/javascript">
     (function () {
-        var emojis = ['\\(o_o)/', '(˚Δ˚)b', '(^-^*)', '(≥o≤)', '(^_^)b', '(·_·)', '(=\'X\'=)', '(>_<)', '(;-;)'];
-        var emoji = document.getElementById('error-emoji');
-        if (emoji) {
-            emoji.appendChild(document.createTextNode(emojis[Math.floor(Math.random() * emojis.length)]));
-        }
+        document.body.classList.add('page-link-not-found');
         var from = new URLSearchParams(window.location.search).get('from') || '';
-        var path = document.getElementById('missing-link-path');
-        if (from && path) {
-            path.textContent = '你访问的是：' + from;
+        var first = document.getElementById('missing-link-first');
+        if (from && first) {
+            first.textContent = '没有找到' + from;
         }
     })();
 </script>

@@ -1,7 +1,7 @@
 # 足球小将
 
 
-> <u>**[足球小将](https://bgm.tv/subject/5426)**</u>，又名：キャプテン翼
+> <u>**[足球小将](https://bgm.lat/subject/5426)**</u>，又名：キャプテン翼
 
 ## 简介
 
@@ -10,27 +10,27 @@
 中学篇仍然是描述在日本内举行的全国中学生足球比赛，不过加插了不少新人物，包括前锋新田瞬、来自大阪的盯人后卫早田诚、一刚一柔的二人组合次藤洋及佐野满等等。而若林源三、本乡和岬太郎在此时期都已经分别离开日本。由主角大空翼带领的南葛在连番苦战下杀入决赛，决赛对手正是整项赛事被冷冻的日向小次郎所带领的东邦学园，两队爆发激烈对决后不分胜负，最终两队同得冠军，而大空翼于日本学界的足球生涯亦暂告一段落。
 
 **制作人员：**
-- 补间动画：[大張正己](https://bgm.tv/person/257)
-- 作画监督：[谷口守泰](https://bgm.tv/person/1560)
-- 原画：[大張正己](https://bgm.tv/person/257)
-- 原作：[高橋陽一](https://bgm.tv/person/1000)
-- 分镜：[前田康成](https://bgm.tv/person/26459)、[森脇真琴](https://bgm.tv/person/483)
-- 人物设定：[岡迫亘弘](https://bgm.tv/person/1003)
-- 插入歌演出：[冲田浩之](https://bgm.tv/person/58135)
-- 主题歌演出：[冲田浩之](https://bgm.tv/person/58135)
+- 补间动画：[大張正己](https://bgm.lat/person/257)
+- 作画监督：[谷口守泰](https://bgm.lat/person/1560)
+- 原画：[大張正己](https://bgm.lat/person/257)
+- 原作：[高橋陽一](https://bgm.lat/person/1000)
+- 分镜：[前田康成](https://bgm.lat/person/26459)、[森脇真琴](https://bgm.lat/person/483)
+- 人物设定：[岡迫亘弘](https://bgm.lat/person/1003)
+- 插入歌演出：[冲田浩之](https://bgm.lat/person/58135)
+- 主题歌演出：[冲田浩之](https://bgm.lat/person/58135)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [大空翼](https://bgm.tv/character/3331) | おおぞら つばさ、Oozora Tsubasa | 男 | [日比野朱里](https://bgm.tv/person/3990) |
-| 2 | [若林源三](https://bgm.tv/character/3332) | わかばやし げんぞう、Wakabayashi Genzou | 男 | [橋本晃一](https://bgm.tv/person/5237) |
-| 3 | [日向小次郎](https://bgm.tv/character/29397) | 日向 小次郎、ひゅうが こじろう、Hyuuga Kojirou、コジロウ、猛虎 | 男 | [鈴置洋孝](https://bgm.tv/person/3989) |
-| 4 | [岬太郎](https://bgm.tv/character/34179) | 岬 太郎、みさき たろう、Misaki Tarou | 男 | [山田栄子](https://bgm.tv/person/4363) |
-| 5 | [石崎了](https://bgm.tv/character/61156) | 石崎 了、いしざき りょう、Ishizaki Ryo | 男 | [丸山裕子](https://bgm.tv/person/4359) |
-| 6 | [泷一](https://bgm.tv/character/34578) | 滝一、たき はじめ、Taki Hajime | 男 | [堀内賢雄](https://bgm.tv/person/3961)、[坂本千夏](https://bgm.tv/person/4092) |
-| 7 | [若岛津健](https://bgm.tv/character/34687) | 若島津健、空手道守门员、わかしまづ けん、Wakashimazu Ken、空手キーパー | 男 | [飛田展男](https://bgm.tv/person/4167) |
-| 8 | [罗伯特·本乡](https://bgm.tv/character/61157) | ロベルト本郷、ロベルト ほんごう、Roberto Hongo | 男 | [田中秀幸](https://bgm.tv/person/1057) |
+| 1 | [大空翼](https://bgm.lat/character/3331) | おおぞら つばさ、Oozora Tsubasa | 男 | [日比野朱里](https://bgm.lat/person/3990) |
+| 2 | [若林源三](https://bgm.lat/character/3332) | わかばやし げんぞう、Wakabayashi Genzou | 男 | [橋本晃一](https://bgm.lat/person/5237) |
+| 3 | [日向小次郎](https://bgm.lat/character/29397) | 日向 小次郎、ひゅうが こじろう、Hyuuga Kojirou、コジロウ、猛虎 | 男 | [鈴置洋孝](https://bgm.lat/person/3989) |
+| 4 | [岬太郎](https://bgm.lat/character/34179) | 岬 太郎、みさき たろう、Misaki Tarou | 男 | [山田栄子](https://bgm.lat/person/4363) |
+| 5 | [石崎了](https://bgm.lat/character/61156) | 石崎 了、いしざき りょう、Ishizaki Ryo | 男 | [丸山裕子](https://bgm.lat/person/4359) |
+| 6 | [泷一](https://bgm.lat/character/34578) | 滝一、たき はじめ、Taki Hajime | 男 | [堀内賢雄](https://bgm.lat/person/3961)、[坂本千夏](https://bgm.lat/person/4092) |
+| 7 | [若岛津健](https://bgm.lat/character/34687) | 若島津健、空手道守门员、わかしまづ けん、Wakashimazu Ken、空手キーパー | 男 | [飛田展男](https://bgm.lat/person/4167) |
+| 8 | [罗伯特·本乡](https://bgm.lat/character/61157) | ロベルト本郷、ロベルト ほんごう、Roberto Hongo | 男 | [田中秀幸](https://bgm.lat/person/1057) |
 
 {{< slide "c6/a0/3331_crt_kt4ey,f5/1a/3332_crt_swa1t,a1/c6/29397_crt_q77fa,41/18/34179_crt_l1IbS,a7/ac/61156_crt_1CCOx,02/86/34578_crt_Ygp6Y,a8/b3/34687_crt_Xp9wF,27/61/61157_crt_wzflo" >}}
 
@@ -38,7 +38,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[足球小将](https://bgm.tv/subject/5426)| 1983-10-13 | 128 | [bilibili](https://www.bilibili.com/video/BV1sx411w7Xi)  |
+| 1 |[足球小将](https://bgm.lat/subject/5426)| 1983-10-13 | 128 | [bilibili](https://www.bilibili.com/video/BV1sx411w7Xi)  |
 
 
 

@@ -1,7 +1,7 @@
 # 猫狗
 
 
-> <u>**[猫狗](https://bgm.tv/subject/37411)**</u>，又名：Catdog、catdog
+> <u>**[猫狗](https://bgm.lat/subject/37411)**</u>，又名：Catdog、catdog
 
 ## 简介
 
@@ -12,7 +12,7 @@
 动画片围绕拥有同一身体，性格不同但却是最好的朋友和兄弟的猫和狗展开。猫十分有教养，而狗爱闹、追逐垃圾车、追车、做很多猫不想参与的事情。
 
 **制作人员：**
-- 动画制作：[Nickelodeon Animation Studio](https://bgm.tv/person/64113)
+- 动画制作：[Nickelodeon Animation Studio](https://bgm.lat/person/64113)
 
 
 
@@ -20,7 +20,7 @@
 
 |     | 系列名 | 首播时间       | 话数/时长 | 观看地址                                        |
 | :-- | :-- | :--------- | :---- | :------------------------------------------ |
-| 1   |[猫狗](https://bgm.tv/subject/37411)| 1998-04-04 | 68    | [acfun](https://www.acfun.cn/v/ac3371528_1) |
+| 1   |[猫狗](https://bgm.lat/subject/37411)| 1998-04-04 | 68    | [acfun](https://www.acfun.cn/v/ac3371528_1) |
 
 
 

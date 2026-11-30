@@ -145,6 +145,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -180,7 +205,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/18850" target="_blank" rel="noopener noreffer">四驱小子</a></strong></u>，又名：ダッシュ!四駆郎、冲锋四驱郎、冲锋！四驱郎、四驱郎</p>
+<p><u><strong><a href="https://bgm.lat/subject/18850" target="_blank" rel="noopener noreffer">四驱小子</a></strong></u>，又名：ダッシュ!四駆郎、冲锋四驱郎、冲锋！四驱郎、四驱郎</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>童年的印象里，我们多看过两部日本以四驱车为题材的动画。一部是星马豪、星马烈兄弟的《四驱兄弟》；而另一部，有着“天王巨星”、“舞蹈天使”等耳熟能详的赛车名字的，就是本作——《四驱小子》。</p>
@@ -189,16 +214,16 @@
 当年因为四驱小子的热播，还带动了整个中国四驱车市场。四驱车由此大卖。动画里的仿车更是四驱车迷的追逐于心爱之物。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>导演：<a href="https://bgm.tv/person/1901" target="_blank" rel="noopener noreffer">笹川ひろし</a>、<a href="https://bgm.tv/person/942" target="_blank" rel="noopener noreffer">難波日登志</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/231" target="_blank" rel="noopener noreffer">岩浪美和</a></li>
-<li>演出：<a href="https://bgm.tv/person/1901" target="_blank" rel="noopener noreffer">笹川ひろし</a>、<a href="https://bgm.tv/person/343" target="_blank" rel="noopener noreffer">山口祐司</a>、<a href="https://bgm.tv/person/502" target="_blank" rel="noopener noreffer">うえだしげる</a>、<a href="https://bgm.tv/person/3121" target="_blank" rel="noopener noreffer">則座誠</a></li>
-<li>脚本：<a href="https://bgm.tv/person/1234" target="_blank" rel="noopener noreffer">丸尾みほ</a>、<a href="https://bgm.tv/person/1011" target="_blank" rel="noopener noreffer">山田隆司</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/1011" target="_blank" rel="noopener noreffer">山田隆司</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/1687" target="_blank" rel="noopener noreffer">小泉謙三</a></li>
-<li>动画检查：<a href="https://bgm.tv/person/27287" target="_blank" rel="noopener noreffer">西嶋信一郎</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/30675" target="_blank" rel="noopener noreffer">岡田輝満</a></li>
-<li>分镜：<a href="https://bgm.tv/person/3121" target="_blank" rel="noopener noreffer">則座誠</a>、<a href="https://bgm.tv/person/271" target="_blank" rel="noopener noreffer">古橋一浩</a></li>
-<li>助理制片协调：<a href="https://bgm.tv/person/3378" target="_blank" rel="noopener noreffer">松田桂一</a></li>
+<li>导演：<a href="https://bgm.lat/person/1901" target="_blank" rel="noopener noreffer">笹川ひろし</a>、<a href="https://bgm.lat/person/942" target="_blank" rel="noopener noreffer">難波日登志</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/231" target="_blank" rel="noopener noreffer">岩浪美和</a></li>
+<li>演出：<a href="https://bgm.lat/person/1901" target="_blank" rel="noopener noreffer">笹川ひろし</a>、<a href="https://bgm.lat/person/343" target="_blank" rel="noopener noreffer">山口祐司</a>、<a href="https://bgm.lat/person/502" target="_blank" rel="noopener noreffer">うえだしげる</a>、<a href="https://bgm.lat/person/3121" target="_blank" rel="noopener noreffer">則座誠</a></li>
+<li>脚本：<a href="https://bgm.lat/person/1234" target="_blank" rel="noopener noreffer">丸尾みほ</a>、<a href="https://bgm.lat/person/1011" target="_blank" rel="noopener noreffer">山田隆司</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/1011" target="_blank" rel="noopener noreffer">山田隆司</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/1687" target="_blank" rel="noopener noreffer">小泉謙三</a></li>
+<li>动画检查：<a href="https://bgm.lat/person/27287" target="_blank" rel="noopener noreffer">西嶋信一郎</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/30675" target="_blank" rel="noopener noreffer">岡田輝満</a></li>
+<li>分镜：<a href="https://bgm.lat/person/3121" target="_blank" rel="noopener noreffer">則座誠</a>、<a href="https://bgm.lat/person/271" target="_blank" rel="noopener noreffer">古橋一浩</a></li>
+<li>助理制片协调：<a href="https://bgm.lat/person/3378" target="_blank" rel="noopener noreffer">松田桂一</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -214,7 +239,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/18850" target="_blank" rel="noopener noreffer">四驱小子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/18850" target="_blank" rel="noopener noreffer">四驱小子</a></td>
 <td style="text-align:left">1989-10-03</td>
 <td style="text-align:left">25</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Bx411L7ey" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -246,8 +271,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/shu_ke/" class="prev" rel="prev" title="舒克和贝塔"><i class="fas fa-angle-left fa-fw"></i>舒克和贝塔</a>
-            <a href="/anime/majo_no_takkyuubin/" class="next" rel="next" title="魔女宅急便">魔女宅急便<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/shu_ke/" class="prev" rel="prev" title="舒克和贝塔"><i class="fas fa-angle-left fa-fw"></i>舒克和贝塔</a><a href="/anime/majo_no_takkyuubin/" class="next" rel="next" title="魔女宅急便">魔女宅急便<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

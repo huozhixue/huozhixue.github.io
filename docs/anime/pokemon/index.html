@@ -139,6 +139,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -153,10 +178,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg, https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/a7/4c/3019_FfZq3.jpg?x=1"
         title="居住在《关都地区》《真新镇》的主人公小智十分热爱宝可梦。
 在十岁生日那天，小智被允许可以以宝可梦训练家的身份踏上旅程，但非常期待旅程到来的他却在出发当天早上睡过了头！
 虽然在出发的早上可以挑选同伴宝可梦，但留给小智的只剩下“皮卡丘”！而那皮卡丘也完全和小智熟络不起来，它不愿意进精灵球。虽然小智和皮卡丘之间的相处进行得不顺利，但以某件事为契机，他们终于相互承认对方是自己的同伴。
@@ -174,7 +199,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/3019" target="_blank" rel="noopener noreffer">精灵宝可梦</a></strong></u>，又名：ポケットモンスター、神奇宝贝 无印篇、口袋妖怪、宠物小精灵、神奇宝贝、Pocket Monsters、Pokemon、Pokémon</p>
+<p><u><strong><a href="https://bgm.lat/subject/3019" target="_blank" rel="noopener noreffer">精灵宝可梦</a></strong></u>，又名：ポケットモンスター、神奇宝贝 无印篇、口袋妖怪、宠物小精灵、神奇宝贝、Pocket Monsters、Pokemon、Pokémon</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>居住在《关都地区》《真新镇》的主人公小智十分热爱宝可梦。
@@ -183,33 +208,33 @@
 <p>他们从《关都地区》旅行到《橘子群岛》。然后小智与皮卡丘冒险之旅的舞台又转到《城都地区》。在经过与许多不同的人及宝可梦的不断邂逅与分离后，小智他们在激烈的宝可梦对战中不断成长。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>总导演：<a href="https://bgm.tv/person/678" target="_blank" rel="noopener noreffer">湯山邦彦</a></li>
-<li>制作协力：<a href="https://bgm.tv/person/57271" target="_blank" rel="noopener noreffer">サンシャインコーポレーション</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/166" target="_blank" rel="noopener noreffer">OLM</a></li>
-<li>联合制片人：<a href="https://bgm.tv/person/3658" target="_blank" rel="noopener noreffer">吉川兆二</a></li>
-<li>制片人：<a href="https://bgm.tv/person/86" target="_blank" rel="noopener noreffer">岩田圭介</a>、<a href="https://bgm.tv/person/24410" target="_blank" rel="noopener noreffer">盛武源</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/42" target="_blank" rel="noopener noreffer">三間雅文</a></li>
-<li>製作：<a href="https://bgm.tv/person/229" target="_blank" rel="noopener noreffer">テレビ東京メディアネット</a>、<a href="https://bgm.tv/person/188" target="_blank" rel="noopener noreffer">テレビ東京</a></li>
-<li>制作管理：<a href="https://bgm.tv/person/49157" target="_blank" rel="noopener noreffer">岩佐岳</a></li>
-<li>企画：<a href="https://bgm.tv/person/86" target="_blank" rel="noopener noreffer">岩田圭介</a>、<a href="https://bgm.tv/person/1710" target="_blank" rel="noopener noreffer">久保雅一</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/4205" target="_blank" rel="noopener noreffer">松本梨香</a>、<a href="https://bgm.tv/person/7656" target="_blank" rel="noopener noreffer">田村直美</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/14701" target="_blank" rel="noopener noreffer">戸田昭吾</a>、<a href="https://bgm.tv/person/7656" target="_blank" rel="noopener noreffer">田村直美</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/2271" target="_blank" rel="noopener noreffer">たなかひろかず</a></li>
-<li>主题歌编曲：<a href="https://bgm.tv/person/17705" target="_blank" rel="noopener noreffer">渡部チェル</a>、<a href="https://bgm.tv/person/2271" target="_blank" rel="noopener noreffer">たなかひろかず</a></li>
-<li>原案：<a href="https://bgm.tv/person/628" target="_blank" rel="noopener noreffer">田尻智</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/11891" target="_blank" rel="noopener noreffer">スタジオじゃっく</a></li>
-<li>原画：<a href="https://bgm.tv/person/1430" target="_blank" rel="noopener noreffer">外崎春雄</a>、<a href="https://bgm.tv/person/3553" target="_blank" rel="noopener noreffer">加々美高浩</a>、<a href="https://bgm.tv/person/3346" target="_blank" rel="noopener noreffer">高橋タクロヲ</a>、<a href="https://bgm.tv/person/12160" target="_blank" rel="noopener noreffer">岩根雅明</a>、<a href="https://bgm.tv/person/12162" target="_blank" rel="noopener noreffer">浅井義之</a></li>
-<li>监修：<a href="https://bgm.tv/person/24418" target="_blank" rel="noopener noreffer">石原恒和</a>、<a href="https://bgm.tv/person/887" target="_blank" rel="noopener noreffer">小田部羊一</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/15" target="_blank" rel="noopener noreffer">白井久男</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/12160" target="_blank" rel="noopener noreffer">岩根雅明</a>、<a href="https://bgm.tv/person/3034" target="_blank" rel="noopener noreffer">門智昭</a>、<a href="https://bgm.tv/person/2630" target="_blank" rel="noopener noreffer">山田俊也</a>、<a href="https://bgm.tv/person/3621" target="_blank" rel="noopener noreffer">小林勝利</a>、<a href="https://bgm.tv/person/3063" target="_blank" rel="noopener noreffer">谷口淳一郎</a>、<a href="https://bgm.tv/person/400" target="_blank" rel="noopener noreffer">香川久</a>、<a href="https://bgm.tv/person/3173" target="_blank" rel="noopener noreffer">池田和美</a></li>
-<li>总作画监督：<a href="https://bgm.tv/person/2630" target="_blank" rel="noopener noreffer">山田俊也</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/1741" target="_blank" rel="noopener noreffer">首藤剛志</a></li>
-<li>人物原案：<a href="https://bgm.tv/person/15438" target="_blank" rel="noopener noreffer">杉森建</a></li>
-<li>音乐：<a href="https://bgm.tv/person/2261" target="_blank" rel="noopener noreffer">宮崎慎二</a></li>
-<li>演出：<a href="https://bgm.tv/person/777" target="_blank" rel="noopener noreffer">日高政光</a>、<a href="https://bgm.tv/person/702" target="_blank" rel="noopener noreffer">元永慶太郎</a>、<a href="https://bgm.tv/person/1217" target="_blank" rel="noopener noreffer">浅田裕二</a>、<a href="https://bgm.tv/person/22518" target="_blank" rel="noopener noreffer">秦義人</a>、<a href="https://bgm.tv/person/3206" target="_blank" rel="noopener noreffer">小野勝巳</a>、<a href="https://bgm.tv/person/1913" target="_blank" rel="noopener noreffer">石原立也</a>、<a href="https://bgm.tv/person/1097" target="_blank" rel="noopener noreffer">江上潔</a>、<a href="https://bgm.tv/person/407" target="_blank" rel="noopener noreffer">須藤典彦</a></li>
-<li>分镜：<a href="https://bgm.tv/person/68" target="_blank" rel="noopener noreffer">平田智浩</a>、<a href="https://bgm.tv/person/1217" target="_blank" rel="noopener noreffer">浅田裕二</a>、<a href="https://bgm.tv/person/777" target="_blank" rel="noopener noreffer">日高政光</a>、<a href="https://bgm.tv/person/631" target="_blank" rel="noopener noreffer">角銅博之</a>、<a href="https://bgm.tv/person/678" target="_blank" rel="noopener noreffer">湯山邦彦</a>、<a href="https://bgm.tv/person/22518" target="_blank" rel="noopener noreffer">秦義人</a>、<a href="https://bgm.tv/person/991" target="_blank" rel="noopener noreffer">石山タカ明</a>、<a href="https://bgm.tv/person/407" target="_blank" rel="noopener noreffer">須藤典彦</a>、<a href="https://bgm.tv/person/1913" target="_blank" rel="noopener noreffer">石原立也</a></li>
-<li>脚本：<a href="https://bgm.tv/person/218" target="_blank" rel="noopener noreffer">藤田伸三</a>、<a href="https://bgm.tv/person/1741" target="_blank" rel="noopener noreffer">首藤剛志</a>、<a href="https://bgm.tv/person/571" target="_blank" rel="noopener noreffer">米村正二</a>、<a href="https://bgm.tv/person/1359" target="_blank" rel="noopener noreffer">園田英樹</a>、<a href="https://bgm.tv/person/319" target="_blank" rel="noopener noreffer">大橋志吉</a>、<a href="https://bgm.tv/person/294" target="_blank" rel="noopener noreffer">武上純希</a>、<a href="https://bgm.tv/person/498" target="_blank" rel="noopener noreffer">冨岡淳広</a></li>
-<li>导演：<a href="https://bgm.tv/person/777" target="_blank" rel="noopener noreffer">日高政光</a></li>
+<li>总导演：<a href="https://bgm.lat/person/678" target="_blank" rel="noopener noreffer">湯山邦彦</a></li>
+<li>制作协力：<a href="https://bgm.lat/person/57271" target="_blank" rel="noopener noreffer">サンシャインコーポレーション</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/166" target="_blank" rel="noopener noreffer">OLM</a></li>
+<li>联合制片人：<a href="https://bgm.lat/person/3658" target="_blank" rel="noopener noreffer">吉川兆二</a></li>
+<li>制片人：<a href="https://bgm.lat/person/86" target="_blank" rel="noopener noreffer">岩田圭介</a>、<a href="https://bgm.lat/person/24410" target="_blank" rel="noopener noreffer">盛武源</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/42" target="_blank" rel="noopener noreffer">三間雅文</a></li>
+<li>製作：<a href="https://bgm.lat/person/229" target="_blank" rel="noopener noreffer">テレビ東京メディアネット</a>、<a href="https://bgm.lat/person/188" target="_blank" rel="noopener noreffer">テレビ東京</a></li>
+<li>制作管理：<a href="https://bgm.lat/person/49157" target="_blank" rel="noopener noreffer">岩佐岳</a></li>
+<li>企画：<a href="https://bgm.lat/person/86" target="_blank" rel="noopener noreffer">岩田圭介</a>、<a href="https://bgm.lat/person/1710" target="_blank" rel="noopener noreffer">久保雅一</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/4205" target="_blank" rel="noopener noreffer">松本梨香</a>、<a href="https://bgm.lat/person/7656" target="_blank" rel="noopener noreffer">田村直美</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/14701" target="_blank" rel="noopener noreffer">戸田昭吾</a>、<a href="https://bgm.lat/person/7656" target="_blank" rel="noopener noreffer">田村直美</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/2271" target="_blank" rel="noopener noreffer">たなかひろかず</a></li>
+<li>主题歌编曲：<a href="https://bgm.lat/person/17705" target="_blank" rel="noopener noreffer">渡部チェル</a>、<a href="https://bgm.lat/person/2271" target="_blank" rel="noopener noreffer">たなかひろかず</a></li>
+<li>原案：<a href="https://bgm.lat/person/628" target="_blank" rel="noopener noreffer">田尻智</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/11891" target="_blank" rel="noopener noreffer">スタジオじゃっく</a></li>
+<li>原画：<a href="https://bgm.lat/person/1430" target="_blank" rel="noopener noreffer">外崎春雄</a>、<a href="https://bgm.lat/person/3553" target="_blank" rel="noopener noreffer">加々美高浩</a>、<a href="https://bgm.lat/person/3346" target="_blank" rel="noopener noreffer">高橋タクロヲ</a>、<a href="https://bgm.lat/person/12160" target="_blank" rel="noopener noreffer">岩根雅明</a>、<a href="https://bgm.lat/person/12162" target="_blank" rel="noopener noreffer">浅井義之</a></li>
+<li>监修：<a href="https://bgm.lat/person/24418" target="_blank" rel="noopener noreffer">石原恒和</a>、<a href="https://bgm.lat/person/887" target="_blank" rel="noopener noreffer">小田部羊一</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/15" target="_blank" rel="noopener noreffer">白井久男</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/12160" target="_blank" rel="noopener noreffer">岩根雅明</a>、<a href="https://bgm.lat/person/3034" target="_blank" rel="noopener noreffer">門智昭</a>、<a href="https://bgm.lat/person/2630" target="_blank" rel="noopener noreffer">山田俊也</a>、<a href="https://bgm.lat/person/3621" target="_blank" rel="noopener noreffer">小林勝利</a>、<a href="https://bgm.lat/person/3063" target="_blank" rel="noopener noreffer">谷口淳一郎</a>、<a href="https://bgm.lat/person/400" target="_blank" rel="noopener noreffer">香川久</a>、<a href="https://bgm.lat/person/3173" target="_blank" rel="noopener noreffer">池田和美</a></li>
+<li>总作画监督：<a href="https://bgm.lat/person/2630" target="_blank" rel="noopener noreffer">山田俊也</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/1741" target="_blank" rel="noopener noreffer">首藤剛志</a></li>
+<li>人物原案：<a href="https://bgm.lat/person/15438" target="_blank" rel="noopener noreffer">杉森建</a></li>
+<li>音乐：<a href="https://bgm.lat/person/2261" target="_blank" rel="noopener noreffer">宮崎慎二</a></li>
+<li>演出：<a href="https://bgm.lat/person/777" target="_blank" rel="noopener noreffer">日高政光</a>、<a href="https://bgm.lat/person/702" target="_blank" rel="noopener noreffer">元永慶太郎</a>、<a href="https://bgm.lat/person/1217" target="_blank" rel="noopener noreffer">浅田裕二</a>、<a href="https://bgm.lat/person/22518" target="_blank" rel="noopener noreffer">秦義人</a>、<a href="https://bgm.lat/person/3206" target="_blank" rel="noopener noreffer">小野勝巳</a>、<a href="https://bgm.lat/person/1913" target="_blank" rel="noopener noreffer">石原立也</a>、<a href="https://bgm.lat/person/1097" target="_blank" rel="noopener noreffer">江上潔</a>、<a href="https://bgm.lat/person/407" target="_blank" rel="noopener noreffer">須藤典彦</a></li>
+<li>分镜：<a href="https://bgm.lat/person/68" target="_blank" rel="noopener noreffer">平田智浩</a>、<a href="https://bgm.lat/person/1217" target="_blank" rel="noopener noreffer">浅田裕二</a>、<a href="https://bgm.lat/person/777" target="_blank" rel="noopener noreffer">日高政光</a>、<a href="https://bgm.lat/person/631" target="_blank" rel="noopener noreffer">角銅博之</a>、<a href="https://bgm.lat/person/678" target="_blank" rel="noopener noreffer">湯山邦彦</a>、<a href="https://bgm.lat/person/22518" target="_blank" rel="noopener noreffer">秦義人</a>、<a href="https://bgm.lat/person/991" target="_blank" rel="noopener noreffer">石山タカ明</a>、<a href="https://bgm.lat/person/407" target="_blank" rel="noopener noreffer">須藤典彦</a>、<a href="https://bgm.lat/person/1913" target="_blank" rel="noopener noreffer">石原立也</a></li>
+<li>脚本：<a href="https://bgm.lat/person/218" target="_blank" rel="noopener noreffer">藤田伸三</a>、<a href="https://bgm.lat/person/1741" target="_blank" rel="noopener noreffer">首藤剛志</a>、<a href="https://bgm.lat/person/571" target="_blank" rel="noopener noreffer">米村正二</a>、<a href="https://bgm.lat/person/1359" target="_blank" rel="noopener noreffer">園田英樹</a>、<a href="https://bgm.lat/person/319" target="_blank" rel="noopener noreffer">大橋志吉</a>、<a href="https://bgm.lat/person/294" target="_blank" rel="noopener noreffer">武上純希</a>、<a href="https://bgm.lat/person/498" target="_blank" rel="noopener noreffer">冨岡淳広</a></li>
+<li>导演：<a href="https://bgm.lat/person/777" target="_blank" rel="noopener noreffer">日高政光</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -225,64 +250,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/2010" target="_blank" rel="noopener noreffer">小智的皮卡丘</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/2010" target="_blank" rel="noopener noreffer">小智的皮卡丘</a></td>
 <td style="text-align:left">サトシのピカチュウ、Ash&rsquo;s Pikachu、Satoshi No Pikachu、小智的比卡超、皮神</td>
 <td style="text-align:left">雄性</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3906" target="_blank" rel="noopener noreffer">大谷育江</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3906" target="_blank" rel="noopener noreffer">大谷育江</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/2155" target="_blank" rel="noopener noreffer">喵喵</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/2155" target="_blank" rel="noopener noreffer">喵喵</a></td>
 <td style="text-align:left">ニャース、喵喵怪、Meowth、Miaouss、Mauzi、Meowth、Meowth、나옹、मीआउत、Nyasu、Мяут、เนียธ</td>
 <td style="text-align:left">雄性</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4028" target="_blank" rel="noopener noreffer">犬山イヌコ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4028" target="_blank" rel="noopener noreffer">犬山イヌコ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3230" target="_blank" rel="noopener noreffer">武藏</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3230" target="_blank" rel="noopener noreffer">武藏</a></td>
 <td style="text-align:left">ムサシ、Jessie、Jessie、Jessie、Jessie、Jessie、로사、มูซาชิ、Musashi，Jessie、Musashi、战场的女演员</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3919" target="_blank" rel="noopener noreffer">林原めぐみ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3919" target="_blank" rel="noopener noreffer">林原めぐみ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3658" target="_blank" rel="noopener noreffer">小次郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3658" target="_blank" rel="noopener noreffer">小次郎</a></td>
 <td style="text-align:left">コジロウ、James、James、James、James、James、로이、โคจิโร่、Kojiro，James、Kojirō、白洞士兵</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4101" target="_blank" rel="noopener noreffer">三木眞一郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4101" target="_blank" rel="noopener noreffer">三木眞一郎</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/6154" target="_blank" rel="noopener noreffer">小智</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/6154" target="_blank" rel="noopener noreffer">小智</a></td>
 <td style="text-align:left">サトシ、Ash Ketchum、Satoshi、Sacha Ketchum、한지우、Ali / Satoshi、ซาโตชิ</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4205" target="_blank" rel="noopener noreffer">松本梨香</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4205" target="_blank" rel="noopener noreffer">松本梨香</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/12814" target="_blank" rel="noopener noreffer">小霞</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/12814" target="_blank" rel="noopener noreffer">小霞</a></td>
 <td style="text-align:left">カスミ、Misty、Kasumi</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3881" target="_blank" rel="noopener noreffer">飯塚雅弓</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3881" target="_blank" rel="noopener noreffer">飯塚雅弓</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/14547" target="_blank" rel="noopener noreffer">小刚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/14547" target="_blank" rel="noopener noreffer">小刚</a></td>
 <td style="text-align:left">タケシ、Brock、Takeshi</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4657" target="_blank" rel="noopener noreffer">うえだゆうじ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4657" target="_blank" rel="noopener noreffer">うえだゆうじ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/14548" target="_blank" rel="noopener noreffer">小建</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/14548" target="_blank" rel="noopener noreffer">小建</a></td>
 <td style="text-align:left">ケンジ、Tracey Sketchit、Kenji</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3868" target="_blank" rel="noopener noreffer">関智一</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3868" target="_blank" rel="noopener noreffer">関智一</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/02/94/2010_crt_7rr33.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/11/5f/2155_crt_Z3h33.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bb/fb/3230_crt_kMn2c.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2b/06/3658_crt_NvDsj.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a5/b5/6154_crt_HWSVh.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e7/29/12814_crt_ARhGn.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6f/b6/14547_crt_mRF3a.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5c/1a/14548_crt_SXxXS.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/02/94/2010_crt_7rr33.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/11/5f/2155_crt_Z3h33.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bb/fb/3230_crt_kMn2c.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2b/06/3658_crt_NvDsj.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a5/b5/6154_crt_HWSVh.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e7/29/12814_crt_ARhGn.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6f/b6/14547_crt_mRF3a.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5c/1a/14548_crt_SXxXS.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -298,42 +323,42 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/3019" target="_blank" rel="noopener noreffer">精灵宝可梦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/3019" target="_blank" rel="noopener noreffer">精灵宝可梦</a></td>
 <td style="text-align:left">1997-04-01</td>
 <td style="text-align:left">276</td>
 <td style="text-align:left"><a href="ttps://www.bilibili.com/bangumi/play/ss5761" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/3020" target="_blank" rel="noopener noreffer">精灵宝可梦 超世代</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/3020" target="_blank" rel="noopener noreffer">精灵宝可梦 超世代</a></td>
 <td style="text-align:left">2002-11-21</td>
 <td style="text-align:left">192</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss6161" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/3021" target="_blank" rel="noopener noreffer">精灵宝可梦 钻石&amp;珍珠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/3021" target="_blank" rel="noopener noreffer">精灵宝可梦 钻石&amp;珍珠</a></td>
 <td style="text-align:left">2006-09-28</td>
 <td style="text-align:left">191</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss6162" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/8401" target="_blank" rel="noopener noreffer">精灵宝可梦 超级愿望</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/8401" target="_blank" rel="noopener noreffer">精灵宝可梦 超级愿望</a></td>
 <td style="text-align:left">2010-09-23</td>
 <td style="text-align:left">144</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss6164" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/78799" target="_blank" rel="noopener noreffer">精灵宝可梦XY</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/78799" target="_blank" rel="noopener noreffer">精灵宝可梦XY</a></td>
 <td style="text-align:left">2013-10-17</td>
 <td style="text-align:left">141</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss5762" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/192680" target="_blank" rel="noopener noreffer">精灵宝可梦 太阳&amp;月亮</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/192680" target="_blank" rel="noopener noreffer">精灵宝可梦 太阳&amp;月亮</a></td>
 <td style="text-align:left">2016-11-17</td>
 <td style="text-align:left">146</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss23795" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -389,8 +414,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/hikarian/" class="prev" rel="prev" title="铁胆火车侠"><i class="fas fa-angle-left fa-fw"></i>铁胆火车侠</a>
-            <a href="/anime/ren_shen_wang_guo/" class="next" rel="next" title="人参王国">人参王国<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/hikarian/" class="prev" rel="prev" title="铁胆火车侠"><i class="fas fa-angle-left fa-fw"></i>铁胆火车侠</a><a href="/anime/ren_shen_wang_guo/" class="next" rel="next" title="人参王国">人参王国<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

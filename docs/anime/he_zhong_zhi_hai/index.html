@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg, https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/8c/a2/418548_zd135.jpg?x=1"
         title="22接到游戏公司邀请，参与他们研发的虚拟现实游戏《盒中海》试玩。游戏世界里的南方沿海渔村，村民们把各家各户供奉的神像请上街来“游神”庆贺元宵。22和其他3名测试玩家发现一位未曾见过的女性神明“慈舟圣姑”。随着深入探查“慈舟圣姑”的来历，他们逐渐发现来自游戏外的人为篡改痕迹，有一个神秘的力量在潜移默化影响游戏里的npc。另一方面，22的妹妹33也在游戏外发现员工的蹊跷行为。居心叵测的公司企业、悄悄策划神秘仪式的npc渔民、还有似乎各怀秘密的同伴。一个多方势力交织的巨大阴谋渐渐浮出海面。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,20 +186,20 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/418548" target="_blank" rel="noopener noreffer">盒中之海</a></strong></u></p>
+<p><u><strong><a href="https://bgm.lat/subject/418548" target="_blank" rel="noopener noreffer">盒中之海</a></strong></u></p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>22接到游戏公司邀请，参与他们研发的虚拟现实游戏《盒中海》试玩。游戏世界里的南方沿海渔村，村民们把各家各户供奉的神像请上街来“游神”庆贺元宵。22和其他3名测试玩家发现一位未曾见过的女性神明“慈舟圣姑”。随着深入探查“慈舟圣姑”的来历，他们逐渐发现来自游戏外的人为篡改痕迹，有一个神秘的力量在潜移默化影响游戏里的npc。另一方面，22的妹妹33也在游戏外发现员工的蹊跷行为。居心叵测的公司企业、悄悄策划神秘仪式的npc渔民、还有似乎各怀秘密的同伴。一个多方势力交织的巨大阴谋渐渐浮出海面。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>脚本：<a href="https://bgm.tv/person/68560" target="_blank" rel="noopener noreffer">艾叶</a></li>
-<li>导演：<a href="https://bgm.tv/person/41068" target="_blank" rel="noopener noreffer">平安夜的噩梦</a></li>
-<li>企画：<a href="https://bgm.tv/person/44379" target="_blank" rel="noopener noreffer">李旎</a></li>
-<li>总作画监督：<a href="https://bgm.tv/person/51633" target="_blank" rel="noopener noreffer">邓小冰</a></li>
-<li>总制片：<a href="https://bgm.tv/person/45989" target="_blank" rel="noopener noreffer">张圣晏</a></li>
-<li>演出：<a href="https://bgm.tv/person/51633" target="_blank" rel="noopener noreffer">邓小冰</a></li>
-<li>製作：<a href="https://bgm.tv/person/68255" target="_blank" rel="noopener noreffer">SPICE动画</a>、<a href="https://bgm.tv/person/19232" target="_blank" rel="noopener noreffer">bilibili</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/68255" target="_blank" rel="noopener noreffer">SPICE动画</a>、<a href="https://bgm.tv/person/20741" target="_blank" rel="noopener noreffer">四次方动画</a></li>
+<li>脚本：<a href="https://bgm.lat/person/68560" target="_blank" rel="noopener noreffer">艾叶</a></li>
+<li>导演：<a href="https://bgm.lat/person/41068" target="_blank" rel="noopener noreffer">平安夜的噩梦</a></li>
+<li>企画：<a href="https://bgm.lat/person/44379" target="_blank" rel="noopener noreffer">李旎</a></li>
+<li>总作画监督：<a href="https://bgm.lat/person/51633" target="_blank" rel="noopener noreffer">邓小冰</a></li>
+<li>总制片：<a href="https://bgm.lat/person/45989" target="_blank" rel="noopener noreffer">张圣晏</a></li>
+<li>演出：<a href="https://bgm.lat/person/51633" target="_blank" rel="noopener noreffer">邓小冰</a></li>
+<li>製作：<a href="https://bgm.lat/person/68255" target="_blank" rel="noopener noreffer">SPICE动画</a>、<a href="https://bgm.lat/person/19232" target="_blank" rel="noopener noreffer">bilibili</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/68255" target="_blank" rel="noopener noreffer">SPICE动画</a>、<a href="https://bgm.lat/person/20741" target="_blank" rel="noopener noreffer">四次方动画</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -190,22 +215,22 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10849" target="_blank" rel="noopener noreffer">bilibili娘-22</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10849" target="_blank" rel="noopener noreffer">bilibili娘-22</a></td>
 <td style="text-align:left">bilibili-22、Bili Girl 22、ビリビリ娘-22、ビリビリむすめ-22</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/15880" target="_blank" rel="noopener noreffer">幽舞越山</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/15880" target="_blank" rel="noopener noreffer">幽舞越山</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10850" target="_blank" rel="noopener noreffer">bilibili娘-33</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10850" target="_blank" rel="noopener noreffer">bilibili娘-33</a></td>
 <td style="text-align:left">bilibili-33、Bili Girl 33、ビリビリ娘-33、びりびりむすめ-33</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/56294" target="_blank" rel="noopener noreffer">李姗姗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/56294" target="_blank" rel="noopener noreffer">李姗姗</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/95/f7/10849_crt_K2kv5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/70/56/10850_crt_54r65.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/95/f7/10849_crt_K2kv5.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/70/56/10850_crt_54r65.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -221,7 +246,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/418548" target="_blank" rel="noopener noreffer">盒中之海</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/418548" target="_blank" rel="noopener noreffer">盒中之海</a></td>
 <td style="text-align:left">2024-10-03</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep836283" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -253,8 +278,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/dandadan/" class="prev" rel="prev" title="胆大党"><i class="fas fa-angle-left fa-fw"></i>胆大党</a>
-            <a href="/anime/toooooo_many_losing_heroines/" class="next" rel="next" title="败犬女主太多了！">败犬女主太多了！<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/dandadan/" class="prev" rel="prev" title="胆大党"><i class="fas fa-angle-left fa-fw"></i>胆大党</a><a href="/anime/toooooo_many_losing_heroines/" class="next" rel="next" title="败犬女主太多了！">败犬女主太多了！<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

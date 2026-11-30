@@ -1,7 +1,7 @@
 # 阿凡提的故事
 
 
-> <u>**[阿凡提的故事](https://bgm.tv/subject/3819)**</u>，又名：The Tales of Effendi、A Fan Ti de gu shi、نەسىرىدىن ئەپەندى هىكاىيلىرى、阿凡提
+> <u>**[阿凡提的故事](https://bgm.lat/subject/3819)**</u>，又名：The Tales of Effendi、A Fan Ti de gu shi、نەسىرىدىن ئەپەندى هىكاىيلىرى、阿凡提
 
 ## 简介
 
@@ -19,24 +19,24 @@
 
 
 **制作人员：**
-- 剪辑：[莫普忠](https://bgm.tv/person/40592)、[肖淮海](https://bgm.tv/person/41548)
-- 製作：[上海美术电影制片厂](https://bgm.tv/person/7499)
-- 人物设定：[孙大衡](https://bgm.tv/person/22281)
-- 音乐：[金复载](https://bgm.tv/person/19177)、[吴应炬](https://bgm.tv/person/22165)、[王永吉](https://bgm.tv/person/38736)
-- 脚本：[曲建方](https://bgm.tv/person/22220)、[凌纾](https://bgm.tv/person/22269)、[靳夕](https://bgm.tv/person/22133)
-- 导演：[蔡渊澜](https://bgm.tv/person/22279)、[靳夕](https://bgm.tv/person/22133)、[刘蕙仪](https://bgm.tv/person/22278)、[曲建方](https://bgm.tv/person/22220)
-- 设定：[蔡渊澜](https://bgm.tv/person/22279)、[朱冰](https://bgm.tv/person/65008)、[邹勤](https://bgm.tv/person/22359)
-- 特效：[吕敬棠](https://bgm.tv/person/46306)
-- 制片人：[管爱如](https://bgm.tv/person/40634)
-- 动画制作：[上海美术电影制片厂](https://bgm.tv/person/7499)
-- 美术设计：[曲建方](https://bgm.tv/person/22220)、[孙大衡](https://bgm.tv/person/22281)
-- 摄影：[朱丁元](https://bgm.tv/person/22270)、[胡兆洪](https://bgm.tv/person/22327)
+- 剪辑：[莫普忠](https://bgm.lat/person/40592)、[肖淮海](https://bgm.lat/person/41548)
+- 製作：[上海美术电影制片厂](https://bgm.lat/person/7499)
+- 人物设定：[孙大衡](https://bgm.lat/person/22281)
+- 音乐：[金复载](https://bgm.lat/person/19177)、[吴应炬](https://bgm.lat/person/22165)、[王永吉](https://bgm.lat/person/38736)
+- 脚本：[曲建方](https://bgm.lat/person/22220)、[凌纾](https://bgm.lat/person/22269)、[靳夕](https://bgm.lat/person/22133)
+- 导演：[蔡渊澜](https://bgm.lat/person/22279)、[靳夕](https://bgm.lat/person/22133)、[刘蕙仪](https://bgm.lat/person/22278)、[曲建方](https://bgm.lat/person/22220)
+- 设定：[蔡渊澜](https://bgm.lat/person/22279)、[朱冰](https://bgm.lat/person/65008)、[邹勤](https://bgm.lat/person/22359)
+- 特效：[吕敬棠](https://bgm.lat/person/46306)
+- 制片人：[管爱如](https://bgm.lat/person/40634)
+- 动画制作：[上海美术电影制片厂](https://bgm.lat/person/7499)
+- 美术设计：[曲建方](https://bgm.lat/person/22220)、[孙大衡](https://bgm.lat/person/22281)
+- 摄影：[朱丁元](https://bgm.lat/person/22270)、[胡兆洪](https://bgm.lat/person/22327)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [阿凡提](https://bgm.tv/character/39437) | Effendi | 男 | [毕克](https://bgm.tv/person/22242) |
+| 1 | [阿凡提](https://bgm.lat/character/39437) | Effendi | 男 | [毕克](https://bgm.lat/person/22242) |
 
 {{< slide "e0/cc/39437_crt_tkKfZ" >}}
 
@@ -44,7 +44,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[阿凡提的故事](https://bgm.tv/subject/3819)| 1979-09-17 | 14 | [bilibili](https://www.bilibili.com/bangumi/play/ss2516)  |
+| 1 |[阿凡提的故事](https://bgm.lat/subject/3819)| 1979-09-17 | 14 | [bilibili](https://www.bilibili.com/bangumi/play/ss2516)  |
 
 
 

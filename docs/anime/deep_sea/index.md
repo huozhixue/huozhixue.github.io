@@ -1,7 +1,7 @@
 # 深海
 
 
-> <u>**[深海](https://bgm.tv/subject/151101)**</u>，又名：Deep Sea、深海之驭海人
+> <u>**[深海](https://bgm.lat/subject/151101)**</u>，又名：Deep Sea、深海之驭海人
 
 ## 简介
 
@@ -10,15 +10,15 @@
 电影《深海》构建了一个不同于以往的全新海底世界，讲述了一位少女在神秘海底世界中追寻探索，邂逅一段独特生命旅程的故事。海报中呈现的巨大旋涡、奇特鱼群、旋涡中的眼睛等意象，都展现出奇幻“深海”世界的冰山一角，而主角少女坚定地向旋涡深处游去的姿态，也刚好印证了海报上“心之所往，比海更深”的标语。
 
 **制作人员：**
-- 製作：[光线影业](https://bgm.tv/person/32141)、[十月文化](https://bgm.tv/person/35130)
-- 宣传：[彩条屋](https://bgm.tv/person/32142)
-- 动画制作：[十月文化](https://bgm.tv/person/35130)
-- 企画プロデューサー  企画営業プロデューサー：[王长田](https://bgm.tv/person/57836)、[易巧](https://bgm.tv/person/57837)
-- 脚本：[田晓鹏](https://bgm.tv/person/50107)
-- 导演：[田晓鹏](https://bgm.tv/person/50107)
-- 制片人：[易巧](https://bgm.tv/person/57837)
-- 音响监督：[王冲](https://bgm.tv/person/66061)
-- 执行制片人：[张元强](https://bgm.tv/person/66260)
+- 製作：[光线影业](https://bgm.lat/person/32141)、[十月文化](https://bgm.lat/person/35130)
+- 宣传：[彩条屋](https://bgm.lat/person/32142)
+- 动画制作：[十月文化](https://bgm.lat/person/35130)
+- 企画プロデューサー  企画営業プロデューサー：[王长田](https://bgm.lat/person/57836)、[易巧](https://bgm.lat/person/57837)
+- 脚本：[田晓鹏](https://bgm.lat/person/50107)
+- 导演：[田晓鹏](https://bgm.lat/person/50107)
+- 制片人：[易巧](https://bgm.lat/person/57837)
+- 音响监督：[王冲](https://bgm.lat/person/66061)
+- 执行制片人：[张元强](https://bgm.lat/person/66260)
 
 
 
@@ -26,7 +26,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[深海](https://bgm.tv/subject/151101)| 2023-01-22 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep741421)  |
+| 1 |[深海](https://bgm.lat/subject/151101)| 2023-01-22 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep741421)  |
 
 ## 配乐
 

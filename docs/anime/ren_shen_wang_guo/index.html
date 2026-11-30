@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg, https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/08/0b/42388_BCNkK.jpg?x=1"
         title="人参王国的国宝失窃了，于是老参王派小参娃、红参、雪参、龙参等人去寻找。镇国宝被野兽国的熊罴王，飞禽国的雕王，水族国的喇蛄元首以及神秘莫测的鸡冠蛇等人明争暗夺，各路生灵纷纷被卷入这次纷争中，直到拼得你死我活，最后被天池怪兽渔翁得利。于是他们团结在了一起。制服了天池怪兽，夺回了国宝。就像结尾时说的：国宝回归包含了所有人的努力付出。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -160,13 +185,13 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/42388" target="_blank" rel="noopener noreffer">人参王国</a></strong></u></p>
+<p><u><strong><a href="https://bgm.lat/subject/42388" target="_blank" rel="noopener noreffer">人参王国</a></strong></u></p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>人参王国的国宝失窃了，于是老参王派小参娃、红参、雪参、龙参等人去寻找。镇国宝被野兽国的熊罴王，飞禽国的雕王，水族国的喇蛄元首以及神秘莫测的鸡冠蛇等人明争暗夺，各路生灵纷纷被卷入这次纷争中，直到拼得你死我活，最后被天池怪兽渔翁得利。于是他们团结在了一起。制服了天池怪兽，夺回了国宝。就像结尾时说的：国宝回归包含了所有人的努力付出。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/10526" target="_blank" rel="noopener noreffer">央视动漫集团</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/10526" target="_blank" rel="noopener noreffer">央视动漫集团</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -182,7 +207,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/42388" target="_blank" rel="noopener noreffer">人参王国</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/42388" target="_blank" rel="noopener noreffer">人参王国</a></td>
 <td style="text-align:left">1997-01-01</td>
 <td style="text-align:left">52</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1tx411j7YX" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -214,8 +239,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/pokemon/" class="prev" rel="prev" title="精灵宝可梦"><i class="fas fa-angle-left fa-fw"></i>精灵宝可梦</a>
-            <a href="/anime/spring_and_chaos/" class="next" rel="next" title="贤治之春">贤治之春<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/pokemon/" class="prev" rel="prev" title="精灵宝可梦"><i class="fas fa-angle-left fa-fw"></i>精灵宝可梦</a><a href="/anime/spring_and_chaos/" class="next" rel="next" title="贤治之春">贤治之春<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

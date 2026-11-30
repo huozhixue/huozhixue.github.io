@@ -1,7 +1,7 @@
 # 天书奇谭
 
 
-> <u>**[天书奇谭](https://bgm.tv/subject/36186)**</u>，又名：The Legend of Sealed Book
+> <u>**[天书奇谭](https://bgm.lat/subject/36186)**</u>，又名：The Legend of Sealed Book
 
 ## 简介
 
@@ -12,27 +12,27 @@
 该片是中国史上第三部长片动画电影，是迄今为止上海美术电影制片厂的六部经典动画长片中唯一一部具有原创情节的动画。
 
 **制作人员：**
-- 美术设计：[黄炜](https://bgm.tv/person/41544)、[马克宣](https://bgm.tv/person/22291)、[秦一真](https://bgm.tv/person/22191)
-- 摄影：[金志成](https://bgm.tv/person/22235)、[王世荣](https://bgm.tv/person/39255)
-- 台词编辑：[顾汉昌](https://bgm.tv/person/22250)
-- 总制片：[熊南清](https://bgm.tv/person/22292)
-- 制作：[上海美术电影制片厂](https://bgm.tv/person/7499)
-- 原画：[陈光明](https://bgm.tv/person/41540)、[薛梅君](https://bgm.tv/person/22354)、[陆青](https://bgm.tv/person/40055)、[庄敏瑾](https://bgm.tv/person/22440)、[范马迪](https://bgm.tv/person/22335)
-- 人物设定：[柯明](https://bgm.tv/person/22246)
-- 音乐：[吴应炬](https://bgm.tv/person/22165)
-- 脚本：[包蕾](https://bgm.tv/person/22171)、[王树忱](https://bgm.tv/person/22132)
-- 导演：[王树忱](https://bgm.tv/person/22132)、[钱运达](https://bgm.tv/person/22213)
-- 原作：[冯梦龙](https://bgm.tv/person/50695)、[羅貫中](https://bgm.tv/person/17961)
+- 美术设计：[黄炜](https://bgm.lat/person/41544)、[马克宣](https://bgm.lat/person/22291)、[秦一真](https://bgm.lat/person/22191)
+- 摄影：[金志成](https://bgm.lat/person/22235)、[王世荣](https://bgm.lat/person/39255)
+- 台词编辑：[顾汉昌](https://bgm.lat/person/22250)
+- 总制片：[熊南清](https://bgm.lat/person/22292)
+- 制作：[上海美术电影制片厂](https://bgm.lat/person/7499)
+- 原画：[陈光明](https://bgm.lat/person/41540)、[薛梅君](https://bgm.lat/person/22354)、[陆青](https://bgm.lat/person/40055)、[庄敏瑾](https://bgm.lat/person/22440)、[范马迪](https://bgm.lat/person/22335)
+- 人物设定：[柯明](https://bgm.lat/person/22246)
+- 音乐：[吴应炬](https://bgm.lat/person/22165)
+- 脚本：[包蕾](https://bgm.lat/person/22171)、[王树忱](https://bgm.lat/person/22132)
+- 导演：[王树忱](https://bgm.lat/person/22132)、[钱运达](https://bgm.lat/person/22213)
+- 原作：[冯梦龙](https://bgm.lat/person/50695)、[羅貫中](https://bgm.lat/person/17961)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [蛋生](https://bgm.tv/character/39473) |  |  | [丁建华](https://bgm.tv/person/22322) |
-| 2 | [袁公](https://bgm.tv/character/39474) |  | 男 | [毕克](https://bgm.tv/person/22242) |
-| 3 | [老狐精](https://bgm.tv/character/39475) |  |  | [苏秀](https://bgm.tv/person/22323) |
-| 4 | [美女狐精](https://bgm.tv/character/39478) |  | 女 | [程晓桦](https://bgm.tv/person/22324) |
-| 5 | [独脚狐精](https://bgm.tv/character/39479) |  | 男 | [施融](https://bgm.tv/person/22325) |
+| 1 | [蛋生](https://bgm.lat/character/39473) |  |  | [丁建华](https://bgm.lat/person/22322) |
+| 2 | [袁公](https://bgm.lat/character/39474) |  | 男 | [毕克](https://bgm.lat/person/22242) |
+| 3 | [老狐精](https://bgm.lat/character/39475) |  |  | [苏秀](https://bgm.lat/person/22323) |
+| 4 | [美女狐精](https://bgm.lat/character/39478) |  | 女 | [程晓桦](https://bgm.lat/person/22324) |
+| 5 | [独脚狐精](https://bgm.lat/character/39479) |  | 男 | [施融](https://bgm.lat/person/22325) |
 
 {{< slide "fe/e5/39473_crt_1Ym78,80/48/39474_crt_x1k1F,d1/88/39475_crt_fFGgN,a5/3d/39478_crt_gMD9G,dc/ea/39479_crt_VuDx1" >}}
 
@@ -40,7 +40,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[天书奇谭](https://bgm.tv/subject/36186)| 1983-01-01 | 01:40:37 | [bilibili](https://www.bilibili.com/bangumi/play/ep446571)  |
+| 1 |[天书奇谭](https://bgm.lat/subject/36186)| 1983-01-01 | 01:40:37 | [bilibili](https://www.bilibili.com/bangumi/play/ep446571)  |
 
 
 

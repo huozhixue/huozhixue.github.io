@@ -1,7 +1,7 @@
 # 银河铁道之夜
 
 
-> <u>**[银河铁道之夜](https://bgm.tv/subject/19208)**</u>，又名：銀河鉄道の夜
+> <u>**[银河铁道之夜](https://bgm.lat/subject/19208)**</u>，又名：銀河鉄道の夜
 
 ## 简介
 
@@ -16,17 +16,17 @@
 这时候，乔万尼醒过来了。他到城里头，发现众人聚集在桥头上，才发现原来之前贾奈利不小心从船上掉到河里去，而康佩内拉跳进河里救他。结果贾奈利被安全地救了上来，而康佩内拉却不幸再也没有浮出水面。原来所谓的“银河铁道”，是带领死者灵魂回归天国的哀伤列车……
 
 **制作人员：**
-- 分镜：[前田康成](https://bgm.tv/person/26459)、[杉井ギサブロー](https://bgm.tv/person/1300)、[真下耕一](https://bgm.tv/person/66)
-- 导演：[杉井ギサブロー](https://bgm.tv/person/1300)
-- 原作：[宮沢賢治](https://bgm.tv/person/2307)
-- 制片人：[田代敦巳](https://bgm.tv/person/930)、[原正人](https://bgm.tv/person/23945)
-- 音响：[田代敦巳](https://bgm.tv/person/930)
-- 製作：[角川映画](https://bgm.tv/person/11505)、[テレビ朝日](https://bgm.tv/person/627)、[朝日新聞社](https://bgm.tv/person/50842)
-- 音乐：[細野晴臣](https://bgm.tv/person/11506)
-- 原画：[二木真希子](https://bgm.tv/person/11680)
-- 背景美术：[スタジオじゃっく](https://bgm.tv/person/11891)
-- 联合导演：[前田庸生](https://bgm.tv/person/3247)
-- 动画制作：[グループ・タック](https://bgm.tv/person/484)
+- 分镜：[前田康成](https://bgm.lat/person/26459)、[杉井ギサブロー](https://bgm.lat/person/1300)、[真下耕一](https://bgm.lat/person/66)
+- 导演：[杉井ギサブロー](https://bgm.lat/person/1300)
+- 原作：[宮沢賢治](https://bgm.lat/person/2307)
+- 制片人：[田代敦巳](https://bgm.lat/person/930)、[原正人](https://bgm.lat/person/23945)
+- 音响：[田代敦巳](https://bgm.lat/person/930)
+- 製作：[角川映画](https://bgm.lat/person/11505)、[テレビ朝日](https://bgm.lat/person/627)、[朝日新聞社](https://bgm.lat/person/50842)
+- 音乐：[細野晴臣](https://bgm.lat/person/11506)
+- 原画：[二木真希子](https://bgm.lat/person/11680)
+- 背景美术：[スタジオじゃっく](https://bgm.lat/person/11891)
+- 联合导演：[前田庸生](https://bgm.lat/person/3247)
+- 动画制作：[グループ・タック](https://bgm.lat/person/484)
 
 
 
@@ -34,8 +34,8 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[银河铁道之夜](https://bgm.tv/subject/19208)| 1985-07-13 | 01:47:58 | [bilibili](https://www.bilibili.com/bangumi/play/ss3041)  |
-| 2 |[银河铁道之夜](https://bgm.tv/subject/25400)| 2006-06-17 | 48:21 | [bilibili](https://www.bilibili.com/bangumi/play/ss3053)  |
+| 1 |[银河铁道之夜](https://bgm.lat/subject/19208)| 1985-07-13 | 01:47:58 | [bilibili](https://www.bilibili.com/bangumi/play/ss3041)  |
+| 2 |[银河铁道之夜](https://bgm.lat/subject/25400)| 2006-06-17 | 48:21 | [bilibili](https://www.bilibili.com/bangumi/play/ss3053)  |
 ## 配乐
 
 {{< media "https://music.163.com/#/album?id=44015"

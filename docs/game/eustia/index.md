@@ -1,7 +1,7 @@
 # 秽翼的尤斯蒂娅
 
 
-> <u>**[秽翼的尤斯蒂娅](https://bgm.tv/subject/12280)**</u>，又名：穢翼のユースティア、Aiyoku no Eustia、Eustia of the Tarnished Wings、脏翅膀
+> <u>**[秽翼的尤斯蒂娅](https://bgm.lat/subject/12280)**</u>，又名：穢翼のユースティア、Aiyoku no Eustia、Eustia of the Tarnished Wings、脏翅膀
 
 ## 简介
 
@@ -41,27 +41,27 @@
 因为，那即为“牢狱”里的 [日常]。
 
 **制作人员：**
-- 原画：[べっかんこう](https://bgm.tv/person/5888)
-- 插入歌演出：[ЯIRE](https://bgm.tv/person/14919)
-- 主题歌演出：[Ceui](https://bgm.tv/person/6141)
-- 主题歌作词：[Ceui](https://bgm.tv/person/6141)
-- 主题歌作曲：[小高光太郎](https://bgm.tv/person/7456)、[Ceui](https://bgm.tv/person/6141)
-- 音乐：[Active Planets](https://bgm.tv/person/6672)
-- 协力：[砥石大樹](https://bgm.tv/person/7198)、[速水漣](https://bgm.tv/person/7042)
-- 开发：[オーガスト](https://bgm.tv/person/1935)
+- 原画：[べっかんこう](https://bgm.lat/person/5888)
+- 插入歌演出：[ЯIRE](https://bgm.lat/person/14919)
+- 主题歌演出：[Ceui](https://bgm.lat/person/6141)
+- 主题歌作词：[Ceui](https://bgm.lat/person/6141)
+- 主题歌作曲：[小高光太郎](https://bgm.lat/person/7456)、[Ceui](https://bgm.lat/person/6141)
+- 音乐：[Active Planets](https://bgm.lat/person/6672)
+- 协力：[砥石大樹](https://bgm.lat/person/7198)、[速水漣](https://bgm.lat/person/7042)
+- 开发：[オーガスト](https://bgm.lat/person/1935)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [尤斯蒂娅·阿斯托利亚](https://bgm.tv/character/11356) | ユースティア・アストレア、Eustia Astraea、缇娅 | 女 | [南條愛乃](https://bgm.tv/person/4792) |
-| 2 | [艾莉丝·弗罗拉莉](https://bgm.tv/character/11357) | エリス・フローラリア、Eris Floralia | 女 | [浅川悠](https://bgm.tv/person/3958) |
-| 3 | [圣女伊莲娜](https://bgm.tv/character/11358) | 聖女イレーヌ、柯蕾特·阿纳斯塔西娅、Saint Irene、コレット・アナスタシア | 女 | [岡嶋妙](https://bgm.tv/person/4646) |
-| 4 | [莉西娅·德·诺瓦斯·尤利](https://bgm.tv/character/11359) | リシア・ド・ノーヴァス・ユーリィ、Licia de novus Yurii | 女 | [中村繪里子](https://bgm.tv/person/4991) |
-| 5 | [菲奥奈·希尔瓦利亚](https://bgm.tv/character/11360) | フィオネ・シルヴァリア、Fione Silvaria | 女 | [斉藤佑圭](https://bgm.tv/person/5158) |
-| 6 | [凯伊姆·阿斯托利亚](https://bgm.tv/character/11361) | カイム・アストレア、Caim Astraea | 男 | [近藤隆](https://bgm.tv/person/4265) |
-| 7 | [吉克弗里德·古拉德](https://bgm.tv/character/11362) | ジークフリード・グラード、Siegfried Grado、ジーク | 男 | [三木眞一郎](https://bgm.tv/person/4101) |
-| 8 | [库罗蒂雅](https://bgm.tv/character/11363) | クローディア、Claudia | 女 | [きみづか縁](https://bgm.tv/person/6036) |
+| 1 | [尤斯蒂娅·阿斯托利亚](https://bgm.lat/character/11356) | ユースティア・アストレア、Eustia Astraea、缇娅 | 女 | [南條愛乃](https://bgm.lat/person/4792) |
+| 2 | [艾莉丝·弗罗拉莉](https://bgm.lat/character/11357) | エリス・フローラリア、Eris Floralia | 女 | [浅川悠](https://bgm.lat/person/3958) |
+| 3 | [圣女伊莲娜](https://bgm.lat/character/11358) | 聖女イレーヌ、柯蕾特·阿纳斯塔西娅、Saint Irene、コレット・アナスタシア | 女 | [岡嶋妙](https://bgm.lat/person/4646) |
+| 4 | [莉西娅·德·诺瓦斯·尤利](https://bgm.lat/character/11359) | リシア・ド・ノーヴァス・ユーリィ、Licia de novus Yurii | 女 | [中村繪里子](https://bgm.lat/person/4991) |
+| 5 | [菲奥奈·希尔瓦利亚](https://bgm.lat/character/11360) | フィオネ・シルヴァリア、Fione Silvaria | 女 | [斉藤佑圭](https://bgm.lat/person/5158) |
+| 6 | [凯伊姆·阿斯托利亚](https://bgm.lat/character/11361) | カイム・アストレア、Caim Astraea | 男 | [近藤隆](https://bgm.lat/person/4265) |
+| 7 | [吉克弗里德·古拉德](https://bgm.lat/character/11362) | ジークフリード・グラード、Siegfried Grado、ジーク | 男 | [三木眞一郎](https://bgm.lat/person/4101) |
+| 8 | [库罗蒂雅](https://bgm.lat/character/11363) | クローディア、Claudia | 女 | [きみづか縁](https://bgm.lat/person/6036) |
 
 {{< slide "85/26/11356_crt_uoYYx,fc/b6/11357_crt_4gE63,7d/f6/11358_crt_74A11,0f/00/11359_crt_TV3x1,06/ff/11360_crt_b0nzz,38/66/11361_crt_nvM22,47/de/11362_crt_LELKx,4b/49/11363_crt_jsYg5" >}}
 
@@ -69,7 +69,7 @@
 
 |     |   系列名   |   发行时间  |
 |:---   |:------  |:----      |
-| 1 | [秽翼的尤斯蒂娅](https://bgm.tv/subject/12280) | 2011-04-28 |
+| 1 | [秽翼的尤斯蒂娅](https://bgm.lat/subject/12280) | 2011-04-28 |
 
 
 

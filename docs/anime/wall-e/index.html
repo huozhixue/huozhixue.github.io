@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -161,17 +186,17 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1104" target="_blank" rel="noopener noreffer">机器人总动员</a></strong></u>，又名：Wall·E、WALL-E、瓦力</p>
+<p><u><strong><a href="https://bgm.lat/subject/1104" target="_blank" rel="noopener noreffer">机器人总动员</a></strong></u>，又名：Wall·E、WALL-E、瓦力</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>“WALL· E”是Waste Allocation Load Lifters - Earth（地球废品分装员）的缩写，这种职业出现在2700年，因为地球的垃圾多到爆炸，整个星球几乎被垃圾掩埋了，罪魁祸首-人类-只得移居到太空船上，并且请一家叫Buynlarge公司清除地球的垃圾，待万物更新时再飞回地球安居。Buynlarge公司把这种叫WALL· E的机器人大批送往地球捡垃圾，但WALL· E并不适合地球的环境，大批量地来也大批量地坏，最后只剩下一个机器人还在日复一日的按照程序收拾废品。就这么过了几百年，仅存的WALL· E还在垃圾堆里淘到不少人造宝贝，它也开始有了自我意识，懂得什么是孤独。有一天一艘飞船突然降落，一个女机器人夏娃来到地球执行搜寻任务，捡垃圾的机器人“爱”上了Eve，但是它面临着两难的抉择，是跟夏娃飞离地球，还是继续按照身体里的程序捡一辈子的垃圾……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>脚本：<a href="https://bgm.tv/person/13972" target="_blank" rel="noopener noreffer">Andrew Stanton</a>、<a href="https://bgm.tv/person/15531" target="_blank" rel="noopener noreffer">Pete Docter</a></li>
-<li>导演：<a href="https://bgm.tv/person/13972" target="_blank" rel="noopener noreffer">Andrew Stanton</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/17252" target="_blank" rel="noopener noreffer">陳奕迅</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/7960" target="_blank" rel="noopener noreffer">Pixar Animation Studios</a></li>
-<li>製作：<a href="https://bgm.tv/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
+<li>脚本：<a href="https://bgm.lat/person/13972" target="_blank" rel="noopener noreffer">Andrew Stanton</a>、<a href="https://bgm.lat/person/15531" target="_blank" rel="noopener noreffer">Pete Docter</a></li>
+<li>导演：<a href="https://bgm.lat/person/13972" target="_blank" rel="noopener noreffer">Andrew Stanton</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/17252" target="_blank" rel="noopener noreffer">陳奕迅</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/7960" target="_blank" rel="noopener noreffer">Pixar Animation Studios</a></li>
+<li>製作：<a href="https://bgm.lat/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -187,14 +212,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73435" target="_blank" rel="noopener noreffer">瓦力</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73435" target="_blank" rel="noopener noreffer">瓦力</a></td>
 <td style="text-align:left">WALL.E、WALL.E</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73436" target="_blank" rel="noopener noreffer">伊芙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73436" target="_blank" rel="noopener noreffer">伊芙</a></td>
 <td style="text-align:left">EVE、伊娃、EVE</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
@@ -202,7 +227,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5f/61/73435_crt_KSt9p.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/09/f6/73436_crt_ZuJCp.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5f/61/73435_crt_KSt9p.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/09/f6/73436_crt_ZuJCp.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -218,7 +243,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/1104" target="_blank" rel="noopener noreffer">机器人总动员</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1104" target="_blank" rel="noopener noreffer">机器人总动员</a></td>
 <td style="text-align:left">2008-06-27</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/181305-31-446251.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -250,8 +275,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/ponyo/" class="prev" rel="prev" title="崖上的波妞"><i class="fas fa-angle-left fa-fw"></i>崖上的波妞</a>
-            <a href="/anime/candy_boy/" class="next" rel="next" title="糖果男孩">糖果男孩<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/ponyo/" class="prev" rel="prev" title="崖上的波妞"><i class="fas fa-angle-left fa-fw"></i>崖上的波妞</a><a href="/anime/candy_boy/" class="next" rel="next" title="糖果男孩">糖果男孩<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

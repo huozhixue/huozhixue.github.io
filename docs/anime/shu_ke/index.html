@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg, https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/07/bb/5871_cCPWZ.jpg?x=1"
         title="舒克是丛林中的一只小老鼠，一个偶然的机会他得到了一架小型的直升飞机，他立志要当一名神勇的飞行员，他开着自己的飞机，为树林中的朋友们做好事，得到朋友们的尊敬，他们联合起来共同打败了欺负他们的猫。贝塔是住在主人家中的小老鼠，他拥有一辆漂亮的小坦克，他用这辆小坦克与家里的大花猫进行斗争，但在大花猫受到惩罚的时候，他却救了它。贝塔想到外面的世界闯一闯，他告别了大花猫，来到树林里，正好碰见了舒克，他们一见面就交起了火，来了个陆空大战，不打不相识，他们终于成为了好朋友。一起开始了冒险的旅程……" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,22 +186,22 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/5871" target="_blank" rel="noopener noreffer">舒克和贝塔</a></strong></u>，又名：舒克贝塔历险记</p>
+<p><u><strong><a href="https://bgm.lat/subject/5871" target="_blank" rel="noopener noreffer">舒克和贝塔</a></strong></u>，又名：舒克贝塔历险记</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>舒克是丛林中的一只小老鼠，一个偶然的机会他得到了一架小型的直升飞机，他立志要当一名神勇的飞行员，他开着自己的飞机，为树林中的朋友们做好事，得到朋友们的尊敬，他们联合起来共同打败了欺负他们的猫。贝塔是住在主人家中的小老鼠，他拥有一辆漂亮的小坦克，他用这辆小坦克与家里的大花猫进行斗争，但在大花猫受到惩罚的时候，他却救了它。贝塔想到外面的世界闯一闯，他告别了大花猫，来到树林里，正好碰见了舒克，他们一见面就交起了火，来了个陆空大战，不打不相识，他们终于成为了好朋友。一起开始了冒险的旅程……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>背景设定：<a href="https://bgm.tv/person/22358" target="_blank" rel="noopener noreffer">沈政良</a>、<a href="https://bgm.tv/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
-<li>音乐：<a href="https://bgm.tv/person/19177" target="_blank" rel="noopener noreffer">金复载</a></li>
-<li>脚本：<a href="https://bgm.tv/person/22310" target="_blank" rel="noopener noreffer">聂欣如</a>、<a href="https://bgm.tv/person/22319" target="_blank" rel="noopener noreffer">姚忠礼</a></li>
-<li>导演：<a href="https://bgm.tv/person/22354" target="_blank" rel="noopener noreffer">薛梅君</a>、<a href="https://bgm.tv/person/22193" target="_blank" rel="noopener noreffer">王加世</a>、<a href="https://bgm.tv/person/15680" target="_blank" rel="noopener noreffer">林文肖</a>、<a href="https://bgm.tv/person/22355" target="_blank" rel="noopener noreffer">胡依红</a>、<a href="https://bgm.tv/person/15678" target="_blank" rel="noopener noreffer">严定宪</a>、<a href="https://bgm.tv/person/22273" target="_blank" rel="noopener noreffer">阎善春</a>、<a href="https://bgm.tv/person/60504" target="_blank" rel="noopener noreffer">姚光华</a>、<a href="https://bgm.tv/person/52791" target="_blank" rel="noopener noreffer">沈寿林</a></li>
-<li>摄影：<a href="https://bgm.tv/person/22356" target="_blank" rel="noopener noreffer">钱金熙</a>、<a href="https://bgm.tv/person/39255" target="_blank" rel="noopener noreffer">王世荣</a></li>
-<li>原作：<a href="https://bgm.tv/person/5978" target="_blank" rel="noopener noreffer">郑渊洁</a></li>
-<li>美术设计：<a href="https://bgm.tv/person/22296" target="_blank" rel="noopener noreffer">刘泽岱</a>、<a href="https://bgm.tv/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
-<li>制片人：<a href="https://bgm.tv/person/40635" target="_blank" rel="noopener noreffer">金文昌</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/46288" target="_blank" rel="noopener noreffer">范慧媛</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>背景设定：<a href="https://bgm.lat/person/22358" target="_blank" rel="noopener noreffer">沈政良</a>、<a href="https://bgm.lat/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
+<li>音乐：<a href="https://bgm.lat/person/19177" target="_blank" rel="noopener noreffer">金复载</a></li>
+<li>脚本：<a href="https://bgm.lat/person/22310" target="_blank" rel="noopener noreffer">聂欣如</a>、<a href="https://bgm.lat/person/22319" target="_blank" rel="noopener noreffer">姚忠礼</a></li>
+<li>导演：<a href="https://bgm.lat/person/22354" target="_blank" rel="noopener noreffer">薛梅君</a>、<a href="https://bgm.lat/person/22193" target="_blank" rel="noopener noreffer">王加世</a>、<a href="https://bgm.lat/person/15680" target="_blank" rel="noopener noreffer">林文肖</a>、<a href="https://bgm.lat/person/22355" target="_blank" rel="noopener noreffer">胡依红</a>、<a href="https://bgm.lat/person/15678" target="_blank" rel="noopener noreffer">严定宪</a>、<a href="https://bgm.lat/person/22273" target="_blank" rel="noopener noreffer">阎善春</a>、<a href="https://bgm.lat/person/60504" target="_blank" rel="noopener noreffer">姚光华</a>、<a href="https://bgm.lat/person/52791" target="_blank" rel="noopener noreffer">沈寿林</a></li>
+<li>摄影：<a href="https://bgm.lat/person/22356" target="_blank" rel="noopener noreffer">钱金熙</a>、<a href="https://bgm.lat/person/39255" target="_blank" rel="noopener noreffer">王世荣</a></li>
+<li>原作：<a href="https://bgm.lat/person/5978" target="_blank" rel="noopener noreffer">郑渊洁</a></li>
+<li>美术设计：<a href="https://bgm.lat/person/22296" target="_blank" rel="noopener noreffer">刘泽岱</a>、<a href="https://bgm.lat/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
+<li>制片人：<a href="https://bgm.lat/person/40635" target="_blank" rel="noopener noreffer">金文昌</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/46288" target="_blank" rel="noopener noreffer">范慧媛</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -192,29 +217,29 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/86702" target="_blank" rel="noopener noreffer">贝塔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/86702" target="_blank" rel="noopener noreffer">贝塔</a></td>
 <td style="text-align:left">坦克兵贝塔</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/86937" target="_blank" rel="noopener noreffer">舒克</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/86937" target="_blank" rel="noopener noreffer">舒克</a></td>
 <td style="text-align:left">Shook、飞行员舒克</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/86414" target="_blank" rel="noopener noreffer">臭球</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/86414" target="_blank" rel="noopener noreffer">臭球</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/39815" target="_blank" rel="noopener noreffer">姚培华</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/39815" target="_blank" rel="noopener noreffer">姚培华</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e6/25/86702_crt_M2323.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/75/02/86937_crt_6T3c3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/74/e8/86414_crt_KbVsW.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e6/25/86702_crt_M2323.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/75/02/86937_crt_6T3c3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/74/e8/86414_crt_KbVsW.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -230,7 +255,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/5871" target="_blank" rel="noopener noreffer">舒克和贝塔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/5871" target="_blank" rel="noopener noreffer">舒克和贝塔</a></td>
 <td style="text-align:left">1989-10-13</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV11L4y177EW/" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -262,8 +287,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/chibi_maruko-chan/" class="prev" rel="prev" title="樱桃小丸子"><i class="fas fa-angle-left fa-fw"></i>樱桃小丸子</a>
-            <a href="/anime/dash_yonkurou/" class="next" rel="next" title="四驱小子">四驱小子<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/chibi_maruko-chan/" class="prev" rel="prev" title="樱桃小丸子"><i class="fas fa-angle-left fa-fw"></i>樱桃小丸子</a><a href="/anime/dash_yonkurou/" class="next" rel="next" title="四驱小子">四驱小子<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

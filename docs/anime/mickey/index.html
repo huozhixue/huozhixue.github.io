@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -164,14 +189,14 @@
 <p>**本合集收录了从1928年~1935年米老鼠所有早期黑白动画作品</p>
 </blockquote>
 <h2 id="简介">简介</h2>
-<p>从 1928 <a href="https://bgm.tv/subject/113650" target="_blank" rel="noopener noreffer">汽船威利号</a> 到 1930 <a href="https://bgm.tv/subject/133752" target="_blank" rel="noopener noreffer">野餐</a></p>
+<p>从 1928 <a href="https://bgm.lat/subject/113650" target="_blank" rel="noopener noreffer">汽船威利号</a> 到 1930 <a href="https://bgm.lat/subject/133752" target="_blank" rel="noopener noreffer">野餐</a></p>
 <p>汽船威利号（Steamboat Willie）是华特迪士尼全球第一出有声的动画片，动画片的主角是著名的米奇老鼠。此影片于1928年11月18日在纽约79街殖民大戏院（Colony Theater）上映，米老鼠的生日便定为了那天。</p>
 <p>片内的米老鼠没有说话，只随着轻快的音乐跃动和吹口哨。其形象博得观众的喜欢，并轰动了全纽约。随即米老鼠就成了举世闻名的“明星”。1932年，这部影片更获得了奥斯卡的特别奖。 据说上映时，纽约人到场看的并非剧情，而是这只可爱的老鼠，在这八分钟内彻底的娱乐了在座的市民们。</p>
 <p>在1935年的【米奇音乐会】（The Band Concert）中米奇首度以彩色面貌与大家见面！</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
-<li>製作：<a href="https://bgm.tv/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
+<li>製作：<a href="https://bgm.lat/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -187,7 +212,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/131623" target="_blank" rel="noopener noreffer">米奇老鼠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/131623" target="_blank" rel="noopener noreffer">米奇老鼠</a></td>
 <td style="text-align:left">Mickey Mouse、米老鼠</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
@@ -195,7 +220,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bb/16/131623_crt_7Kg9w.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bb/16/131623_crt_7Kg9w.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -211,7 +236,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/113650" target="_blank" rel="noopener noreffer">米老鼠的黑白动画片生涯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/113650" target="_blank" rel="noopener noreffer">米老鼠的黑白动画片生涯</a></td>
 <td style="text-align:left">1928-11-18</td>
 <td style="text-align:left">20</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss2840" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -243,8 +268,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/silly_symphony/" class="prev" rel="prev" title="迪士尼糊涂交响曲"><i class="fas fa-angle-left fa-fw"></i>迪士尼糊涂交响曲</a>
-            <a href="/anime/1914/" class="next" rel="next" title="动画短片五十佳">动画短片五十佳<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/silly_symphony/" class="prev" rel="prev" title="迪士尼糊涂交响曲"><i class="fas fa-angle-left fa-fw"></i>迪士尼糊涂交响曲</a><a href="/anime/1914/" class="next" rel="next" title="动画短片五十佳">动画短片五十佳<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

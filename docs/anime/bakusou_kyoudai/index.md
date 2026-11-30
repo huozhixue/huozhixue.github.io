@@ -1,7 +1,7 @@
 # 四驱兄弟
 
 
-> <u>**[四驱兄弟](https://bgm.tv/subject/9567)**</u>，又名：爆走兄弟レッツ&ゴー!!、Bakusou Kyoudai、爆走兄弟let's&amp;go！！、爆走兄弟烈与豪！！
+> <u>**[四驱兄弟](https://bgm.lat/subject/9567)**</u>，又名：爆走兄弟レッツ&ゴー!!、Bakusou Kyoudai、爆走兄弟let's&amp;go！！、爆走兄弟烈与豪！！
 
 ## 简介
 
@@ -16,32 +16,32 @@
 烈”和“豪”这两个名字是和标题对应的。烈的日语发音为'Le tsu'，豪的日语发音为'go'，连在一起正好是Let's Go。意思是'出发，我们走'。而'&'是'AND'的意思，Let's & Go意思正是小烈和小豪。而在Let's & Go MAX中两位主人公的名字叫豪树和烈矢，与Let's & Go WPG不同，小烈为哥哥，而小豪为弟弟，两人的姓名也有烈和豪字。
 
 **制作人员：**
-- 制片人：[下地志直](https://bgm.tv/person/552)
-- 补间动画：[足立慎吾](https://bgm.tv/person/3183)
-- 动画制作：[XEBEC](https://bgm.tv/person/551)
-- 插入歌演出：[桑田靖子](https://bgm.tv/person/13857)、[遠藤正明](https://bgm.tv/person/6722)、[河野陽吾](https://bgm.tv/person/2536)、[影山ヒロノブ](https://bgm.tv/person/1782)
-- 音响监督：[田中英行](https://bgm.tv/person/98)
-- 主题歌演出：[BOOGIE MAN](https://bgm.tv/person/13849)、[梶谷美由紀](https://bgm.tv/person/13850)、[PERSONZ](https://bgm.tv/person/13851)、[山形ユキオ](https://bgm.tv/person/13847)
-- 原画：[関口可奈味](https://bgm.tv/person/318)、[佐藤雅弘](https://bgm.tv/person/11489)
-- 系列构成：[星山博之](https://bgm.tv/person/1056)
-- 音乐：[今泉洋](https://bgm.tv/person/9983)
-- 演出：[菱川直樹](https://bgm.tv/person/11954)、[カサヰケンイチ](https://bgm.tv/person/1504)
-- 分镜：[ボブ白旗](https://bgm.tv/person/336)、[カサヰケンイチ](https://bgm.tv/person/1504)、[アミノテツロー](https://bgm.tv/person/590)
-- 脚本：[星山博之](https://bgm.tv/person/1056)、[隅沢克之](https://bgm.tv/person/81)
-- 导演：[アミノテツロー](https://bgm.tv/person/590)
+- 制片人：[下地志直](https://bgm.lat/person/552)
+- 补间动画：[足立慎吾](https://bgm.lat/person/3183)
+- 动画制作：[XEBEC](https://bgm.lat/person/551)
+- 插入歌演出：[桑田靖子](https://bgm.lat/person/13857)、[遠藤正明](https://bgm.lat/person/6722)、[河野陽吾](https://bgm.lat/person/2536)、[影山ヒロノブ](https://bgm.lat/person/1782)
+- 音响监督：[田中英行](https://bgm.lat/person/98)
+- 主题歌演出：[BOOGIE MAN](https://bgm.lat/person/13849)、[梶谷美由紀](https://bgm.lat/person/13850)、[PERSONZ](https://bgm.lat/person/13851)、[山形ユキオ](https://bgm.lat/person/13847)
+- 原画：[関口可奈味](https://bgm.lat/person/318)、[佐藤雅弘](https://bgm.lat/person/11489)
+- 系列构成：[星山博之](https://bgm.lat/person/1056)
+- 音乐：[今泉洋](https://bgm.lat/person/9983)
+- 演出：[菱川直樹](https://bgm.lat/person/11954)、[カサヰケンイチ](https://bgm.lat/person/1504)
+- 分镜：[ボブ白旗](https://bgm.lat/person/336)、[カサヰケンイチ](https://bgm.lat/person/1504)、[アミノテツロー](https://bgm.lat/person/590)
+- 脚本：[星山博之](https://bgm.lat/person/1056)、[隅沢克之](https://bgm.lat/person/81)
+- 导演：[アミノテツロー](https://bgm.lat/person/590)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [星马豪](https://bgm.tv/character/15089) | 星馬豪、せいば ゴー、Seiba Go | 男 | [池澤春菜](https://bgm.tv/person/4230) |
-| 2 | [星马烈](https://bgm.tv/character/15090) | 星馬烈、せいば レツ、seiba retsu | 男 | [渕崎ゆり子](https://bgm.tv/person/3949) |
-| 3 | [鹰羽龙](https://bgm.tv/character/15093) | 鷹羽リョウ、たかば リョウ、Takaba Ryo | 男 | [高乃麗](https://bgm.tv/person/4550) |
-| 4 | [土方令](https://bgm.tv/character/15088) | 土方レイ、hijikata rei | 男 | [木藤聡子](https://bgm.tv/person/5319) |
-| 5 | [阿吉](https://bgm.tv/character/15091) | J、J、ジェイ | 男 | [渡辺久美子](https://bgm.tv/person/3819) |
-| 6 | [三国藤吉](https://bgm.tv/character/15092) | 三國藤吉、みくに とうきち、Mikuni Toukichi | 男 | [神代知衣](https://bgm.tv/person/4663) |
-| 7 | [鹰羽二郎丸](https://bgm.tv/character/15094) | 鷹羽二郎丸、たかば じろうまる、takaba jiroumaru | 男 | [大谷育江](https://bgm.tv/person/3906) |
-| 8 | [土屋博士](https://bgm.tv/character/89079) | つちやはかせ、TSUCHIYAHAKASE、乔布斯·土屋 | 男 | [江原正士](https://bgm.tv/person/4164) |
+| 1 | [星马豪](https://bgm.lat/character/15089) | 星馬豪、せいば ゴー、Seiba Go | 男 | [池澤春菜](https://bgm.lat/person/4230) |
+| 2 | [星马烈](https://bgm.lat/character/15090) | 星馬烈、せいば レツ、seiba retsu | 男 | [渕崎ゆり子](https://bgm.lat/person/3949) |
+| 3 | [鹰羽龙](https://bgm.lat/character/15093) | 鷹羽リョウ、たかば リョウ、Takaba Ryo | 男 | [高乃麗](https://bgm.lat/person/4550) |
+| 4 | [土方令](https://bgm.lat/character/15088) | 土方レイ、hijikata rei | 男 | [木藤聡子](https://bgm.lat/person/5319) |
+| 5 | [阿吉](https://bgm.lat/character/15091) | J、J、ジェイ | 男 | [渡辺久美子](https://bgm.lat/person/3819) |
+| 6 | [三国藤吉](https://bgm.lat/character/15092) | 三國藤吉、みくに とうきち、Mikuni Toukichi | 男 | [神代知衣](https://bgm.lat/person/4663) |
+| 7 | [鹰羽二郎丸](https://bgm.lat/character/15094) | 鷹羽二郎丸、たかば じろうまる、takaba jiroumaru | 男 | [大谷育江](https://bgm.lat/person/3906) |
+| 8 | [土屋博士](https://bgm.lat/character/89079) | つちやはかせ、TSUCHIYAHAKASE、乔布斯·土屋 | 男 | [江原正士](https://bgm.lat/person/4164) |
 
 {{< slide "b1/53/15089_crt_n9XsW,fe/c4/15090_crt_Y5Z5K,40/75/15093_crt_8XZ8P,02/69/15088_crt_jcDCD,26/a6/15091_crt_qHwge,db/22/15092_crt_r7ABC,34/a5/15094_crt_KRLxr,3a/0b/89079_crt_xeYkZ" >}}
 
@@ -49,8 +49,8 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[四驱兄弟](https://bgm.tv/subject/9567)| 1996-01-08 | 51 | [bilibili](https://www.bilibili.com/bangumi/play/ss2271)  |
-| 2 |[四驱兄弟WGP](https://bgm.tv/subject/47759)| 1997-01-06 | 51 | [bilibili](https://www.bilibili.com/bangumi/play/ss2272)  |
+| 1 |[四驱兄弟](https://bgm.lat/subject/9567)| 1996-01-08 | 51 | [bilibili](https://www.bilibili.com/bangumi/play/ss2271)  |
+| 2 |[四驱兄弟WGP](https://bgm.lat/subject/47759)| 1997-01-06 | 51 | [bilibili](https://www.bilibili.com/bangumi/play/ss2272)  |
 
 
 

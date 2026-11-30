@@ -1,19 +1,19 @@
 # 十二生肖
 
 
-> <u>**[十二生肖](https://bgm.tv/subject/12943)**</u>
+> <u>**[十二生肖](https://bgm.lat/subject/12943)**</u>
 
 ## 简介
 
 《十二生肖》是由上海美术电影制片厂出品的国产动画片。描写了古代时世界被十二个凶残的妖魔轮流统治，为了解救人类，一位勇敢的青年勇士和他的朋友鼠、牛、虎、兔、龙、蛇、马、羊、猴、鸡、狗、猪十二个动物与妖魔们展开生死博斗，最终把人类从灾难中解放出来的故事。每消灭一个妖怪就有一个动物献出生命，为了纪念牺牲的动物，人们将它们定为十二生肖。本片制作精良，画质优美，情节感人，中国传统文化气息颇为浓厚，是一部将神话、历史、文化、民俗完美结合的一部不可多得的动画精品。
 
 **制作人员：**
-- 人物设定：[刘泽岱](https://bgm.tv/person/22296)
-- 音乐：[吴应炬](https://bgm.tv/person/22165)
-- 制作：[上海美术电影制片厂](https://bgm.tv/person/7499)
-- 脚本：[凌纾](https://bgm.tv/person/22269)
-- 剪辑：[莫普忠](https://bgm.tv/person/40592)
-- 导演：[伍仲文](https://bgm.tv/person/65042)、[沈如东](https://bgm.tv/person/65044)
+- 人物设定：[刘泽岱](https://bgm.lat/person/22296)
+- 音乐：[吴应炬](https://bgm.lat/person/22165)
+- 制作：[上海美术电影制片厂](https://bgm.lat/person/7499)
+- 脚本：[凌纾](https://bgm.lat/person/22269)
+- 剪辑：[莫普忠](https://bgm.lat/person/40592)
+- 导演：[伍仲文](https://bgm.lat/person/65042)、[沈如东](https://bgm.lat/person/65044)
 
 
 
@@ -21,7 +21,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[十二生肖](https://bgm.tv/subject/12943)| 1993-01-01 | 13 | [bilibili](https://www.bilibili.com/video/BV1SB4y1L7d8)  |
+| 1 |[十二生肖](https://bgm.lat/subject/12943)| 1993-01-01 | 13 | [bilibili](https://www.bilibili.com/video/BV1SB4y1L7d8)  |
 
 
 

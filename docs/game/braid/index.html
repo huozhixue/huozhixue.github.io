@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -168,14 +193,14 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/3017" target="_blank" rel="noopener noreffer">时空幻境</a></strong></u>，又名：Braid</p>
+<p><u><strong><a href="https://bgm.lat/subject/3017" target="_blank" rel="noopener noreffer">时空幻境</a></strong></u>，又名：Braid</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>游戏谜样的剧情基本上描述了一位叫“提姆”的主角，试图从怪物手中拯救公主的故事。然而深植于情节中流露的种种蛛丝马迹却引起玩家对故事有着各式各样的解读，如有人认为该故事仅是主角与公主一段犹豫不决的感情关系，也有人认为该故事是描述原子弹的开发。《时空幻境》有着典型的横版过关风格：玩家必须操控主角奔跑、跳跃、以及攀爬过一系列由平台组成的关卡，同时解谜退敌。玩家亦可控制游戏中流逝的时间，以“反转”所谓“已”做过的动作，即使在主角不慎丧命后。主角通过使用这些能力一步步照情节发展，并收集组合散落各处的拼图碎片。</p>
 <p>《时空幻境》实现了布洛个人对当代游戏开发趋势所作的批判。他为该游戏专案自掏腰包，开发时间历时三年。网络漫画家大卫·海尔曼（David Hellman）为本作进行原画设定，几经修改才满足布洛所愿。《时空幻境》尚未加入最后场景图案的初版赢得了2006年度独立游戏节的“最佳创意奖”，最终版亦赢得了诸多额外的赞誉。本游戏得到了来自许多游戏编辑的正面评价，最后成为Xbox Live上评价最高的游戏。不过有些编辑批评该游戏价格相对于其游戏长度来说售价过高。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>遊戲設計師：<a href="https://bgm.tv/person/19067" target="_blank" rel="noopener noreffer">Jonathan Blow</a></li>
+<li>遊戲設計師：<a href="https://bgm.lat/person/19067" target="_blank" rel="noopener noreffer">Jonathan Blow</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -189,7 +214,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/3017" target="_blank" rel="noopener noreffer">时空幻境</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/3017" target="_blank" rel="noopener noreffer">时空幻境</a></td>
 <td style="text-align:left">2008-08-06</td>
 </tr>
 </tbody>
@@ -219,8 +244,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/game/shibuya_scramble/" class="prev" rel="prev" title="428 ～被封锁的涩谷～"><i class="fas fa-angle-left fa-fw"></i>428 ～被封锁的涩谷～</a>
-            <a href="/game/g-senjou_no_maou/" class="next" rel="next" title="G线上的魔王">G线上的魔王<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/game/shibuya_scramble/" class="prev" rel="prev" title="428 ～被封锁的涩谷～"><i class="fas fa-angle-left fa-fw"></i>428 ～被封锁的涩谷～</a><a href="/game/g-senjou_no_maou/" class="next" rel="next" title="G线上的魔王">G线上的魔王<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

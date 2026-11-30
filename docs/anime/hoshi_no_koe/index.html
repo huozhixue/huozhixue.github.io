@@ -142,6 +142,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -178,7 +203,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1936" target="_blank" rel="noopener noreffer">星之声</a></strong></u>，又名：ほしのこえ、The voices of a distant star</p>
+<p><u><strong><a href="https://bgm.lat/subject/1936" target="_blank" rel="noopener noreffer">星之声</a></strong></u>，又名：ほしのこえ、The voices of a distant star</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>2039年时，人类火星调查队在火星的塔尔西斯高地上发现了异文明的遗迹，但却被突然出现的异生命体攻击而全军覆没。于是为了对抗被命名为塔尔西斯（Tarsian）人的异生命体的威胁，联合国组成了联合国宇宙军。</p>
@@ -186,18 +211,18 @@
 <p>终于，美加子抵达了距离地球8.7光年的半人马座α星系中的一颗行星。在那里，美加子传送了费时8.7年才能到达地球的手机短信给寺尾升。在随后进行的与塔而西斯人的战斗中，联合国军几乎全军覆没，但美加子幸存。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>制作：<a href="https://bgm.tv/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
-<li>音效：<a href="https://bgm.tv/person/20096" target="_blank" rel="noopener noreffer">パストラル・サウンド</a></li>
-<li>原案：<a href="https://bgm.tv/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
-<li>音乐：<a href="https://bgm.tv/person/2065" target="_blank" rel="noopener noreffer">天門</a></li>
-<li>分镜：<a href="https://bgm.tv/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
-<li>脚本：<a href="https://bgm.tv/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
-<li>导演：<a href="https://bgm.tv/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
-<li>原作：<a href="https://bgm.tv/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/2065" target="_blank" rel="noopener noreffer">天門</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/14627" target="_blank" rel="noopener noreffer">みずさわゆうき</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/2153" target="_blank" rel="noopener noreffer">CoMix Wave Films</a></li>
+<li>制作：<a href="https://bgm.lat/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
+<li>音效：<a href="https://bgm.lat/person/20096" target="_blank" rel="noopener noreffer">パストラル・サウンド</a></li>
+<li>原案：<a href="https://bgm.lat/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
+<li>音乐：<a href="https://bgm.lat/person/2065" target="_blank" rel="noopener noreffer">天門</a></li>
+<li>分镜：<a href="https://bgm.lat/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
+<li>脚本：<a href="https://bgm.lat/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
+<li>导演：<a href="https://bgm.lat/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
+<li>原作：<a href="https://bgm.lat/person/2064" target="_blank" rel="noopener noreffer">新海誠</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/2065" target="_blank" rel="noopener noreffer">天門</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/14627" target="_blank" rel="noopener noreffer">みずさわゆうき</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/2153" target="_blank" rel="noopener noreffer">CoMix Wave Films</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -213,22 +238,22 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/2766" target="_blank" rel="noopener noreffer">长峰美加子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/2766" target="_blank" rel="noopener noreffer">长峰美加子</a></td>
 <td style="text-align:left">長峰美加子、長峰美加子、Nagamine Mikako</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4527" target="_blank" rel="noopener noreffer">篠原美香</a>、<a href="https://bgm.tv/person/4589" target="_blank" rel="noopener noreffer">武藤寿美</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4527" target="_blank" rel="noopener noreffer">篠原美香</a>、<a href="https://bgm.lat/person/4589" target="_blank" rel="noopener noreffer">武藤寿美</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27785" target="_blank" rel="noopener noreffer">寺尾升</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27785" target="_blank" rel="noopener noreffer">寺尾升</a></td>
 <td style="text-align:left">寺尾昇、Terao Noboru、寺尾 昇、てらお のぼる、Terao Noboru</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/2064" target="_blank" rel="noopener noreffer">新海誠</a>、<a href="https://bgm.tv/person/3903" target="_blank" rel="noopener noreffer">鈴木千尋</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/2064" target="_blank" rel="noopener noreffer">新海誠</a>、<a href="https://bgm.lat/person/3903" target="_blank" rel="noopener noreffer">鈴木千尋</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/04/5c/2766_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/71/be/27785_crt_uuuH8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/04/5c/2766_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/71/be/27785_crt_uuuH8.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="配乐">配乐</h2>
 <div class="media" id="id-1" type="music">
@@ -268,7 +293,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/1936" target="_blank" rel="noopener noreffer">星之声</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1936" target="_blank" rel="noopener noreffer">星之声</a></td>
 <td style="text-align:left">2002-02-02</td>
 <td style="text-align:left">00:24:30</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss2544" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -300,8 +325,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/the_cat_returns/" class="prev" rel="prev" title="猫的报恩"><i class="fas fa-angle-left fa-fw"></i>猫的报恩</a>
-            <a href="/anime/full_metal_panic/" class="next" rel="next" title="全金属狂潮">全金属狂潮<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/the_cat_returns/" class="prev" rel="prev" title="猫的报恩"><i class="fas fa-angle-left fa-fw"></i>猫的报恩</a><a href="/anime/full_metal_panic/" class="next" rel="next" title="全金属狂潮">全金属狂潮<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

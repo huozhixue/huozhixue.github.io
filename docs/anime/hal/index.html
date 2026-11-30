@@ -154,6 +154,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -193,7 +218,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/56849" target="_blank" rel="noopener noreffer">HAL</a></strong></u>，又名：ハル、Haru、春、京都爱情故事</p>
+<p><u><strong><a href="https://bgm.lat/subject/56849" target="_blank" rel="noopener noreffer">HAL</a></strong></u>，又名：ハル、Haru、春、京都爱情故事</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>「为了让来未回想起活着的感觉，我成为了人类。」</p>
@@ -205,26 +230,26 @@
 剧场版动画「HAL」请来了以描绘细腻感情著称的漫画家咲坂伊绪担当动画人设原案，而导演则是曾参与动画「四畳半神话大系」、「罪恶王冠」等作品制作的牧原亮太郎负责，动画脚本时活跃在电视剧、舞台剧等创作领域的脚本家木皿泉，他过去的代表作有知名电视剧「野猪大改造」。而动画的世界观以及视觉效果设计则依然是由艺术家清川浅见负责。音乐方面，本作请来了曾为「钢之炼金术师」、「四畳半神话大系」等作配乐的大岛满，相信配合张新锐制作公司WIT STUDIO的动画制作。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>音响监督：<a href="https://bgm.tv/person/6745" target="_blank" rel="noopener noreffer">はたしょう二</a></li>
-<li>动画制片人：<a href="https://bgm.tv/person/43897" target="_blank" rel="noopener noreffer">中武哲也</a></li>
-<li>第二原画：<a href="https://bgm.tv/person/12641" target="_blank" rel="noopener noreffer">高瀬智章</a></li>
-<li>原画：<a href="https://bgm.tv/person/3183" target="_blank" rel="noopener noreffer">足立慎吾</a>、<a href="https://bgm.tv/person/7519" target="_blank" rel="noopener noreffer">和田高明</a>、<a href="https://bgm.tv/person/6025" target="_blank" rel="noopener noreffer">舘直樹</a>、<a href="https://bgm.tv/person/13997" target="_blank" rel="noopener noreffer">霜山朋久</a>、<a href="https://bgm.tv/person/12343" target="_blank" rel="noopener noreffer">碇谷敦</a>、<a href="https://bgm.tv/person/11790" target="_blank" rel="noopener noreffer">本間晃</a>、<a href="https://bgm.tv/person/11489" target="_blank" rel="noopener noreffer">佐藤雅弘</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/662" target="_blank" rel="noopener noreffer">田中宏侍</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/12802" target="_blank" rel="noopener noreffer">加藤寛崇</a>、<a href="https://bgm.tv/person/12793" target="_blank" rel="noopener noreffer">野崎温子</a></li>
-<li>总作画监督：<a href="https://bgm.tv/person/12610" target="_blank" rel="noopener noreffer">北田勝彦</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/6157" target="_blank" rel="noopener noreffer">竹田悠介</a></li>
-<li>制片人：<a href="https://bgm.tv/person/48012" target="_blank" rel="noopener noreffer">木下哲哉</a>、<a href="https://bgm.tv/person/38222" target="_blank" rel="noopener noreffer">和田丈嗣</a></li>
-<li>助理制片协调：<a href="https://bgm.tv/person/45880" target="_blank" rel="noopener noreffer">大谷丞</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/12610" target="_blank" rel="noopener noreffer">北田勝彦</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/8481" target="_blank" rel="noopener noreffer">WIT STUDIO</a></li>
-<li>人物原案：<a href="https://bgm.tv/person/9608" target="_blank" rel="noopener noreffer">咲坂伊緒</a></li>
-<li>音乐：<a href="https://bgm.tv/person/457" target="_blank" rel="noopener noreffer">大島ミチル</a></li>
-<li>演出：<a href="https://bgm.tv/person/12505" target="_blank" rel="noopener noreffer">牧原亮太郎</a>、<a href="https://bgm.tv/person/2219" target="_blank" rel="noopener noreffer">初見浩一</a>、<a href="https://bgm.tv/person/13365" target="_blank" rel="noopener noreffer">徳土大介</a></li>
-<li>补间动画：<a href="https://bgm.tv/person/34929" target="_blank" rel="noopener noreffer">下村晋矢</a>、<a href="https://bgm.tv/person/34642" target="_blank" rel="noopener noreffer">手島舞</a>、<a href="https://bgm.tv/person/41367" target="_blank" rel="noopener noreffer">芳山優</a></li>
-<li>分镜：<a href="https://bgm.tv/person/12505" target="_blank" rel="noopener noreffer">牧原亮太郎</a></li>
-<li>脚本：<a href="https://bgm.tv/person/13314" target="_blank" rel="noopener noreffer">木皿泉</a></li>
-<li>导演：<a href="https://bgm.tv/person/12505" target="_blank" rel="noopener noreffer">牧原亮太郎</a></li>
-<li>企画：<a href="https://bgm.tv/person/50305" target="_blank" rel="noopener noreffer">森下勝司</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/6745" target="_blank" rel="noopener noreffer">はたしょう二</a></li>
+<li>动画制片人：<a href="https://bgm.lat/person/43897" target="_blank" rel="noopener noreffer">中武哲也</a></li>
+<li>第二原画：<a href="https://bgm.lat/person/12641" target="_blank" rel="noopener noreffer">高瀬智章</a></li>
+<li>原画：<a href="https://bgm.lat/person/3183" target="_blank" rel="noopener noreffer">足立慎吾</a>、<a href="https://bgm.lat/person/7519" target="_blank" rel="noopener noreffer">和田高明</a>、<a href="https://bgm.lat/person/6025" target="_blank" rel="noopener noreffer">舘直樹</a>、<a href="https://bgm.lat/person/13997" target="_blank" rel="noopener noreffer">霜山朋久</a>、<a href="https://bgm.lat/person/12343" target="_blank" rel="noopener noreffer">碇谷敦</a>、<a href="https://bgm.lat/person/11790" target="_blank" rel="noopener noreffer">本間晃</a>、<a href="https://bgm.lat/person/11489" target="_blank" rel="noopener noreffer">佐藤雅弘</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/662" target="_blank" rel="noopener noreffer">田中宏侍</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/12802" target="_blank" rel="noopener noreffer">加藤寛崇</a>、<a href="https://bgm.lat/person/12793" target="_blank" rel="noopener noreffer">野崎温子</a></li>
+<li>总作画监督：<a href="https://bgm.lat/person/12610" target="_blank" rel="noopener noreffer">北田勝彦</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/6157" target="_blank" rel="noopener noreffer">竹田悠介</a></li>
+<li>制片人：<a href="https://bgm.lat/person/48012" target="_blank" rel="noopener noreffer">木下哲哉</a>、<a href="https://bgm.lat/person/38222" target="_blank" rel="noopener noreffer">和田丈嗣</a></li>
+<li>助理制片协调：<a href="https://bgm.lat/person/45880" target="_blank" rel="noopener noreffer">大谷丞</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/12610" target="_blank" rel="noopener noreffer">北田勝彦</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/8481" target="_blank" rel="noopener noreffer">WIT STUDIO</a></li>
+<li>人物原案：<a href="https://bgm.lat/person/9608" target="_blank" rel="noopener noreffer">咲坂伊緒</a></li>
+<li>音乐：<a href="https://bgm.lat/person/457" target="_blank" rel="noopener noreffer">大島ミチル</a></li>
+<li>演出：<a href="https://bgm.lat/person/12505" target="_blank" rel="noopener noreffer">牧原亮太郎</a>、<a href="https://bgm.lat/person/2219" target="_blank" rel="noopener noreffer">初見浩一</a>、<a href="https://bgm.lat/person/13365" target="_blank" rel="noopener noreffer">徳土大介</a></li>
+<li>补间动画：<a href="https://bgm.lat/person/34929" target="_blank" rel="noopener noreffer">下村晋矢</a>、<a href="https://bgm.lat/person/34642" target="_blank" rel="noopener noreffer">手島舞</a>、<a href="https://bgm.lat/person/41367" target="_blank" rel="noopener noreffer">芳山優</a></li>
+<li>分镜：<a href="https://bgm.lat/person/12505" target="_blank" rel="noopener noreffer">牧原亮太郎</a></li>
+<li>脚本：<a href="https://bgm.lat/person/13314" target="_blank" rel="noopener noreffer">木皿泉</a></li>
+<li>导演：<a href="https://bgm.lat/person/12505" target="_blank" rel="noopener noreffer">牧原亮太郎</a></li>
+<li>企画：<a href="https://bgm.lat/person/50305" target="_blank" rel="noopener noreffer">森下勝司</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -240,29 +265,29 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/50694" target="_blank" rel="noopener noreffer">春</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/50694" target="_blank" rel="noopener noreffer">春</a></td>
 <td style="text-align:left">ハル</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4982" target="_blank" rel="noopener noreffer">細谷佳正</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4982" target="_blank" rel="noopener noreffer">細谷佳正</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/50695" target="_blank" rel="noopener noreffer">来未</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/50695" target="_blank" rel="noopener noreffer">来未</a></td>
 <td style="text-align:left">くるみ、胡桃</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5119" target="_blank" rel="noopener noreffer">日笠陽子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5119" target="_blank" rel="noopener noreffer">日笠陽子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/50696" target="_blank" rel="noopener noreffer">龙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/50696" target="_blank" rel="noopener noreffer">龙</a></td>
 <td style="text-align:left">リュウ</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4697" target="_blank" rel="noopener noreffer">宮野真守</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4697" target="_blank" rel="noopener noreffer">宮野真守</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f4/db/50694_crt_a79cq.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/ad/50695_crt_DW5NU.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6e/34/50696_crt_Ey6ay.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f4/db/50694_crt_a79cq.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/ad/50695_crt_DW5NU.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6e/34/50696_crt_Ey6ay.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -278,7 +303,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/56849" target="_blank" rel="noopener noreffer">HAL</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/56849" target="_blank" rel="noopener noreffer">HAL</a></td>
 <td style="text-align:left">2013-06-08</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep425720" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -310,8 +335,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/going_home_club/" class="prev" rel="prev" title="归宅部活动记录"><i class="fas fa-angle-left fa-fw"></i>归宅部活动记录</a>
-            <a href="/anime/kotonoha_no_niwa/" class="next" rel="next" title="言叶之庭">言叶之庭<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/going_home_club/" class="prev" rel="prev" title="归宅部活动记录"><i class="fas fa-angle-left fa-fw"></i>归宅部活动记录</a><a href="/anime/kotonoha_no_niwa/" class="next" rel="next" title="言叶之庭">言叶之庭<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -1,7 +1,7 @@
 # HAL
 
 
-> <u>**[HAL](https://bgm.tv/subject/56849)**</u>，又名：ハル、Haru、春、京都爱情故事
+> <u>**[HAL](https://bgm.lat/subject/56849)**</u>，又名：ハル、Haru、春、京都爱情故事
 
 ## 简介
 
@@ -17,34 +17,34 @@
 
 
 **制作人员：**
-- 音响监督：[はたしょう二](https://bgm.tv/person/6745)
-- 动画制片人：[中武哲也](https://bgm.tv/person/43897)
-- 第二原画：[高瀬智章](https://bgm.tv/person/12641)
-- 原画：[足立慎吾](https://bgm.tv/person/3183)、[和田高明](https://bgm.tv/person/7519)、[舘直樹](https://bgm.tv/person/6025)、[霜山朋久](https://bgm.tv/person/13997)、[碇谷敦](https://bgm.tv/person/12343)、[本間晃](https://bgm.tv/person/11790)、[佐藤雅弘](https://bgm.tv/person/11489)
-- 摄影监督：[田中宏侍](https://bgm.tv/person/662)
-- 作画监督：[加藤寛崇](https://bgm.tv/person/12802)、[野崎温子](https://bgm.tv/person/12793)
-- 总作画监督：[北田勝彦](https://bgm.tv/person/12610)
-- 美术监督：[竹田悠介](https://bgm.tv/person/6157)
-- 制片人：[木下哲哉](https://bgm.tv/person/48012)、[和田丈嗣](https://bgm.tv/person/38222)
-- 助理制片协调：[大谷丞](https://bgm.tv/person/45880)
-- 人物设定：[北田勝彦](https://bgm.tv/person/12610)
-- 动画制作：[WIT STUDIO](https://bgm.tv/person/8481)
-- 人物原案：[咲坂伊緒](https://bgm.tv/person/9608)
-- 音乐：[大島ミチル](https://bgm.tv/person/457)
-- 演出：[牧原亮太郎](https://bgm.tv/person/12505)、[初見浩一](https://bgm.tv/person/2219)、[徳土大介](https://bgm.tv/person/13365)
-- 补间动画：[下村晋矢](https://bgm.tv/person/34929)、[手島舞](https://bgm.tv/person/34642)、[芳山優](https://bgm.tv/person/41367)
-- 分镜：[牧原亮太郎](https://bgm.tv/person/12505)
-- 脚本：[木皿泉](https://bgm.tv/person/13314)
-- 导演：[牧原亮太郎](https://bgm.tv/person/12505)
-- 企画：[森下勝司](https://bgm.tv/person/50305)
+- 音响监督：[はたしょう二](https://bgm.lat/person/6745)
+- 动画制片人：[中武哲也](https://bgm.lat/person/43897)
+- 第二原画：[高瀬智章](https://bgm.lat/person/12641)
+- 原画：[足立慎吾](https://bgm.lat/person/3183)、[和田高明](https://bgm.lat/person/7519)、[舘直樹](https://bgm.lat/person/6025)、[霜山朋久](https://bgm.lat/person/13997)、[碇谷敦](https://bgm.lat/person/12343)、[本間晃](https://bgm.lat/person/11790)、[佐藤雅弘](https://bgm.lat/person/11489)
+- 摄影监督：[田中宏侍](https://bgm.lat/person/662)
+- 作画监督：[加藤寛崇](https://bgm.lat/person/12802)、[野崎温子](https://bgm.lat/person/12793)
+- 总作画监督：[北田勝彦](https://bgm.lat/person/12610)
+- 美术监督：[竹田悠介](https://bgm.lat/person/6157)
+- 制片人：[木下哲哉](https://bgm.lat/person/48012)、[和田丈嗣](https://bgm.lat/person/38222)
+- 助理制片协调：[大谷丞](https://bgm.lat/person/45880)
+- 人物设定：[北田勝彦](https://bgm.lat/person/12610)
+- 动画制作：[WIT STUDIO](https://bgm.lat/person/8481)
+- 人物原案：[咲坂伊緒](https://bgm.lat/person/9608)
+- 音乐：[大島ミチル](https://bgm.lat/person/457)
+- 演出：[牧原亮太郎](https://bgm.lat/person/12505)、[初見浩一](https://bgm.lat/person/2219)、[徳土大介](https://bgm.lat/person/13365)
+- 补间动画：[下村晋矢](https://bgm.lat/person/34929)、[手島舞](https://bgm.lat/person/34642)、[芳山優](https://bgm.lat/person/41367)
+- 分镜：[牧原亮太郎](https://bgm.lat/person/12505)
+- 脚本：[木皿泉](https://bgm.lat/person/13314)
+- 导演：[牧原亮太郎](https://bgm.lat/person/12505)
+- 企画：[森下勝司](https://bgm.lat/person/50305)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [春](https://bgm.tv/character/50694) | ハル | 男 | [細谷佳正](https://bgm.tv/person/4982) |
-| 2 | [来未](https://bgm.tv/character/50695) | くるみ、胡桃 | 女 | [日笠陽子](https://bgm.tv/person/5119) |
-| 3 | [龙](https://bgm.tv/character/50696) | リュウ | 男 | [宮野真守](https://bgm.tv/person/4697) |
+| 1 | [春](https://bgm.lat/character/50694) | ハル | 男 | [細谷佳正](https://bgm.lat/person/4982) |
+| 2 | [来未](https://bgm.lat/character/50695) | くるみ、胡桃 | 女 | [日笠陽子](https://bgm.lat/person/5119) |
+| 3 | [龙](https://bgm.lat/character/50696) | リュウ | 男 | [宮野真守](https://bgm.lat/person/4697) |
 
 {{< slide "f4/db/50694_crt_a79cq,06/ad/50695_crt_DW5NU,6e/34/50696_crt_Ey6ay" >}}
 
@@ -52,7 +52,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[HAL](https://bgm.tv/subject/56849)| 2013-06-08 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep425720)  |
+| 1 |[HAL](https://bgm.lat/subject/56849)| 2013-06-08 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep425720)  |
 
 
 

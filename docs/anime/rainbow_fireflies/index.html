@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -161,23 +186,23 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/33068" target="_blank" rel="noopener noreffer">虹色萤火虫～永远的暑假～</a></strong></u>，又名：虹色ほたる ～永遠の夏休み～</p>
+<p><u><strong><a href="https://bgm.lat/subject/33068" target="_blank" rel="noopener noreffer">虹色萤火虫～永远的暑假～</a></strong></u>，又名：虹色ほたる ～永遠の夏休み～</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>作品改编自川口雅幸老师创作的同名小说，故事讲述由于交通事故而失去了父亲的小学六年级学生裕太，在水库那里穿越时空回到已经被掩埋的30年前的乡村，描写了1970年代的日本乡村的自然景观以及裕太与孩子们的友情。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/3045" target="_blank" rel="noopener noreffer">東映アニメーション</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/3471" target="_blank" rel="noopener noreffer">山本二三</a>、<a href="https://bgm.tv/person/18582" target="_blank" rel="noopener noreffer">studio Pablo</a></li>
-<li>原画：<a href="https://bgm.tv/person/12641" target="_blank" rel="noopener noreffer">高瀬智章</a>、<a href="https://bgm.tv/person/11791" target="_blank" rel="noopener noreffer">濱田高行</a>、<a href="https://bgm.tv/person/4" target="_blank" rel="noopener noreffer">新井浩一</a>、<a href="https://bgm.tv/person/12595" target="_blank" rel="noopener noreffer">西田達三</a>、<a href="https://bgm.tv/person/11390" target="_blank" rel="noopener noreffer">橋本晋治</a>、<a href="https://bgm.tv/person/11178" target="_blank" rel="noopener noreffer">大平晋也</a>、<a href="https://bgm.tv/person/1428" target="_blank" rel="noopener noreffer">伊藤嘉之</a>、<a href="https://bgm.tv/person/2176" target="_blank" rel="noopener noreffer">小西賢一</a>、<a href="https://bgm.tv/person/731" target="_blank" rel="noopener noreffer">相澤伽月</a>、<a href="https://bgm.tv/person/6025" target="_blank" rel="noopener noreffer">舘直樹</a>、<a href="https://bgm.tv/person/458" target="_blank" rel="noopener noreffer">伊藤郁子</a></li>
-<li>制作管理：<a href="https://bgm.tv/person/37013" target="_blank" rel="noopener noreffer">樋口宗久</a></li>
-<li>色彩设计：<a href="https://bgm.tv/person/6772" target="_blank" rel="noopener noreffer">田村せいき</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/6772" target="_blank" rel="noopener noreffer">田村せいき</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/2648" target="_blank" rel="noopener noreffer">山下高明</a></li>
-<li>分镜构图：<a href="https://bgm.tv/person/2648" target="_blank" rel="noopener noreffer">山下高明</a></li>
-<li>脚本：<a href="https://bgm.tv/person/15398" target="_blank" rel="noopener noreffer">国井桂</a></li>
-<li>副导演：<a href="https://bgm.tv/person/26606" target="_blank" rel="noopener noreffer">後藤康徳</a></li>
-<li>导演：<a href="https://bgm.tv/person/291" target="_blank" rel="noopener noreffer">宇田鋼之介</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/3045" target="_blank" rel="noopener noreffer">東映アニメーション</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/3471" target="_blank" rel="noopener noreffer">山本二三</a>、<a href="https://bgm.lat/person/18582" target="_blank" rel="noopener noreffer">studio Pablo</a></li>
+<li>原画：<a href="https://bgm.lat/person/12641" target="_blank" rel="noopener noreffer">高瀬智章</a>、<a href="https://bgm.lat/person/11791" target="_blank" rel="noopener noreffer">濱田高行</a>、<a href="https://bgm.lat/person/4" target="_blank" rel="noopener noreffer">新井浩一</a>、<a href="https://bgm.lat/person/12595" target="_blank" rel="noopener noreffer">西田達三</a>、<a href="https://bgm.lat/person/11390" target="_blank" rel="noopener noreffer">橋本晋治</a>、<a href="https://bgm.lat/person/11178" target="_blank" rel="noopener noreffer">大平晋也</a>、<a href="https://bgm.lat/person/1428" target="_blank" rel="noopener noreffer">伊藤嘉之</a>、<a href="https://bgm.lat/person/2176" target="_blank" rel="noopener noreffer">小西賢一</a>、<a href="https://bgm.lat/person/731" target="_blank" rel="noopener noreffer">相澤伽月</a>、<a href="https://bgm.lat/person/6025" target="_blank" rel="noopener noreffer">舘直樹</a>、<a href="https://bgm.lat/person/458" target="_blank" rel="noopener noreffer">伊藤郁子</a></li>
+<li>制作管理：<a href="https://bgm.lat/person/37013" target="_blank" rel="noopener noreffer">樋口宗久</a></li>
+<li>色彩设计：<a href="https://bgm.lat/person/6772" target="_blank" rel="noopener noreffer">田村せいき</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/6772" target="_blank" rel="noopener noreffer">田村せいき</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/2648" target="_blank" rel="noopener noreffer">山下高明</a></li>
+<li>分镜构图：<a href="https://bgm.lat/person/2648" target="_blank" rel="noopener noreffer">山下高明</a></li>
+<li>脚本：<a href="https://bgm.lat/person/15398" target="_blank" rel="noopener noreffer">国井桂</a></li>
+<li>副导演：<a href="https://bgm.lat/person/26606" target="_blank" rel="noopener noreffer">後藤康徳</a></li>
+<li>导演：<a href="https://bgm.lat/person/291" target="_blank" rel="noopener noreffer">宇田鋼之介</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -193,7 +218,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/33068" target="_blank" rel="noopener noreffer">虹色萤火虫～永远的暑假～</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/33068" target="_blank" rel="noopener noreffer">虹色萤火虫～永远的暑假～</a></td>
 <td style="text-align:left">2012-05-19</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss4540" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -249,8 +274,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/humanity_has_declined/" class="prev" rel="prev" title="人类衰退之后"><i class="fas fa-angle-left fa-fw"></i>人类衰退之后</a>
-            <a href="/anime/hyouka/" class="next" rel="next" title="冰菓">冰菓<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/humanity_has_declined/" class="prev" rel="prev" title="人类衰退之后"><i class="fas fa-angle-left fa-fw"></i>人类衰退之后</a><a href="/anime/hyouka/" class="next" rel="next" title="冰菓">冰菓<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

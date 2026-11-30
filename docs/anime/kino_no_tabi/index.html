@@ -142,6 +142,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -177,7 +202,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1948" target="_blank" rel="noopener noreffer">奇诺之旅</a></strong></u>，又名：キノの旅 -the Beautiful World-、Kino no Tabi、キノの旅</p>
+<p><u><strong><a href="https://bgm.lat/subject/1948" target="_blank" rel="noopener noreffer">奇诺之旅</a></strong></u>，又名：キノの旅 -the Beautiful World-、Kino no Tabi、キノの旅</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>旅行者奇诺（Kino）骑着她那会说话的摩托车汉密斯（Hermes）到各个国家旅行，在每个国家奇诺都只停留三天，在她体会了该国家人民的文化、风俗之后，她便离开并前往另一个国家……</p>
@@ -186,22 +211,22 @@
 &ndash;这个世界并不美丽，然而，又因此而美丽&ndash;</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/6093" target="_blank" rel="noopener noreffer">A・C・G・T</a></li>
-<li>制作协力：<a href="https://bgm.tv/person/2751" target="_blank" rel="noopener noreffer">SHAFT</a></li>
-<li>音响：<a href="https://bgm.tv/person/6132" target="_blank" rel="noopener noreffer">楽音舎</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/29" target="_blank" rel="noopener noreffer">鶴岡陽太</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/6810" target="_blank" rel="noopener noreffer">下川みくに</a>、<a href="https://bgm.tv/person/4248" target="_blank" rel="noopener noreffer">前田愛</a></li>
-<li>原画：<a href="https://bgm.tv/person/2901" target="_blank" rel="noopener noreffer">大塚舞</a>、<a href="https://bgm.tv/person/3675" target="_blank" rel="noopener noreffer">鈴木利正</a>、<a href="https://bgm.tv/person/620" target="_blank" rel="noopener noreffer">西田亜沙子</a>、<a href="https://bgm.tv/person/1144" target="_blank" rel="noopener noreffer">大森英敏</a>、<a href="https://bgm.tv/person/3104" target="_blank" rel="noopener noreffer">渡邊義弘</a>、<a href="https://bgm.tv/person/1430" target="_blank" rel="noopener noreffer">外崎春雄</a>、<a href="https://bgm.tv/person/12878" target="_blank" rel="noopener noreffer">木野下澄江</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/172" target="_blank" rel="noopener noreffer">渡部高志</a>、<a href="https://bgm.tv/person/2590" target="_blank" rel="noopener noreffer">伊藤良明</a>、<a href="https://bgm.tv/person/1144" target="_blank" rel="noopener noreffer">大森英敏</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/226" target="_blank" rel="noopener noreffer">村井さだゆき</a></li>
-<li>人物原案：<a href="https://bgm.tv/person/6188" target="_blank" rel="noopener noreffer">黒星紅白</a></li>
-<li>音乐：<a href="https://bgm.tv/person/435" target="_blank" rel="noopener noreffer">酒井良</a></li>
-<li>演出：<a href="https://bgm.tv/person/359" target="_blank" rel="noopener noreffer">中村隆太郎</a></li>
-<li>分镜：<a href="https://bgm.tv/person/200" target="_blank" rel="noopener noreffer">佐藤卓哉</a>、<a href="https://bgm.tv/person/359" target="_blank" rel="noopener noreffer">中村隆太郎</a></li>
-<li>脚本：<a href="https://bgm.tv/person/226" target="_blank" rel="noopener noreffer">村井さだゆき</a></li>
-<li>导演：<a href="https://bgm.tv/person/359" target="_blank" rel="noopener noreffer">中村隆太郎</a></li>
-<li>原作：<a href="https://bgm.tv/person/1093" target="_blank" rel="noopener noreffer">時雨沢恵一</a></li>
-<li>企画：<a href="https://bgm.tv/person/372" target="_blank" rel="noopener noreffer">真木太郎</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/6093" target="_blank" rel="noopener noreffer">A・C・G・T</a></li>
+<li>制作协力：<a href="https://bgm.lat/person/2751" target="_blank" rel="noopener noreffer">SHAFT</a></li>
+<li>音响：<a href="https://bgm.lat/person/6132" target="_blank" rel="noopener noreffer">楽音舎</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/29" target="_blank" rel="noopener noreffer">鶴岡陽太</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/6810" target="_blank" rel="noopener noreffer">下川みくに</a>、<a href="https://bgm.lat/person/4248" target="_blank" rel="noopener noreffer">前田愛</a></li>
+<li>原画：<a href="https://bgm.lat/person/2901" target="_blank" rel="noopener noreffer">大塚舞</a>、<a href="https://bgm.lat/person/3675" target="_blank" rel="noopener noreffer">鈴木利正</a>、<a href="https://bgm.lat/person/620" target="_blank" rel="noopener noreffer">西田亜沙子</a>、<a href="https://bgm.lat/person/1144" target="_blank" rel="noopener noreffer">大森英敏</a>、<a href="https://bgm.lat/person/3104" target="_blank" rel="noopener noreffer">渡邊義弘</a>、<a href="https://bgm.lat/person/1430" target="_blank" rel="noopener noreffer">外崎春雄</a>、<a href="https://bgm.lat/person/12878" target="_blank" rel="noopener noreffer">木野下澄江</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/172" target="_blank" rel="noopener noreffer">渡部高志</a>、<a href="https://bgm.lat/person/2590" target="_blank" rel="noopener noreffer">伊藤良明</a>、<a href="https://bgm.lat/person/1144" target="_blank" rel="noopener noreffer">大森英敏</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/226" target="_blank" rel="noopener noreffer">村井さだゆき</a></li>
+<li>人物原案：<a href="https://bgm.lat/person/6188" target="_blank" rel="noopener noreffer">黒星紅白</a></li>
+<li>音乐：<a href="https://bgm.lat/person/435" target="_blank" rel="noopener noreffer">酒井良</a></li>
+<li>演出：<a href="https://bgm.lat/person/359" target="_blank" rel="noopener noreffer">中村隆太郎</a></li>
+<li>分镜：<a href="https://bgm.lat/person/200" target="_blank" rel="noopener noreffer">佐藤卓哉</a>、<a href="https://bgm.lat/person/359" target="_blank" rel="noopener noreffer">中村隆太郎</a></li>
+<li>脚本：<a href="https://bgm.lat/person/226" target="_blank" rel="noopener noreffer">村井さだゆき</a></li>
+<li>导演：<a href="https://bgm.lat/person/359" target="_blank" rel="noopener noreffer">中村隆太郎</a></li>
+<li>原作：<a href="https://bgm.lat/person/1093" target="_blank" rel="noopener noreffer">時雨沢恵一</a></li>
+<li>企画：<a href="https://bgm.lat/person/372" target="_blank" rel="noopener noreffer">真木太郎</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -217,64 +242,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10721" target="_blank" rel="noopener noreffer">奇诺</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10721" target="_blank" rel="noopener noreffer">奇诺</a></td>
 <td style="text-align:left">キノ、Kino</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4248" target="_blank" rel="noopener noreffer">前田愛</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4248" target="_blank" rel="noopener noreffer">前田愛</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/52330" target="_blank" rel="noopener noreffer">汉密斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/52330" target="_blank" rel="noopener noreffer">汉密斯</a></td>
 <td style="text-align:left">エルメス、艾鲁梅斯、Hermes、Erumesu</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/28116" target="_blank" rel="noopener noreffer">相ヶ瀬龍史</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/28116" target="_blank" rel="noopener noreffer">相ヶ瀬龍史</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/56237" target="_blank" rel="noopener noreffer">西兹</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/56237" target="_blank" rel="noopener noreffer">西兹</a></td>
 <td style="text-align:left">シズ、Shizu</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/31193" target="_blank" rel="noopener noreffer">入江崇史</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/31193" target="_blank" rel="noopener noreffer">入江崇史</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/56238" target="_blank" rel="noopener noreffer">陆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/56238" target="_blank" rel="noopener noreffer">陆</a></td>
 <td style="text-align:left">陸、Riku</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3879" target="_blank" rel="noopener noreffer">大塚芳忠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3879" target="_blank" rel="noopener noreffer">大塚芳忠</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/56243" target="_blank" rel="noopener noreffer">师父</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/56243" target="_blank" rel="noopener noreffer">师父</a></td>
 <td style="text-align:left">師匠、Shishou</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4032" target="_blank" rel="noopener noreffer">渡辺明乃</a>、<a href="https://bgm.tv/person/5525" target="_blank" rel="noopener noreffer">翠準子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4032" target="_blank" rel="noopener noreffer">渡辺明乃</a>、<a href="https://bgm.lat/person/5525" target="_blank" rel="noopener noreffer">翠準子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/59704" target="_blank" rel="noopener noreffer">旅人奇诺</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/59704" target="_blank" rel="noopener noreffer">旅人奇诺</a></td>
 <td style="text-align:left">旅人キノ、Tabibito Kino</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/1582" target="_blank" rel="noopener noreffer">井上和彦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/1582" target="_blank" rel="noopener noreffer">井上和彦</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/66462" target="_blank" rel="noopener noreffer">樱</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/66462" target="_blank" rel="noopener noreffer">樱</a></td>
 <td style="text-align:left">さくら、小樱、Sakura</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5076" target="_blank" rel="noopener noreffer">悠木碧</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5076" target="_blank" rel="noopener noreffer">悠木碧</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/56245" target="_blank" rel="noopener noreffer">伙伴</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/56245" target="_blank" rel="noopener noreffer">伙伴</a></td>
 <td style="text-align:left">相棒、弟子、Aibō (Aibou)</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3837" target="_blank" rel="noopener noreffer">千葉進歩</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3837" target="_blank" rel="noopener noreffer">千葉進歩</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7c/65/10721_crt_09qz8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cd/7e/52330_crt_Z0T18.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/47/09/56237_crt_T01Wl.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/be/c1/56238_crt_SAA1l.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f9/a4/56243_crt_II9e2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7d/62/59704_crt_F080f.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f9/f2/66462_crt_9g9p6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/92/8e/56245_crt_U823s.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7c/65/10721_crt_09qz8.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cd/7e/52330_crt_Z0T18.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/47/09/56237_crt_T01Wl.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/be/c1/56238_crt_SAA1l.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f9/a4/56243_crt_II9e2.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7d/62/59704_crt_F080f.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f9/f2/66462_crt_9g9p6.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/92/8e/56245_crt_U823s.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -290,7 +315,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/1948" target="_blank" rel="noopener noreffer">奇诺之旅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1948" target="_blank" rel="noopener noreffer">奇诺之旅</a></td>
 <td style="text-align:left">2003-04-08</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss33327" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -322,8 +347,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/scrapped_princess/" class="prev" rel="prev" title="废弃公主"><i class="fas fa-angle-left fa-fw"></i>废弃公主</a>
-            <a href="/anime/kaleido_star/" class="next" rel="next" title="百变之星">百变之星<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/scrapped_princess/" class="prev" rel="prev" title="废弃公主"><i class="fas fa-angle-left fa-fw"></i>废弃公主</a><a href="/anime/kaleido_star/" class="next" rel="next" title="百变之星">百变之星<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

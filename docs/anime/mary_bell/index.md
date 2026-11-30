@@ -1,7 +1,7 @@
 # 俏皮小花仙
 
 
-> <u>**[俏皮小花仙](https://bgm.tv/subject/35345)**</u>，又名：花の魔法使いマリーベル、花之魔法使玛丽铃
+> <u>**[俏皮小花仙](https://bgm.lat/subject/35345)**</u>，又名：花の魔法使いマリーベル、花之魔法使玛丽铃
 
 ## 简介
 
@@ -10,18 +10,18 @@
 玛莉蓓尔是一位花魔法使，她使用花魔法让鲜花盛开在每个人的心中，来抚慰人们受伤的心灵，帮助人们找寻梦想，鼓励人们更坚强。准备好了吗？怀着童真的心灵，带着梦想的翅膀，我们，出发！！！
 
 **制作人员：**
-- 原画：[千羽由利子](https://bgm.tv/person/162)
-- 作画监督：[千羽由利子](https://bgm.tv/person/162)
-- 演出：[高橋ナオヒト](https://bgm.tv/person/161)
-- 分镜：[高橋ナオヒト](https://bgm.tv/person/161)
-- 动画制作：[葦プロダクション](https://bgm.tv/person/2265)
-- 音响：[田中英行](https://bgm.tv/person/98)
+- 原画：[千羽由利子](https://bgm.lat/person/162)
+- 作画监督：[千羽由利子](https://bgm.lat/person/162)
+- 演出：[高橋ナオヒト](https://bgm.lat/person/161)
+- 分镜：[高橋ナオヒト](https://bgm.lat/person/161)
+- 动画制作：[葦プロダクション](https://bgm.lat/person/2265)
+- 音响：[田中英行](https://bgm.lat/person/98)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [玛丽蓓尔](https://bgm.tv/character/23729) | マリーベル・フォン・デカッセ、Mariiberu Fon Dekasse、マリー | 女 | [本多知恵子](https://bgm.tv/person/3909) |
+| 1 | [玛丽蓓尔](https://bgm.lat/character/23729) | マリーベル・フォン・デカッセ、Mariiberu Fon Dekasse、マリー | 女 | [本多知恵子](https://bgm.lat/person/3909) |
 
 {{< slide "52/a0/23729_crt_FxOLI" >}}
 
@@ -29,6 +29,6 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[俏皮小花仙](https://bgm.tv/subject/35345)| 1992-02-03 | 50 | [bilibili](https://www.bilibili.com/video/BV1ms411R7bX)  |
+| 1 |[俏皮小花仙](https://bgm.lat/subject/35345)| 1992-02-03 | 50 | [bilibili](https://www.bilibili.com/video/BV1ms411R7bX)  |
 
 

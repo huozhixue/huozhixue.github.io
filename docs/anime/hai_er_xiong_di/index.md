@@ -1,7 +1,7 @@
 # 海尔兄弟
 
 
-> <u>**[海尔兄弟](https://bgm.tv/subject/12012)**</u>
+> <u>**[海尔兄弟](https://bgm.lat/subject/12012)**</u>
 
 ## 简介
 
@@ -10,8 +10,8 @@
 该片的主要主人公------海尔兄弟，是由智慧老人用高科技手段创造的一对机器人，并不惜牺牲自己的生命，赋予他们人类的灵魂与灵性，灌输了人类在发展中集中积聚的科学知识，成为了人类知识和智慧的象征。
 
 **制作人员：**
-- 分镜：[母一辉](https://bgm.tv/person/52867)
-- 总导演：[刘左锋](https://bgm.tv/person/65134)、[母一辉](https://bgm.tv/person/52867)
+- 分镜：[母一辉](https://bgm.lat/person/52867)
+- 总导演：[刘左锋](https://bgm.lat/person/65134)、[母一辉](https://bgm.lat/person/52867)
 
 
 
@@ -19,7 +19,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[海尔兄弟](https://bgm.tv/subject/12012)| 1995-01-01 | 212 | [bilibili](https://www.bilibili.com/bangumi/play/ss2307) |
+| 1 |[海尔兄弟](https://bgm.lat/subject/12012)| 1995-01-01 | 212 | [bilibili](https://www.bilibili.com/bangumi/play/ss2307) |
 
 
 

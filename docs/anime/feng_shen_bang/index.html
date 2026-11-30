@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg, https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/11/5a/28956_27tfu.jpg?x=1"
         title="故事发生在商朝末年，是时妖孽横行、纣王荒淫无道、残害忠良，人民怨声载道，正是风雨欲来，暗潮涌动。西伯侯姬昌当廷直谏触怒了纣王，被囚禁在朝歌，幸为奇士姜子牙所救。大难不死的姬昌拜子牙为相，招募天下英雄，举起了反商大旗。听闻消息的纣王勃然大怒，派出兵马征讨西歧，姜子牙率领众将奋勇抵抗。纣王奢侈无度，商朝军心涣散，周军却气势如虹，攻克潼关、火烧绝龙岭、直取朝歌，纣王见大势已去，火烧摘星楼、自焚而亡。姬发被推举为王，史称“周武王”。周武王建造气势宏大的封神碑，册封英勇阵亡的将士，缅怀他们的功绩……" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -160,16 +185,16 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/28956" target="_blank" rel="noopener noreffer">封神榜传奇</a></strong></u></p>
+<p><u><strong><a href="https://bgm.lat/subject/28956" target="_blank" rel="noopener noreffer">封神榜传奇</a></strong></u></p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>故事发生在商朝末年，是时妖孽横行、纣王荒淫无道、残害忠良，人民怨声载道，正是风雨欲来，暗潮涌动。西伯侯姬昌当廷直谏触怒了纣王，被囚禁在朝歌，幸为奇士姜子牙所救。大难不死的姬昌拜子牙为相，招募天下英雄，举起了反商大旗。听闻消息的纣王勃然大怒，派出兵马征讨西歧，姜子牙率领众将奋勇抵抗。纣王奢侈无度，商朝军心涣散，周军却气势如虹，攻克潼关、火烧绝龙岭、直取朝歌，纣王见大势已去，火烧摘星楼、自焚而亡。姬发被推举为王，史称“周武王”。周武王建造气势宏大的封神碑，册封英勇阵亡的将士，缅怀他们的功绩……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>配音监督：<a href="https://bgm.tv/person/39827" target="_blank" rel="noopener noreffer">武向彤</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
-<li>导演：<a href="https://bgm.tv/person/22441" target="_blank" rel="noopener noreffer">王根发</a></li>
-<li>原作：<a href="https://bgm.tv/person/47192" target="_blank" rel="noopener noreffer">许仲琳</a></li>
+<li>配音监督：<a href="https://bgm.lat/person/39827" target="_blank" rel="noopener noreffer">武向彤</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>导演：<a href="https://bgm.lat/person/22441" target="_blank" rel="noopener noreffer">王根发</a></li>
+<li>原作：<a href="https://bgm.lat/person/47192" target="_blank" rel="noopener noreffer">许仲琳</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -185,7 +210,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/28956" target="_blank" rel="noopener noreffer">封神榜传奇</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/28956" target="_blank" rel="noopener noreffer">封神榜传奇</a></td>
 <td style="text-align:left">1999-07-05</td>
 <td style="text-align:left">100</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Gu411E7d1" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -225,8 +250,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/xi_you_ji/" class="prev" rel="prev" title="西游记"><i class="fas fa-angle-left fa-fw"></i>西游记</a>
-            <a href="/anime/digimon_adventure/" class="next" rel="next" title="数码宝贝大冒险">数码宝贝大冒险<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/xi_you_ji/" class="prev" rel="prev" title="西游记"><i class="fas fa-angle-left fa-fw"></i>西游记</a><a href="/anime/digimon_adventure/" class="next" rel="next" title="数码宝贝大冒险">数码宝贝大冒险<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

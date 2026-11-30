@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg, https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/fe/7e/4242_2DGvf.jpg?x=1"
         title="有一个外号邋遢大王的小男孩，他特别邋遢，不讲卫生，信奉“不干不净，吃了没病”。这天，鼠王想征服人类、称霸世界，于是想找个人来当他的细菌武器的试验品。鼠国密探看中了邋遢大王，因为只有他会吃不干净的东西，于是，邋遢大王喝了被老鼠下了药的橘子水后，身子变成了和老鼠一样大小，被老鼠密探骗到了老鼠王国！来到老鼠王国后，邋遢大王真正感到后悔了，想回家却又无奈被关了起来。幸好邋遢大王认识的好友小猫小狗把鼠博士准备在他身上做实验的换掉了，邋遢大王才逃过一劫。邋遢大王最终能否逃出鼠国？ " /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -160,17 +185,17 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/4242" target="_blank" rel="noopener noreffer">邋遢大王奇遇记</a></strong></u></p>
+<p><u><strong><a href="https://bgm.lat/subject/4242" target="_blank" rel="noopener noreffer">邋遢大王奇遇记</a></strong></u></p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>有一个外号邋遢大王的小男孩，他特别邋遢，不讲卫生，信奉“不干不净，吃了没病”。这天，鼠王想征服人类、称霸世界，于是想找个人来当他的细菌武器的试验品。鼠国密探看中了邋遢大王，因为只有他会吃不干净的东西，于是，邋遢大王喝了被老鼠下了药的橘子水后，身子变成了和老鼠一样大小，被老鼠密探骗到了老鼠王国！来到老鼠王国后，邋遢大王真正感到后悔了，想回家却又无奈被关了起来。幸好邋遢大王认识的好友小猫小狗把鼠博士准备在他身上做实验的换掉了，邋遢大王才逃过一劫。邋遢大王最终能否逃出鼠国？</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/22191" target="_blank" rel="noopener noreffer">秦一真</a></li>
-<li>原画：<a href="https://bgm.tv/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
-<li>脚本：<a href="https://bgm.tv/person/22269" target="_blank" rel="noopener noreffer">凌纾</a></li>
-<li>导演：<a href="https://bgm.tv/person/22273" target="_blank" rel="noopener noreffer">阎善春</a>、<a href="https://bgm.tv/person/22213" target="_blank" rel="noopener noreffer">钱运达</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/22191" target="_blank" rel="noopener noreffer">秦一真</a></li>
+<li>原画：<a href="https://bgm.lat/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
+<li>脚本：<a href="https://bgm.lat/person/22269" target="_blank" rel="noopener noreffer">凌纾</a></li>
+<li>导演：<a href="https://bgm.lat/person/22273" target="_blank" rel="noopener noreffer">阎善春</a>、<a href="https://bgm.lat/person/22213" target="_blank" rel="noopener noreffer">钱运达</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -186,7 +211,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/4242" target="_blank" rel="noopener noreffer">邋遢大王奇遇记</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/4242" target="_blank" rel="noopener noreffer">邋遢大王奇遇记</a></td>
 <td style="text-align:left">1987-01-01</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1ih4y1C7Yd" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -218,8 +243,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/ninja_turtles/" class="prev" rel="prev" title="忍者神龟"><i class="fas fa-angle-left fa-fw"></i>忍者神龟</a>
-            <a href="/anime/saint_seiya/" class="next" rel="next" title="圣斗士星矢">圣斗士星矢<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/ninja_turtles/" class="prev" rel="prev" title="忍者神龟"><i class="fas fa-angle-left fa-fw"></i>忍者神龟</a><a href="/anime/saint_seiya/" class="next" rel="next" title="圣斗士星矢">圣斗士星矢<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -163,12 +188,12 @@
 <p><strong>1994年imdb评选的50部短篇动画作品</strong></p>
 </blockquote>
 <h2 id="简介">简介</h2>
-<p>从 1914   <a href="https://bgm.tv/subject/80197" target="_blank" rel="noopener noreffer">恐龙葛蒂</a> 到 1988  <a href="https://bgm.tv/subject/318263" target="_blank" rel="noopener noreffer">The Cat Came Back</a></p>
+<p>从 1914   <a href="https://bgm.lat/subject/80197" target="_blank" rel="noopener noreffer">恐龙葛蒂</a> 到 1988  <a href="https://bgm.lat/subject/318263" target="_blank" rel="noopener noreffer">The Cat Came Back</a></p>
 <p>恐龙葛蒂是世界上第一部角色动画。</p>
 <p>因为拍摄于1914年，本片今天看来稚气十足，不过一只叫Gertie的雌性恐龙按字幕所示（在相关工作人员的提点下）做出一个个动作，期间她乐意有时不乐意有时。但影片当年曾让美 国观众大为吃惊，其时动画仍是新事物，真人与动画相结合的构想亦是超前。论说动画片的先驱，该片导演Winsor McCay当之无愧是其中之一。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>导演：<a href="https://bgm.tv/person/2615" target="_blank" rel="noopener noreffer">Winsor McCay</a></li>
+<li>导演：<a href="https://bgm.lat/person/2615" target="_blank" rel="noopener noreffer">Winsor McCay</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -184,7 +209,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/index/32038" target="_blank" rel="noopener noreffer">动画短片五十佳</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/index/32038" target="_blank" rel="noopener noreffer">动画短片五十佳</a></td>
 <td style="text-align:left">1914-09-15</td>
 <td style="text-align:left">50</td>
 <td style="text-align:left"><a href="#id-1" rel="">下方</a></td>
@@ -241,8 +266,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/mickey/" class="prev" rel="prev" title="米老鼠的黑白动画片生涯"><i class="fas fa-angle-left fa-fw"></i>米老鼠的黑白动画片生涯</a>
-            <a href="/anime/1908/" class="next" rel="next" title="动画的世纪·100 部作品">动画的世纪·100 部作品<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/mickey/" class="prev" rel="prev" title="米老鼠的黑白动画片生涯"><i class="fas fa-angle-left fa-fw"></i>米老鼠的黑白动画片生涯</a><a href="/anime/1908/" class="next" rel="next" title="动画的世纪·100 部作品">动画的世纪·100 部作品<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

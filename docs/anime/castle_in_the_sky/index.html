@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -170,7 +195,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/298" target="_blank" rel="noopener noreffer">天空之城</a></strong></u>，又名：天空の城ラピュタ、天空之城拉普他、空中城堡“拉普他”、Tenkû no shiro Rapyuta、Laputa: Castle in the Sky、空中城堡拉普他</p>
+<p><u><strong><a href="https://bgm.lat/subject/298" target="_blank" rel="noopener noreffer">天空之城</a></strong></u>，又名：天空の城ラピュタ、天空之城拉普他、空中城堡“拉普他”、Tenkû no shiro Rapyuta、Laputa: Castle in the Sky、空中城堡拉普他</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>在过去的历史之中，传说着曾有人类以高科技创造了可飞行于天空的城市——拉普达。虽多数认为这是虚构幻想出来的事物，但仍有相信飞行城市存在而试图寻找出的人们。</p>
@@ -178,26 +203,26 @@
 巴斯与希达为了抢回飞行石并阻止罗穆斯卡的企图，于是搭上了朵拉一族的飞行船一同前往拉普达——传说的天空之城。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>助理制片协调：<a href="https://bgm.tv/person/17816" target="_blank" rel="noopener noreffer">古里尚丈</a></li>
-<li>制片人：<a href="https://bgm.tv/person/1877" target="_blank" rel="noopener noreffer">原徹</a>、<a href="https://bgm.tv/person/1506" target="_blank" rel="noopener noreffer">高畑勲</a></li>
-<li>原画：<a href="https://bgm.tv/person/1665" target="_blank" rel="noopener noreffer">高坂希太郎</a>、<a href="https://bgm.tv/person/11680" target="_blank" rel="noopener noreffer">二木真希子</a>、<a href="https://bgm.tv/person/2653" target="_blank" rel="noopener noreffer">金田伊功</a>、<a href="https://bgm.tv/person/2109" target="_blank" rel="noopener noreffer">近藤勝也</a>、<a href="https://bgm.tv/person/1066" target="_blank" rel="noopener noreffer">鍋島修</a>、<a href="https://bgm.tv/person/2068" target="_blank" rel="noopener noreffer">賀川愛</a>、<a href="https://bgm.tv/person/1459" target="_blank" rel="noopener noreffer">名倉靖博</a>、<a href="https://bgm.tv/person/3393" target="_blank" rel="noopener noreffer">河口俊夫</a>、<a href="https://bgm.tv/person/11616" target="_blank" rel="noopener noreffer">遠藤正明</a>、<a href="https://bgm.tv/person/28966" target="_blank" rel="noopener noreffer">篠原征子</a>、<a href="https://bgm.tv/person/1105" target="_blank" rel="noopener noreffer">前田真宏</a>、<a href="https://bgm.tv/person/2089" target="_blank" rel="noopener noreffer">川崎博嗣</a>、<a href="https://bgm.tv/person/1794" target="_blank" rel="noopener noreffer">小林一幸</a></li>
-<li>特效：<a href="https://bgm.tv/person/33204" target="_blank" rel="noopener noreffer">高屋法子</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/269" target="_blank" rel="noopener noreffer">斯波重治</a></li>
-<li>製作：<a href="https://bgm.tv/person/2117" target="_blank" rel="noopener noreffer">徳間康快</a></li>
-<li>企画：<a href="https://bgm.tv/person/1397" target="_blank" rel="noopener noreffer">尾形英夫</a></li>
-<li>插入歌演出：<a href="https://bgm.tv/person/13763" target="_blank" rel="noopener noreffer">小幡洋子</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/11126" target="_blank" rel="noopener noreffer">井上あずみ</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/1638" target="_blank" rel="noopener noreffer">久石譲</a></li>
-<li>色彩指定：<a href="https://bgm.tv/person/1510" target="_blank" rel="noopener noreffer">保田道世</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/1320" target="_blank" rel="noopener noreffer">高橋宏固</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/3471" target="_blank" rel="noopener noreffer">山本二三</a></li>
-<li>音乐：<a href="https://bgm.tv/person/1638" target="_blank" rel="noopener noreffer">久石譲</a></li>
-<li>脚本：<a href="https://bgm.tv/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
-<li>导演：<a href="https://bgm.tv/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
-<li>原作：<a href="https://bgm.tv/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
-<li>演出助理：<a href="https://bgm.tv/person/2598" target="_blank" rel="noopener noreffer">飯田馬之介</a>、<a href="https://bgm.tv/person/1138" target="_blank" rel="noopener noreffer">木村哲</a>、<a href="https://bgm.tv/person/407" target="_blank" rel="noopener noreffer">須藤典彦</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/2216" target="_blank" rel="noopener noreffer">スタジオジブリ</a></li>
+<li>助理制片协调：<a href="https://bgm.lat/person/17816" target="_blank" rel="noopener noreffer">古里尚丈</a></li>
+<li>制片人：<a href="https://bgm.lat/person/1877" target="_blank" rel="noopener noreffer">原徹</a>、<a href="https://bgm.lat/person/1506" target="_blank" rel="noopener noreffer">高畑勲</a></li>
+<li>原画：<a href="https://bgm.lat/person/1665" target="_blank" rel="noopener noreffer">高坂希太郎</a>、<a href="https://bgm.lat/person/11680" target="_blank" rel="noopener noreffer">二木真希子</a>、<a href="https://bgm.lat/person/2653" target="_blank" rel="noopener noreffer">金田伊功</a>、<a href="https://bgm.lat/person/2109" target="_blank" rel="noopener noreffer">近藤勝也</a>、<a href="https://bgm.lat/person/1066" target="_blank" rel="noopener noreffer">鍋島修</a>、<a href="https://bgm.lat/person/2068" target="_blank" rel="noopener noreffer">賀川愛</a>、<a href="https://bgm.lat/person/1459" target="_blank" rel="noopener noreffer">名倉靖博</a>、<a href="https://bgm.lat/person/3393" target="_blank" rel="noopener noreffer">河口俊夫</a>、<a href="https://bgm.lat/person/11616" target="_blank" rel="noopener noreffer">遠藤正明</a>、<a href="https://bgm.lat/person/28966" target="_blank" rel="noopener noreffer">篠原征子</a>、<a href="https://bgm.lat/person/1105" target="_blank" rel="noopener noreffer">前田真宏</a>、<a href="https://bgm.lat/person/2089" target="_blank" rel="noopener noreffer">川崎博嗣</a>、<a href="https://bgm.lat/person/1794" target="_blank" rel="noopener noreffer">小林一幸</a></li>
+<li>特效：<a href="https://bgm.lat/person/33204" target="_blank" rel="noopener noreffer">高屋法子</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/269" target="_blank" rel="noopener noreffer">斯波重治</a></li>
+<li>製作：<a href="https://bgm.lat/person/2117" target="_blank" rel="noopener noreffer">徳間康快</a></li>
+<li>企画：<a href="https://bgm.lat/person/1397" target="_blank" rel="noopener noreffer">尾形英夫</a></li>
+<li>插入歌演出：<a href="https://bgm.lat/person/13763" target="_blank" rel="noopener noreffer">小幡洋子</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/11126" target="_blank" rel="noopener noreffer">井上あずみ</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/1638" target="_blank" rel="noopener noreffer">久石譲</a></li>
+<li>色彩指定：<a href="https://bgm.lat/person/1510" target="_blank" rel="noopener noreffer">保田道世</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/1320" target="_blank" rel="noopener noreffer">高橋宏固</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/3471" target="_blank" rel="noopener noreffer">山本二三</a></li>
+<li>音乐：<a href="https://bgm.lat/person/1638" target="_blank" rel="noopener noreffer">久石譲</a></li>
+<li>脚本：<a href="https://bgm.lat/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
+<li>导演：<a href="https://bgm.lat/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
+<li>原作：<a href="https://bgm.lat/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
+<li>演出助理：<a href="https://bgm.lat/person/2598" target="_blank" rel="noopener noreffer">飯田馬之介</a>、<a href="https://bgm.lat/person/1138" target="_blank" rel="noopener noreffer">木村哲</a>、<a href="https://bgm.lat/person/407" target="_blank" rel="noopener noreffer">須藤典彦</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/2216" target="_blank" rel="noopener noreffer">スタジオジブリ</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -213,64 +238,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10364" target="_blank" rel="noopener noreffer">希达</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10364" target="_blank" rel="noopener noreffer">希达</a></td>
 <td style="text-align:left">シータ、シータ、Sheeta</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4536" target="_blank" rel="noopener noreffer">よこざわけい子</a>、<a href="https://bgm.tv/person/50449" target="_blank" rel="noopener noreffer">Anna Paquin</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4536" target="_blank" rel="noopener noreffer">よこざわけい子</a>、<a href="https://bgm.lat/person/50449" target="_blank" rel="noopener noreffer">Anna Paquin</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/35246" target="_blank" rel="noopener noreffer">巴斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/35246" target="_blank" rel="noopener noreffer">巴斯</a></td>
 <td style="text-align:left">パズー、Pazu</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3830" target="_blank" rel="noopener noreffer">田中真弓</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3830" target="_blank" rel="noopener noreffer">田中真弓</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/123424" target="_blank" rel="noopener noreffer">朵拉</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/123424" target="_blank" rel="noopener noreffer">朵拉</a></td>
 <td style="text-align:left">ドーラ、Dola</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/50422" target="_blank" rel="noopener noreffer">初井言榮</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/50422" target="_blank" rel="noopener noreffer">初井言榮</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/123426" target="_blank" rel="noopener noreffer">穆斯卡</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/123426" target="_blank" rel="noopener noreffer">穆斯卡</a></td>
 <td style="text-align:left">ムスカ、Muska</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22711" target="_blank" rel="noopener noreffer">Mark Hamill</a>、<a href="https://bgm.tv/person/44261" target="_blank" rel="noopener noreffer">寺田農</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22711" target="_blank" rel="noopener noreffer">Mark Hamill</a>、<a href="https://bgm.lat/person/44261" target="_blank" rel="noopener noreffer">寺田農</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/123428" target="_blank" rel="noopener noreffer">穆罗将军</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/123428" target="_blank" rel="noopener noreffer">穆罗将军</a></td>
 <td style="text-align:left">モウロ将軍、General、Shogun Mouro</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4128" target="_blank" rel="noopener noreffer">永井一郎</a>、<a href="https://bgm.tv/person/33092" target="_blank" rel="noopener noreffer">Jim Cummings</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4128" target="_blank" rel="noopener noreffer">永井一郎</a>、<a href="https://bgm.lat/person/33092" target="_blank" rel="noopener noreffer">Jim Cummings</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/123431" target="_blank" rel="noopener noreffer">达菲</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/123431" target="_blank" rel="noopener noreffer">达菲</a></td>
 <td style="text-align:left">ダッフィー</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/26347" target="_blank" rel="noopener noreffer">糸博</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/26347" target="_blank" rel="noopener noreffer">糸博</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/123461" target="_blank" rel="noopener noreffer">查尔斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/123461" target="_blank" rel="noopener noreffer">查尔斯</a></td>
 <td style="text-align:left">シャルル、Charles</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/67080" target="_blank" rel="noopener noreffer">神山卓三</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/67080" target="_blank" rel="noopener noreffer">神山卓三</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/123462" target="_blank" rel="noopener noreffer">路易</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/123462" target="_blank" rel="noopener noreffer">路易</a></td>
 <td style="text-align:left">ルイ、Louis、Lui、Louie</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4420" target="_blank" rel="noopener noreffer">安原義人</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4420" target="_blank" rel="noopener noreffer">安原義人</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/60/e7/10364_crt_FB7W2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f1/d4/35246_crt_OCo9f.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/98/22/123424_crt_6Yk8p.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/af/f7/123426_crt_85Y5y.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ea/f4/123428_crt_Ha1R1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/64/f2/123431_crt_kHmTt.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5e/73/123461_crt_y7bC6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a3/2f/123462_crt_Al3J6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/60/e7/10364_crt_FB7W2.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f1/d4/35246_crt_OCo9f.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/98/22/123424_crt_6Yk8p.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/af/f7/123426_crt_85Y5y.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ea/f4/123428_crt_Ha1R1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/64/f2/123431_crt_kHmTt.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5e/73/123461_crt_y7bC6.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a3/2f/123462_crt_Al3J6.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -286,7 +311,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/298" target="_blank" rel="noopener noreffer">天空之城</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/298" target="_blank" rel="noopener noreffer">天空之城</a></td>
 <td style="text-align:left">1986-08-02</td>
 <td style="text-align:left">124m</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/22122-4-163064.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -342,8 +367,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/saint_seiya/" class="prev" rel="prev" title="圣斗士星矢"><i class="fas fa-angle-left fa-fw"></i>圣斗士星矢</a>
-            <a href="/anime/dragonball/" class="next" rel="next" title="龙珠">龙珠<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/saint_seiya/" class="prev" rel="prev" title="圣斗士星矢"><i class="fas fa-angle-left fa-fw"></i>圣斗士星矢</a><a href="/anime/dragonball/" class="next" rel="next" title="龙珠">龙珠<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

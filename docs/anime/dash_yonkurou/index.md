@@ -1,7 +1,7 @@
 # 四驱小子
 
 
-> <u>**[四驱小子](https://bgm.tv/subject/18850)**</u>，又名：ダッシュ!四駆郎、冲锋四驱郎、冲锋！四驱郎、四驱郎
+> <u>**[四驱小子](https://bgm.lat/subject/18850)**</u>，又名：ダッシュ!四駆郎、冲锋四驱郎、冲锋！四驱郎、四驱郎
 
 ## 简介
 
@@ -13,16 +13,16 @@
 当年因为四驱小子的热播，还带动了整个中国四驱车市场。四驱车由此大卖。动画里的仿车更是四驱车迷的追逐于心爱之物。
 
 **制作人员：**
-- 导演：[笹川ひろし](https://bgm.tv/person/1901)、[難波日登志](https://bgm.tv/person/942)
-- 音响监督：[岩浪美和](https://bgm.tv/person/231)
-- 演出：[笹川ひろし](https://bgm.tv/person/1901)、[山口祐司](https://bgm.tv/person/343)、[うえだしげる](https://bgm.tv/person/502)、[則座誠](https://bgm.tv/person/3121)
-- 脚本：[丸尾みほ](https://bgm.tv/person/1234)、[山田隆司](https://bgm.tv/person/1011)
-- 系列构成：[山田隆司](https://bgm.tv/person/1011)
-- 作画监督：[小泉謙三](https://bgm.tv/person/1687)
-- 动画检查：[西嶋信一郎](https://bgm.tv/person/27287)
-- 剪辑：[岡田輝満](https://bgm.tv/person/30675)
-- 分镜：[則座誠](https://bgm.tv/person/3121)、[古橋一浩](https://bgm.tv/person/271)
-- 助理制片协调：[松田桂一](https://bgm.tv/person/3378)
+- 导演：[笹川ひろし](https://bgm.lat/person/1901)、[難波日登志](https://bgm.lat/person/942)
+- 音响监督：[岩浪美和](https://bgm.lat/person/231)
+- 演出：[笹川ひろし](https://bgm.lat/person/1901)、[山口祐司](https://bgm.lat/person/343)、[うえだしげる](https://bgm.lat/person/502)、[則座誠](https://bgm.lat/person/3121)
+- 脚本：[丸尾みほ](https://bgm.lat/person/1234)、[山田隆司](https://bgm.lat/person/1011)
+- 系列构成：[山田隆司](https://bgm.lat/person/1011)
+- 作画监督：[小泉謙三](https://bgm.lat/person/1687)
+- 动画检查：[西嶋信一郎](https://bgm.lat/person/27287)
+- 剪辑：[岡田輝満](https://bgm.lat/person/30675)
+- 分镜：[則座誠](https://bgm.lat/person/3121)、[古橋一浩](https://bgm.lat/person/271)
+- 助理制片协调：[松田桂一](https://bgm.lat/person/3378)
 
 
 
@@ -30,7 +30,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[四驱小子](https://bgm.tv/subject/18850)| 1989-10-03 | 25 | [bilibili](https://www.bilibili.com/video/BV1Bx411L7ey)  |
+| 1 |[四驱小子](https://bgm.lat/subject/18850)| 1989-10-03 | 25 | [bilibili](https://www.bilibili.com/video/BV1Bx411L7ey)  |
 
 
 

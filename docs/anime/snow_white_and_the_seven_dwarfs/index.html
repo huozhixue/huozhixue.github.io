@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg, https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/e6/52/36226_25f5u.jpg?x=1"
         title="　　白雪公主原本是世界上最幸福的人，可惜当她母后逝去，父王娶了她继母后，这一切都改变了。恶毒的继母处处为难白雪公主，当她父王也死后，白雪公主过得更艰难了。这天，皇后从魔镜中得知世上最美的人不是自己而是白雪公主后，气急败坏的她下令武士将她带到森林处决了，好心的武士放走了白雪公主。夜晚，森林里的七个小矮人收留了无家可归的白雪公主。当皇后得知白雪公主还没死时，气急败坏的她决定亲自出马将白雪公主害死。第二天，她化妆成了一个老婆婆，带着毒苹果往森林深处走去。  " /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -160,16 +185,16 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/36226" target="_blank" rel="noopener noreffer">白雪公主和七个小矮人</a></strong></u>，又名：Snow White and the Seven Dwarfs、白雪公主、雪姑七友</p>
+<p><u><strong><a href="https://bgm.lat/subject/36226" target="_blank" rel="noopener noreffer">白雪公主和七个小矮人</a></strong></u>，又名：Snow White and the Seven Dwarfs、白雪公主、雪姑七友</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>白雪公主原本是世界上最幸福的人，可惜当她母后逝去，父王娶了她继母后，这一切都改变了。恶毒的继母处处为难白雪公主，当她父王也死后，白雪公主过得更艰难了。这天，皇后从魔镜中得知世上最美的人不是自己而是白雪公主后，气急败坏的她下令武士将她带到森林处决了，好心的武士放走了白雪公主。夜晚，森林里的七个小矮人收留了无家可归的白雪公主。当皇后得知白雪公主还没死时，气急败坏的她决定亲自出马将白雪公主害死。第二天，她化妆成了一个老婆婆，带着毒苹果往森林深处走去。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>原画：<a href="https://bgm.tv/person/33272" target="_blank" rel="noopener noreffer">Cy Young</a></li>
-<li>製作：<a href="https://bgm.tv/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
-<li>导演：<a href="https://bgm.tv/person/45886" target="_blank" rel="noopener noreffer">Ben Sharpsteen</a></li>
+<li>原画：<a href="https://bgm.lat/person/33272" target="_blank" rel="noopener noreffer">Cy Young</a></li>
+<li>製作：<a href="https://bgm.lat/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
+<li>导演：<a href="https://bgm.lat/person/45886" target="_blank" rel="noopener noreffer">Ben Sharpsteen</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -186,7 +211,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/36226" target="_blank" rel="noopener noreffer">白雪公主和七个小矮人</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/36226" target="_blank" rel="noopener noreffer">白雪公主和七个小矮人</a></td>
 <td style="text-align:left">1937-12-21</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1rZ421q7GV" target="_blank" rel="noopener noreffer">bilibili</a>、<a href="https://www.keke1.app/play/179553-4-238003.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -219,8 +244,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/tom_and_jerry/" class="prev" rel="prev" title="猫和老鼠"><i class="fas fa-angle-left fa-fw"></i>猫和老鼠</a>
-            <a href="/anime/mickey_color/" class="next" rel="next" title="米老鼠的彩色动画片生涯">米老鼠的彩色动画片生涯<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/tom_and_jerry/" class="prev" rel="prev" title="猫和老鼠"><i class="fas fa-angle-left fa-fw"></i>猫和老鼠</a><a href="/anime/mickey_color/" class="next" rel="next" title="米老鼠的彩色动画片生涯">米老鼠的彩色动画片生涯<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

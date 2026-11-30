@@ -1,7 +1,7 @@
 # 海洋之歌
 
 
-> <u>**[海洋之歌](https://bgm.tv/subject/119356)**</u>，又名：Song of the Sea、Le Chant de la Mer
+> <u>**[海洋之歌](https://bgm.lat/subject/119356)**</u>，又名：Song of the Sea、Le Chant de la Mer
 
 ## 简介
 
@@ -10,9 +10,9 @@
 一个有点悲伤的故事，却以一种非常美好的方式呈现出来。
 
 **制作人员：**
-- 导演：[Tomm Moore](https://bgm.tv/person/28264)
-- 音乐：[Bruno Coulais](https://bgm.tv/person/40715)
-- 动画制作：[Cartoon Saloon](https://bgm.tv/person/48067)
+- 导演：[Tomm Moore](https://bgm.lat/person/28264)
+- 音乐：[Bruno Coulais](https://bgm.lat/person/40715)
+- 动画制作：[Cartoon Saloon](https://bgm.lat/person/48067)
 
 
 
@@ -20,7 +20,7 @@
 
 |     | 系列名  | 首播时间       | 话数/时长 | 观看地址                                                    |
 | :-- | :--- | :--------- | :---- | :------------------------------------------------------ |
-| 1   |[海洋之歌](https://bgm.tv/subject/119356)| 2014-09-06 | 1     | [keke1](https://www.keke1.app/play/177041-4-32411.html) |
+| 1   |[海洋之歌](https://bgm.lat/subject/119356)| 2014-09-06 | 1     | [keke1](https://www.keke1.app/play/177041-4-32411.html) |
 
 
 

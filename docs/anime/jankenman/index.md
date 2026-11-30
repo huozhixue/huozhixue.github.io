@@ -1,7 +1,7 @@
 # 正气大侠
 
 
-> <u>**[正气大侠](https://bgm.tv/subject/18618)**</u>，又名：ジャンケンマン、包剪槌小飞侠、Jankenman
+> <u>**[正气大侠](https://bgm.lat/subject/18618)**</u>，又名：ジャンケンマン、包剪槌小飞侠、Jankenman
 
 ## 简介
 
@@ -10,13 +10,13 @@
 每次到每集的高潮部分就是正气大侠汇聚全世界猜“剪刀、石头、布”的能量，来打败“坏小子”！
 
 **制作人员：**
-- 脚本：[あかほりさとる](https://bgm.tv/person/246)、[荒川稔久](https://bgm.tv/person/74)
-- 人物设定：[羽原信義](https://bgm.tv/person/1418)
-- 演出：[高橋ナオヒト](https://bgm.tv/person/161)
-- 分镜：[高橋ナオヒト](https://bgm.tv/person/161)
-- 系列构成：[あかほりさとる](https://bgm.tv/person/246)
-- 作画监督：[千羽由利子](https://bgm.tv/person/162)
-- 原画：[岩根雅明](https://bgm.tv/person/12160)
+- 脚本：[あかほりさとる](https://bgm.lat/person/246)、[荒川稔久](https://bgm.lat/person/74)
+- 人物设定：[羽原信義](https://bgm.lat/person/1418)
+- 演出：[高橋ナオヒト](https://bgm.lat/person/161)
+- 分镜：[高橋ナオヒト](https://bgm.lat/person/161)
+- 系列构成：[あかほりさとる](https://bgm.lat/person/246)
+- 作画监督：[千羽由利子](https://bgm.lat/person/162)
+- 原画：[岩根雅明](https://bgm.lat/person/12160)
 
 
 
@@ -24,6 +24,6 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[正气大侠](https://bgm.tv/subject/18618)| 1991-04-04 | 51 | [bilibili](https://www.bilibili.com/video/BV1Ms411v7Hb) |
+| 1 |[正气大侠](https://bgm.lat/subject/18618)| 1991-04-04 | 51 | [bilibili](https://www.bilibili.com/video/BV1Ms411v7Hb) |
 
 

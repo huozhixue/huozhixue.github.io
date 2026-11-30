@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg, https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/be/3d/280583_VTqZB.jpg?x=1"
         title="本合集收录苏联早期代表性的动画短片，从 1948《七色花》到 1985《了不起的沃瓦》。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -178,7 +203,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/280583" target="_blank" rel="noopener noreffer">苏联早期动画短片</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/280583" target="_blank" rel="noopener noreffer">苏联早期动画短片</a></td>
 <td style="text-align:left">1948-01-01</td>
 <td style="text-align:left">7</td>
 <td style="text-align:left"><a href="#id-1" rel="">下方</a></td>
@@ -235,8 +260,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/shang_mei/" class="prev" rel="prev" title="上美动画短片"><i class="fas fa-angle-left fa-fw"></i>上美动画短片</a>
-            <a href="/anime/tie_shan_gong_zhu/" class="next" rel="next" title="铁扇公主">铁扇公主<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/shang_mei/" class="prev" rel="prev" title="上美动画短片"><i class="fas fa-angle-left fa-fw"></i>上美动画短片</a><a href="/anime/tie_shan_gong_zhu/" class="next" rel="next" title="铁扇公主">铁扇公主<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

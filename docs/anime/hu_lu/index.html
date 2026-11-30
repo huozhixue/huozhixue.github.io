@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -150,10 +175,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg, https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/91/2d/751_zzyQs.jpg?x=1"
         title="葫芦山里关押着蝎子精和金蛇精。一只穿山甲弄破了山洞使妖怪逃出，伺机兴风作浪、无法无天。一个老汉得知只有种植七色神葫芦才能消灭妖怪。老汉得到葫芦籽种出了红、橙、黄、绿、青、蓝、紫七个大葫芦，七个葫芦成熟后，变成7个拥有各种超强本领的小男孩，经过多种曲折艰苦的战斗，最终战胜了无恶不作的妖怪。
 
 《葫芦兄弟》自1986年播出以来，一直受到广大观众，尤其是少年儿童们的喜爱，是中国动画第二个繁荣时期的代表作品之一。" /></div><div class="details toc" id="toc-static"  kept="">
@@ -169,25 +194,25 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/751" target="_blank" rel="noopener noreffer">葫芦兄弟</a></strong></u>，又名：葫芦娃</p>
+<p><u><strong><a href="https://bgm.lat/subject/751" target="_blank" rel="noopener noreffer">葫芦兄弟</a></strong></u>，又名：葫芦娃</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>葫芦山里关押着蝎子精和金蛇精。一只穿山甲弄破了山洞使妖怪逃出，伺机兴风作浪、无法无天。一个老汉得知只有种植七色神葫芦才能消灭妖怪。老汉得到葫芦籽种出了红、橙、黄、绿、青、蓝、紫七个大葫芦，七个葫芦成熟后，变成7个拥有各种超强本领的小男孩，经过多种曲折艰苦的战斗，最终战胜了无恶不作的妖怪。</p>
 <p>《葫芦兄弟》自1986年播出以来，一直受到广大观众，尤其是少年儿童们的喜爱，是中国动画第二个繁荣时期的代表作品之一。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>录音：<a href="https://bgm.tv/person/22352" target="_blank" rel="noopener noreffer">侯申康</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/22319" target="_blank" rel="noopener noreffer">姚忠礼</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/22165" target="_blank" rel="noopener noreffer">吴应炬</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/22360" target="_blank" rel="noopener noreffer">强小柏</a>、<a href="https://bgm.tv/person/40592" target="_blank" rel="noopener noreffer">莫普忠</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/22351" target="_blank" rel="noopener noreffer">吴云初</a></li>
-<li>导演：<a href="https://bgm.tv/person/15677" target="_blank" rel="noopener noreffer">胡进庆</a>、<a href="https://bgm.tv/person/22257" target="_blank" rel="noopener noreffer">沈祖慰</a>、<a href="https://bgm.tv/person/22293" target="_blank" rel="noopener noreffer">葛桂云</a>、<a href="https://bgm.tv/person/22253" target="_blank" rel="noopener noreffer">周克勤</a></li>
-<li>音乐：<a href="https://bgm.tv/person/22165" target="_blank" rel="noopener noreffer">吴应炬</a></li>
-<li>脚本：<a href="https://bgm.tv/person/39276" target="_blank" rel="noopener noreffer">杨玉良</a>、<a href="https://bgm.tv/person/22319" target="_blank" rel="noopener noreffer">姚忠礼</a>、<a href="https://bgm.tv/person/15677" target="_blank" rel="noopener noreffer">胡进庆</a></li>
-<li>原画：<a href="https://bgm.tv/person/52791" target="_blank" rel="noopener noreffer">沈寿林</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/60504" target="_blank" rel="noopener noreffer">姚光华</a></li>
-<li>设定：<a href="https://bgm.tv/person/65042" target="_blank" rel="noopener noreffer">伍仲文</a>、<a href="https://bgm.tv/person/65044" target="_blank" rel="noopener noreffer">沈如东</a></li>
+<li>录音：<a href="https://bgm.lat/person/22352" target="_blank" rel="noopener noreffer">侯申康</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/22319" target="_blank" rel="noopener noreffer">姚忠礼</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/22165" target="_blank" rel="noopener noreffer">吴应炬</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/22360" target="_blank" rel="noopener noreffer">强小柏</a>、<a href="https://bgm.lat/person/40592" target="_blank" rel="noopener noreffer">莫普忠</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/22351" target="_blank" rel="noopener noreffer">吴云初</a></li>
+<li>导演：<a href="https://bgm.lat/person/15677" target="_blank" rel="noopener noreffer">胡进庆</a>、<a href="https://bgm.lat/person/22257" target="_blank" rel="noopener noreffer">沈祖慰</a>、<a href="https://bgm.lat/person/22293" target="_blank" rel="noopener noreffer">葛桂云</a>、<a href="https://bgm.lat/person/22253" target="_blank" rel="noopener noreffer">周克勤</a></li>
+<li>音乐：<a href="https://bgm.lat/person/22165" target="_blank" rel="noopener noreffer">吴应炬</a></li>
+<li>脚本：<a href="https://bgm.lat/person/39276" target="_blank" rel="noopener noreffer">杨玉良</a>、<a href="https://bgm.lat/person/22319" target="_blank" rel="noopener noreffer">姚忠礼</a>、<a href="https://bgm.lat/person/15677" target="_blank" rel="noopener noreffer">胡进庆</a></li>
+<li>原画：<a href="https://bgm.lat/person/52791" target="_blank" rel="noopener noreffer">沈寿林</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/60504" target="_blank" rel="noopener noreffer">姚光华</a></li>
+<li>设定：<a href="https://bgm.lat/person/65042" target="_blank" rel="noopener noreffer">伍仲文</a>、<a href="https://bgm.lat/person/65044" target="_blank" rel="noopener noreffer">沈如东</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -203,56 +228,56 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/30942" target="_blank" rel="noopener noreffer">绿娃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/30942" target="_blank" rel="noopener noreffer">绿娃</a></td>
 <td style="text-align:left">火娃、四娃、Fourth Brother、四兄</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/55414" target="_blank" rel="noopener noreffer">葫芦小金刚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/55414" target="_blank" rel="noopener noreffer">葫芦小金刚</a></td>
 <td style="text-align:left">小哥哥、金刚葫芦娃、小金刚</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/80895" target="_blank" rel="noopener noreffer">红娃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/80895" target="_blank" rel="noopener noreffer">红娃</a></td>
 <td style="text-align:left">大娃、大力娃</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/80896" target="_blank" rel="noopener noreffer">橙娃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/80896" target="_blank" rel="noopener noreffer">橙娃</a></td>
 <td style="text-align:left">二娃、千里眼</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/80897" target="_blank" rel="noopener noreffer">黄娃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/80897" target="_blank" rel="noopener noreffer">黄娃</a></td>
 <td style="text-align:left">三娃、铁娃</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/80912" target="_blank" rel="noopener noreffer">青娃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/80912" target="_blank" rel="noopener noreffer">青娃</a></td>
 <td style="text-align:left">水娃、五娃</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/80936" target="_blank" rel="noopener noreffer">蓝娃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/80936" target="_blank" rel="noopener noreffer">蓝娃</a></td>
 <td style="text-align:left">六娃、隐身娃</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/80946" target="_blank" rel="noopener noreffer">紫娃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/80946" target="_blank" rel="noopener noreffer">紫娃</a></td>
 <td style="text-align:left">七娃、宝葫芦娃</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
@@ -260,7 +285,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6f/37/30942_crt_Dl3NP.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/42/3c/55414_crt_FdJje.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/68/7e/80895_crt_SN5Vf.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/9a/77/80896_crt_Xg7DV.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/17/21/80897_crt_42g84.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f3/fe/80912_crt_1731T.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/5b/80936_crt_Rgd51.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/81/0a/80946_crt_Q377y.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6f/37/30942_crt_Dl3NP.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/42/3c/55414_crt_FdJje.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/68/7e/80895_crt_SN5Vf.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/9a/77/80896_crt_Xg7DV.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/17/21/80897_crt_42g84.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f3/fe/80912_crt_1731T.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/5b/80936_crt_Rgd51.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/81/0a/80946_crt_Q377y.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -276,14 +301,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/751" target="_blank" rel="noopener noreffer">葫芦兄弟</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/751" target="_blank" rel="noopener noreffer">葫芦兄弟</a></td>
 <td style="text-align:left">1986-01-01</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Fk4y1V7Lf/" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/36268" target="_blank" rel="noopener noreffer">葫芦小金刚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/36268" target="_blank" rel="noopener noreffer">葫芦小金刚</a></td>
 <td style="text-align:left">1989-01-01</td>
 <td style="text-align:left">6</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1YX4y1n7Rz" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -315,8 +340,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/dragonball/" class="prev" rel="prev" title="龙珠"><i class="fas fa-angle-left fa-fw"></i>龙珠</a>
-            <a href="/anime/tenshi_no_tamago/" class="next" rel="next" title="天使之卵">天使之卵<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/dragonball/" class="prev" rel="prev" title="龙珠"><i class="fas fa-angle-left fa-fw"></i>龙珠</a><a href="/anime/tenshi_no_tamago/" class="next" rel="next" title="天使之卵">天使之卵<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

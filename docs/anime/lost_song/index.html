@@ -145,6 +145,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -182,7 +207,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/205310" target="_blank" rel="noopener noreffer">失落的歌谣</a></strong></u>，又名：LOST SONG、失落之歌</p>
+<p><u><strong><a href="https://bgm.lat/subject/205310" target="_blank" rel="noopener noreffer">失落的歌谣</a></strong></u>，又名：LOST SONG、失落之歌</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>舞台是架空的大陆·努纳西亚。悠久的历史记载着无数的国家和文明的兴起、繁荣、战争、灭亡。
@@ -193,22 +218,22 @@
 两人的命运交汇，最后唱出的歌是希望？是绝望？还是……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/3023" target="_blank" rel="noopener noreffer">ドワンゴ</a>、<a href="https://bgm.tv/person/11467" target="_blank" rel="noopener noreffer">ライデンフィルム</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/7946" target="_blank" rel="noopener noreffer">MAGES.</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/3965" target="_blank" rel="noopener noreffer">田村ゆかり</a>、<a href="https://bgm.tv/person/8401" target="_blank" rel="noopener noreffer">鈴木このみ</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/7329" target="_blank" rel="noopener noreffer">畑亜貴</a></li>
-<li>原画：<a href="https://bgm.tv/person/12617" target="_blank" rel="noopener noreffer">金子志津枝</a>、<a href="https://bgm.tv/person/41812" target="_blank" rel="noopener noreffer">長田信博</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/13461" target="_blank" rel="noopener noreffer">はっとりますみ</a>、<a href="https://bgm.tv/person/33064" target="_blank" rel="noopener noreffer">前原薫</a>、<a href="https://bgm.tv/person/3426" target="_blank" rel="noopener noreffer">橋本敬史</a></li>
-<li>总作画监督：<a href="https://bgm.tv/person/12617" target="_blank" rel="noopener noreffer">金子志津枝</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/39110" target="_blank" rel="noopener noreffer">大久保錦一</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/12617" target="_blank" rel="noopener noreffer">金子志津枝</a></li>
-<li>音乐：<a href="https://bgm.tv/person/10097" target="_blank" rel="noopener noreffer">白戸佑輔</a></li>
-<li>演出：<a href="https://bgm.tv/person/1137" target="_blank" rel="noopener noreffer">今泉賢一</a></li>
-<li>分镜：<a href="https://bgm.tv/person/1137" target="_blank" rel="noopener noreffer">今泉賢一</a>、<a href="https://bgm.tv/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a>、<a href="https://bgm.tv/person/51" target="_blank" rel="noopener noreffer">井出安軌</a>、<a href="https://bgm.tv/person/22595" target="_blank" rel="noopener noreffer">直谷たかし</a>、<a href="https://bgm.tv/person/451" target="_blank" rel="noopener noreffer">高本宣弘</a></li>
-<li>脚本：<a href="https://bgm.tv/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a></li>
-<li>导演：<a href="https://bgm.tv/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a></li>
-<li>原作：<a href="https://bgm.tv/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/3023" target="_blank" rel="noopener noreffer">ドワンゴ</a>、<a href="https://bgm.lat/person/11467" target="_blank" rel="noopener noreffer">ライデンフィルム</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/7946" target="_blank" rel="noopener noreffer">MAGES.</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/3965" target="_blank" rel="noopener noreffer">田村ゆかり</a>、<a href="https://bgm.lat/person/8401" target="_blank" rel="noopener noreffer">鈴木このみ</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/7329" target="_blank" rel="noopener noreffer">畑亜貴</a></li>
+<li>原画：<a href="https://bgm.lat/person/12617" target="_blank" rel="noopener noreffer">金子志津枝</a>、<a href="https://bgm.lat/person/41812" target="_blank" rel="noopener noreffer">長田信博</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/13461" target="_blank" rel="noopener noreffer">はっとりますみ</a>、<a href="https://bgm.lat/person/33064" target="_blank" rel="noopener noreffer">前原薫</a>、<a href="https://bgm.lat/person/3426" target="_blank" rel="noopener noreffer">橋本敬史</a></li>
+<li>总作画监督：<a href="https://bgm.lat/person/12617" target="_blank" rel="noopener noreffer">金子志津枝</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/39110" target="_blank" rel="noopener noreffer">大久保錦一</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/12617" target="_blank" rel="noopener noreffer">金子志津枝</a></li>
+<li>音乐：<a href="https://bgm.lat/person/10097" target="_blank" rel="noopener noreffer">白戸佑輔</a></li>
+<li>演出：<a href="https://bgm.lat/person/1137" target="_blank" rel="noopener noreffer">今泉賢一</a></li>
+<li>分镜：<a href="https://bgm.lat/person/1137" target="_blank" rel="noopener noreffer">今泉賢一</a>、<a href="https://bgm.lat/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a>、<a href="https://bgm.lat/person/51" target="_blank" rel="noopener noreffer">井出安軌</a>、<a href="https://bgm.lat/person/22595" target="_blank" rel="noopener noreffer">直谷たかし</a>、<a href="https://bgm.lat/person/451" target="_blank" rel="noopener noreffer">高本宣弘</a></li>
+<li>脚本：<a href="https://bgm.lat/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a></li>
+<li>导演：<a href="https://bgm.lat/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a></li>
+<li>原作：<a href="https://bgm.lat/person/26174" target="_blank" rel="noopener noreffer">森田と純平</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -224,57 +249,57 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/49955" target="_blank" rel="noopener noreffer">菲妮丝</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/49955" target="_blank" rel="noopener noreffer">菲妮丝</a></td>
 <td style="text-align:left">フィーニス、Finis</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3965" target="_blank" rel="noopener noreffer">田村ゆかり</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3965" target="_blank" rel="noopener noreffer">田村ゆかり</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/49956" target="_blank" rel="noopener noreffer">琳</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/49956" target="_blank" rel="noopener noreffer">琳</a></td>
 <td style="text-align:left">リン、Rin</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/8401" target="_blank" rel="noopener noreffer">鈴木このみ</a>、<a href="https://bgm.tv/person/15292" target="_blank" rel="noopener noreffer">桑原由気</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/8401" target="_blank" rel="noopener noreffer">鈴木このみ</a>、<a href="https://bgm.lat/person/15292" target="_blank" rel="noopener noreffer">桑原由気</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/59621" target="_blank" rel="noopener noreffer">亨利·利奥波德</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/59621" target="_blank" rel="noopener noreffer">亨利·利奥波德</a></td>
 <td style="text-align:left">ヘンリー・レオボルト</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/12143" target="_blank" rel="noopener noreffer">山下誠一郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/12143" target="_blank" rel="noopener noreffer">山下誠一郎</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/59622" target="_blank" rel="noopener noreffer">阿尔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/59622" target="_blank" rel="noopener noreffer">阿尔</a></td>
 <td style="text-align:left">アル</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/11523" target="_blank" rel="noopener noreffer">久野美咲</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/11523" target="_blank" rel="noopener noreffer">久野美咲</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/59623" target="_blank" rel="noopener noreffer">波妮·古德莱特</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/59623" target="_blank" rel="noopener noreffer">波妮·古德莱特</a></td>
 <td style="text-align:left">ポニー・グッドライト</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4604" target="_blank" rel="noopener noreffer">たかはし智秋</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4604" target="_blank" rel="noopener noreffer">たかはし智秋</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/59652" target="_blank" rel="noopener noreffer">阿琉·路克斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/59652" target="_blank" rel="noopener noreffer">阿琉·路克斯</a></td>
 <td style="text-align:left">アリュー・ルックス</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5766" target="_blank" rel="noopener noreffer">瀬戸麻沙美</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5766" target="_blank" rel="noopener noreffer">瀬戸麻沙美</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/59654" target="_blank" rel="noopener noreffer">莫妮卡·路克斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/59654" target="_blank" rel="noopener noreffer">莫妮卡·路克斯</a></td>
 <td style="text-align:left">モニカ・ルックス</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/10035" target="_blank" rel="noopener noreffer">芹澤優</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/10035" target="_blank" rel="noopener noreffer">芹澤優</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/82/60/49955_crt_O4b60.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fc/69/49956_crt_zV5Qz.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d0/53/59621_crt_GKaKc.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/66/bf/59622_crt_78JZj.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f5/e6/59623_crt_raQb9.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0e/2c/59652_crt_qCRQ0.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/11/80/59654_crt_FX453.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/82/60/49955_crt_O4b60.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fc/69/49956_crt_zV5Qz.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d0/53/59621_crt_GKaKc.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/66/bf/59622_crt_78JZj.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f5/e6/59623_crt_raQb9.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0e/2c/59652_crt_qCRQ0.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/11/80/59654_crt_FX453.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -290,7 +315,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/205310" target="_blank" rel="noopener noreffer">失落的歌谣</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/205310" target="_blank" rel="noopener noreffer">失落的歌谣</a></td>
 <td style="text-align:left">2018-03-31</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep199625" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -346,8 +371,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/pretty_derby/" class="prev" rel="prev" title="赛马娘 Pretty Derby"><i class="fas fa-angle-left fa-fw"></i>赛马娘 Pretty Derby</a>
-            <a href="/anime/darling_in_the_franxx/" class="next" rel="next" title="DARLING in the FRANXX">DARLING in the FRANXX<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/pretty_derby/" class="prev" rel="prev" title="赛马娘 Pretty Derby"><i class="fas fa-angle-left fa-fw"></i>赛马娘 Pretty Derby</a><a href="/anime/darling_in_the_franxx/" class="next" rel="next" title="DARLING in the FRANXX">DARLING in the FRANXX<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

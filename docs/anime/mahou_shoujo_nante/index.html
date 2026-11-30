@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -169,7 +194,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/148241" target="_blank" rel="noopener noreffer">魔法少女什么的已经够了啦。</a></strong></u>，又名：魔法少女なんてもういいですから。</p>
+<p><u><strong><a href="https://bgm.lat/subject/148241" target="_blank" rel="noopener noreffer">魔法少女什么的已经够了啦。</a></strong></u>，又名：魔法少女なんてもういいですから。</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>被垃圾堆里的奇妙生物说了“你有魔法少女的素质”的柚香。
@@ -177,18 +202,18 @@
 漫无目的的魔法少女生活开始了……。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>演出：<a href="https://bgm.tv/person/15246" target="_blank" rel="noopener noreffer">米田和弘</a></li>
-<li>原画：<a href="https://bgm.tv/person/7825" target="_blank" rel="noopener noreffer">赤井俊文</a>、<a href="https://bgm.tv/person/12515" target="_blank" rel="noopener noreffer">小嶋慶祐</a>、<a href="https://bgm.tv/person/8178" target="_blank" rel="noopener noreffer">松尾祐輔</a>、<a href="https://bgm.tv/person/24933" target="_blank" rel="noopener noreffer">今岡律之</a>、<a href="https://bgm.tv/person/21409" target="_blank" rel="noopener noreffer">ちな</a>、<a href="https://bgm.tv/person/12230" target="_blank" rel="noopener noreffer">吉田亘良</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/19243" target="_blank" rel="noopener noreffer">F.M.F</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/2534" target="_blank" rel="noopener noreffer">長崎行男</a></li>
-<li>动画制片人：<a href="https://bgm.tv/person/42287" target="_blank" rel="noopener noreffer">向峠和喜</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/3358" target="_blank" rel="noopener noreffer">筆安一幸</a></li>
-<li>音乐：<a href="https://bgm.tv/person/7330" target="_blank" rel="noopener noreffer">中山真斗</a></li>
-<li>脚本：<a href="https://bgm.tv/person/3358" target="_blank" rel="noopener noreffer">筆安一幸</a>、<a href="https://bgm.tv/person/15160" target="_blank" rel="noopener noreffer">村上桃子</a></li>
-<li>OP・ED 分镜：<a href="https://bgm.tv/person/15844" target="_blank" rel="noopener noreffer">出合小都美</a></li>
-<li>分镜：<a href="https://bgm.tv/person/15246" target="_blank" rel="noopener noreffer">米田和弘</a></li>
-<li>导演：<a href="https://bgm.tv/person/15246" target="_blank" rel="noopener noreffer">米田和弘</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/22499" target="_blank" rel="noopener noreffer">PINE JAM</a></li>
+<li>演出：<a href="https://bgm.lat/person/15246" target="_blank" rel="noopener noreffer">米田和弘</a></li>
+<li>原画：<a href="https://bgm.lat/person/7825" target="_blank" rel="noopener noreffer">赤井俊文</a>、<a href="https://bgm.lat/person/12515" target="_blank" rel="noopener noreffer">小嶋慶祐</a>、<a href="https://bgm.lat/person/8178" target="_blank" rel="noopener noreffer">松尾祐輔</a>、<a href="https://bgm.lat/person/24933" target="_blank" rel="noopener noreffer">今岡律之</a>、<a href="https://bgm.lat/person/21409" target="_blank" rel="noopener noreffer">ちな</a>、<a href="https://bgm.lat/person/12230" target="_blank" rel="noopener noreffer">吉田亘良</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/19243" target="_blank" rel="noopener noreffer">F.M.F</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/2534" target="_blank" rel="noopener noreffer">長崎行男</a></li>
+<li>动画制片人：<a href="https://bgm.lat/person/42287" target="_blank" rel="noopener noreffer">向峠和喜</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/3358" target="_blank" rel="noopener noreffer">筆安一幸</a></li>
+<li>音乐：<a href="https://bgm.lat/person/7330" target="_blank" rel="noopener noreffer">中山真斗</a></li>
+<li>脚本：<a href="https://bgm.lat/person/3358" target="_blank" rel="noopener noreffer">筆安一幸</a>、<a href="https://bgm.lat/person/15160" target="_blank" rel="noopener noreffer">村上桃子</a></li>
+<li>OP・ED 分镜：<a href="https://bgm.lat/person/15844" target="_blank" rel="noopener noreffer">出合小都美</a></li>
+<li>分镜：<a href="https://bgm.lat/person/15246" target="_blank" rel="noopener noreffer">米田和弘</a></li>
+<li>导演：<a href="https://bgm.lat/person/15246" target="_blank" rel="noopener noreffer">米田和弘</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/22499" target="_blank" rel="noopener noreffer">PINE JAM</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -204,64 +229,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/36778" target="_blank" rel="noopener noreffer">叶波柚香</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/36778" target="_blank" rel="noopener noreffer">叶波柚香</a></td>
 <td style="text-align:left">葉波ゆずか、葉波 ゆずか、はなみ ゆずか、Hanami Yuzuka</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/17981" target="_blank" rel="noopener noreffer">藤田茜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/17981" target="_blank" rel="noopener noreffer">藤田茜</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/36779" target="_blank" rel="noopener noreffer">米咚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/36779" target="_blank" rel="noopener noreffer">米咚</a></td>
 <td style="text-align:left">ミトン、Miton</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/20215" target="_blank" rel="noopener noreffer">若井友希</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/20215" target="_blank" rel="noopener noreffer">若井友希</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/36780" target="_blank" rel="noopener noreffer">坂上千叶</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/36780" target="_blank" rel="noopener noreffer">坂上千叶</a></td>
 <td style="text-align:left">坂上ちや、坂上 ちや、さかがみ ちや、Sakagami Chiya</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/14923" target="_blank" rel="noopener noreffer">大森日雅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/14923" target="_blank" rel="noopener noreffer">大森日雅</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/36781" target="_blank" rel="noopener noreffer">黛雅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/36781" target="_blank" rel="noopener noreffer">黛雅</a></td>
 <td style="text-align:left">だいや、Daiya</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/13683" target="_blank" rel="noopener noreffer">田中美海</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/13683" target="_blank" rel="noopener noreffer">田中美海</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/36782" target="_blank" rel="noopener noreffer">篠木真冬</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/36782" target="_blank" rel="noopener noreffer">篠木真冬</a></td>
 <td style="text-align:left">篠木 真冬、しのぎ まふゆ、Shinogi Mafuyu</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/10600" target="_blank" rel="noopener noreffer">伊藤美来</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/10600" target="_blank" rel="noopener noreffer">伊藤美来</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/36783" target="_blank" rel="noopener noreffer">波奇</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/36783" target="_blank" rel="noopener noreffer">波奇</a></td>
 <td style="text-align:left">ポチ、Pochi</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/8001" target="_blank" rel="noopener noreffer">西明日香</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/8001" target="_blank" rel="noopener noreffer">西明日香</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39050" target="_blank" rel="noopener noreffer">柚香的父亲</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39050" target="_blank" rel="noopener noreffer">柚香的父亲</a></td>
 <td style="text-align:left">ゆずか父、ゆずかの父</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3864" target="_blank" rel="noopener noreffer">諏訪部順一</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3864" target="_blank" rel="noopener noreffer">諏訪部順一</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39658" target="_blank" rel="noopener noreffer">美代子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39658" target="_blank" rel="noopener noreffer">美代子</a></td>
 <td style="text-align:left">みよこ、Miyoko</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4249" target="_blank" rel="noopener noreffer">斎藤千和</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4249" target="_blank" rel="noopener noreffer">斎藤千和</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/29/37/36778_crt_xHhxK.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c0/d2/36779_crt_u9771.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/de/3b/36780_crt_iaGai.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c0/6d/36781_crt_MkJ3S.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/26/9c/36782_crt_Ee0r8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/39/a6/36783_crt_zJzPd.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e9/c6/39050_crt_K6MIi.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/46/0a/39658_crt_y5oh2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/29/37/36778_crt_xHhxK.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c0/d2/36779_crt_u9771.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/de/3b/36780_crt_iaGai.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c0/6d/36781_crt_MkJ3S.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/26/9c/36782_crt_Ee0r8.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/39/a6/36783_crt_zJzPd.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e9/c6/39050_crt_K6MIi.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/46/0a/39658_crt_y5oh2.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -277,14 +302,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/148241" target="_blank" rel="noopener noreffer">魔法少女什么的已经够了啦。</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/148241" target="_blank" rel="noopener noreffer">魔法少女什么的已经够了啦。</a></td>
 <td style="text-align:left">2016-01-11</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep82818" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/189415" target="_blank" rel="noopener noreffer">魔法少女什么的已经够了啦。第二季</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/189415" target="_blank" rel="noopener noreffer">魔法少女什么的已经够了啦。第二季</a></td>
 <td style="text-align:left">2016-10-05</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss5560" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -316,8 +341,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/konosuba/" class="prev" rel="prev" title="为美好的世界献上祝福！"><i class="fas fa-angle-left fa-fw"></i>为美好的世界献上祝福！</a>
-            <a href="/anime/grimgar_of_fantasy_and_ash/" class="next" rel="next" title="灰与幻想的格林姆迦尔">灰与幻想的格林姆迦尔<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/konosuba/" class="prev" rel="prev" title="为美好的世界献上祝福！"><i class="fas fa-angle-left fa-fw"></i>为美好的世界献上祝福！</a><a href="/anime/grimgar_of_fantasy_and_ash/" class="next" rel="next" title="灰与幻想的格林姆迦尔">灰与幻想的格林姆迦尔<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

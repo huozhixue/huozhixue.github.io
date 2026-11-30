@@ -1,7 +1,7 @@
 # 草莓100%
 
 
-> <u>**[草莓100%](https://bgm.tv/subject/1415)**</u>，又名：いちご100%、草莓百分百
+> <u>**[草莓100%](https://bgm.lat/subject/1415)**</u>，又名：いちご100%、草莓百分百
 
 ## 简介
 
@@ -14,30 +14,30 @@
 这个故事，就是在这样的背景下，东城、西野、北大路，以及一个年纪小的青梅竹马南户，为了争夺真中所产生的一场恋爱大混战。
 
 **制作人员：**
-- 制作：[テレビ朝日](https://bgm.tv/person/627)、[集英社](https://bgm.tv/person/1307)
-- 音响监督：[三間雅文](https://bgm.tv/person/42)
-- 动画制作：[MADHOUSE](https://bgm.tv/person/603)
-- 企画：[丸山正雄](https://bgm.tv/person/914)
-- 音乐：[根岸貴幸](https://bgm.tv/person/379)
-- 作画监督：[田﨑聡](https://bgm.tv/person/2758)
-- 演出：[関田修](https://bgm.tv/person/1001)、[田﨑聡](https://bgm.tv/person/2758)
-- 分镜：[高橋丈夫](https://bgm.tv/person/1611)、[関田修](https://bgm.tv/person/1001)、[青山弘](https://bgm.tv/person/2681)、[宍戸淳](https://bgm.tv/person/2887)、[小島多美子](https://bgm.tv/person/29960)
-- 脚本：[筆安一幸](https://bgm.tv/person/3358)
-- 导演：[関田修](https://bgm.tv/person/1001)
-- 原作：[河下水希](https://bgm.tv/person/2818)
-- OP・ED 分镜：[長崎健司](https://bgm.tv/person/6859)
-- 录音：[アオイスタジオ](https://bgm.tv/person/32105)
-- 剪辑：[木村佳史子](https://bgm.tv/person/11716)
+- 制作：[テレビ朝日](https://bgm.lat/person/627)、[集英社](https://bgm.lat/person/1307)
+- 音响监督：[三間雅文](https://bgm.lat/person/42)
+- 动画制作：[MADHOUSE](https://bgm.lat/person/603)
+- 企画：[丸山正雄](https://bgm.lat/person/914)
+- 音乐：[根岸貴幸](https://bgm.lat/person/379)
+- 作画监督：[田﨑聡](https://bgm.lat/person/2758)
+- 演出：[関田修](https://bgm.lat/person/1001)、[田﨑聡](https://bgm.lat/person/2758)
+- 分镜：[高橋丈夫](https://bgm.lat/person/1611)、[関田修](https://bgm.lat/person/1001)、[青山弘](https://bgm.lat/person/2681)、[宍戸淳](https://bgm.lat/person/2887)、[小島多美子](https://bgm.lat/person/29960)
+- 脚本：[筆安一幸](https://bgm.lat/person/3358)
+- 导演：[関田修](https://bgm.lat/person/1001)
+- 原作：[河下水希](https://bgm.lat/person/2818)
+- OP・ED 分镜：[長崎健司](https://bgm.lat/person/6859)
+- 录音：[アオイスタジオ](https://bgm.lat/person/32105)
+- 剪辑：[木村佳史子](https://bgm.lat/person/11716)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [真中淳平](https://bgm.tv/character/7486) | 真中 淳平、まなか じゅんぺい、Manaka Junpei | 男 | [斎賀みつき](https://bgm.tv/person/3924)、[鈴村健一](https://bgm.tv/person/4311) |
-| 2 | [东城绫](https://bgm.tv/character/7487) | 東城綾、東城 綾、とうじょう あや、Toujou Aya | 女 | [能登麻美子](https://bgm.tv/person/3827) |
-| 3 | [西野司](https://bgm.tv/character/7489) | 西野つかさ、西野 つかさ、にしの つかさ、Nishino Tsukasa | 女 | [豊口めぐみ](https://bgm.tv/person/3866) |
-| 4 | [北大路五月](https://bgm.tv/character/7490) | 北大路さつき、北大路 さつき、きたおじ さつき、Kitaooji Satsuki | 女 | [小林沙苗](https://bgm.tv/person/4428) |
-| 5 | [南户唯](https://bgm.tv/character/67271) | 南戸唯、南戸 唯、みなみと ゆい、Minamito Yui | 女 | [水樹奈々](https://bgm.tv/person/1) |
+| 1 | [真中淳平](https://bgm.lat/character/7486) | 真中 淳平、まなか じゅんぺい、Manaka Junpei | 男 | [斎賀みつき](https://bgm.lat/person/3924)、[鈴村健一](https://bgm.lat/person/4311) |
+| 2 | [东城绫](https://bgm.lat/character/7487) | 東城綾、東城 綾、とうじょう あや、Toujou Aya | 女 | [能登麻美子](https://bgm.lat/person/3827) |
+| 3 | [西野司](https://bgm.lat/character/7489) | 西野つかさ、西野 つかさ、にしの つかさ、Nishino Tsukasa | 女 | [豊口めぐみ](https://bgm.lat/person/3866) |
+| 4 | [北大路五月](https://bgm.lat/character/7490) | 北大路さつき、北大路 さつき、きたおじ さつき、Kitaooji Satsuki | 女 | [小林沙苗](https://bgm.lat/person/4428) |
+| 5 | [南户唯](https://bgm.lat/character/67271) | 南戸唯、南戸 唯、みなみと ゆい、Minamito Yui | 女 | [水樹奈々](https://bgm.lat/person/1) |
 
 {{< slide "30/54/7486_crt_anidb,26/39/7487_crt_anidb,bd/d5/7489_crt_Dkc1F,8d/d3/7490_crt_m1lRV,03/a6/67271_crt_00Y60" >}}
 
@@ -45,7 +45,7 @@
 
 |     | 系列名                                   | 首播时间       | 话数/时长 | 观看地址                                                    |
 | :-- | :------------------------------------ | :--------- | :---- | :------------------------------------------------------ |
-| 1   | [草莓100%](https://bgm.tv/subject/1415) | 2005-04-05 | 12    | [keke1](https://www.keke1.app/play/28493-4-250608.html) |
+| 1   | [草莓100%](https://bgm.lat/subject/1415) | 2005-04-05 | 12    | [keke1](https://www.keke1.app/play/28493-4-250608.html) |
 
 
 

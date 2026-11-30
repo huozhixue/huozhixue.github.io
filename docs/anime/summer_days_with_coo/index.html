@@ -142,6 +142,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -156,10 +181,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg, https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/cc/b0/755_bx9fi.jpg?x=1"
         title="　　就快放暑假了，小学生上原康一在放学回家的路上捡到一块大石头。他把石头带回了家，没想到用水一洗，里面竟跳出一只小河童来。小河童对他“咕”的叫了一声，于是康一就给它取名为“小咕”。
 　　小咕会说人类的语言，几百年来他一直被埋在在地下。康一很快就和小咕成了好朋友，他们一起洗澡，一起吃饭，一起睡觉。而其它家庭成员也接受了小咕，小河童成了上原一家的秘密。
 　　一天，小咕提出想回家和伙伴们在一起。康一为了让小咕了解外面的世界，悄悄把它带了出去。小咕发现环境已经面目全非，大吃了一惊，这个不适合就河童生存的地方根本就找不到伙伴。看到小咕难过，康一也不好受。他和小咕一起外出旅行，来到了还保存着河童传说的远野县。两人在美丽的大自然中找到了适合河童生活的地方，小咕愉快地在清澈的河里游了起来，康一也为它高兴。可是，在这里也怎么都找不到其它河童。康一听到村民们说“抓住一只河童能得一千万呢！”，赶忙带着小咕离开了那里。
@@ -176,7 +201,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/755" target="_blank" rel="noopener noreffer">河童之夏</a></strong></u>，又名：河童のクゥと夏休み</p>
+<p><u><strong><a href="https://bgm.lat/subject/755" target="_blank" rel="noopener noreffer">河童之夏</a></strong></u>，又名：河童のクゥと夏休み</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>就快放暑假了，小学生上原康一在放学回家的路上捡到一块大石头。他把石头带回了家，没想到用水一洗，里面竟跳出一只小河童来。小河童对他“咕”的叫了一声，于是康一就给它取名为“小咕”。</p>
@@ -186,17 +211,17 @@
 <p>为了摆脱让它害怕的人类，小咕爬上了东京塔。夏季的烈日照得它精疲力竭。小咕俯瞰着城市，独自低语道：“哪里都找不到一个安静的地方，这里是人类的窝。我已经不行了。我要去爸爸那里……”</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>原画：<a href="https://bgm.tv/person/2251" target="_blank" rel="noopener noreffer">末吉裕一郎</a>、<a href="https://bgm.tv/person/3512" target="_blank" rel="noopener noreffer">石井百合子</a>、<a href="https://bgm.tv/person/11489" target="_blank" rel="noopener noreffer">佐藤雅弘</a>、<a href="https://bgm.tv/person/318" target="_blank" rel="noopener noreffer">関口可奈味</a>、<a href="https://bgm.tv/person/3798" target="_blank" rel="noopener noreffer">平川哲生</a>、<a href="https://bgm.tv/person/12505" target="_blank" rel="noopener noreffer">牧原亮太郎</a>、<a href="https://bgm.tv/person/3063" target="_blank" rel="noopener noreffer">谷口淳一郎</a>、<a href="https://bgm.tv/person/21180" target="_blank" rel="noopener noreffer">柴山智隆</a>、<a href="https://bgm.tv/person/1818" target="_blank" rel="noopener noreffer">増田敏彦</a>、<a href="https://bgm.tv/person/13997" target="_blank" rel="noopener noreffer">霜山朋久</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/626" target="_blank" rel="noopener noreffer">シンエイ動画</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/2251" target="_blank" rel="noopener noreffer">末吉裕一郎</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/2251" target="_blank" rel="noopener noreffer">末吉裕一郎</a></li>
-<li>音乐：<a href="https://bgm.tv/person/1227" target="_blank" rel="noopener noreffer">若草恵</a></li>
-<li>分镜：<a href="https://bgm.tv/person/1243" target="_blank" rel="noopener noreffer">原恵一</a></li>
-<li>脚本：<a href="https://bgm.tv/person/1243" target="_blank" rel="noopener noreffer">原恵一</a></li>
-<li>导演：<a href="https://bgm.tv/person/1243" target="_blank" rel="noopener noreffer">原恵一</a></li>
-<li>原作：<a href="https://bgm.tv/person/25721" target="_blank" rel="noopener noreffer">木暮正夫</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/51210" target="_blank" rel="noopener noreffer">三宅圭貴</a></li>
-<li>製作：<a href="https://bgm.tv/person/53494" target="_blank" rel="noopener noreffer">梅澤道彦</a></li>
+<li>原画：<a href="https://bgm.lat/person/2251" target="_blank" rel="noopener noreffer">末吉裕一郎</a>、<a href="https://bgm.lat/person/3512" target="_blank" rel="noopener noreffer">石井百合子</a>、<a href="https://bgm.lat/person/11489" target="_blank" rel="noopener noreffer">佐藤雅弘</a>、<a href="https://bgm.lat/person/318" target="_blank" rel="noopener noreffer">関口可奈味</a>、<a href="https://bgm.lat/person/3798" target="_blank" rel="noopener noreffer">平川哲生</a>、<a href="https://bgm.lat/person/12505" target="_blank" rel="noopener noreffer">牧原亮太郎</a>、<a href="https://bgm.lat/person/3063" target="_blank" rel="noopener noreffer">谷口淳一郎</a>、<a href="https://bgm.lat/person/21180" target="_blank" rel="noopener noreffer">柴山智隆</a>、<a href="https://bgm.lat/person/1818" target="_blank" rel="noopener noreffer">増田敏彦</a>、<a href="https://bgm.lat/person/13997" target="_blank" rel="noopener noreffer">霜山朋久</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/626" target="_blank" rel="noopener noreffer">シンエイ動画</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/2251" target="_blank" rel="noopener noreffer">末吉裕一郎</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/2251" target="_blank" rel="noopener noreffer">末吉裕一郎</a></li>
+<li>音乐：<a href="https://bgm.lat/person/1227" target="_blank" rel="noopener noreffer">若草恵</a></li>
+<li>分镜：<a href="https://bgm.lat/person/1243" target="_blank" rel="noopener noreffer">原恵一</a></li>
+<li>脚本：<a href="https://bgm.lat/person/1243" target="_blank" rel="noopener noreffer">原恵一</a></li>
+<li>导演：<a href="https://bgm.lat/person/1243" target="_blank" rel="noopener noreffer">原恵一</a></li>
+<li>原作：<a href="https://bgm.lat/person/25721" target="_blank" rel="noopener noreffer">木暮正夫</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/51210" target="_blank" rel="noopener noreffer">三宅圭貴</a></li>
+<li>製作：<a href="https://bgm.lat/person/53494" target="_blank" rel="noopener noreffer">梅澤道彦</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -212,7 +237,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/755" target="_blank" rel="noopener noreffer">河童之夏</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/755" target="_blank" rel="noopener noreffer">河童之夏</a></td>
 <td style="text-align:left">2007-07-28</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss4760" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -244,8 +269,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/sword_of_the_stranger/" class="prev" rel="prev" title="异邦人 无皇刃谭"><i class="fas fa-angle-left fa-fw"></i>异邦人 无皇刃谭</a>
-            <a href="/anime/baccano/" class="next" rel="next" title="永生之酒">永生之酒<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/sword_of_the_stranger/" class="prev" rel="prev" title="异邦人 无皇刃谭"><i class="fas fa-angle-left fa-fw"></i>异邦人 无皇刃谭</a><a href="/anime/baccano/" class="next" rel="next" title="永生之酒">永生之酒<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

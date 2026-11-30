@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg, https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/e2/97/358660_M4986.jpg?x=1"
         title="动画短片集《中国奇谭》由八个植根于中国传统文化的独立的故事组成：《小妖怪的夏天》、《鹅鹅鹅》、《林林》、《乡村巴士带走了王孩儿和神仙》、《小满》、《玉兔》、《小卖部》、《飞鸟与鱼》。故事纵览古今、展望未来，从乡土眷恋到科技幻想、从生命母题到人性思考，展现着中式想象力、承载着中国民族文化与哲学。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,44 +186,44 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/358660" target="_blank" rel="noopener noreffer">中国奇谭</a></strong></u>，又名：Yao-Chinese Folktales</p>
+<p><u><strong><a href="https://bgm.lat/subject/358660" target="_blank" rel="noopener noreffer">中国奇谭</a></strong></u>，又名：Yao-Chinese Folktales</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>动画短片集《中国奇谭》由八个植根于中国传统文化的独立的故事组成：《小妖怪的夏天》、《鹅鹅鹅》、《林林》、《乡村巴士带走了王孩儿和神仙》、《小满》、《玉兔》、《小卖部》、《飞鸟与鱼》。故事纵览古今、展望未来，从乡土眷恋到科技幻想、从生命母题到人性思考，展现着中式想象力、承载着中国民族文化与哲学。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>音乐监督：<a href="https://bgm.tv/person/65436" target="_blank" rel="noopener noreffer">袁思翰</a>、<a href="https://bgm.tv/person/73475" target="_blank" rel="noopener noreffer">蔡天楠</a></li>
-<li>上色：<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a></li>
-<li>摄影：<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.tv/person/50878" target="_blank" rel="noopener noreffer">刘旷</a></li>
-<li>协力：<a href="https://bgm.tv/person/65580" target="_blank" rel="noopener noreffer">张振晖</a>、<a href="https://bgm.tv/person/57634" target="_blank" rel="noopener noreffer">杨璐</a>、<a href="https://bgm.tv/person/77349" target="_blank" rel="noopener noreffer">黄思齐</a></li>
-<li>监制：<a href="https://bgm.tv/person/39829" target="_blank" rel="noopener noreffer">速达</a>、<a href="https://bgm.tv/person/45960" target="_blank" rel="noopener noreffer">朱贝宁</a>、<a href="https://bgm.tv/person/63322" target="_blank" rel="noopener noreffer">陈波</a></li>
-<li>制作协力：<a href="https://bgm.tv/person/58830" target="_blank" rel="noopener noreffer">同美文化</a>、<a href="https://bgm.tv/person/78780" target="_blank" rel="noopener noreffer">瑞云渲染</a>、<a href="https://bgm.tv/person/85404" target="_blank" rel="noopener noreffer">匠心聚绘</a>、<a href="https://bgm.tv/person/87930" target="_blank" rel="noopener noreffer">光影屋</a></li>
-<li>总导演：<a href="https://bgm.tv/person/50658" target="_blank" rel="noopener noreffer">陈廖宇</a></li>
-<li>美术设计：<a href="https://bgm.tv/person/47154" target="_blank" rel="noopener noreffer">潘斌</a>、<a href="https://bgm.tv/person/76331" target="_blank" rel="noopener noreffer">刘佳</a>、<a href="https://bgm.tv/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.tv/person/50878" target="_blank" rel="noopener noreffer">刘旷</a>、<a href="https://bgm.tv/person/61866" target="_blank" rel="noopener noreffer">邦乔彦</a></li>
-<li>特别鸣谢：<a href="https://bgm.tv/person/59721" target="_blank" rel="noopener noreffer">李剑平</a>、<a href="https://bgm.tv/person/61903" target="_blank" rel="noopener noreffer">于洲</a>、<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.tv/person/6855" target="_blank" rel="noopener noreffer">孙立军</a>、<a href="https://bgm.tv/person/47154" target="_blank" rel="noopener noreffer">潘斌</a>、<a href="https://bgm.tv/person/86171" target="_blank" rel="noopener noreffer">梁龙</a>、<a href="https://bgm.tv/person/28321" target="_blank" rel="noopener noreffer">羊廷牧</a>、<a href="https://bgm.tv/person/39941" target="_blank" rel="noopener noreffer">吴迪</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/58814" target="_blank" rel="noopener noreffer">大蛙动画</a>、<a href="https://bgm.tv/person/58815" target="_blank" rel="noopener noreffer">鹈鹕动画</a>、<a href="https://bgm.tv/person/58824" target="_blank" rel="noopener noreffer">空地</a>、<a href="https://bgm.tv/person/58268" target="_blank" rel="noopener noreffer">无花果动画</a>、<a href="https://bgm.tv/person/58812" target="_blank" rel="noopener noreffer">云动力</a>、<a href="https://bgm.tv/person/58819" target="_blank" rel="noopener noreffer">流彩动画</a>、<a href="https://bgm.tv/person/58817" target="_blank" rel="noopener noreffer">从容斋</a>、<a href="https://bgm.tv/person/58826" target="_blank" rel="noopener noreffer">偶燃逐格</a>、<a href="https://bgm.tv/person/58818" target="_blank" rel="noopener noreffer">无竹</a>、<a href="https://bgm.tv/person/19646" target="_blank" rel="noopener noreffer">娃娃鱼动画</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/65436" target="_blank" rel="noopener noreffer">袁思翰</a></li>
-<li>总制片人：<a href="https://bgm.tv/person/45989" target="_blank" rel="noopener noreffer">张圣晏</a>、<a href="https://bgm.tv/person/63325" target="_blank" rel="noopener noreffer">李早</a></li>
-<li>制片人：<a href="https://bgm.tv/person/83274" target="_blank" rel="noopener noreffer">崔威</a></li>
-<li>配音监督：<a href="https://bgm.tv/person/50135" target="_blank" rel="noopener noreffer">谷放冰</a>、<a href="https://bgm.tv/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.tv/person/56343" target="_blank" rel="noopener noreffer">张丽敏</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/47154" target="_blank" rel="noopener noreffer">潘斌</a></li>
-<li>设定：<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a></li>
-<li>製作：<a href="https://bgm.tv/person/44379" target="_blank" rel="noopener noreffer">李旎</a>、<a href="https://bgm.tv/person/39829" target="_blank" rel="noopener noreffer">速达</a>、<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a>、<a href="https://bgm.tv/person/19232" target="_blank" rel="noopener noreffer">bilibili</a></li>
-<li>企画：<a href="https://bgm.tv/person/39829" target="_blank" rel="noopener noreffer">速达</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/50880" target="_blank" rel="noopener noreffer">徐宁</a>、<a href="https://bgm.tv/person/63964" target="_blank" rel="noopener noreffer">朱子奇</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/50876" target="_blank" rel="noopener noreffer">周小琳</a>、<a href="https://bgm.tv/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.tv/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.tv/person/50878" target="_blank" rel="noopener noreffer">刘旷</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/76331" target="_blank" rel="noopener noreffer">刘佳</a></li>
-<li>原画：<a href="https://bgm.tv/person/50877" target="_blank" rel="noopener noreffer">顾杨</a></li>
-<li>监修：<a href="https://bgm.tv/person/22253" target="_blank" rel="noopener noreffer">周克勤</a>、<a href="https://bgm.tv/person/60504" target="_blank" rel="noopener noreffer">姚光华</a>、<a href="https://bgm.tv/person/22269" target="_blank" rel="noopener noreffer">凌纾</a>、<a href="https://bgm.tv/person/15679" target="_blank" rel="noopener noreffer">常光希</a>、<a href="https://bgm.tv/person/22348" target="_blank" rel="noopener noreffer">贡建英</a></li>
-<li>色彩设计：<a href="https://bgm.tv/person/83813" target="_blank" rel="noopener noreffer">黄千</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.tv/person/50878" target="_blank" rel="noopener noreffer">刘旷</a>、<a href="https://bgm.tv/person/50875" target="_blank" rel="noopener noreffer">陈莲华</a>、<a href="https://bgm.tv/person/61866" target="_blank" rel="noopener noreffer">邦乔彦</a></li>
-<li>构图：<a href="https://bgm.tv/person/50874" target="_blank" rel="noopener noreffer">杨木</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.tv/person/50877" target="_blank" rel="noopener noreffer">顾杨</a></li>
-<li>音乐：<a href="https://bgm.tv/person/73475" target="_blank" rel="noopener noreffer">蔡天楠</a></li>
-<li>分镜：<a href="https://bgm.tv/person/50877" target="_blank" rel="noopener noreffer">顾杨</a>、<a href="https://bgm.tv/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.tv/person/85814" target="_blank" rel="noopener noreffer">杨雅词</a>、<a href="https://bgm.tv/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.tv/person/74170" target="_blank" rel="noopener noreffer">刘一林</a>、<a href="https://bgm.tv/person/85822" target="_blank" rel="noopener noreffer">欧阳仲泓</a></li>
-<li>脚本：<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.tv/person/50875" target="_blank" rel="noopener noreffer">陈莲华</a>、<a href="https://bgm.tv/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.tv/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.tv/person/47154" target="_blank" rel="noopener noreffer">潘斌</a>、<a href="https://bgm.tv/person/50877" target="_blank" rel="noopener noreffer">顾杨</a>、<a href="https://bgm.tv/person/50876" target="_blank" rel="noopener noreffer">周小琳</a>、<a href="https://bgm.tv/person/85935" target="_blank" rel="noopener noreffer">汪洋</a>、<a href="https://bgm.tv/person/50874" target="_blank" rel="noopener noreffer">杨木</a></li>
-<li>导演：<a href="https://bgm.tv/person/50877" target="_blank" rel="noopener noreffer">顾杨</a>、<a href="https://bgm.tv/person/50878" target="_blank" rel="noopener noreffer">刘旷</a>、<a href="https://bgm.tv/person/50874" target="_blank" rel="noopener noreffer">杨木</a>、<a href="https://bgm.tv/person/47154" target="_blank" rel="noopener noreffer">潘斌</a>、<a href="https://bgm.tv/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.tv/person/50875" target="_blank" rel="noopener noreffer">陈莲华</a>、<a href="https://bgm.tv/person/50876" target="_blank" rel="noopener noreffer">周小琳</a>、<a href="https://bgm.tv/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.tv/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.tv/person/50880" target="_blank" rel="noopener noreffer">徐宁</a></li>
-<li>原作：<a href="https://bgm.tv/person/50875" target="_blank" rel="noopener noreffer">陈莲华</a></li>
+<li>音乐监督：<a href="https://bgm.lat/person/65436" target="_blank" rel="noopener noreffer">袁思翰</a>、<a href="https://bgm.lat/person/73475" target="_blank" rel="noopener noreffer">蔡天楠</a></li>
+<li>上色：<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a></li>
+<li>摄影：<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.lat/person/50878" target="_blank" rel="noopener noreffer">刘旷</a></li>
+<li>协力：<a href="https://bgm.lat/person/65580" target="_blank" rel="noopener noreffer">张振晖</a>、<a href="https://bgm.lat/person/57634" target="_blank" rel="noopener noreffer">杨璐</a>、<a href="https://bgm.lat/person/77349" target="_blank" rel="noopener noreffer">黄思齐</a></li>
+<li>监制：<a href="https://bgm.lat/person/39829" target="_blank" rel="noopener noreffer">速达</a>、<a href="https://bgm.lat/person/45960" target="_blank" rel="noopener noreffer">朱贝宁</a>、<a href="https://bgm.lat/person/63322" target="_blank" rel="noopener noreffer">陈波</a></li>
+<li>制作协力：<a href="https://bgm.lat/person/58830" target="_blank" rel="noopener noreffer">同美文化</a>、<a href="https://bgm.lat/person/78780" target="_blank" rel="noopener noreffer">瑞云渲染</a>、<a href="https://bgm.lat/person/85404" target="_blank" rel="noopener noreffer">匠心聚绘</a>、<a href="https://bgm.lat/person/87930" target="_blank" rel="noopener noreffer">光影屋</a></li>
+<li>总导演：<a href="https://bgm.lat/person/50658" target="_blank" rel="noopener noreffer">陈廖宇</a></li>
+<li>美术设计：<a href="https://bgm.lat/person/47154" target="_blank" rel="noopener noreffer">潘斌</a>、<a href="https://bgm.lat/person/76331" target="_blank" rel="noopener noreffer">刘佳</a>、<a href="https://bgm.lat/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.lat/person/50878" target="_blank" rel="noopener noreffer">刘旷</a>、<a href="https://bgm.lat/person/61866" target="_blank" rel="noopener noreffer">邦乔彦</a></li>
+<li>特别鸣谢：<a href="https://bgm.lat/person/59721" target="_blank" rel="noopener noreffer">李剑平</a>、<a href="https://bgm.lat/person/61903" target="_blank" rel="noopener noreffer">于洲</a>、<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.lat/person/6855" target="_blank" rel="noopener noreffer">孙立军</a>、<a href="https://bgm.lat/person/47154" target="_blank" rel="noopener noreffer">潘斌</a>、<a href="https://bgm.lat/person/86171" target="_blank" rel="noopener noreffer">梁龙</a>、<a href="https://bgm.lat/person/28321" target="_blank" rel="noopener noreffer">羊廷牧</a>、<a href="https://bgm.lat/person/39941" target="_blank" rel="noopener noreffer">吴迪</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/58814" target="_blank" rel="noopener noreffer">大蛙动画</a>、<a href="https://bgm.lat/person/58815" target="_blank" rel="noopener noreffer">鹈鹕动画</a>、<a href="https://bgm.lat/person/58824" target="_blank" rel="noopener noreffer">空地</a>、<a href="https://bgm.lat/person/58268" target="_blank" rel="noopener noreffer">无花果动画</a>、<a href="https://bgm.lat/person/58812" target="_blank" rel="noopener noreffer">云动力</a>、<a href="https://bgm.lat/person/58819" target="_blank" rel="noopener noreffer">流彩动画</a>、<a href="https://bgm.lat/person/58817" target="_blank" rel="noopener noreffer">从容斋</a>、<a href="https://bgm.lat/person/58826" target="_blank" rel="noopener noreffer">偶燃逐格</a>、<a href="https://bgm.lat/person/58818" target="_blank" rel="noopener noreffer">无竹</a>、<a href="https://bgm.lat/person/19646" target="_blank" rel="noopener noreffer">娃娃鱼动画</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/65436" target="_blank" rel="noopener noreffer">袁思翰</a></li>
+<li>总制片人：<a href="https://bgm.lat/person/45989" target="_blank" rel="noopener noreffer">张圣晏</a>、<a href="https://bgm.lat/person/63325" target="_blank" rel="noopener noreffer">李早</a></li>
+<li>制片人：<a href="https://bgm.lat/person/83274" target="_blank" rel="noopener noreffer">崔威</a></li>
+<li>配音监督：<a href="https://bgm.lat/person/50135" target="_blank" rel="noopener noreffer">谷放冰</a>、<a href="https://bgm.lat/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.lat/person/56343" target="_blank" rel="noopener noreffer">张丽敏</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/47154" target="_blank" rel="noopener noreffer">潘斌</a></li>
+<li>设定：<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a></li>
+<li>製作：<a href="https://bgm.lat/person/44379" target="_blank" rel="noopener noreffer">李旎</a>、<a href="https://bgm.lat/person/39829" target="_blank" rel="noopener noreffer">速达</a>、<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a>、<a href="https://bgm.lat/person/19232" target="_blank" rel="noopener noreffer">bilibili</a></li>
+<li>企画：<a href="https://bgm.lat/person/39829" target="_blank" rel="noopener noreffer">速达</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/50880" target="_blank" rel="noopener noreffer">徐宁</a>、<a href="https://bgm.lat/person/63964" target="_blank" rel="noopener noreffer">朱子奇</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/50876" target="_blank" rel="noopener noreffer">周小琳</a>、<a href="https://bgm.lat/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.lat/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.lat/person/50878" target="_blank" rel="noopener noreffer">刘旷</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/76331" target="_blank" rel="noopener noreffer">刘佳</a></li>
+<li>原画：<a href="https://bgm.lat/person/50877" target="_blank" rel="noopener noreffer">顾杨</a></li>
+<li>监修：<a href="https://bgm.lat/person/22253" target="_blank" rel="noopener noreffer">周克勤</a>、<a href="https://bgm.lat/person/60504" target="_blank" rel="noopener noreffer">姚光华</a>、<a href="https://bgm.lat/person/22269" target="_blank" rel="noopener noreffer">凌纾</a>、<a href="https://bgm.lat/person/15679" target="_blank" rel="noopener noreffer">常光希</a>、<a href="https://bgm.lat/person/22348" target="_blank" rel="noopener noreffer">贡建英</a></li>
+<li>色彩设计：<a href="https://bgm.lat/person/83813" target="_blank" rel="noopener noreffer">黄千</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.lat/person/50878" target="_blank" rel="noopener noreffer">刘旷</a>、<a href="https://bgm.lat/person/50875" target="_blank" rel="noopener noreffer">陈莲华</a>、<a href="https://bgm.lat/person/61866" target="_blank" rel="noopener noreffer">邦乔彦</a></li>
+<li>构图：<a href="https://bgm.lat/person/50874" target="_blank" rel="noopener noreffer">杨木</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.lat/person/50877" target="_blank" rel="noopener noreffer">顾杨</a></li>
+<li>音乐：<a href="https://bgm.lat/person/73475" target="_blank" rel="noopener noreffer">蔡天楠</a></li>
+<li>分镜：<a href="https://bgm.lat/person/50877" target="_blank" rel="noopener noreffer">顾杨</a>、<a href="https://bgm.lat/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.lat/person/85814" target="_blank" rel="noopener noreffer">杨雅词</a>、<a href="https://bgm.lat/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.lat/person/74170" target="_blank" rel="noopener noreffer">刘一林</a>、<a href="https://bgm.lat/person/85822" target="_blank" rel="noopener noreffer">欧阳仲泓</a></li>
+<li>脚本：<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.lat/person/50875" target="_blank" rel="noopener noreffer">陈莲华</a>、<a href="https://bgm.lat/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.lat/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.lat/person/47154" target="_blank" rel="noopener noreffer">潘斌</a>、<a href="https://bgm.lat/person/50877" target="_blank" rel="noopener noreffer">顾杨</a>、<a href="https://bgm.lat/person/50876" target="_blank" rel="noopener noreffer">周小琳</a>、<a href="https://bgm.lat/person/85935" target="_blank" rel="noopener noreffer">汪洋</a>、<a href="https://bgm.lat/person/50874" target="_blank" rel="noopener noreffer">杨木</a></li>
+<li>导演：<a href="https://bgm.lat/person/50877" target="_blank" rel="noopener noreffer">顾杨</a>、<a href="https://bgm.lat/person/50878" target="_blank" rel="noopener noreffer">刘旷</a>、<a href="https://bgm.lat/person/50874" target="_blank" rel="noopener noreffer">杨木</a>、<a href="https://bgm.lat/person/47154" target="_blank" rel="noopener noreffer">潘斌</a>、<a href="https://bgm.lat/person/50872" target="_blank" rel="noopener noreffer">於水</a>、<a href="https://bgm.lat/person/50875" target="_blank" rel="noopener noreffer">陈莲华</a>、<a href="https://bgm.lat/person/50876" target="_blank" rel="noopener noreffer">周小琳</a>、<a href="https://bgm.lat/person/50879" target="_blank" rel="noopener noreffer">刘毛宁</a>、<a href="https://bgm.lat/person/50873" target="_blank" rel="noopener noreffer">胡睿</a>、<a href="https://bgm.lat/person/50880" target="_blank" rel="noopener noreffer">徐宁</a></li>
+<li>原作：<a href="https://bgm.lat/person/50875" target="_blank" rel="noopener noreffer">陈莲华</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -214,56 +239,56 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/122894" target="_blank" rel="noopener noreffer">小猪妖</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/122894" target="_blank" rel="noopener noreffer">小猪妖</a></td>
 <td style="text-align:left">小野猪怪、Pig Yao</td>
 <td style="text-align:left">♂</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/57638" target="_blank" rel="noopener noreffer">蔡壮壮</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/57638" target="_blank" rel="noopener noreffer">蔡壮壮</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/122901" target="_blank" rel="noopener noreffer">货郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/122901" target="_blank" rel="noopener noreffer">货郎</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/122902" target="_blank" rel="noopener noreffer">？</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/122902" target="_blank" rel="noopener noreffer">？</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">♂</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/124285" target="_blank" rel="noopener noreffer">林林</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/124285" target="_blank" rel="noopener noreffer">林林</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/124286" target="_blank" rel="noopener noreffer">小虎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/124286" target="_blank" rel="noopener noreffer">小虎</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/124290" target="_blank" rel="noopener noreffer">我</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/124290" target="_blank" rel="noopener noreffer">我</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/124322" target="_blank" rel="noopener noreffer">小满</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/124322" target="_blank" rel="noopener noreffer">小满</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/125613" target="_blank" rel="noopener noreffer">阿光</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/125613" target="_blank" rel="noopener noreffer">阿光</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
@@ -271,7 +296,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/19/2d/122894_crt_6Owkg.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/77/51/122901_crt_Hd73o.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/52/9f/122902_crt_b7T7l.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/49/c9/124285_crt_dIZx1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3c/64/124286_crt_o3d36.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/56/4e/124290_crt_558i8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d5/37/124322_crt_VwCt1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ab/c2/125613_crt_h57A6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/19/2d/122894_crt_6Owkg.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/77/51/122901_crt_Hd73o.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/52/9f/122902_crt_b7T7l.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/49/c9/124285_crt_dIZx1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3c/64/124286_crt_o3d36.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/56/4e/124290_crt_558i8.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d5/37/124322_crt_VwCt1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ab/c2/125613_crt_h57A6.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -287,7 +312,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/358660" target="_blank" rel="noopener noreffer">中国奇谭</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/358660" target="_blank" rel="noopener noreffer">中国奇谭</a></td>
 <td style="text-align:left">2023-01-01</td>
 <td style="text-align:left">8</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep706666" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -319,8 +344,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/deep_sea/" class="prev" rel="prev" title="深海"><i class="fas fa-angle-left fa-fw"></i>深海</a>
-            <a href="/anime/2022/" class="next" rel="next" title="2022 年终盘点">2022 年终盘点<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/deep_sea/" class="prev" rel="prev" title="深海"><i class="fas fa-angle-left fa-fw"></i>深海</a><a href="/anime/2022/" class="next" rel="next" title="2022 年终盘点">2022 年终盘点<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

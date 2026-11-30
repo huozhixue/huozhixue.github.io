@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg, https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/37/62/183590_0WfGd.jpg?x=1"
         title="　　曾拥有过辉煌风光年代的一家歌剧院正逐步走向没落，更面临被银行抵押没收的命运。现任老板考拉巴斯特（马修·麦康纳希 Matthew McConaughey 配音）不愿见父亲毕生的心血就此终结，于是决定策划一场歌唱选秀比赛，却没留神把奖金印成了他根本无力承担的10万美元。受到奖金和歌唱梦想的鼓舞，猪妈妈罗茜塔（瑞茜·威瑟斯彭 Reese Witherspoon 饰）、少女豪猪艾什（斯嘉丽·约翰森 Scarlett Johansson 饰）、老鼠歌手麦克（塞斯·麦克法兰 Seth MacFarlane 饰）、害羞的小象米纳（托瑞·凯利Tori Kelly 饰）、大猩猩强尼（塔伦·埃格顿 Taron Egerton 饰）等音乐爱好者都纷纷前来应征。
 　　他们有着各自难以逾越的障碍，而为了各自的梦想，有竭尽全力，追逐哪怕一点点微茫的希望……" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -165,16 +190,16 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/183590" target="_blank" rel="noopener noreffer">欢乐好声音</a></strong></u>，又名：Sing、歌唱秀、动物园好声音、星夢動物園（港）、歌唱、演唱</p>
+<p><u><strong><a href="https://bgm.lat/subject/183590" target="_blank" rel="noopener noreffer">欢乐好声音</a></strong></u>，又名：Sing、歌唱秀、动物园好声音、星夢動物園（港）、歌唱、演唱</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>曾拥有过辉煌风光年代的一家歌剧院正逐步走向没落，更面临被银行抵押没收的命运。现任老板考拉巴斯特（马修·麦康纳希 Matthew McConaughey 配音）不愿见父亲毕生的心血就此终结，于是决定策划一场歌唱选秀比赛，却没留神把奖金印成了他根本无力承担的10万美元。受到奖金和歌唱梦想的鼓舞，猪妈妈罗茜塔（瑞茜·威瑟斯彭 Reese Witherspoon 饰）、少女豪猪艾什（斯嘉丽·约翰森 Scarlett Johansson 饰）、老鼠歌手麦克（塞斯·麦克法兰 Seth MacFarlane 饰）、害羞的小象米纳（托瑞·凯利Tori Kelly 饰）、大猩猩强尼（塔伦·埃格顿 Taron Egerton 饰）等音乐爱好者都纷纷前来应征。</p>
 <p>他们有着各自难以逾越的障碍，而为了各自的梦想，有竭尽全力，追逐哪怕一点点微茫的希望……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/44240" target="_blank" rel="noopener noreffer">Illumination Entertainment</a></li>
-<li>背景设定：<a href="https://bgm.tv/person/44649" target="_blank" rel="noopener noreffer">Raymond S. Persi</a></li>
-<li>製作：<a href="https://bgm.tv/person/44240" target="_blank" rel="noopener noreffer">Illumination Entertainment</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/44240" target="_blank" rel="noopener noreffer">Illumination Entertainment</a></li>
+<li>背景设定：<a href="https://bgm.lat/person/44649" target="_blank" rel="noopener noreffer">Raymond S. Persi</a></li>
+<li>製作：<a href="https://bgm.lat/person/44240" target="_blank" rel="noopener noreffer">Illumination Entertainment</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -190,56 +215,56 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/90925" target="_blank" rel="noopener noreffer">艾什</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/90925" target="_blank" rel="noopener noreffer">艾什</a></td>
 <td style="text-align:left">Ash</td>
 <td style="text-align:left">雌</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/35108" target="_blank" rel="noopener noreffer">Scarlett Johansson</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/35108" target="_blank" rel="noopener noreffer">Scarlett Johansson</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/98866" target="_blank" rel="noopener noreffer">月伯乐</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/98866" target="_blank" rel="noopener noreffer">月伯乐</a></td>
 <td style="text-align:left">Buster Moon</td>
 <td style="text-align:left">雄</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/42374" target="_blank" rel="noopener noreffer">Matthew McConaughey</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/42374" target="_blank" rel="noopener noreffer">Matthew McConaughey</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/98893" target="_blank" rel="noopener noreffer">Mike</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/98893" target="_blank" rel="noopener noreffer">Mike</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">雄</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/42383" target="_blank" rel="noopener noreffer">Seth MacFarlane</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/42383" target="_blank" rel="noopener noreffer">Seth MacFarlane</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/99910" target="_blank" rel="noopener noreffer">罗茜塔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/99910" target="_blank" rel="noopener noreffer">罗茜塔</a></td>
 <td style="text-align:left">Rosita</td>
 <td style="text-align:left">雌</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/99911" target="_blank" rel="noopener noreffer">米娜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/99911" target="_blank" rel="noopener noreffer">米娜</a></td>
 <td style="text-align:left">Meena</td>
 <td style="text-align:left">雌</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/99913" target="_blank" rel="noopener noreffer">乔尼</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/99913" target="_blank" rel="noopener noreffer">乔尼</a></td>
 <td style="text-align:left">Johnny</td>
 <td style="text-align:left">雄</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/56769" target="_blank" rel="noopener noreffer">Taron Egerton</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/56769" target="_blank" rel="noopener noreffer">Taron Egerton</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/99051" target="_blank" rel="noopener noreffer">埃迪</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/99051" target="_blank" rel="noopener noreffer">埃迪</a></td>
 <td style="text-align:left">Eddie Noodleman</td>
 <td style="text-align:left">雄</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/42419" target="_blank" rel="noopener noreffer">John C. Reilly</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/42419" target="_blank" rel="noopener noreffer">John C. Reilly</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/99912" target="_blank" rel="noopener noreffer">甘特</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/99912" target="_blank" rel="noopener noreffer">甘特</a></td>
 <td style="text-align:left">Gunter</td>
 <td style="text-align:left">雄</td>
 <td style="text-align:left"></td>
@@ -247,7 +272,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/34/5c/90925_crt_oWWRt.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/de/98866_crt_XoUGF.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/13/06/98893_crt_u2D62.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4b/0c/99910_crt_l38l8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4e/f2/99911_crt_CzYgB.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/9d/4e/99913_crt_bZE3t.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ab/43/99051_crt_yyZ4n.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4d/51/99912_crt_IOd85.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/34/5c/90925_crt_oWWRt.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/de/98866_crt_XoUGF.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/13/06/98893_crt_u2D62.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4b/0c/99910_crt_l38l8.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4e/f2/99911_crt_CzYgB.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/9d/4e/99913_crt_bZE3t.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ab/43/99051_crt_yyZ4n.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4d/51/99912_crt_IOd85.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -263,7 +288,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/183590" target="_blank" rel="noopener noreffer">欢乐好声音</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/183590" target="_blank" rel="noopener noreffer">欢乐好声音</a></td>
 <td style="text-align:left">2016-12-21</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/178283-4-116122.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -295,8 +320,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/2016/" class="prev" rel="prev" title="2016 年终盘点"><i class="fas fa-angle-left fa-fw"></i>2016 年终盘点</a>
-            <a href="/anime/the_great_passage/" class="next" rel="next" title="编舟记">编舟记<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/2016/" class="prev" rel="prev" title="2016 年终盘点"><i class="fas fa-angle-left fa-fw"></i>2016 年终盘点</a><a href="/anime/the_great_passage/" class="next" rel="next" title="编舟记">编舟记<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

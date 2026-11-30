@@ -1,7 +1,7 @@
 # 镜花缘
 
 
-> <u>**[镜花缘](https://bgm.tv/subject/111317)**</u>
+> <u>**[镜花缘](https://bgm.lat/subject/111317)**</u>
 
 ## 简介
 
@@ -12,11 +12,11 @@
 简介来自豆瓣
 
 **制作人员：**
-- 导演：[邹勤](https://bgm.tv/person/22359)、[胡兆洪](https://bgm.tv/person/22327)
-- 制作：[上海美术电影制片厂](https://bgm.tv/person/7499)
-- 脚本：[邹勤](https://bgm.tv/person/22359)
-- 剪辑：[莫普忠](https://bgm.tv/person/40592)
-- 背景美术：[袁炽昌](https://bgm.tv/person/40633)
+- 导演：[邹勤](https://bgm.lat/person/22359)、[胡兆洪](https://bgm.lat/person/22327)
+- 制作：[上海美术电影制片厂](https://bgm.lat/person/7499)
+- 脚本：[邹勤](https://bgm.lat/person/22359)
+- 剪辑：[莫普忠](https://bgm.lat/person/40592)
+- 背景美术：[袁炽昌](https://bgm.lat/person/40633)
 
 
 
@@ -24,7 +24,7 @@
 
 |     | 系列名 | 首播时间    | 话数/时长 | 观看地址                                                    |
 |:----|:----|:--------|:------|:--------------------------------------------------------|
-| 1   |[镜花缘](https://bgm.tv/subject/111317)| 1991-12 | 4     | [bilibili](https://www.bilibili.com/video/BV1NU4y167To) |
+| 1   |[镜花缘](https://bgm.lat/subject/111317)| 1991-12 | 4     | [bilibili](https://www.bilibili.com/video/BV1NU4y167To) |
 
 
 

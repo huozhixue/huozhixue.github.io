@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg, https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/e4/4f/185420_99QQy.jpg?x=1"
         title="“伯纳德小姐”町田佐和子与爱读书的朋友们在图书馆展开的文学日常。
 对古今东西各种书籍的爱，以及充满“确实是读书家呢”这类细节的“名著礼赞”搞笑剧！" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -165,23 +190,23 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/185420" target="_blank" rel="noopener noreffer">伯纳德小姐说。</a></strong></u>，又名：バーナード嬢曰く。</p>
+<p><u><strong><a href="https://bgm.lat/subject/185420" target="_blank" rel="noopener noreffer">伯纳德小姐说。</a></strong></u>，又名：バーナード嬢曰く。</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>“伯纳德小姐”町田佐和子与爱读书的朋友们在图书馆展开的文学日常。
 对古今东西各种书籍的爱，以及充满“确实是读书家呢”这类细节的“名著礼赞”搞笑剧！</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>副导演：<a href="https://bgm.tv/person/27325" target="_blank" rel="noopener noreffer">空久保美貴</a></li>
-<li>制作：<a href="https://bgm.tv/person/17839" target="_blank" rel="noopener noreffer">ドリームクリエイション</a></li>
-<li>音响：<a href="https://bgm.tv/person/6092" target="_blank" rel="noopener noreffer">ダックスプロダクション</a></li>
-<li>系列监督：<a href="https://bgm.tv/person/27324" target="_blank" rel="noopener noreffer">橘さおり</a></li>
-<li>演出：<a href="https://bgm.tv/person/27324" target="_blank" rel="noopener noreffer">橘さおり</a>、<a href="https://bgm.tv/person/27325" target="_blank" rel="noopener noreffer">空久保美貴</a></li>
-<li>分镜：<a href="https://bgm.tv/person/27324" target="_blank" rel="noopener noreffer">橘さおり</a>、<a href="https://bgm.tv/person/27325" target="_blank" rel="noopener noreffer">空久保美貴</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/17167" target="_blank" rel="noopener noreffer">Creators in Pack</a></li>
-<li>总导演：<a href="https://bgm.tv/person/20241" target="_blank" rel="noopener noreffer">ひらさわひさよし</a></li>
-<li>原作：<a href="https://bgm.tv/person/12836" target="_blank" rel="noopener noreffer">施川ユウキ</a></li>
-<li>製作：<a href="https://bgm.tv/person/19232" target="_blank" rel="noopener noreffer">bilibili</a></li>
+<li>副导演：<a href="https://bgm.lat/person/27325" target="_blank" rel="noopener noreffer">空久保美貴</a></li>
+<li>制作：<a href="https://bgm.lat/person/17839" target="_blank" rel="noopener noreffer">ドリームクリエイション</a></li>
+<li>音响：<a href="https://bgm.lat/person/6092" target="_blank" rel="noopener noreffer">ダックスプロダクション</a></li>
+<li>系列监督：<a href="https://bgm.lat/person/27324" target="_blank" rel="noopener noreffer">橘さおり</a></li>
+<li>演出：<a href="https://bgm.lat/person/27324" target="_blank" rel="noopener noreffer">橘さおり</a>、<a href="https://bgm.lat/person/27325" target="_blank" rel="noopener noreffer">空久保美貴</a></li>
+<li>分镜：<a href="https://bgm.lat/person/27324" target="_blank" rel="noopener noreffer">橘さおり</a>、<a href="https://bgm.lat/person/27325" target="_blank" rel="noopener noreffer">空久保美貴</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/17167" target="_blank" rel="noopener noreffer">Creators in Pack</a></li>
+<li>总导演：<a href="https://bgm.lat/person/20241" target="_blank" rel="noopener noreffer">ひらさわひさよし</a></li>
+<li>原作：<a href="https://bgm.lat/person/12836" target="_blank" rel="noopener noreffer">施川ユウキ</a></li>
+<li>製作：<a href="https://bgm.lat/person/19232" target="_blank" rel="noopener noreffer">bilibili</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -197,36 +222,36 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/44821" target="_blank" rel="noopener noreffer">町田佐和子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/44821" target="_blank" rel="noopener noreffer">町田佐和子</a></td>
 <td style="text-align:left">町田さわ子</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4251" target="_blank" rel="noopener noreffer">喜多村英梨</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4251" target="_blank" rel="noopener noreffer">喜多村英梨</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/44822" target="_blank" rel="noopener noreffer">神林诗织</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/44822" target="_blank" rel="noopener noreffer">神林诗织</a></td>
 <td style="text-align:left">神林しおり</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/7498" target="_blank" rel="noopener noreffer">小松未可子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/7498" target="_blank" rel="noopener noreffer">小松未可子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/44823" target="_blank" rel="noopener noreffer">远藤</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/44823" target="_blank" rel="noopener noreffer">远藤</a></td>
 <td style="text-align:left">遠藤</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4480" target="_blank" rel="noopener noreffer">市来光弘</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4480" target="_blank" rel="noopener noreffer">市来光弘</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/44824" target="_blank" rel="noopener noreffer">长谷川澄香</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/44824" target="_blank" rel="noopener noreffer">长谷川澄香</a></td>
 <td style="text-align:left">長谷川スミカ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/8403" target="_blank" rel="noopener noreffer">洲崎綾</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/8403" target="_blank" rel="noopener noreffer">洲崎綾</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7d/38/44821_crt_QHNql.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/36/60/44822_crt_Yl82U.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3a/9e/44823_crt_q1WA7.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c2/86/44824_crt_xkIZz.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7d/38/44821_crt_QHNql.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/36/60/44822_crt_Yl82U.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3a/9e/44823_crt_q1WA7.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c2/86/44824_crt_xkIZz.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -242,7 +267,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/185420" target="_blank" rel="noopener noreffer">伯纳德小姐说。</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/185420" target="_blank" rel="noopener noreffer">伯纳德小姐说。</a></td>
 <td style="text-align:left">2016-10-06</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep96465" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -274,8 +299,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/occultic_nine/" class="prev" rel="prev" title="超自然9人组"><i class="fas fa-angle-left fa-fw"></i>超自然9人组</a>
-            <a href="/anime/flip_flappers/" class="next" rel="next" title="轻拍翻转小魔女">轻拍翻转小魔女<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/occultic_nine/" class="prev" rel="prev" title="超自然9人组"><i class="fas fa-angle-left fa-fw"></i>超自然9人组</a><a href="/anime/flip_flappers/" class="next" rel="next" title="轻拍翻转小魔女">轻拍翻转小魔女<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

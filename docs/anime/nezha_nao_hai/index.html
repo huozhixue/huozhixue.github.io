@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg, https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/d4/e8/13012_v9QuO.jpg?x=1"
         title="　　商末时期，陈塘关总兵李靖的夫人怀胎3年6个月，最终生下一个肉球，肉球中跳出一个伶俐可爱的男孩。李靖原当他是妖孽欲杀之而后快，幸太乙真人前来收之为徒，赐名哪吒，并赐以乾坤圈和混天绫两件宝贝。某年，天下大旱，甘露未降。哪吒和家将到东海洗澡玩耍。他用混天绫搅动海水，撼动龙宫，惹出巡海夜叉李艮和龙王三太子敖丙。几番言语不和，哪吒杀此二人，由此闯下通天大祸。四海龙王齐聚陈塘关索命，为救一方百姓，哪吒决定交出生命……
 　　本片根据《封神演义》故事改编，并荣获1980年电影百花奖最佳美术片奖；文化部1979年优秀影片奖、青年优秀创作奖；1983年菲律宾马尼拉国际电影节特别奖；1988年法国布尔波拉斯文化俱乐部青年国际动画电影节评委奖和宽银幕长动画片奖。  " /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -165,24 +190,24 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/13012" target="_blank" rel="noopener noreffer">哪吒闹海</a></strong></u>，又名：哪吒鬧海、Prince Nezha&rsquo;s Triumph Against Dragon King、Nezha Nao Hai、Nezha Conquers the Dragon King、ナーザの大暴れ、ナーザが海を騒がす</p>
+<p><u><strong><a href="https://bgm.lat/subject/13012" target="_blank" rel="noopener noreffer">哪吒闹海</a></strong></u>，又名：哪吒鬧海、Prince Nezha&rsquo;s Triumph Against Dragon King、Nezha Nao Hai、Nezha Conquers the Dragon King、ナーザの大暴れ、ナーザが海を騒がす</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>商末时期，陈塘关总兵李靖的夫人怀胎3年6个月，最终生下一个肉球，肉球中跳出一个伶俐可爱的男孩。李靖原当他是妖孽欲杀之而后快，幸太乙真人前来收之为徒，赐名哪吒，并赐以乾坤圈和混天绫两件宝贝。某年，天下大旱，甘露未降。哪吒和家将到东海洗澡玩耍。他用混天绫搅动海水，撼动龙宫，惹出巡海夜叉李艮和龙王三太子敖丙。几番言语不和，哪吒杀此二人，由此闯下通天大祸。四海龙王齐聚陈塘关索命，为救一方百姓，哪吒决定交出生命……</p>
 <p>本片根据《封神演义》故事改编，并荣获1980年电影百花奖最佳美术片奖；文化部1979年优秀影片奖、青年优秀创作奖；1983年菲律宾马尼拉国际电影节特别奖；1988年法国布尔波拉斯文化俱乐部青年国际动画电影节评委奖和宽银幕长动画片奖。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>美术设计：<a href="https://bgm.tv/person/41543" target="_blank" rel="noopener noreffer">陈年喜</a>、<a href="https://bgm.tv/person/22191" target="_blank" rel="noopener noreffer">秦一真</a>、<a href="https://bgm.tv/person/41544" target="_blank" rel="noopener noreffer">黄炜</a>、<a href="https://bgm.tv/person/22273" target="_blank" rel="noopener noreffer">阎善春</a></li>
-<li>摄影：<a href="https://bgm.tv/person/22235" target="_blank" rel="noopener noreffer">金志成</a>、<a href="https://bgm.tv/person/22256" target="_blank" rel="noopener noreffer">蒋友毅</a>、<a href="https://bgm.tv/person/22190" target="_blank" rel="noopener noreffer">段孝萱</a></li>
-<li>特效：<a href="https://bgm.tv/person/22189" target="_blank" rel="noopener noreffer">张元浩</a></li>
-<li>录音：<a href="https://bgm.tv/person/22352" target="_blank" rel="noopener noreffer">侯申康</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/41548" target="_blank" rel="noopener noreffer">肖淮海</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/22300" target="_blank" rel="noopener noreffer">胡永凯</a></li>
-<li>原画：<a href="https://bgm.tv/person/15679" target="_blank" rel="noopener noreffer">常光希</a>、<a href="https://bgm.tv/person/22291" target="_blank" rel="noopener noreffer">马克宣</a>、<a href="https://bgm.tv/person/22151" target="_blank" rel="noopener noreffer">杜春甫</a>、<a href="https://bgm.tv/person/22167" target="_blank" rel="noopener noreffer">浦家祥</a>、<a href="https://bgm.tv/person/22335" target="_blank" rel="noopener noreffer">范马迪</a>、<a href="https://bgm.tv/person/15680" target="_blank" rel="noopener noreffer">林文肖</a>、<a href="https://bgm.tv/person/41437" target="_blank" rel="noopener noreffer">杨素英</a>、<a href="https://bgm.tv/person/22192" target="_blank" rel="noopener noreffer">范本新</a>、<a href="https://bgm.tv/person/41540" target="_blank" rel="noopener noreffer">陈光明</a>、<a href="https://bgm.tv/person/41542" target="_blank" rel="noopener noreffer">蒋采凡</a>、<a href="https://bgm.tv/person/22440" target="_blank" rel="noopener noreffer">庄敏瑾</a>、<a href="https://bgm.tv/person/40055" target="_blank" rel="noopener noreffer">陆青</a></li>
-<li>音乐：<a href="https://bgm.tv/person/19177" target="_blank" rel="noopener noreffer">金复载</a>、<a href="https://bgm.tv/person/38736" target="_blank" rel="noopener noreffer">王永吉</a></li>
-<li>脚本：<a href="https://bgm.tv/person/22132" target="_blank" rel="noopener noreffer">王树忱</a></li>
-<li>导演：<a href="https://bgm.tv/person/15678" target="_blank" rel="noopener noreffer">严定宪</a>、<a href="https://bgm.tv/person/15681" target="_blank" rel="noopener noreffer">徐景达</a>、<a href="https://bgm.tv/person/22132" target="_blank" rel="noopener noreffer">王树忱</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>美术设计：<a href="https://bgm.lat/person/41543" target="_blank" rel="noopener noreffer">陈年喜</a>、<a href="https://bgm.lat/person/22191" target="_blank" rel="noopener noreffer">秦一真</a>、<a href="https://bgm.lat/person/41544" target="_blank" rel="noopener noreffer">黄炜</a>、<a href="https://bgm.lat/person/22273" target="_blank" rel="noopener noreffer">阎善春</a></li>
+<li>摄影：<a href="https://bgm.lat/person/22235" target="_blank" rel="noopener noreffer">金志成</a>、<a href="https://bgm.lat/person/22256" target="_blank" rel="noopener noreffer">蒋友毅</a>、<a href="https://bgm.lat/person/22190" target="_blank" rel="noopener noreffer">段孝萱</a></li>
+<li>特效：<a href="https://bgm.lat/person/22189" target="_blank" rel="noopener noreffer">张元浩</a></li>
+<li>录音：<a href="https://bgm.lat/person/22352" target="_blank" rel="noopener noreffer">侯申康</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/41548" target="_blank" rel="noopener noreffer">肖淮海</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/22300" target="_blank" rel="noopener noreffer">胡永凯</a></li>
+<li>原画：<a href="https://bgm.lat/person/15679" target="_blank" rel="noopener noreffer">常光希</a>、<a href="https://bgm.lat/person/22291" target="_blank" rel="noopener noreffer">马克宣</a>、<a href="https://bgm.lat/person/22151" target="_blank" rel="noopener noreffer">杜春甫</a>、<a href="https://bgm.lat/person/22167" target="_blank" rel="noopener noreffer">浦家祥</a>、<a href="https://bgm.lat/person/22335" target="_blank" rel="noopener noreffer">范马迪</a>、<a href="https://bgm.lat/person/15680" target="_blank" rel="noopener noreffer">林文肖</a>、<a href="https://bgm.lat/person/41437" target="_blank" rel="noopener noreffer">杨素英</a>、<a href="https://bgm.lat/person/22192" target="_blank" rel="noopener noreffer">范本新</a>、<a href="https://bgm.lat/person/41540" target="_blank" rel="noopener noreffer">陈光明</a>、<a href="https://bgm.lat/person/41542" target="_blank" rel="noopener noreffer">蒋采凡</a>、<a href="https://bgm.lat/person/22440" target="_blank" rel="noopener noreffer">庄敏瑾</a>、<a href="https://bgm.lat/person/40055" target="_blank" rel="noopener noreffer">陆青</a></li>
+<li>音乐：<a href="https://bgm.lat/person/19177" target="_blank" rel="noopener noreffer">金复载</a>、<a href="https://bgm.lat/person/38736" target="_blank" rel="noopener noreffer">王永吉</a></li>
+<li>脚本：<a href="https://bgm.lat/person/22132" target="_blank" rel="noopener noreffer">王树忱</a></li>
+<li>导演：<a href="https://bgm.lat/person/15678" target="_blank" rel="noopener noreffer">严定宪</a>、<a href="https://bgm.lat/person/15681" target="_blank" rel="noopener noreffer">徐景达</a>、<a href="https://bgm.lat/person/22132" target="_blank" rel="noopener noreffer">王树忱</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -198,36 +223,36 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11885" target="_blank" rel="noopener noreffer">哪吒</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11885" target="_blank" rel="noopener noreffer">哪吒</a></td>
 <td style="text-align:left">哪咤</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22277" target="_blank" rel="noopener noreffer">梁正晖</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22277" target="_blank" rel="noopener noreffer">梁正晖</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39410" target="_blank" rel="noopener noreffer">敖广</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39410" target="_blank" rel="noopener noreffer">敖广</a></td>
 <td style="text-align:left">东海龙王</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22241" target="_blank" rel="noopener noreffer">邱岳峰</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22241" target="_blank" rel="noopener noreffer">邱岳峰</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39435" target="_blank" rel="noopener noreffer">太乙真人</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39435" target="_blank" rel="noopener noreffer">太乙真人</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22243" target="_blank" rel="noopener noreffer">富润生</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22243" target="_blank" rel="noopener noreffer">富润生</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39436" target="_blank" rel="noopener noreffer">李靖</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39436" target="_blank" rel="noopener noreffer">李靖</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22242" target="_blank" rel="noopener noreffer">毕克</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22242" target="_blank" rel="noopener noreffer">毕克</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/65/ac/11885_crt_dp2Uz.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/69/e1/39410_crt_BRNVC.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/89/40/39435_crt_4g85K.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d5/53/39436_crt_0YLED.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/65/ac/11885_crt_dp2Uz.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/69/e1/39410_crt_BRNVC.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/89/40/39435_crt_4g85K.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d5/53/39436_crt_0YLED.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -243,7 +268,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/13012" target="_blank" rel="noopener noreffer">哪吒闹海</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/13012" target="_blank" rel="noopener noreffer">哪吒闹海</a></td>
 <td style="text-align:left">1979-05-19</td>
 <td style="text-align:left">58:29</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV148411d7EK" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -275,8 +300,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/a_fan_ti/" class="prev" rel="prev" title="阿凡提的故事"><i class="fas fa-angle-left fa-fw"></i>阿凡提的故事</a>
-            <a href="/anime/doraemon/" class="next" rel="next" title="哆啦A梦">哆啦A梦<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/a_fan_ti/" class="prev" rel="prev" title="阿凡提的故事"><i class="fas fa-angle-left fa-fw"></i>阿凡提的故事</a><a href="/anime/doraemon/" class="next" rel="next" title="哆啦A梦">哆啦A梦<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

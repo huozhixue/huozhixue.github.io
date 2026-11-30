@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -168,7 +193,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/111317" target="_blank" rel="noopener noreffer">镜花缘</a></strong></u></p>
+<p><u><strong><a href="https://bgm.lat/subject/111317" target="_blank" rel="noopener noreffer">镜花缘</a></strong></u></p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>唐武皇时期，秀才唐敖科举失意，心怀抑郁。在妻兄林之洋的邀请下，他随船队出海经商，四海巡游。造访了君子国、女儿国、大人国、两面国、无肠国、穿胸国等民俗各异的国家，一路发生许多刺激和有趣的事情。</p>
@@ -176,11 +201,11 @@
 <p>简介来自豆瓣</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>导演：<a href="https://bgm.tv/person/22359" target="_blank" rel="noopener noreffer">邹勤</a>、<a href="https://bgm.tv/person/22327" target="_blank" rel="noopener noreffer">胡兆洪</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
-<li>脚本：<a href="https://bgm.tv/person/22359" target="_blank" rel="noopener noreffer">邹勤</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/40592" target="_blank" rel="noopener noreffer">莫普忠</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/40633" target="_blank" rel="noopener noreffer">袁炽昌</a></li>
+<li>导演：<a href="https://bgm.lat/person/22359" target="_blank" rel="noopener noreffer">邹勤</a>、<a href="https://bgm.lat/person/22327" target="_blank" rel="noopener noreffer">胡兆洪</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>脚本：<a href="https://bgm.lat/person/22359" target="_blank" rel="noopener noreffer">邹勤</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/40592" target="_blank" rel="noopener noreffer">莫普忠</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/40633" target="_blank" rel="noopener noreffer">袁炽昌</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -196,7 +221,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/111317" target="_blank" rel="noopener noreffer">镜花缘</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/111317" target="_blank" rel="noopener noreffer">镜花缘</a></td>
 <td style="text-align:left">1991-12</td>
 <td style="text-align:left">4</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1NU4y167To" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -228,8 +253,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/mary_bell/" class="prev" rel="prev" title="俏皮小花仙"><i class="fas fa-angle-left fa-fw"></i>俏皮小花仙</a>
-            <a href="/anime/jankenman/" class="next" rel="next" title="正气大侠">正气大侠<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/mary_bell/" class="prev" rel="prev" title="俏皮小花仙"><i class="fas fa-angle-left fa-fw"></i>俏皮小花仙</a><a href="/anime/jankenman/" class="next" rel="next" title="正气大侠">正气大侠<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

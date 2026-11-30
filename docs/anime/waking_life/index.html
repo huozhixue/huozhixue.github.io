@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg, https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/dc/a6/53963_1wzP1.jpg?x=1"
         title="青年学生维利•维金斯（Wiley Wiggins 饰）童年时曾从小伙伴那里得到这样一个预言：“梦即命运”。长大后，他在恍恍惚惚间来到了一座陌生的城市。维利走街串巷，经历各种各样的神奇体验，仿佛穿梭于不同的梦中。在此期间，他还遇到了各色人等：从开着船形汽车的司机到大学教授，从性感的金发美女到癫狂的眼睛男，从引火自焚的金发男子再到留着雷鬼头的四人团体……每个人都喋喋不休，谈论着人生、理想和哲学。而维利不发一言，俨然一个极具耐心的聆听者。
 　　本片由导演兼编剧理查德•林克莱特（Richard Linklater）采用DV真人拍摄，并用软件将其“动画化”。导演史蒂文•索德伯格（Steven Soderbergh）亦在片中出现。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -164,7 +189,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/53963" target="_blank" rel="noopener noreffer">半梦半醒的人生</a></strong></u>，又名：Waking Life、梦醒人生、浪族色彩</p>
+<p><u><strong><a href="https://bgm.lat/subject/53963" target="_blank" rel="noopener noreffer">半梦半醒的人生</a></strong></u>，又名：Waking Life、梦醒人生、浪族色彩</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>青年学生维利•维金斯（Wiley Wiggins 饰）童年时曾从小伙伴那里得到这样一个预言：“梦即命运”。长大后，他在恍恍惚惚间来到了一座陌生的城市。维利走街串巷，经历各种各样的神奇体验，仿佛穿梭于不同的梦中。在此期间，他还遇到了各色人等：从开着船形汽车的司机到大学教授，从性感的金发美女到癫狂的眼睛男，从引火自焚的金发男子再到留着雷鬼头的四人团体……每个人都喋喋不休，谈论着人生、理想和哲学。而维利不发一言，俨然一个极具耐心的聆听者。</p>
@@ -183,7 +208,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/53963" target="_blank" rel="noopener noreffer">半梦半醒的人生</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/53963" target="_blank" rel="noopener noreffer">半梦半醒的人生</a></td>
 <td style="text-align:left">2001-01-01</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV13W4y1v7Jm" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -215,8 +240,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/beyblade/" class="prev" rel="prev" title="爆旋陀螺"><i class="fas fa-angle-left fa-fw"></i>爆旋陀螺</a>
-            <a href="/anime/inuyasha/" class="next" rel="next" title="犬夜叉">犬夜叉<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/beyblade/" class="prev" rel="prev" title="爆旋陀螺"><i class="fas fa-angle-left fa-fw"></i>爆旋陀螺</a><a href="/anime/inuyasha/" class="next" rel="next" title="犬夜叉">犬夜叉<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

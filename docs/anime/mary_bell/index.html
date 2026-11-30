@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg, https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/7c/24/35345_ApgGz.jpg?x=1"
         title="《俏皮小花仙》中每一集的故事大都是各自独立的，主要描述孩子们与玛莉蓓尔的日常交往，是他们之间关于梦想、关于友谊、关于爱的故事，一起去经历冒险，共同面对他们遇到的困难，从孩子的视角展现他们和玛莉蓓尔一起成长的历程，所有的故事都简单得几近平淡，纯净得近乎透明，但那却是一种让人不忍触及的美丽。
 　　玛莉蓓尔是一位花魔法使，她使用花魔法让鲜花盛开在每个人的心中，来抚慰人们受伤的心灵，帮助人们找寻梦想，鼓励人们更坚强。准备好了吗？怀着童真的心灵，带着梦想的翅膀，我们，出发！！！" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -165,19 +190,19 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/35345" target="_blank" rel="noopener noreffer">俏皮小花仙</a></strong></u>，又名：花の魔法使いマリーベル、花之魔法使玛丽铃</p>
+<p><u><strong><a href="https://bgm.lat/subject/35345" target="_blank" rel="noopener noreffer">俏皮小花仙</a></strong></u>，又名：花の魔法使いマリーベル、花之魔法使玛丽铃</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《俏皮小花仙》中每一集的故事大都是各自独立的，主要描述孩子们与玛莉蓓尔的日常交往，是他们之间关于梦想、关于友谊、关于爱的故事，一起去经历冒险，共同面对他们遇到的困难，从孩子的视角展现他们和玛莉蓓尔一起成长的历程，所有的故事都简单得几近平淡，纯净得近乎透明，但那却是一种让人不忍触及的美丽。</p>
 <p>玛莉蓓尔是一位花魔法使，她使用花魔法让鲜花盛开在每个人的心中，来抚慰人们受伤的心灵，帮助人们找寻梦想，鼓励人们更坚强。准备好了吗？怀着童真的心灵，带着梦想的翅膀，我们，出发！！！</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>原画：<a href="https://bgm.tv/person/162" target="_blank" rel="noopener noreffer">千羽由利子</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/162" target="_blank" rel="noopener noreffer">千羽由利子</a></li>
-<li>演出：<a href="https://bgm.tv/person/161" target="_blank" rel="noopener noreffer">高橋ナオヒト</a></li>
-<li>分镜：<a href="https://bgm.tv/person/161" target="_blank" rel="noopener noreffer">高橋ナオヒト</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/2265" target="_blank" rel="noopener noreffer">葦プロダクション</a></li>
-<li>音响：<a href="https://bgm.tv/person/98" target="_blank" rel="noopener noreffer">田中英行</a></li>
+<li>原画：<a href="https://bgm.lat/person/162" target="_blank" rel="noopener noreffer">千羽由利子</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/162" target="_blank" rel="noopener noreffer">千羽由利子</a></li>
+<li>演出：<a href="https://bgm.lat/person/161" target="_blank" rel="noopener noreffer">高橋ナオヒト</a></li>
+<li>分镜：<a href="https://bgm.lat/person/161" target="_blank" rel="noopener noreffer">高橋ナオヒト</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/2265" target="_blank" rel="noopener noreffer">葦プロダクション</a></li>
+<li>音响：<a href="https://bgm.lat/person/98" target="_blank" rel="noopener noreffer">田中英行</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -193,15 +218,15 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/23729" target="_blank" rel="noopener noreffer">玛丽蓓尔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/23729" target="_blank" rel="noopener noreffer">玛丽蓓尔</a></td>
 <td style="text-align:left">マリーベル・フォン・デカッセ、Mariiberu Fon Dekasse、マリー</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3909" target="_blank" rel="noopener noreffer">本多知恵子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3909" target="_blank" rel="noopener noreffer">本多知恵子</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/52/a0/23729_crt_FxOLI.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/52/a0/23729_crt_FxOLI.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -217,7 +242,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/35345" target="_blank" rel="noopener noreffer">俏皮小花仙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/35345" target="_blank" rel="noopener noreffer">俏皮小花仙</a></td>
 <td style="text-align:left">1992-02-03</td>
 <td style="text-align:left">50</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1ms411R7bX" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -249,8 +274,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/space_knight/" class="prev" rel="prev" title="宇宙骑士BLADE"><i class="fas fa-angle-left fa-fw"></i>宇宙骑士BLADE</a>
-            <a href="/anime/jing_hua_yuan/" class="next" rel="next" title="镜花缘">镜花缘<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/space_knight/" class="prev" rel="prev" title="宇宙骑士BLADE"><i class="fas fa-angle-left fa-fw"></i>宇宙骑士BLADE</a><a href="/anime/jing_hua_yuan/" class="next" rel="next" title="镜花缘">镜花缘<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

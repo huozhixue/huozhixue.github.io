@@ -1,7 +1,7 @@
 # 原始星球
 
 
-> <u>**[原始星球](https://bgm.tv/subject/94985)**</u>，又名：La Planète sauvage、Fantastic Planet、Planet of Incredible Creatures、奇幻星球
+> <u>**[原始星球](https://bgm.lat/subject/94985)**</u>，又名：La Planète sauvage、Fantastic Planet、Planet of Incredible Creatures、奇幻星球
 
 ## 简介
 
@@ -17,7 +17,7 @@
 
 |     | 系列名  | 首播时间       | 话数/时长 | 观看地址                                                    |
 | :-- | :--- | :--------- | :---- | :------------------------------------------------------ |
-| 1   |[原始星球](https://bgm.tv/subject/94985)| 1973-05-01 | 1     | [keke1](https://www.keke1.app/play/35628-4-329664.html) |
+| 1   |[原始星球](https://bgm.lat/subject/94985)| 1973-05-01 | 1     | [keke1](https://www.keke1.app/play/35628-4-329664.html) |
 
 
 

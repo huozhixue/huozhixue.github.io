@@ -1,7 +1,7 @@
 # 狮子王
 
 
-> <u>**[狮子王](https://bgm.tv/subject/22985)**</u>，又名：The Lion King、獅子王、The Lion King 3D、狮子王3D
+> <u>**[狮子王](https://bgm.lat/subject/22985)**</u>，又名：The Lion King、獅子王、The Lion King 3D、狮子王3D
 
 ## 简介
 
@@ -14,18 +14,18 @@
 简介来自豆瓣（https://movie.douban.com/subject/1301753/）。
 
 **制作人员：**
-- 音乐：[Hans Zimmer](https://bgm.tv/person/10496)
-- 导演：[Roger Allers](https://bgm.tv/person/15529)
-- 动画制作：[Walt Disney Animation Studios](https://bgm.tv/person/13956)
-- 製作：[Walt Disney Pictures](https://bgm.tv/person/6816)
-- 特效：[Christopher Jenkins](https://bgm.tv/person/47216)
+- 音乐：[Hans Zimmer](https://bgm.lat/person/10496)
+- 导演：[Roger Allers](https://bgm.lat/person/15529)
+- 动画制作：[Walt Disney Animation Studios](https://bgm.lat/person/13956)
+- 製作：[Walt Disney Pictures](https://bgm.lat/person/6816)
+- 特效：[Christopher Jenkins](https://bgm.lat/person/47216)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [沙祖](https://bgm.tv/character/85887) | Zazu | 雄 | [Rowan Atkinson](https://bgm.tv/person/33334) |
-| 2 | [刀疤](https://bgm.tv/character/148728) | Scar | 雄 | [Jeremy Irons](https://bgm.tv/person/59243) |
+| 1 | [沙祖](https://bgm.lat/character/85887) | Zazu | 雄 | [Rowan Atkinson](https://bgm.lat/person/33334) |
+| 2 | [刀疤](https://bgm.lat/character/148728) | Scar | 雄 | [Jeremy Irons](https://bgm.lat/person/59243) |
 
 {{< slide "23/c9/85887_crt_ZYQnN,76/25/148728_crt_eLEpd" >}}
 
@@ -33,8 +33,8 @@
 
 |     | 系列名 | 首播时间       | 话数/时长 | 观看地址                                                      |
 | :-- | :-- | :--------- | :---- | :-------------------------------------------------------- |
-| 1   |[狮子王](https://bgm.tv/subject/22985)| 1994-06-15 | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss46258) |
-| 2   |[狮子王](https://bgm.tv/subject/209567)| 2019-07-12 | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss46289) |
+| 1   |[狮子王](https://bgm.lat/subject/22985)| 1994-06-15 | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss46258) |
+| 2   |[狮子王](https://bgm.lat/subject/209567)| 2019-07-12 | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss46289) |
 
 
 

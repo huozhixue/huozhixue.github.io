@@ -142,6 +142,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -156,10 +181,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg, https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/11/f5/1898_vMn62.jpg?x=1"
         title="　　那是巨大的废墟世界。
 　　海和大地消失身姿，过去的风景从被发掘废墟的『记录』中存在着。
 　　发掘与复原记录，从那里分析过去的世界。
@@ -177,7 +202,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1898" target="_blank" rel="noopener noreffer">苍之茧</a></strong></u>，又名：ペイル・コクーン、记忆裂痕、PALE COCOON</p>
+<p><u><strong><a href="https://bgm.lat/subject/1898" target="_blank" rel="noopener noreffer">苍之茧</a></strong></u>，又名：ペイル・コクーン、记忆裂痕、PALE COCOON</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>那是巨大的废墟世界。</p>
@@ -187,10 +212,10 @@
 <p>主角面对所有记录，过去的世界历史被埋没着&hellip;..</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/3427" target="_blank" rel="noopener noreffer">スタジオ六花</a></li>
-<li>音乐：<a href="https://bgm.tv/person/247" target="_blank" rel="noopener noreffer">岡田徹</a></li>
-<li>导演：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>原作：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/3427" target="_blank" rel="noopener noreffer">スタジオ六花</a></li>
+<li>音乐：<a href="https://bgm.lat/person/247" target="_blank" rel="noopener noreffer">岡田徹</a></li>
+<li>导演：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>原作：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -206,14 +231,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/8264" target="_blank" rel="noopener noreffer">ウラ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/8264" target="_blank" rel="noopener noreffer">ウラ</a></td>
 <td style="text-align:left">Ura</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4763" target="_blank" rel="noopener noreffer">中尾みち雄</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4763" target="_blank" rel="noopener noreffer">中尾みち雄</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/58500" target="_blank" rel="noopener noreffer">リコ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/58500" target="_blank" rel="noopener noreffer">リコ</a></td>
 <td style="text-align:left">りこ、Riko</td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
@@ -221,7 +246,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b7/da/8264_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1f/96/58500_crt_O7nN3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b7/da/8264_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1f/96/58500_crt_O7nN3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -237,7 +262,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/1898" target="_blank" rel="noopener noreffer">苍之茧</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1898" target="_blank" rel="noopener noreffer">苍之茧</a></td>
 <td style="text-align:left">2006-01-18</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1As411y7uh" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -280,8 +305,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/binchou-tan/" class="prev" rel="prev" title="备长炭"><i class="fas fa-angle-left fa-fw"></i>备长炭</a>
-            <a href="/anime/fate_stay_night/" class="next" rel="next" title="Fate/stay night">Fate/stay night<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/binchou-tan/" class="prev" rel="prev" title="备长炭"><i class="fas fa-angle-left fa-fw"></i>备长炭</a><a href="/anime/fate_stay_night/" class="next" rel="next" title="Fate/stay night">Fate/stay night<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

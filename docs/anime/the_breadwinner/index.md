@@ -1,7 +1,7 @@
 # 养家之人
 
 
-> <u>**[养家之人](https://bgm.tv/subject/221994)**</u>，又名：The Breadwinner、养家的人、持家小木兰
+> <u>**[养家之人](https://bgm.lat/subject/221994)**</u>，又名：The Breadwinner、养家的人、持家小木兰
 
 ## 简介
 
@@ -10,8 +10,8 @@
 本片根据黛博拉·艾里斯的同名小说改编。
 
 **制作人员：**
-- 制片人：[Angelina Jolie](https://bgm.tv/person/33502)
-- 动画制作：[Cartoon Saloon](https://bgm.tv/person/48067)
+- 制片人：[Angelina Jolie](https://bgm.lat/person/33502)
+- 动画制作：[Cartoon Saloon](https://bgm.lat/person/48067)
 
 
 
@@ -19,7 +19,7 @@
 
 |     | 系列名  | 首播时间       | 话数/时长    | 观看地址                                                    |
 | :-- | :--- | :--------- | :------- | :------------------------------------------------------ |
-| 1   |[养家之人](https://bgm.tv/subject/221994)| 2017-09-08 | 01:32:55 | [keke1](https://www.keke1.app/play/18189-4-118153.html) |
+| 1   |[养家之人](https://bgm.lat/subject/221994)| 2017-09-08 | 01:32:55 | [keke1](https://www.keke1.app/play/18189-4-118153.html) |
 
 
 

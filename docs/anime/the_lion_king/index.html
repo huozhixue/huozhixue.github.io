@@ -148,6 +148,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -162,10 +187,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg, https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/f7/2b/22985_uoFW6.jpg?x=1"
         title="辛巴是狮子王国的小王子，他的父亲穆法沙是一个威严的国王。然而叔叔刀疤却对穆法沙的王位觊觎已久。
 
 要想坐上王位宝座，刀疤必须除去小王子。于是，刀疤利用种种借口让辛巴外出，然后伺机大开杀戒，无奈被穆法沙即时来救。在反复的算计下，穆法沙惨死在刀疤手下，刀疤别有用心的劝辛巴离开，一方面派人将他赶尽杀绝。
@@ -185,7 +210,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/22985" target="_blank" rel="noopener noreffer">狮子王</a></strong></u>，又名：The Lion King、獅子王、The Lion King 3D、狮子王3D</p>
+<p><u><strong><a href="https://bgm.lat/subject/22985" target="_blank" rel="noopener noreffer">狮子王</a></strong></u>，又名：The Lion King、獅子王、The Lion King 3D、狮子王3D</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>辛巴是狮子王国的小王子，他的父亲穆法沙是一个威严的国王。然而叔叔刀疤却对穆法沙的王位觊觎已久。</p>
@@ -194,11 +219,11 @@
 <p>简介来自豆瓣（https://movie.douban.com/subject/1301753/）。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>音乐：<a href="https://bgm.tv/person/10496" target="_blank" rel="noopener noreffer">Hans Zimmer</a></li>
-<li>导演：<a href="https://bgm.tv/person/15529" target="_blank" rel="noopener noreffer">Roger Allers</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
-<li>製作：<a href="https://bgm.tv/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
-<li>特效：<a href="https://bgm.tv/person/47216" target="_blank" rel="noopener noreffer">Christopher Jenkins</a></li>
+<li>音乐：<a href="https://bgm.lat/person/10496" target="_blank" rel="noopener noreffer">Hans Zimmer</a></li>
+<li>导演：<a href="https://bgm.lat/person/15529" target="_blank" rel="noopener noreffer">Roger Allers</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
+<li>製作：<a href="https://bgm.lat/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
+<li>特效：<a href="https://bgm.lat/person/47216" target="_blank" rel="noopener noreffer">Christopher Jenkins</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -214,22 +239,22 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/85887" target="_blank" rel="noopener noreffer">沙祖</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/85887" target="_blank" rel="noopener noreffer">沙祖</a></td>
 <td style="text-align:left">Zazu</td>
 <td style="text-align:left">雄</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/33334" target="_blank" rel="noopener noreffer">Rowan Atkinson</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/33334" target="_blank" rel="noopener noreffer">Rowan Atkinson</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/148728" target="_blank" rel="noopener noreffer">刀疤</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/148728" target="_blank" rel="noopener noreffer">刀疤</a></td>
 <td style="text-align:left">Scar</td>
 <td style="text-align:left">雄</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/59243" target="_blank" rel="noopener noreffer">Jeremy Irons</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/59243" target="_blank" rel="noopener noreffer">Jeremy Irons</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/23/c9/85887_crt_ZYQnN.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/76/25/148728_crt_eLEpd.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/23/c9/85887_crt_ZYQnN.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/76/25/148728_crt_eLEpd.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -245,14 +270,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/22985" target="_blank" rel="noopener noreffer">狮子王</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/22985" target="_blank" rel="noopener noreffer">狮子王</a></td>
 <td style="text-align:left">1994-06-15</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss46258" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/209567" target="_blank" rel="noopener noreffer">狮子王</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/209567" target="_blank" rel="noopener noreffer">狮子王</a></td>
 <td style="text-align:left">2019-07-12</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss46289" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -284,8 +309,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/dna2/" class="prev" rel="prev" title="再造基因"><i class="fas fa-angle-left fa-fw"></i>再造基因</a>
-            <a href="/anime/slam_dunk/" class="next" rel="next" title="灌篮高手">灌篮高手<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/dna2/" class="prev" rel="prev" title="再造基因"><i class="fas fa-angle-left fa-fw"></i>再造基因</a><a href="/anime/slam_dunk/" class="next" rel="next" title="灌篮高手">灌篮高手<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -1,7 +1,7 @@
 # 第七境
 
 
-> <u>**[第七境](https://bgm.tv/subject/91173)**</u>，又名：セブンスコート、Seventh Lair、Seventh Coat
+> <u>**[第七境](https://bgm.lat/subject/91173)**</u>，又名：セブンスコート、Seventh Lair、Seventh Coat
 
 ## 简介
 
@@ -22,18 +22,18 @@
 
 
 **制作人员：**
-- 发行：[NOVECT](https://bgm.tv/person/13352)、[轻语工作室](https://bgm.tv/person/42019)、[MangaGamer](https://bgm.tv/person/46643)
-- 导演：[縹けいか](https://bgm.tv/person/34418)
-- 开发：[NOVECT](https://bgm.tv/person/13352)
-- 剧本：[縹けいか](https://bgm.tv/person/34418)
-- 原画：[靄太郎](https://bgm.tv/person/36172)
-- 音乐：[堤裕介](https://bgm.tv/person/46804)
+- 发行：[NOVECT](https://bgm.lat/person/13352)、[轻语工作室](https://bgm.lat/person/42019)、[MangaGamer](https://bgm.lat/person/46643)
+- 导演：[縹けいか](https://bgm.lat/person/34418)
+- 开发：[NOVECT](https://bgm.lat/person/13352)
+- 剧本：[縹けいか](https://bgm.lat/person/34418)
+- 原画：[靄太郎](https://bgm.lat/person/36172)
+- 音乐：[堤裕介](https://bgm.lat/person/46804)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [吉赛尔](https://bgm.tv/character/129282) | ジゼル、Giselle | 女 |  |
+| 1 | [吉赛尔](https://bgm.lat/character/129282) | ジゼル、Giselle | 女 |  |
 
 {{< slide "5c/f3/129282_crt_Rh0N8" >}}
 
@@ -41,7 +41,7 @@
 
 |     | 系列名                                | 发行时间       |
 | :-- | :--------------------------------- | :--------- |
-| 1   | [第七境](http://bgm.tv/subject/91173) | 2013-04-06 |
+| 1   | [第七境](https://bgm.lat/subject/91173) | 2013-04-06 |
 
 ## 配乐
 

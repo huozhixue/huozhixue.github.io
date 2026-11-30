@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -170,7 +195,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/12280" target="_blank" rel="noopener noreffer">秽翼的尤斯蒂娅</a></strong></u>，又名：穢翼のユースティア、Aiyoku no Eustia、Eustia of the Tarnished Wings、脏翅膀</p>
+<p><u><strong><a href="https://bgm.lat/subject/12280" target="_blank" rel="noopener noreffer">秽翼的尤斯蒂娅</a></strong></u>，又名：穢翼のユースティア、Aiyoku no Eustia、Eustia of the Tarnished Wings、脏翅膀</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>在很久很久以前， “人类”是由上帝所派遣的天使所创生的。
@@ -206,14 +231,14 @@
 因为，那即为“牢狱”里的 [日常]。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>原画：<a href="https://bgm.tv/person/5888" target="_blank" rel="noopener noreffer">べっかんこう</a></li>
-<li>插入歌演出：<a href="https://bgm.tv/person/14919" target="_blank" rel="noopener noreffer">ЯIRE</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/6141" target="_blank" rel="noopener noreffer">Ceui</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/6141" target="_blank" rel="noopener noreffer">Ceui</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/7456" target="_blank" rel="noopener noreffer">小高光太郎</a>、<a href="https://bgm.tv/person/6141" target="_blank" rel="noopener noreffer">Ceui</a></li>
-<li>音乐：<a href="https://bgm.tv/person/6672" target="_blank" rel="noopener noreffer">Active Planets</a></li>
-<li>协力：<a href="https://bgm.tv/person/7198" target="_blank" rel="noopener noreffer">砥石大樹</a>、<a href="https://bgm.tv/person/7042" target="_blank" rel="noopener noreffer">速水漣</a></li>
-<li>开发：<a href="https://bgm.tv/person/1935" target="_blank" rel="noopener noreffer">オーガスト</a></li>
+<li>原画：<a href="https://bgm.lat/person/5888" target="_blank" rel="noopener noreffer">べっかんこう</a></li>
+<li>插入歌演出：<a href="https://bgm.lat/person/14919" target="_blank" rel="noopener noreffer">ЯIRE</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/6141" target="_blank" rel="noopener noreffer">Ceui</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/6141" target="_blank" rel="noopener noreffer">Ceui</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/7456" target="_blank" rel="noopener noreffer">小高光太郎</a>、<a href="https://bgm.lat/person/6141" target="_blank" rel="noopener noreffer">Ceui</a></li>
+<li>音乐：<a href="https://bgm.lat/person/6672" target="_blank" rel="noopener noreffer">Active Planets</a></li>
+<li>协力：<a href="https://bgm.lat/person/7198" target="_blank" rel="noopener noreffer">砥石大樹</a>、<a href="https://bgm.lat/person/7042" target="_blank" rel="noopener noreffer">速水漣</a></li>
+<li>开发：<a href="https://bgm.lat/person/1935" target="_blank" rel="noopener noreffer">オーガスト</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -229,64 +254,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11356" target="_blank" rel="noopener noreffer">尤斯蒂娅·阿斯托利亚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11356" target="_blank" rel="noopener noreffer">尤斯蒂娅·阿斯托利亚</a></td>
 <td style="text-align:left">ユースティア・アストレア、Eustia Astraea、缇娅</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4792" target="_blank" rel="noopener noreffer">南條愛乃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4792" target="_blank" rel="noopener noreffer">南條愛乃</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11357" target="_blank" rel="noopener noreffer">艾莉丝·弗罗拉莉</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11357" target="_blank" rel="noopener noreffer">艾莉丝·弗罗拉莉</a></td>
 <td style="text-align:left">エリス・フローラリア、Eris Floralia</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3958" target="_blank" rel="noopener noreffer">浅川悠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3958" target="_blank" rel="noopener noreffer">浅川悠</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11358" target="_blank" rel="noopener noreffer">圣女伊莲娜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11358" target="_blank" rel="noopener noreffer">圣女伊莲娜</a></td>
 <td style="text-align:left">聖女イレーヌ、柯蕾特·阿纳斯塔西娅、Saint Irene、コレット・アナスタシア</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4646" target="_blank" rel="noopener noreffer">岡嶋妙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4646" target="_blank" rel="noopener noreffer">岡嶋妙</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11359" target="_blank" rel="noopener noreffer">莉西娅·德·诺瓦斯·尤利</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11359" target="_blank" rel="noopener noreffer">莉西娅·德·诺瓦斯·尤利</a></td>
 <td style="text-align:left">リシア・ド・ノーヴァス・ユーリィ、Licia de novus Yurii</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4991" target="_blank" rel="noopener noreffer">中村繪里子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4991" target="_blank" rel="noopener noreffer">中村繪里子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11360" target="_blank" rel="noopener noreffer">菲奥奈·希尔瓦利亚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11360" target="_blank" rel="noopener noreffer">菲奥奈·希尔瓦利亚</a></td>
 <td style="text-align:left">フィオネ・シルヴァリア、Fione Silvaria</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5158" target="_blank" rel="noopener noreffer">斉藤佑圭</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5158" target="_blank" rel="noopener noreffer">斉藤佑圭</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11361" target="_blank" rel="noopener noreffer">凯伊姆·阿斯托利亚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11361" target="_blank" rel="noopener noreffer">凯伊姆·阿斯托利亚</a></td>
 <td style="text-align:left">カイム・アストレア、Caim Astraea</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4265" target="_blank" rel="noopener noreffer">近藤隆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4265" target="_blank" rel="noopener noreffer">近藤隆</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11362" target="_blank" rel="noopener noreffer">吉克弗里德·古拉德</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11362" target="_blank" rel="noopener noreffer">吉克弗里德·古拉德</a></td>
 <td style="text-align:left">ジークフリード・グラード、Siegfried Grado、ジーク</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4101" target="_blank" rel="noopener noreffer">三木眞一郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4101" target="_blank" rel="noopener noreffer">三木眞一郎</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11363" target="_blank" rel="noopener noreffer">库罗蒂雅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11363" target="_blank" rel="noopener noreffer">库罗蒂雅</a></td>
 <td style="text-align:left">クローディア、Claudia</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/6036" target="_blank" rel="noopener noreffer">きみづか縁</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/6036" target="_blank" rel="noopener noreffer">きみづか縁</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/85/26/11356_crt_uoYYx.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fc/b6/11357_crt_4gE63.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7d/f6/11358_crt_74A11.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0f/00/11359_crt_TV3x1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/ff/11360_crt_b0nzz.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/38/66/11361_crt_nvM22.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/47/de/11362_crt_LELKx.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4b/49/11363_crt_jsYg5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/85/26/11356_crt_uoYYx.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fc/b6/11357_crt_4gE63.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7d/f6/11358_crt_74A11.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0f/00/11359_crt_TV3x1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/ff/11360_crt_b0nzz.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/38/66/11361_crt_nvM22.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/47/de/11362_crt_LELKx.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4b/49/11363_crt_jsYg5.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -300,7 +325,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/12280" target="_blank" rel="noopener noreffer">秽翼的尤斯蒂娅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/12280" target="_blank" rel="noopener noreffer">秽翼的尤斯蒂娅</a></td>
 <td style="text-align:left">2011-04-28</td>
 </tr>
 </tbody>
@@ -354,8 +379,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/game/to_the_moon/" class="prev" rel="prev" title="去月球"><i class="fas fa-angle-left fa-fw"></i>去月球</a>
-            <a href="/game/catherine/" class="next" rel="next" title="凯瑟琳">凯瑟琳<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/game/to_the_moon/" class="prev" rel="prev" title="去月球"><i class="fas fa-angle-left fa-fw"></i>去月球</a><a href="/game/catherine/" class="next" rel="next" title="凯瑟琳">凯瑟琳<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -148,6 +148,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -162,10 +187,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg, https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/c0/e9/262865_P6q49.jpg?x=1"
         title="「《异世界四重奏》由STUDIO PUYUKAI负责制作，是将《OVERLORD》、《为美好的世界献上祝福！》、《Re：从零开始的异世界生活》、《幼女战记》四部异世界轻小说的角色Q版化的电视动画作品。
 
 此次的企划是由曾经手其中三部作品迷你动画的STUDIO PUYUKAI所推动，而监督当然也是负责这几部迷你动画的芦名实。虽然只是2头身的阳春画面，但监督和编剧的确相当了解迷你动画的重点，演出节奏相当紧凑，几乎每隔5秒就有一个笑点出现。
@@ -185,7 +210,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/262865" target="_blank" rel="noopener noreffer">异世界四重奏</a></strong></u>，又名：異世界かるてっと</p>
+<p><u><strong><a href="https://bgm.lat/subject/262865" target="_blank" rel="noopener noreffer">异世界四重奏</a></strong></u>，又名：異世界かるてっと</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>「《异世界四重奏》由STUDIO PUYUKAI负责制作，是将《OVERLORD》、《为美好的世界献上祝福！》、《Re：从零开始的异世界生活》、《幼女战记》四部异世界轻小说的角色Q版化的电视动画作品。</p>
@@ -194,22 +219,22 @@
 <p>总结而言，该作其实可以说是角川版异世界的《幻想嘉年华》。短短十多分钟内塞满了各式的高强度搞笑和槽点，再加上满满的原作捏他，作为粉丝向作品可说是再完美不过了。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>主题歌演出：<a href="https://bgm.tv/person/12568" target="_blank" rel="noopener noreffer">雨宮天</a>、<a href="https://bgm.tv/person/5825" target="_blank" rel="noopener noreffer">原由実</a>、<a href="https://bgm.tv/person/17491" target="_blank" rel="noopener noreffer">高橋李依</a>、<a href="https://bgm.tv/person/4256" target="_blank" rel="noopener noreffer">日野聡</a>、<a href="https://bgm.tv/person/7757" target="_blank" rel="noopener noreffer">福島潤</a>、<a href="https://bgm.tv/person/13825" target="_blank" rel="noopener noreffer">小林裕介</a>、<a href="https://bgm.tv/person/5076" target="_blank" rel="noopener noreffer">悠木碧</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/477" target="_blank" rel="noopener noreffer">明田川仁</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/15364" target="_blank" rel="noopener noreffer">大石昌良</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/19306" target="_blank" rel="noopener noreffer">KADOKAWA</a></li>
-<li>演出：<a href="https://bgm.tv/person/10492" target="_blank" rel="noopener noreffer">芦名みのる</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/15364" target="_blank" rel="noopener noreffer">大石昌良</a>、<a href="https://bgm.tv/person/7205" target="_blank" rel="noopener noreffer">前山田健一</a></li>
-<li>脚本：<a href="https://bgm.tv/person/10492" target="_blank" rel="noopener noreffer">芦名みのる</a></li>
-<li>主题歌编曲：<a href="https://bgm.tv/person/15364" target="_blank" rel="noopener noreffer">大石昌良</a>、<a href="https://bgm.tv/person/31670" target="_blank" rel="noopener noreffer">三好啓太</a></li>
-<li>人物原案：<a href="https://bgm.tv/person/28608" target="_blank" rel="noopener noreffer">篠月しのぶ</a>、<a href="https://bgm.tv/person/7533" target="_blank" rel="noopener noreffer">大塚真一郎</a>、<a href="https://bgm.tv/person/7369" target="_blank" rel="noopener noreffer">三嶋くろね</a>、<a href="https://bgm.tv/person/21282" target="_blank" rel="noopener noreffer">so-bin</a></li>
-<li>音乐：<a href="https://bgm.tv/person/9908" target="_blank" rel="noopener noreffer">川田瑠夏</a></li>
-<li>原作：<a href="https://bgm.tv/person/23273" target="_blank" rel="noopener noreffer">カルロ・ゼン</a>、<a href="https://bgm.tv/person/25403" target="_blank" rel="noopener noreffer">丸山くがね</a>、<a href="https://bgm.tv/person/18506" target="_blank" rel="noopener noreffer">暁なつめ</a>、<a href="https://bgm.tv/person/18838" target="_blank" rel="noopener noreffer">長月達平</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/24281" target="_blank" rel="noopener noreffer">スタジオぷYUKAI</a></li>
-<li>企画：<a href="https://bgm.tv/person/18957" target="_blank" rel="noopener noreffer">工藤大丈</a>、<a href="https://bgm.tv/person/34847" target="_blank" rel="noopener noreffer">菊池剛</a></li>
-<li>导演：<a href="https://bgm.tv/person/10492" target="_blank" rel="noopener noreffer">芦名みのる</a></li>
-<li>製作：<a href="https://bgm.tv/person/19306" target="_blank" rel="noopener noreffer">KADOKAWA</a></li>
-<li>OP・ED 分镜：<a href="https://bgm.tv/person/10492" target="_blank" rel="noopener noreffer">芦名みのる</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/12568" target="_blank" rel="noopener noreffer">雨宮天</a>、<a href="https://bgm.lat/person/5825" target="_blank" rel="noopener noreffer">原由実</a>、<a href="https://bgm.lat/person/17491" target="_blank" rel="noopener noreffer">高橋李依</a>、<a href="https://bgm.lat/person/4256" target="_blank" rel="noopener noreffer">日野聡</a>、<a href="https://bgm.lat/person/7757" target="_blank" rel="noopener noreffer">福島潤</a>、<a href="https://bgm.lat/person/13825" target="_blank" rel="noopener noreffer">小林裕介</a>、<a href="https://bgm.lat/person/5076" target="_blank" rel="noopener noreffer">悠木碧</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/477" target="_blank" rel="noopener noreffer">明田川仁</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/15364" target="_blank" rel="noopener noreffer">大石昌良</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/19306" target="_blank" rel="noopener noreffer">KADOKAWA</a></li>
+<li>演出：<a href="https://bgm.lat/person/10492" target="_blank" rel="noopener noreffer">芦名みのる</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/15364" target="_blank" rel="noopener noreffer">大石昌良</a>、<a href="https://bgm.lat/person/7205" target="_blank" rel="noopener noreffer">前山田健一</a></li>
+<li>脚本：<a href="https://bgm.lat/person/10492" target="_blank" rel="noopener noreffer">芦名みのる</a></li>
+<li>主题歌编曲：<a href="https://bgm.lat/person/15364" target="_blank" rel="noopener noreffer">大石昌良</a>、<a href="https://bgm.lat/person/31670" target="_blank" rel="noopener noreffer">三好啓太</a></li>
+<li>人物原案：<a href="https://bgm.lat/person/28608" target="_blank" rel="noopener noreffer">篠月しのぶ</a>、<a href="https://bgm.lat/person/7533" target="_blank" rel="noopener noreffer">大塚真一郎</a>、<a href="https://bgm.lat/person/7369" target="_blank" rel="noopener noreffer">三嶋くろね</a>、<a href="https://bgm.lat/person/21282" target="_blank" rel="noopener noreffer">so-bin</a></li>
+<li>音乐：<a href="https://bgm.lat/person/9908" target="_blank" rel="noopener noreffer">川田瑠夏</a></li>
+<li>原作：<a href="https://bgm.lat/person/23273" target="_blank" rel="noopener noreffer">カルロ・ゼン</a>、<a href="https://bgm.lat/person/25403" target="_blank" rel="noopener noreffer">丸山くがね</a>、<a href="https://bgm.lat/person/18506" target="_blank" rel="noopener noreffer">暁なつめ</a>、<a href="https://bgm.lat/person/18838" target="_blank" rel="noopener noreffer">長月達平</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/24281" target="_blank" rel="noopener noreffer">スタジオぷYUKAI</a></li>
+<li>企画：<a href="https://bgm.lat/person/18957" target="_blank" rel="noopener noreffer">工藤大丈</a>、<a href="https://bgm.lat/person/34847" target="_blank" rel="noopener noreffer">菊池剛</a></li>
+<li>导演：<a href="https://bgm.lat/person/10492" target="_blank" rel="noopener noreffer">芦名みのる</a></li>
+<li>製作：<a href="https://bgm.lat/person/19306" target="_blank" rel="noopener noreffer">KADOKAWA</a></li>
+<li>OP・ED 分镜：<a href="https://bgm.lat/person/10492" target="_blank" rel="noopener noreffer">芦名みのる</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -225,64 +250,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/33391" target="_blank" rel="noopener noreffer">安兹·乌尔·恭</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/33391" target="_blank" rel="noopener noreffer">安兹·乌尔·恭</a></td>
 <td style="text-align:left">アインズ・ウール・ゴウン、铃木悟、莫莫伽、飞鼠、ainz ooal gown、モモンガ、拥有骷髅外表的最强魔法吟唱者</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4256" target="_blank" rel="noopener noreffer">日野聡</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4256" target="_blank" rel="noopener noreffer">日野聡</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/33392" target="_blank" rel="noopener noreffer">雅儿贝德</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/33392" target="_blank" rel="noopener noreffer">雅儿贝德</a></td>
 <td style="text-align:left">アルベド、albedo、温柔体贴的纯白恶魔</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5825" target="_blank" rel="noopener noreffer">原由実</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5825" target="_blank" rel="noopener noreffer">原由実</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/35607" target="_blank" rel="noopener noreffer">菜月昴</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/35607" target="_blank" rel="noopener noreffer">菜月昴</a></td>
 <td style="text-align:left">ナツキ・スバル、なつき・すばる、Natsuki Subaru</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/13825" target="_blank" rel="noopener noreffer">小林裕介</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/13825" target="_blank" rel="noopener noreffer">小林裕介</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/35608" target="_blank" rel="noopener noreffer">艾米莉娅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/35608" target="_blank" rel="noopener noreffer">艾米莉娅</a></td>
 <td style="text-align:left">エミリア、爱蜜莉雅、Emilia、EMT</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/17491" target="_blank" rel="noopener noreffer">高橋李依</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/17491" target="_blank" rel="noopener noreffer">高橋李依</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/35675" target="_blank" rel="noopener noreffer">佐藤和真</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/35675" target="_blank" rel="noopener noreffer">佐藤和真</a></td>
 <td style="text-align:left">佐藤 和真、サトウ カズマ、Satou Kazuma</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/7757" target="_blank" rel="noopener noreffer">福島潤</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/7757" target="_blank" rel="noopener noreffer">福島潤</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/35678" target="_blank" rel="noopener noreffer">阿克娅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/35678" target="_blank" rel="noopener noreffer">阿克娅</a></td>
 <td style="text-align:left">アクア、阿库娅、Aqua、アクア、Akua、茶包</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/12568" target="_blank" rel="noopener noreffer">雨宮天</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/12568" target="_blank" rel="noopener noreffer">雨宮天</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/38492" target="_blank" rel="noopener noreffer">谭雅·提古雷查夫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/38492" target="_blank" rel="noopener noreffer">谭雅·提古雷查夫</a></td>
 <td style="text-align:left">ターニャ・デグレチャフ、Tanya Degurechaff</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5076" target="_blank" rel="noopener noreffer">悠木碧</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5076" target="_blank" rel="noopener noreffer">悠木碧</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/38493" target="_blank" rel="noopener noreffer">维夏</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/38493" target="_blank" rel="noopener noreffer">维夏</a></td>
 <td style="text-align:left">ヴィーシャ、维多利亚·伊娃诺娃·谢列布亚科夫、Viktoriya Ivanovna Serebryakov、ヴィクトーリヤ・イヴァーノヴナ・セレブリャコーフ、Visha</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4895" target="_blank" rel="noopener noreffer">早見沙織</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4895" target="_blank" rel="noopener noreffer">早見沙織</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b1/36/33391_crt_s38wD.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d5/96/33392_crt_5aE8k.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f3/e4/35607_crt_zL7e7.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/86/d4/35608_crt_3picp.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/08/1d/35675_crt_9UAbW.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/02/b4/35678_crt_eiT0T.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a3/de/38492_crt_K040O.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0d/f9/38493_crt_OO87M.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b1/36/33391_crt_s38wD.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d5/96/33392_crt_5aE8k.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f3/e4/35607_crt_zL7e7.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/86/d4/35608_crt_3picp.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/08/1d/35675_crt_9UAbW.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/02/b4/35678_crt_eiT0T.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a3/de/38492_crt_K040O.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0d/f9/38493_crt_OO87M.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -298,21 +323,21 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/262865" target="_blank" rel="noopener noreffer">异世界四重奏</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/262865" target="_blank" rel="noopener noreffer">异世界四重奏</a></td>
 <td style="text-align:left">2019-04-09</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/28264-4-248294.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/285422" target="_blank" rel="noopener noreffer">异世界四重奏2</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/285422" target="_blank" rel="noopener noreffer">异世界四重奏2</a></td>
 <td style="text-align:left">2020-01-14</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/28263-4-248282.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/303126" target="_blank" rel="noopener noreffer">剧场版 异世界四重奏 ～Another World～</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/303126" target="_blank" rel="noopener noreffer">剧场版 异世界四重奏 ～Another World～</a></td>
 <td style="text-align:left">2022-06-10</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Xt4y1h7t6" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -344,8 +369,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/promare/" class="prev" rel="prev" title="Promare"><i class="fas fa-angle-left fa-fw"></i>Promare</a>
-            <a href="/anime/kimetsu_no_yaiba/" class="next" rel="next" title="鬼灭之刃">鬼灭之刃<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/promare/" class="prev" rel="prev" title="Promare"><i class="fas fa-angle-left fa-fw"></i>Promare</a><a href="/anime/kimetsu_no_yaiba/" class="next" rel="next" title="鬼灭之刃">鬼灭之刃<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

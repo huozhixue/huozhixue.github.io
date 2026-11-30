@@ -1,18 +1,18 @@
 # 邋遢大王奇遇记
 
 
-> <u>**[邋遢大王奇遇记](https://bgm.tv/subject/4242)**</u>
+> <u>**[邋遢大王奇遇记](https://bgm.lat/subject/4242)**</u>
 
 ## 简介
 
 有一个外号邋遢大王的小男孩，他特别邋遢，不讲卫生，信奉“不干不净，吃了没病”。这天，鼠王想征服人类、称霸世界，于是想找个人来当他的细菌武器的试验品。鼠国密探看中了邋遢大王，因为只有他会吃不干净的东西，于是，邋遢大王喝了被老鼠下了药的橘子水后，身子变成了和老鼠一样大小，被老鼠密探骗到了老鼠王国！来到老鼠王国后，邋遢大王真正感到后悔了，想回家却又无奈被关了起来。幸好邋遢大王认识的好友小猫小狗把鼠博士准备在他身上做实验的换掉了，邋遢大王才逃过一劫。邋遢大王最终能否逃出鼠国？
 
 **制作人员：**
-- 动画制作：[秦一真](https://bgm.tv/person/22191)
-- 原画：[吴怀泽](https://bgm.tv/person/22357)
-- 脚本：[凌纾](https://bgm.tv/person/22269)
-- 导演：[阎善春](https://bgm.tv/person/22273)、[钱运达](https://bgm.tv/person/22213)
-- 制作：[上海美术电影制片厂](https://bgm.tv/person/7499)
+- 动画制作：[秦一真](https://bgm.lat/person/22191)
+- 原画：[吴怀泽](https://bgm.lat/person/22357)
+- 脚本：[凌纾](https://bgm.lat/person/22269)
+- 导演：[阎善春](https://bgm.lat/person/22273)、[钱运达](https://bgm.lat/person/22213)
+- 制作：[上海美术电影制片厂](https://bgm.lat/person/7499)
 
 
 
@@ -20,7 +20,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[邋遢大王奇遇记](https://bgm.tv/subject/4242)| 1987-01-01 | 13 | [bilibili](https://www.bilibili.com/video/BV1ih4y1C7Yd) |
+| 1 |[邋遢大王奇遇记](https://bgm.lat/subject/4242)| 1987-01-01 | 13 | [bilibili](https://www.bilibili.com/video/BV1ih4y1C7Yd) |
 
 
 

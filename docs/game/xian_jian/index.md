@@ -1,7 +1,7 @@
 # 仙剑系列
 
 
-> <u>**[仙剑奇侠传](https://bgm.tv/subject/40)**</u>，又名：仙劍奇俠傳、仙剑奇侠传 98柔情篇 (陆、Win)、Chinese Paladin、The Legend of Sword and Fairy、Senken Kigyouden
+> <u>**[仙剑奇侠传](https://bgm.lat/subject/40)**</u>，又名：仙劍奇俠傳、仙剑奇侠传 98柔情篇 (陆、Win)、Chinese Paladin、The Legend of Sword and Fairy、Senken Kigyouden
 
 ## 简介
 
@@ -13,26 +13,26 @@
 
 
 **制作人员：**
-- 发行：[大宇資訊](https://bgm.tv/person/13094)
-- 开发：[大宇資訊](https://bgm.tv/person/13094)
-- 程序：[姚壯憲](https://bgm.tv/person/38729)
-- 人物设定：[姚壯憲](https://bgm.tv/person/38729)
-- 剧本：[姚壯憲](https://bgm.tv/person/38729)
-- 遊戲設計師：[姚壯憲](https://bgm.tv/person/38729)
-- 企画：[姚壯憲](https://bgm.tv/person/38729)
+- 发行：[大宇資訊](https://bgm.lat/person/13094)
+- 开发：[大宇資訊](https://bgm.lat/person/13094)
+- 程序：[姚壯憲](https://bgm.lat/person/38729)
+- 人物设定：[姚壯憲](https://bgm.lat/person/38729)
+- 剧本：[姚壯憲](https://bgm.lat/person/38729)
+- 遊戲設計師：[姚壯憲](https://bgm.lat/person/38729)
+- 企画：[姚壯憲](https://bgm.lat/person/38729)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [李逍遥](https://bgm.tv/character/19) | 李逍遙、一贫 | 男 |  |
-| 2 | [赵灵儿](https://bgm.tv/character/20) | 趙靈兒 | 女 |  |
-| 3 | [林月如](https://bgm.tv/character/21) |  | 女 |  |
-| 4 | [阿奴](https://bgm.tv/character/22) | 海棠 | 女 |  |
-| 5 | [酒剑仙](https://bgm.tv/character/1917) | 酒劍仙、司徒钟 | 男 |  |
-| 6 | [彩依](https://bgm.tv/character/28830) |  | 女 |  |
-| 7 | [丁香兰](https://bgm.tv/character/113422) | 丁香蘭 | 女 |  |
-| 8 | [丁秀兰](https://bgm.tv/character/113425) | 丁秀蘭 | 女 |  |
+| 1 | [李逍遥](https://bgm.lat/character/19) | 李逍遙、一贫 | 男 |  |
+| 2 | [赵灵儿](https://bgm.lat/character/20) | 趙靈兒 | 女 |  |
+| 3 | [林月如](https://bgm.lat/character/21) |  | 女 |  |
+| 4 | [阿奴](https://bgm.lat/character/22) | 海棠 | 女 |  |
+| 5 | [酒剑仙](https://bgm.lat/character/1917) | 酒劍仙、司徒钟 | 男 |  |
+| 6 | [彩依](https://bgm.lat/character/28830) |  | 女 |  |
+| 7 | [丁香兰](https://bgm.lat/character/113422) | 丁香蘭 | 女 |  |
+| 8 | [丁秀兰](https://bgm.lat/character/113425) | 丁秀蘭 | 女 |  |
 
 {{< slide "ef/c6/19_crt_437X2,28/d3/20_crt_pryg7,42/5a/21_crt_gnIPG,b7/de/22_crt_44Vq8,61/ec/1917_crt_51IJ0,7f/8e/28830_crt_OoyHz,bc/18/113422_crt_V33Pl,3d/57/113425_crt_43C4G" >}}
 
@@ -40,16 +40,16 @@
 
 |     |   系列名   |   发行时间  |
 |:---   |:------  |:----      |
-| 1 | [仙剑奇侠传](http://bgm.tv/subject/40) | 1995-07-07 |
-| 2 | [新仙剑奇侠传](http://bgm.tv/subject/41) | 2001-07-21 |
-| 3 | [仙剑奇侠传二](http://bgm.tv/subject/42) | 2003-01-23 |
-| 4 | [仙剑奇侠传三](http://bgm.tv/subject/43) | 2003-07-31 |
-| 5 | [仙剑奇侠传三外传·问情篇](http://bgm.tv/subject/44) | 2004-08-06 |
-| 6 | [仙剑奇侠传四](http://bgm.tv/subject/45) | 2007-08-01 |
-| 7 | [仙剑奇侠传五](http://bgm.tv/subject/7564) | 2011-07-07 |
-| 8 | [仙剑奇侠传五前传](http://bgm.tv/subject/45315) | 2013-01-15 |
-| 9 | [仙剑奇侠传六](http://bgm.tv/subject/119717) | 2015-07-08 |
-| 10 | [仙剑奇侠传七](http://bgm.tv/subject/193168) | 2021-10-15 |
+| 1 | [仙剑奇侠传](https://bgm.lat/subject/40) | 1995-07-07 |
+| 2 | [新仙剑奇侠传](https://bgm.lat/subject/41) | 2001-07-21 |
+| 3 | [仙剑奇侠传二](https://bgm.lat/subject/42) | 2003-01-23 |
+| 4 | [仙剑奇侠传三](https://bgm.lat/subject/43) | 2003-07-31 |
+| 5 | [仙剑奇侠传三外传·问情篇](https://bgm.lat/subject/44) | 2004-08-06 |
+| 6 | [仙剑奇侠传四](https://bgm.lat/subject/45) | 2007-08-01 |
+| 7 | [仙剑奇侠传五](https://bgm.lat/subject/7564) | 2011-07-07 |
+| 8 | [仙剑奇侠传五前传](https://bgm.lat/subject/45315) | 2013-01-15 |
+| 9 | [仙剑奇侠传六](https://bgm.lat/subject/119717) | 2015-07-08 |
+| 10 | [仙剑奇侠传七](https://bgm.lat/subject/193168) | 2021-10-15 |
 
 ## 配乐
 

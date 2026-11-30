@@ -148,6 +148,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -186,7 +211,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1171" target="_blank" rel="noopener noreffer">东方梦想夏乡</a></strong></u>，又名：東方夢想夏郷、Musou Kakyou -A Summer Day&rsquo;s Dream-</p>
+<p><u><strong><a href="https://bgm.lat/subject/1171" target="_blank" rel="noopener noreffer">东方梦想夏乡</a></strong></u>，又名：東方夢想夏郷、Musou Kakyou -A Summer Day&rsquo;s Dream-</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《夢想夏郷》是以时音为首的同人社团“舞风”独立制作的東方Project二次同人动画。</p>
@@ -199,15 +224,15 @@
 今年的幻想乡也一如往常 迎来了夏天</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>作画监督：<a href="https://bgm.tv/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
-<li>人物原案：<a href="https://bgm.tv/person/5812" target="_blank" rel="noopener noreffer">ZUN</a></li>
-<li>音乐：<a href="https://bgm.tv/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
-<li>分镜：<a href="https://bgm.tv/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
-<li>脚本：<a href="https://bgm.tv/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
-<li>导演：<a href="https://bgm.tv/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
-<li>原作：<a href="https://bgm.tv/person/5812" target="_blank" rel="noopener noreffer">ZUN</a>、<a href="https://bgm.tv/person/7993" target="_blank" rel="noopener noreffer">上海アリス幻樂団</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/6244" target="_blank" rel="noopener noreffer">舞風</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
+<li>人物原案：<a href="https://bgm.lat/person/5812" target="_blank" rel="noopener noreffer">ZUN</a></li>
+<li>音乐：<a href="https://bgm.lat/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
+<li>分镜：<a href="https://bgm.lat/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
+<li>脚本：<a href="https://bgm.lat/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
+<li>导演：<a href="https://bgm.lat/person/6245" target="_blank" rel="noopener noreffer">時音</a></li>
+<li>原作：<a href="https://bgm.lat/person/5812" target="_blank" rel="noopener noreffer">ZUN</a>、<a href="https://bgm.lat/person/7993" target="_blank" rel="noopener noreffer">上海アリス幻樂団</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/6244" target="_blank" rel="noopener noreffer">舞風</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -223,64 +248,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/485" target="_blank" rel="noopener noreffer">博丽灵梦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/485" target="_blank" rel="noopener noreffer">博丽灵梦</a></td>
 <td style="text-align:left">博麗霊夢、博麗靈夢、Reimu Hakurei、博麗 霊夢、はくれい れいむ、Hakurei Reimu、无节操，红白，露腋巫女，十万巫女，城管</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4145" target="_blank" rel="noopener noreffer">中原麻衣</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4145" target="_blank" rel="noopener noreffer">中原麻衣</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/486" target="_blank" rel="noopener noreffer">雾雨魔理沙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/486" target="_blank" rel="noopener noreffer">雾雨魔理沙</a></td>
 <td style="text-align:left">霧雨魔理沙、霧雨魔理沙、Kirisame Marisa、黑白、霧雨魔梨沙</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4244" target="_blank" rel="noopener noreffer">沢城みゆき</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4244" target="_blank" rel="noopener noreffer">沢城みゆき</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/487" target="_blank" rel="noopener noreffer">射命丸文</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/487" target="_blank" rel="noopener noreffer">射命丸文</a></td>
 <td style="text-align:left">しゃめいまる あや、Shameimaru Aya、文文</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4783" target="_blank" rel="noopener noreffer">藤村歩</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4783" target="_blank" rel="noopener noreffer">藤村歩</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/488" target="_blank" rel="noopener noreffer">帕秋莉·诺蕾姬</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/488" target="_blank" rel="noopener noreffer">帕秋莉·诺蕾姬</a></td>
 <td style="text-align:left">パチュリー・ノーレッジ、知识与避世的少女、不动的大图书馆、不明的魔法之元、花昙的魔女、广藿香·知识、Patchouli Knowledge、香草、图书、帕琪、姆Q、一周少女</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4412" target="_blank" rel="noopener noreffer">高橋美佳子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4412" target="_blank" rel="noopener noreffer">高橋美佳子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10478" target="_blank" rel="noopener noreffer">蕾米莉亚·斯卡蕾特</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10478" target="_blank" rel="noopener noreffer">蕾米莉亚·斯卡蕾特</a></td>
 <td style="text-align:left">レミリア・スカーレット、蕾米莉亚·斯卡雷特、红之恶魔、永远的红色幼月、红色的世界、Remilia Scarlet、蕾米、大小姐</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4784" target="_blank" rel="noopener noreffer">辻あゆみ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4784" target="_blank" rel="noopener noreffer">辻あゆみ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10796" target="_blank" rel="noopener noreffer">爱丽丝·玛格特罗依德</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10796" target="_blank" rel="noopener noreffer">爱丽丝·玛格特罗依德</a></td>
 <td style="text-align:left">アリス・マーガトロイド、七色の人形使い \ 七色的人偶使、七色の人形遣い \ 七色的人偶师、見た目だけ賑やかな妖怪 \ 光凭外表是十分爽朗的妖怪、雹の人形遣い \ 雹之人偶师、Alice Margatroid、小爱、爱丽丝、爱丽丝·威震天、人偶师、手办女、手办控</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/14923" target="_blank" rel="noopener noreffer">大森日雅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/14923" target="_blank" rel="noopener noreffer">大森日雅</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/12688" target="_blank" rel="noopener noreffer">十六夜咲夜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/12688" target="_blank" rel="noopener noreffer">十六夜咲夜</a></td>
 <td style="text-align:left">十六夜 咲夜、いざよい さくや、Izayoi Sakuya</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3862" target="_blank" rel="noopener noreffer">田中理恵</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3862" target="_blank" rel="noopener noreffer">田中理恵</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/491" target="_blank" rel="noopener noreffer">伊吹萃香</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/491" target="_blank" rel="noopener noreffer">伊吹萃香</a></td>
 <td style="text-align:left">萃集的梦想、虚幻、以及百鬼夜行、太古的时代、小小的百鬼夜行、疏雨的百鬼夜行、奔放不羁的古豪、いぶきすいか、Ibuki Suika、西瓜</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5001" target="_blank" rel="noopener noreffer">豊崎愛生</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5001" target="_blank" rel="noopener noreffer">豊崎愛生</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/33/d1/485_crt_E0m46.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5d/48/486_crt_0M2Ij.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4f/49/487_crt_3SyE5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/8f/58/488_crt_kAt7s.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d2/41/10478_crt_5Th77.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0f/78/10796_crt_A22BN.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ee/76/12688_crt_49b02.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/50/491_crt_fJDv9.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/33/d1/485_crt_E0m46.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5d/48/486_crt_0M2Ij.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4f/49/487_crt_3SyE5.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/8f/58/488_crt_kAt7s.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d2/41/10478_crt_5Th77.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0f/78/10796_crt_A22BN.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ee/76/12688_crt_49b02.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/50/491_crt_fJDv9.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -296,28 +321,28 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/1171" target="_blank" rel="noopener noreffer">东方梦想夏乡</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1171" target="_blank" rel="noopener noreffer">东方梦想夏乡</a></td>
 <td style="text-align:left">2008-12-30</td>
 <td style="text-align:left">00:20:30</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Cv411B7go" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/49315" target="_blank" rel="noopener noreffer">东方活动写真馆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/49315" target="_blank" rel="noopener noreffer">东方活动写真馆</a></td>
 <td style="text-align:left">2009-04-26</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Ux411c7As" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/8061" target="_blank" rel="noopener noreffer">东方PVD</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/8061" target="_blank" rel="noopener noreffer">东方PVD</a></td>
 <td style="text-align:left">2010-08-13</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1jS4y1L7oW" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/21942" target="_blank" rel="noopener noreffer">幻想万华镜 春雪异变之章</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/21942" target="_blank" rel="noopener noreffer">幻想万华镜 春雪异变之章</a></td>
 <td style="text-align:left">2011-08-13</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1vR4y1L7cX" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -375,8 +400,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/2008/" class="prev" rel="prev" title="2008 年终盘点"><i class="fas fa-angle-left fa-fw"></i>2008 年终盘点</a>
-            <a href="/anime/michiko_to_hatchin/" class="next" rel="next" title="道子与哈金">道子与哈金<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/2008/" class="prev" rel="prev" title="2008 年终盘点"><i class="fas fa-angle-left fa-fw"></i>2008 年终盘点</a><a href="/anime/michiko_to_hatchin/" class="next" rel="next" title="道子与哈金">道子与哈金<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

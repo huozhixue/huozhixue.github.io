@@ -1,7 +1,7 @@
 # 小精灵灰豆
 
 
-> <u>**[小精灵灰豆](https://bgm.tv/subject/28881)**</u>
+> <u>**[小精灵灰豆](https://bgm.lat/subject/28881)**</u>
 
 ## 简介
 
@@ -15,6 +15,6 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[小精灵灰豆](https://bgm.tv/subject/28881)| 1998-01-01 | 26 | [bilibili](https://www.bilibili.com/video/BV1bt411p7i9/)  |
+| 1 |[小精灵灰豆](https://bgm.lat/subject/28881)| 1998-01-01 | 26 | [bilibili](https://www.bilibili.com/video/BV1bt411p7i9/)  |
 
 

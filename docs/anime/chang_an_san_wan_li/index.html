@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg, https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/2e/df/397534_kMDKF.jpg?x=1"
         title="安史之乱后数年，吐蕃大军入侵西南，大唐节度使高适交战不利。长安岌岌可危。困守孤城的高适向监军太监回忆起自己与李白的一生往事。
 " /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -165,25 +190,25 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/397534" target="_blank" rel="noopener noreffer">长安三万里</a></strong></u>，又名：Chang An</p>
+<p><u><strong><a href="https://bgm.lat/subject/397534" target="_blank" rel="noopener noreffer">长安三万里</a></strong></u>，又名：Chang An</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>安史之乱后数年，吐蕃大军入侵西南，大唐节度使高适交战不利。长安岌岌可危。困守孤城的高适向监军太监回忆起自己与李白的一生往事。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>製作：<a href="https://bgm.tv/person/59803" target="_blank" rel="noopener noreffer">中国电影集团</a>、<a href="https://bgm.tv/person/47198" target="_blank" rel="noopener noreffer">猫眼影业</a>、<a href="https://bgm.tv/person/59699" target="_blank" rel="noopener noreffer">阿里影业</a>、<a href="https://bgm.tv/person/47797" target="_blank" rel="noopener noreffer">王微</a>、<a href="https://bgm.tv/person/64901" target="_blank" rel="noopener noreffer">李捷</a>、<a href="https://bgm.tv/person/59804" target="_blank" rel="noopener noreffer">傅若清</a>、<a href="https://bgm.tv/person/23763" target="_blank" rel="noopener noreffer">追光动画</a>、<a href="https://bgm.tv/person/66062" target="_blank" rel="noopener noreffer">郑志昊</a></li>
-<li>宣传：<a href="https://bgm.tv/person/59809" target="_blank" rel="noopener noreffer">淘票票影视</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/64927" target="_blank" rel="noopener noreffer">崔月梅</a></li>
-<li>导演：<a href="https://bgm.tv/person/64524" target="_blank" rel="noopener noreffer">邹靖</a></li>
-<li>监制：<a href="https://bgm.tv/person/61903" target="_blank" rel="noopener noreffer">于洲</a></li>
-<li>脚本：<a href="https://bgm.tv/person/47797" target="_blank" rel="noopener noreffer">王微</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/55041" target="_blank" rel="noopener noreffer">羅大佑</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/55041" target="_blank" rel="noopener noreffer">羅大佑</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/55041" target="_blank" rel="noopener noreffer">羅大佑</a></li>
-<li>配音监督：<a href="https://bgm.tv/person/26403" target="_blank" rel="noopener noreffer">杨天翔</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/23763" target="_blank" rel="noopener noreffer">追光动画</a></li>
-<li>音乐：<a href="https://bgm.tv/person/64928" target="_blank" rel="noopener noreffer">郭好为</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/64929" target="_blank" rel="noopener noreffer">好为原声</a></li>
+<li>製作：<a href="https://bgm.lat/person/59803" target="_blank" rel="noopener noreffer">中国电影集团</a>、<a href="https://bgm.lat/person/47198" target="_blank" rel="noopener noreffer">猫眼影业</a>、<a href="https://bgm.lat/person/59699" target="_blank" rel="noopener noreffer">阿里影业</a>、<a href="https://bgm.lat/person/47797" target="_blank" rel="noopener noreffer">王微</a>、<a href="https://bgm.lat/person/64901" target="_blank" rel="noopener noreffer">李捷</a>、<a href="https://bgm.lat/person/59804" target="_blank" rel="noopener noreffer">傅若清</a>、<a href="https://bgm.lat/person/23763" target="_blank" rel="noopener noreffer">追光动画</a>、<a href="https://bgm.lat/person/66062" target="_blank" rel="noopener noreffer">郑志昊</a></li>
+<li>宣传：<a href="https://bgm.lat/person/59809" target="_blank" rel="noopener noreffer">淘票票影视</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/64927" target="_blank" rel="noopener noreffer">崔月梅</a></li>
+<li>导演：<a href="https://bgm.lat/person/64524" target="_blank" rel="noopener noreffer">邹靖</a></li>
+<li>监制：<a href="https://bgm.lat/person/61903" target="_blank" rel="noopener noreffer">于洲</a></li>
+<li>脚本：<a href="https://bgm.lat/person/47797" target="_blank" rel="noopener noreffer">王微</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/55041" target="_blank" rel="noopener noreffer">羅大佑</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/55041" target="_blank" rel="noopener noreffer">羅大佑</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/55041" target="_blank" rel="noopener noreffer">羅大佑</a></li>
+<li>配音监督：<a href="https://bgm.lat/person/26403" target="_blank" rel="noopener noreffer">杨天翔</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/23763" target="_blank" rel="noopener noreffer">追光动画</a></li>
+<li>音乐：<a href="https://bgm.lat/person/64928" target="_blank" rel="noopener noreffer">郭好为</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/64929" target="_blank" rel="noopener noreffer">好为原声</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -199,64 +224,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/133717" target="_blank" rel="noopener noreffer">高适</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/133717" target="_blank" rel="noopener noreffer">高适</a></td>
 <td style="text-align:left">高达夫、高常侍</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/26403" target="_blank" rel="noopener noreffer">杨天翔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/26403" target="_blank" rel="noopener noreffer">杨天翔</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/133718" target="_blank" rel="noopener noreffer">李白</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/133718" target="_blank" rel="noopener noreffer">李白</a></td>
 <td style="text-align:left">李太白、青莲居士、谪仙人、诗仙</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/32635" target="_blank" rel="noopener noreffer">凌振赫</a>、<a href="https://bgm.tv/person/40296" target="_blank" rel="noopener noreffer">宣晓鸣</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/32635" target="_blank" rel="noopener noreffer">凌振赫</a>、<a href="https://bgm.lat/person/40296" target="_blank" rel="noopener noreffer">宣晓鸣</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/133719" target="_blank" rel="noopener noreffer">杜甫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/133719" target="_blank" rel="noopener noreffer">杜甫</a></td>
 <td style="text-align:left">杜子美、少陵野老、诗圣、杜少陵、杜工部、杜拾遗、杜草堂、老杜</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/7279" target="_blank" rel="noopener noreffer">刘校妤</a>、<a href="https://bgm.tv/person/42099" target="_blank" rel="noopener noreffer">孙路路</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/7279" target="_blank" rel="noopener noreffer">刘校妤</a>、<a href="https://bgm.lat/person/42099" target="_blank" rel="noopener noreffer">孙路路</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/133720" target="_blank" rel="noopener noreffer">郭子仪</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/133720" target="_blank" rel="noopener noreffer">郭子仪</a></td>
 <td style="text-align:left">郭令公、郭汾阳</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/133721" target="_blank" rel="noopener noreffer">玉真公主</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/133721" target="_blank" rel="noopener noreffer">玉真公主</a></td>
 <td style="text-align:left">李持盈、李玄玄、玉真公主、昌隆公主、九仙公主、莲始祖</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/39165" target="_blank" rel="noopener noreffer">徐佳琦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/39165" target="_blank" rel="noopener noreffer">徐佳琦</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/133722" target="_blank" rel="noopener noreffer">张旭</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/133722" target="_blank" rel="noopener noreffer">张旭</a></td>
 <td style="text-align:left">张伯高、张季明、草圣、张颠、张长史</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/53229" target="_blank" rel="noopener noreffer">商虹</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/53229" target="_blank" rel="noopener noreffer">商虹</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/133723" target="_blank" rel="noopener noreffer">李龟年</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/133723" target="_blank" rel="noopener noreffer">李龟年</a></td>
 <td style="text-align:left">唐代乐圣</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/39319" target="_blank" rel="noopener noreffer">陈喆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/39319" target="_blank" rel="noopener noreffer">陈喆</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/133724" target="_blank" rel="noopener noreffer">王维</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/133724" target="_blank" rel="noopener noreffer">王维</a></td>
 <td style="text-align:left">王摩诘、摩诘居士、诗佛、王右丞</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/56748" target="_blank" rel="noopener noreffer">姜秋再</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/56748" target="_blank" rel="noopener noreffer">姜秋再</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4e/cd/133717_crt_WoW4q.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/90/e5/133718_crt_MhlNf.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/36/7b/133719_crt_9B9NB.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2f/36/133720_crt_JBv2x.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6e/d6/133721_crt_M9E2W.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5b/77/133722_crt_79PaQ.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f0/bc/133723_crt_ThQcu.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ad/65/133724_crt_9nu0V.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4e/cd/133717_crt_WoW4q.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/90/e5/133718_crt_MhlNf.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/36/7b/133719_crt_9B9NB.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2f/36/133720_crt_JBv2x.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6e/d6/133721_crt_M9E2W.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5b/77/133722_crt_79PaQ.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f0/bc/133723_crt_ThQcu.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ad/65/133724_crt_9nu0V.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -272,7 +297,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/397534" target="_blank" rel="noopener noreffer">长安三万里</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/397534" target="_blank" rel="noopener noreffer">长安三万里</a></td>
 <td style="text-align:left">2023-07-08</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/174760-4-482335.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -304,8 +329,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/sousou_no_frieren/" class="prev" rel="prev" title="葬送的芙莉莲"><i class="fas fa-angle-left fa-fw"></i>葬送的芙莉莲</a>
-            <a href="/anime/mygo/" class="next" rel="next" title="BanG Dream! It&#39;s MyGO!!!!!">BanG Dream! It&#39;s MyGO!!!!!<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/sousou_no_frieren/" class="prev" rel="prev" title="葬送的芙莉莲"><i class="fas fa-angle-left fa-fw"></i>葬送的芙莉莲</a><a href="/anime/mygo/" class="next" rel="next" title="BanG Dream! It&#39;s MyGO!!!!!">BanG Dream! It&#39;s MyGO!!!!!<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

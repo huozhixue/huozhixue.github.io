@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -162,25 +187,25 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/9565" target="_blank" rel="noopener noreffer">龙珠</a></strong></u>，又名：ドラゴンボール、DRAGON BALL、七龙珠</p>
+<p><u><strong><a href="https://bgm.lat/subject/9565" target="_blank" rel="noopener noreffer">龙珠</a></strong></u>，又名：ドラゴンボール、DRAGON BALL、七龙珠</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>鸟山明最早在《少年JUMP》周刊连载《龙珠》时，该漫画早期（1-194篇）比较偏重于搞笑，而且打斗一般并不在这儿占主流，因此这个时期，鸟山明的画风对人物性格刻画得很精准，可以让人爆笑起来，因此东映动画公司决定把这个时期的漫画改成一部153集的动画，这也是中国内地在三部《龙珠》系列动画中唯一引进的一部，故也称龙珠TV。而且第一部有很多风格和人物剧情都根源于《西游记》，而且鸟山明的前作《阿拉蕾》中的人物也有客串。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>导演：<a href="https://bgm.tv/person/3051" target="_blank" rel="noopener noreffer">岡崎稔</a>、<a href="https://bgm.tv/person/1160" target="_blank" rel="noopener noreffer">西尾大介</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/3045" target="_blank" rel="noopener noreffer">東映アニメーション</a></li>
-<li>演出：<a href="https://bgm.tv/person/1160" target="_blank" rel="noopener noreffer">西尾大介</a>、<a href="https://bgm.tv/person/3051" target="_blank" rel="noopener noreffer">岡崎稔</a></li>
-<li>执行制片人：<a href="https://bgm.tv/person/1033" target="_blank" rel="noopener noreffer">今田智憲</a></li>
-<li>补间动画：<a href="https://bgm.tv/person/3678" target="_blank" rel="noopener noreffer">神戸洋行</a></li>
-<li>原画：<a href="https://bgm.tv/person/2090" target="_blank" rel="noopener noreffer">江口寿志</a>、<a href="https://bgm.tv/person/2579" target="_blank" rel="noopener noreffer">山室直儀</a></li>
-<li>分镜：<a href="https://bgm.tv/person/1160" target="_blank" rel="noopener noreffer">西尾大介</a>、<a href="https://bgm.tv/person/3051" target="_blank" rel="noopener noreffer">岡崎稔</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/1390" target="_blank" rel="noopener noreffer">前田実</a>、<a href="https://bgm.tv/person/2787" target="_blank" rel="noopener noreffer">進藤満尾</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/176" target="_blank" rel="noopener noreffer">小山高生</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/1390" target="_blank" rel="noopener noreffer">前田実</a></li>
-<li>音乐：<a href="https://bgm.tv/person/630" target="_blank" rel="noopener noreffer">菊池俊輔</a></li>
-<li>脚本：<a href="https://bgm.tv/person/1027" target="_blank" rel="noopener noreffer">島田満</a>、<a href="https://bgm.tv/person/386" target="_blank" rel="noopener noreffer">井上敏樹</a>、<a href="https://bgm.tv/person/1384" target="_blank" rel="noopener noreffer">平野靖士</a>、<a href="https://bgm.tv/person/176" target="_blank" rel="noopener noreffer">小山高生</a>、<a href="https://bgm.tv/person/1234" target="_blank" rel="noopener noreffer">丸尾みほ</a>、<a href="https://bgm.tv/person/74" target="_blank" rel="noopener noreffer">荒川稔久</a>、<a href="https://bgm.tv/person/1876" target="_blank" rel="noopener noreffer">雪室俊一</a>、<a href="https://bgm.tv/person/3529" target="_blank" rel="noopener noreffer">小黒祐一郎</a></li>
-<li>原作：<a href="https://bgm.tv/person/629" target="_blank" rel="noopener noreffer">鳥山明</a></li>
+<li>导演：<a href="https://bgm.lat/person/3051" target="_blank" rel="noopener noreffer">岡崎稔</a>、<a href="https://bgm.lat/person/1160" target="_blank" rel="noopener noreffer">西尾大介</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/3045" target="_blank" rel="noopener noreffer">東映アニメーション</a></li>
+<li>演出：<a href="https://bgm.lat/person/1160" target="_blank" rel="noopener noreffer">西尾大介</a>、<a href="https://bgm.lat/person/3051" target="_blank" rel="noopener noreffer">岡崎稔</a></li>
+<li>执行制片人：<a href="https://bgm.lat/person/1033" target="_blank" rel="noopener noreffer">今田智憲</a></li>
+<li>补间动画：<a href="https://bgm.lat/person/3678" target="_blank" rel="noopener noreffer">神戸洋行</a></li>
+<li>原画：<a href="https://bgm.lat/person/2090" target="_blank" rel="noopener noreffer">江口寿志</a>、<a href="https://bgm.lat/person/2579" target="_blank" rel="noopener noreffer">山室直儀</a></li>
+<li>分镜：<a href="https://bgm.lat/person/1160" target="_blank" rel="noopener noreffer">西尾大介</a>、<a href="https://bgm.lat/person/3051" target="_blank" rel="noopener noreffer">岡崎稔</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/1390" target="_blank" rel="noopener noreffer">前田実</a>、<a href="https://bgm.lat/person/2787" target="_blank" rel="noopener noreffer">進藤満尾</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/176" target="_blank" rel="noopener noreffer">小山高生</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/1390" target="_blank" rel="noopener noreffer">前田実</a></li>
+<li>音乐：<a href="https://bgm.lat/person/630" target="_blank" rel="noopener noreffer">菊池俊輔</a></li>
+<li>脚本：<a href="https://bgm.lat/person/1027" target="_blank" rel="noopener noreffer">島田満</a>、<a href="https://bgm.lat/person/386" target="_blank" rel="noopener noreffer">井上敏樹</a>、<a href="https://bgm.lat/person/1384" target="_blank" rel="noopener noreffer">平野靖士</a>、<a href="https://bgm.lat/person/176" target="_blank" rel="noopener noreffer">小山高生</a>、<a href="https://bgm.lat/person/1234" target="_blank" rel="noopener noreffer">丸尾みほ</a>、<a href="https://bgm.lat/person/74" target="_blank" rel="noopener noreffer">荒川稔久</a>、<a href="https://bgm.lat/person/1876" target="_blank" rel="noopener noreffer">雪室俊一</a>、<a href="https://bgm.lat/person/3529" target="_blank" rel="noopener noreffer">小黒祐一郎</a></li>
+<li>原作：<a href="https://bgm.lat/person/629" target="_blank" rel="noopener noreffer">鳥山明</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -196,64 +221,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3345" target="_blank" rel="noopener noreffer">孙悟空</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3345" target="_blank" rel="noopener noreffer">孙悟空</a></td>
 <td style="text-align:left">孫悟空、Sangoku、孙悟空（成年）、Goku、孫悟空、Son Gokuu、卡卡罗特</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3954" target="_blank" rel="noopener noreffer">野沢雅子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3954" target="_blank" rel="noopener noreffer">野沢雅子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/15142" target="_blank" rel="noopener noreffer">布尔玛</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/15142" target="_blank" rel="noopener noreffer">布尔玛</a></td>
 <td style="text-align:left">ブルマ、ブルマ、Bulma、布尔玛，布玛，庄子</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3956" target="_blank" rel="noopener noreffer">鶴ひろみ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3956" target="_blank" rel="noopener noreffer">鶴ひろみ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3333" target="_blank" rel="noopener noreffer">龟仙人</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3333" target="_blank" rel="noopener noreffer">龟仙人</a></td>
 <td style="text-align:left">亀仙人、Tortue Géniale、Master Roshi、亀仙人、かめ せんにん、Kame Sennin、武天老師</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/7740" target="_blank" rel="noopener noreffer">宮内幸平</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/7740" target="_blank" rel="noopener noreffer">宮内幸平</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/6012" target="_blank" rel="noopener noreffer">スノ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/6012" target="_blank" rel="noopener noreffer">スノ</a></td>
 <td style="text-align:left">Snow</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5033" target="_blank" rel="noopener noreffer">渡辺菜生子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5033" target="_blank" rel="noopener noreffer">渡辺菜生子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/6299" target="_blank" rel="noopener noreffer">皮拉夫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/6299" target="_blank" rel="noopener noreffer">皮拉夫</a></td>
 <td style="text-align:left">ピラフ、ピラフ、Pilaf</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4110" target="_blank" rel="noopener noreffer">千葉繁</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4110" target="_blank" rel="noopener noreffer">千葉繁</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/6305" target="_blank" rel="noopener noreffer">海龟</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/6305" target="_blank" rel="noopener noreffer">海龟</a></td>
 <td style="text-align:left">カメ、カメ、Kame</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4138" target="_blank" rel="noopener noreffer">郷里大輔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4138" target="_blank" rel="noopener noreffer">郷里大輔</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/6307" target="_blank" rel="noopener noreffer">乌龙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/6307" target="_blank" rel="noopener noreffer">乌龙</a></td>
 <td style="text-align:left">ウーロン、ウーロン、Oolong</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4091" target="_blank" rel="noopener noreffer">龍田直樹</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4091" target="_blank" rel="noopener noreffer">龍田直樹</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/6310" target="_blank" rel="noopener noreffer">阿修</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/6310" target="_blank" rel="noopener noreffer">阿修</a></td>
 <td style="text-align:left">シュウ、シュウ、Shuu</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3855" target="_blank" rel="noopener noreffer">玄田哲章</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3855" target="_blank" rel="noopener noreffer">玄田哲章</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/38/a7/3345_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4a/e8/15142_crt_gGh88.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2b/e9/3333_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4c/4c/6012_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ff/0a/6299_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/90/e6/6305_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e3/bc/6307_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/93/81/6310_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/38/a7/3345_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4a/e8/15142_crt_gGh88.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2b/e9/3333_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4c/4c/6012_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ff/0a/6299_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/90/e6/6305_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e3/bc/6307_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/93/81/6310_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -269,70 +294,70 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/9565" target="_blank" rel="noopener noreffer">龙珠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/9565" target="_blank" rel="noopener noreffer">龙珠</a></td>
 <td style="text-align:left">1986-02-26</td>
 <td style="text-align:left">153</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/26128-4-215412.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/9005" target="_blank" rel="noopener noreffer">龙珠Z</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/9005" target="_blank" rel="noopener noreffer">龙珠Z</a></td>
 <td style="text-align:left">1989-04-26</td>
 <td style="text-align:left">291</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/26113-4-214865.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/9566" target="_blank" rel="noopener noreffer">龙珠GT</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/9566" target="_blank" rel="noopener noreffer">龙珠GT</a></td>
 <td style="text-align:left">1996-02-07</td>
 <td style="text-align:left">64</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/26112-4-214801.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/2103" target="_blank" rel="noopener noreffer">龙珠改</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/2103" target="_blank" rel="noopener noreffer">龙珠改</a></td>
 <td style="text-align:left">2009-04-05</td>
 <td style="text-align:left">98</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/26127-4-215314.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/97045" target="_blank" rel="noopener noreffer">龙珠改 魔人布欧篇</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/97045" target="_blank" rel="noopener noreffer">龙珠改 魔人布欧篇</a></td>
 <td style="text-align:left">2014-04-06</td>
 <td style="text-align:left">61</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/26400-4-219840.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/132220" target="_blank" rel="noopener noreffer">龙珠超</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/132220" target="_blank" rel="noopener noreffer">龙珠超</a></td>
 <td style="text-align:left">2015-07-05</td>
 <td style="text-align:left">131</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/26129-4-215565.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/18505" target="_blank" rel="noopener noreffer">龙珠Z 一夫当关的最后决战~挑战弗利萨的Z战士 孙悟空的父亲~</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/18505" target="_blank" rel="noopener noreffer">龙珠Z 一夫当关的最后决战~挑战弗利萨的Z战士 孙悟空的父亲~</a></td>
 <td style="text-align:left">1990-10-17</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/171521-4-449953.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/49000" target="_blank" rel="noopener noreffer">龙珠Z・绝望的反抗!!残留的超战士・悟饭和特兰克斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/49000" target="_blank" rel="noopener noreffer">龙珠Z・绝望的反抗!!残留的超战士・悟饭和特兰克斯</a></td>
 <td style="text-align:left">1993-02-24</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/30329-4-274457.html" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">9</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/44936" target="_blank" rel="noopener noreffer">龙珠剧场版</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/44936" target="_blank" rel="noopener noreffer">龙珠剧场版</a></td>
 <td style="text-align:left">1986-12-20</td>
 <td style="text-align:left">4</td>
 <td style="text-align:left"><a href="https://www.keke1.app/search?os=pc&amp;k=%e9%be%99%e7%8f%a0%e5%89%a7%e5%9c%ba%e7%89%88" target="_blank" rel="noopener noreffer">keke1</a></td>
 </tr>
 <tr>
 <td style="text-align:left">10</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/240287" target="_blank" rel="noopener noreffer">龙珠Z剧场版</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/240287" target="_blank" rel="noopener noreffer">龙珠Z剧场版</a></td>
 <td style="text-align:left">1989-07-15</td>
 <td style="text-align:left">17</td>
 <td style="text-align:left"><a href="https://www.keke1.app/search?k=%e9%be%99%e7%8f%a0Z%e5%89%a7%e5%9c%ba%e7%89%88" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -395,8 +420,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/castle_in_the_sky/" class="prev" rel="prev" title="天空之城"><i class="fas fa-angle-left fa-fw"></i>天空之城</a>
-            <a href="/anime/hu_lu/" class="next" rel="next" title="葫芦兄弟">葫芦兄弟<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/castle_in_the_sky/" class="prev" rel="prev" title="天空之城"><i class="fas fa-angle-left fa-fw"></i>天空之城</a><a href="/anime/hu_lu/" class="next" rel="next" title="葫芦兄弟">葫芦兄弟<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

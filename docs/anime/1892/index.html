@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -163,15 +188,15 @@
 <p><strong>最早的标志性动画作品</strong></p>
 </blockquote>
 <h2 id="简介">简介</h2>
-<p>从 1892 第一部动画 <a href="https://bgm.tv/subject/113651" target="_blank" rel="noopener noreffer">可怜的比埃洛</a>到 1928 第一部有声动画 <a href="https://bgm.tv/subject/113650" target="_blank" rel="noopener noreffer">汽船威利号</a></p>
+<p>从 1892 第一部动画 <a href="https://bgm.lat/subject/113651" target="_blank" rel="noopener noreffer">可怜的比埃洛</a>到 1928 第一部有声动画 <a href="https://bgm.lat/subject/113650" target="_blank" rel="noopener noreffer">汽船威利号</a></p>
 <p>法国无声短片《可怜的比埃洛》（法语：Pauvre Pierrot），拍摄者是法国发明家夏尔-埃米尔·雷诺（Charles-Émile Reynaud），该片并非现代意义上的电影，而是由500幅手绘图画组成，长度估计有12—15分钟，拍摄于1892年10月，是最早的动画电影之一，一同制作的动画电影还有《小丑和他的狗》（Le Clown et ses chiens）及《最佳啤酒》（Un bon bock）。它们于1892年10月28日在巴黎格雷万蜡像馆的光学影戏机（Théâtre Optique）的首次放映中公开。</p>
 <p>剧情：一天晚上阿尔列金（Arlequin）来看望他的爱人哥伦拜恩（Colombine），然后比埃洛（Pierrot）突然来敲门，阿尔列金就藏起来。比埃洛开始唱歌，阿尔列金在暗处吓他，他就走了。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>脚本：<a href="https://bgm.tv/person/17963" target="_blank" rel="noopener noreffer">Charles-Émile Reynaud</a></li>
-<li>导演：<a href="https://bgm.tv/person/17963" target="_blank" rel="noopener noreffer">Charles-Émile Reynaud</a></li>
-<li>制片人：<a href="https://bgm.tv/person/17963" target="_blank" rel="noopener noreffer">Charles-Émile Reynaud</a></li>
-<li>原画：<a href="https://bgm.tv/person/17963" target="_blank" rel="noopener noreffer">Charles-Émile Reynaud</a></li>
+<li>脚本：<a href="https://bgm.lat/person/17963" target="_blank" rel="noopener noreffer">Charles-Émile Reynaud</a></li>
+<li>导演：<a href="https://bgm.lat/person/17963" target="_blank" rel="noopener noreffer">Charles-Émile Reynaud</a></li>
+<li>制片人：<a href="https://bgm.lat/person/17963" target="_blank" rel="noopener noreffer">Charles-Émile Reynaud</a></li>
+<li>原画：<a href="https://bgm.lat/person/17963" target="_blank" rel="noopener noreffer">Charles-Émile Reynaud</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -187,7 +212,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/113651" target="_blank" rel="noopener noreffer">动画的起源</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/113651" target="_blank" rel="noopener noreffer">动画的起源</a></td>
 <td style="text-align:left">1892-10-28</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="#id-1" rel="">下方</a></td>

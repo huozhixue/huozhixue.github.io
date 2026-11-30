@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -170,7 +195,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/3755" target="_blank" rel="noopener noreffer">西蒙</a></strong></u>，又名：シムーン、Simoun</p>
+<p><u><strong><a href="https://bgm.lat/subject/3755" target="_blank" rel="noopener noreffer">西蒙</a></strong></u>，又名：シムーン、Simoun</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>舞台设定在了地球以外的其他星球。人们把自己所在的星球称为“大空陆”。在那里，人类一出生就必须以“女性”的身份生活。等到17岁的时候到“泉”那里，选择性别而成为大人的时刻。</p>
@@ -178,26 +203,26 @@
 <p>操纵“Simoun”的少数少女被称为了“Simoun·シヴュラ（西贝拉）”因为拥有着特殊能力，她们可以选择自己成为大人的时间。但是因为战争的爆发，她们的优秀才能不得不运用在“Simoun”的操作上，换句话说，她们被强迫保持在了“少女阶段”……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>设定：<a href="https://bgm.tv/person/729" target="_blank" rel="noopener noreffer">長濵博史</a></li>
-<li>色彩设计：<a href="https://bgm.tv/person/765" target="_blank" rel="noopener noreffer">もちだたけし</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/6333" target="_blank" rel="noopener noreffer">小林七郎</a></li>
-<li>音乐：<a href="https://bgm.tv/person/72" target="_blank" rel="noopener noreffer">佐橋俊彦</a></li>
-<li>演出：<a href="https://bgm.tv/person/853" target="_blank" rel="noopener noreffer">西村純二</a>、<a href="https://bgm.tv/person/502" target="_blank" rel="noopener noreffer">うえだしげる</a>、<a href="https://bgm.tv/person/11738" target="_blank" rel="noopener noreffer">神保昌登</a></li>
-<li>脚本：<a href="https://bgm.tv/person/529" target="_blank" rel="noopener noreffer">會川昇</a>、<a href="https://bgm.tv/person/538" target="_blank" rel="noopener noreffer">岡田麿里</a>、<a href="https://bgm.tv/person/853" target="_blank" rel="noopener noreffer">西村純二</a>、<a href="https://bgm.tv/person/1184" target="_blank" rel="noopener noreffer">大和屋暁</a></li>
-<li>分镜：<a href="https://bgm.tv/person/853" target="_blank" rel="noopener noreffer">西村純二</a>、<a href="https://bgm.tv/person/11876" target="_blank" rel="noopener noreffer">山本秀世</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/181" target="_blank" rel="noopener noreffer">スタジオディーン</a></li>
-<li>原作：<a href="https://bgm.tv/person/529" target="_blank" rel="noopener noreffer">會川昇</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/620" target="_blank" rel="noopener noreffer">西田亜沙子</a>、<a href="https://bgm.tv/person/20171" target="_blank" rel="noopener noreffer">森本浩文</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/6596" target="_blank" rel="noopener noreffer">石川智晶</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/6596" target="_blank" rel="noopener noreffer">石川智晶</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/6596" target="_blank" rel="noopener noreffer">石川智晶</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/1327" target="_blank" rel="noopener noreffer">辻谷耕史</a></li>
-<li>总作画监督：<a href="https://bgm.tv/person/620" target="_blank" rel="noopener noreffer">西田亜沙子</a></li>
-<li>导演：<a href="https://bgm.tv/person/853" target="_blank" rel="noopener noreffer">西村純二</a></li>
-<li>原画：<a href="https://bgm.tv/person/2878" target="_blank" rel="noopener noreffer">松竹徳幸</a>、<a href="https://bgm.tv/person/32387" target="_blank" rel="noopener noreffer">中西和也</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/620" target="_blank" rel="noopener noreffer">西田亜沙子</a></li>
-<li>製作：<a href="https://bgm.tv/person/182" target="_blank" rel="noopener noreffer">創通</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/41" target="_blank" rel="noopener noreffer">ビクターエンタテインメント</a></li>
+<li>设定：<a href="https://bgm.lat/person/729" target="_blank" rel="noopener noreffer">長濵博史</a></li>
+<li>色彩设计：<a href="https://bgm.lat/person/765" target="_blank" rel="noopener noreffer">もちだたけし</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/6333" target="_blank" rel="noopener noreffer">小林七郎</a></li>
+<li>音乐：<a href="https://bgm.lat/person/72" target="_blank" rel="noopener noreffer">佐橋俊彦</a></li>
+<li>演出：<a href="https://bgm.lat/person/853" target="_blank" rel="noopener noreffer">西村純二</a>、<a href="https://bgm.lat/person/502" target="_blank" rel="noopener noreffer">うえだしげる</a>、<a href="https://bgm.lat/person/11738" target="_blank" rel="noopener noreffer">神保昌登</a></li>
+<li>脚本：<a href="https://bgm.lat/person/529" target="_blank" rel="noopener noreffer">會川昇</a>、<a href="https://bgm.lat/person/538" target="_blank" rel="noopener noreffer">岡田麿里</a>、<a href="https://bgm.lat/person/853" target="_blank" rel="noopener noreffer">西村純二</a>、<a href="https://bgm.lat/person/1184" target="_blank" rel="noopener noreffer">大和屋暁</a></li>
+<li>分镜：<a href="https://bgm.lat/person/853" target="_blank" rel="noopener noreffer">西村純二</a>、<a href="https://bgm.lat/person/11876" target="_blank" rel="noopener noreffer">山本秀世</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/181" target="_blank" rel="noopener noreffer">スタジオディーン</a></li>
+<li>原作：<a href="https://bgm.lat/person/529" target="_blank" rel="noopener noreffer">會川昇</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/620" target="_blank" rel="noopener noreffer">西田亜沙子</a>、<a href="https://bgm.lat/person/20171" target="_blank" rel="noopener noreffer">森本浩文</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/6596" target="_blank" rel="noopener noreffer">石川智晶</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/6596" target="_blank" rel="noopener noreffer">石川智晶</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/6596" target="_blank" rel="noopener noreffer">石川智晶</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/1327" target="_blank" rel="noopener noreffer">辻谷耕史</a></li>
+<li>总作画监督：<a href="https://bgm.lat/person/620" target="_blank" rel="noopener noreffer">西田亜沙子</a></li>
+<li>导演：<a href="https://bgm.lat/person/853" target="_blank" rel="noopener noreffer">西村純二</a></li>
+<li>原画：<a href="https://bgm.lat/person/2878" target="_blank" rel="noopener noreffer">松竹徳幸</a>、<a href="https://bgm.lat/person/32387" target="_blank" rel="noopener noreffer">中西和也</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/620" target="_blank" rel="noopener noreffer">西田亜沙子</a></li>
+<li>製作：<a href="https://bgm.lat/person/182" target="_blank" rel="noopener noreffer">創通</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/41" target="_blank" rel="noopener noreffer">ビクターエンタテインメント</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -213,64 +238,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/5142" target="_blank" rel="noopener noreffer">阿艾尔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/5142" target="_blank" rel="noopener noreffer">阿艾尔</a></td>
 <td style="text-align:left">アーエル、アーエル、Aaeru</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4776" target="_blank" rel="noopener noreffer">新野美知</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4776" target="_blank" rel="noopener noreffer">新野美知</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27015" target="_blank" rel="noopener noreffer">奈比利尔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27015" target="_blank" rel="noopener noreffer">奈比利尔</a></td>
 <td style="text-align:left">ネヴィリル、Neviril、ネヴィリル、Neviriru</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3974" target="_blank" rel="noopener noreffer">高橋理恵子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3974" target="_blank" rel="noopener noreffer">高橋理恵子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/5143" target="_blank" rel="noopener noreffer">凯姆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/5143" target="_blank" rel="noopener noreffer">凯姆</a></td>
 <td style="text-align:left">カイム、カイム、Kaimu</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4778" target="_blank" rel="noopener noreffer">細越みちこ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4778" target="_blank" rel="noopener noreffer">細越みちこ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/5144" target="_blank" rel="noopener noreffer">芙罗耶</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/5144" target="_blank" rel="noopener noreffer">芙罗耶</a></td>
 <td style="text-align:left">フロエ、Furoe、フロエ、Furoe</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4777" target="_blank" rel="noopener noreffer">相澤みちる</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4777" target="_blank" rel="noopener noreffer">相澤みちる</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/5145" target="_blank" rel="noopener noreffer">里莫奈</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/5145" target="_blank" rel="noopener noreffer">里莫奈</a></td>
 <td style="text-align:left">リモネ、リモネ、Rimone</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3827" target="_blank" rel="noopener noreffer">能登麻美子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3827" target="_blank" rel="noopener noreffer">能登麻美子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/5146" target="_blank" rel="noopener noreffer">摩里娜斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/5146" target="_blank" rel="noopener noreffer">摩里娜斯</a></td>
 <td style="text-align:left">モリナス、Morinas、モリナス、Morinasu</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/1" target="_blank" rel="noopener noreffer">水樹奈々</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/1" target="_blank" rel="noopener noreffer">水樹奈々</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/5147" target="_blank" rel="noopener noreffer">古拉基夫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/5147" target="_blank" rel="noopener noreffer">古拉基夫</a></td>
 <td style="text-align:left">グラギエフ、グラギエフ、Guragief</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3867" target="_blank" rel="noopener noreffer">桑島法子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3867" target="_blank" rel="noopener noreffer">桑島法子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/5148" target="_blank" rel="noopener noreffer">奥纳西亚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/5148" target="_blank" rel="noopener noreffer">奥纳西亚</a></td>
 <td style="text-align:left">オナシア、Onasia、オナシア、Onashia</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4171" target="_blank" rel="noopener noreffer">玉川砂記子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4171" target="_blank" rel="noopener noreffer">玉川砂記子</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/02/22/5142_crt_72OJI.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1e/20/27015_crt_kUxiO.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a1/97/5143_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c9/31/5144_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fe/4b/5145_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/71/77/5146_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1e/1e/5147_crt_nSJ9S.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/48/2d/5148_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/02/22/5142_crt_72OJI.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1e/20/27015_crt_kUxiO.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a1/97/5143_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c9/31/5144_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fe/4b/5145_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/71/77/5146_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1e/1e/5147_crt_nSJ9S.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/48/2d/5148_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -286,7 +311,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/3755" target="_blank" rel="noopener noreffer">西蒙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/3755" target="_blank" rel="noopener noreffer">西蒙</a></td>
 <td style="text-align:left">2006-04-03</td>
 <td style="text-align:left">26</td>
 <td style="text-align:left"><a href="#id-1" rel="">下方</a></td>
@@ -369,8 +394,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/utawarerumono/" class="prev" rel="prev" title="传颂之物"><i class="fas fa-angle-left fa-fw"></i>传颂之物</a>
-            <a href="/anime/suzumiya_haruhi/" class="next" rel="next" title="凉宫春日的忧郁">凉宫春日的忧郁<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/utawarerumono/" class="prev" rel="prev" title="传颂之物"><i class="fas fa-angle-left fa-fw"></i>传颂之物</a><a href="/anime/suzumiya_haruhi/" class="next" rel="next" title="凉宫春日的忧郁">凉宫春日的忧郁<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

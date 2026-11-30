@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -422,8 +447,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/leetcode/0745/" class="prev" rel="prev" title="0745：前缀和后缀搜索（★★）"><i class="fas fa-angle-left fa-fw"></i>0745：前缀和后缀搜索（★★）</a>
-            <a href="/leetcode/0742/" class="next" rel="next" title="0742：二叉树最近的叶节点（★）">0742：二叉树最近的叶节点（★）<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/leetcode/0745/" class="prev" rel="prev" title="0745：前缀和后缀搜索（★★）"><i class="fas fa-angle-left fa-fw"></i>0745：前缀和后缀搜索（★★）</a><a href="/leetcode/0742/" class="next" rel="next" title="0742：二叉树最近的叶节点（★）">0742：二叉树最近的叶节点（★）<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

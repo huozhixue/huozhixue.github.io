@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -164,14 +189,14 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/95784" target="_blank" rel="noopener noreffer">乐高大电影</a></strong></u>，又名：The Lego Movie、Lego: The Piece of Resistance、乐高玩电影(台)、LEGO英雄传(港)</p>
+<p><u><strong><a href="https://bgm.lat/subject/95784" target="_blank" rel="noopener noreffer">乐高大电影</a></strong></u>，又名：The Lego Movie、Lego: The Piece of Resistance、乐高玩电影(台)、LEGO英雄传(港)</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>艾米特（克里斯·帕拉特 Chris Pratt 配音）是乐高世界中一个普通到没有任何存在感的建筑师，他每天精神饱满，乐观向上，按照说明书的指示从事一天的活动。某天收工后，他意外掉入一个深洞，后背还黏了奇怪的东西，随后就被兼具凶暴和善良两面的警察（利亚姆·尼森 Liam Neeson 配音）带走问话。原来统治乐高世界的总裁（威尔·法瑞尔 Will Ferrell 配音）对那些极富创造力的小人极为不满，他讨厌不同系列的乐高世界相互交叉，更讨厌脱离了说明书独辟蹊径的发明创造。因此他将所有世界隔开，囚禁了那些创意大师，还策划着一场可怕的阴谋。艾米特危机时刻被露西（伊丽莎白·班克斯 Elizabeth Banks 配音），并被先知维特鲁维斯（摩根·弗里曼 Morgan Freeman 配音）认定为救世主。</p>
 <p>暴风雨般的迫害袭向创意大师们，想象力贫乏的艾米特能否担此重任？</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>製作：<a href="https://bgm.tv/person/58746" target="_blank" rel="noopener noreffer">Village Roadshow Pictures</a></li>
+<li>製作：<a href="https://bgm.lat/person/58746" target="_blank" rel="noopener noreffer">Village Roadshow Pictures</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -187,7 +212,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/95784" target="_blank" rel="noopener noreffer">乐高大电影</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/95784" target="_blank" rel="noopener noreffer">乐高大电影</a></td>
 <td style="text-align:left">2014-02-07</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/177043-4-32453.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -219,8 +244,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/the_irregular_at_magic_high_school/" class="prev" rel="prev" title="魔法科高校的劣等生"><i class="fas fa-angle-left fa-fw"></i>魔法科高校的劣等生</a>
-            <a href="/anime/wake_up_girls/" class="next" rel="next" title="Wake Up, Girls!">Wake Up, Girls!<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/the_irregular_at_magic_high_school/" class="prev" rel="prev" title="魔法科高校的劣等生"><i class="fas fa-angle-left fa-fw"></i>魔法科高校的劣等生</a><a href="/anime/wake_up_girls/" class="next" rel="next" title="Wake Up, Girls!">Wake Up, Girls!<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -148,6 +148,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -186,7 +211,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1167" target="_blank" rel="noopener noreffer">水仙</a></strong></u>，又名：narcissu、ナルキッソス</p>
+<p><u><strong><a href="https://bgm.lat/subject/1167" target="_blank" rel="noopener noreffer">水仙</a></strong></u>，又名：narcissu、ナルキッソス</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>男主角，一个正常的20岁男子，在考到驾驶执照那天,身体突然不适<br>
@@ -198,10 +223,10 @@
 故事就这样开始</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>原画：<a href="https://bgm.tv/person/41160" target="_blank" rel="noopener noreffer">MITAONSYA</a></li>
-<li>剧本：<a href="https://bgm.tv/person/5756" target="_blank" rel="noopener noreffer">片岡とも</a></li>
-<li>音乐：<a href="https://bgm.tv/person/5998" target="_blank" rel="noopener noreffer">Barbarian On The Groove</a>、<a href="https://bgm.tv/person/3619" target="_blank" rel="noopener noreffer">Elements Garden</a>、<a href="https://bgm.tv/person/37127" target="_blank" rel="noopener noreffer">矢野雅士</a>、<a href="https://bgm.tv/person/11443" target="_blank" rel="noopener noreffer">SENTIVE</a>、<a href="https://bgm.tv/person/3064" target="_blank" rel="noopener noreffer">上松範康</a></li>
-<li>开发：<a href="https://bgm.tv/person/36211" target="_blank" rel="noopener noreffer">ステージなな</a></li>
+<li>原画：<a href="https://bgm.lat/person/41160" target="_blank" rel="noopener noreffer">MITAONSYA</a></li>
+<li>剧本：<a href="https://bgm.lat/person/5756" target="_blank" rel="noopener noreffer">片岡とも</a></li>
+<li>音乐：<a href="https://bgm.lat/person/5998" target="_blank" rel="noopener noreffer">Barbarian On The Groove</a>、<a href="https://bgm.lat/person/3619" target="_blank" rel="noopener noreffer">Elements Garden</a>、<a href="https://bgm.lat/person/37127" target="_blank" rel="noopener noreffer">矢野雅士</a>、<a href="https://bgm.lat/person/11443" target="_blank" rel="noopener noreffer">SENTIVE</a>、<a href="https://bgm.lat/person/3064" target="_blank" rel="noopener noreffer">上松範康</a></li>
+<li>开发：<a href="https://bgm.lat/person/36211" target="_blank" rel="noopener noreffer">ステージなな</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -217,14 +242,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/12258" target="_blank" rel="noopener noreffer">佐仓濑津美</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/12258" target="_blank" rel="noopener noreffer">佐仓濑津美</a></td>
 <td style="text-align:left">佐倉瀬津美、佐倉 瀬津美、さくら せつみ、Sakura Setsumi、セツミ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/6323" target="_blank" rel="noopener noreffer">綾川りの</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/6323" target="_blank" rel="noopener noreffer">綾川りの</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/52676" target="_blank" rel="noopener noreffer">阿东优</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/52676" target="_blank" rel="noopener noreffer">阿东优</a></td>
 <td style="text-align:left">阿東優</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
@@ -232,7 +257,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0b/f5/12258_crt_Ai9BX.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/37/90/52676_crt_knckR.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0b/f5/12258_crt_Ai9BX.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/37/90/52676_crt_knckR.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -246,12 +271,12 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="http://bgm.tv/subject/1167" target="_blank" rel="noopener noreffer">水仙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1167" target="_blank" rel="noopener noreffer">水仙</a></td>
 <td style="text-align:left">2005-08-01</td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="http://bgm.tv/subject/1168" target="_blank" rel="noopener noreffer">水仙2</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1168" target="_blank" rel="noopener noreffer">水仙2</a></td>
 <td style="text-align:left">2007-05-16</td>
 </tr>
 </tbody>
@@ -313,8 +338,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/game/g-senjou_no_maou/" class="prev" rel="prev" title="G线上的魔王"><i class="fas fa-angle-left fa-fw"></i>G线上的魔王</a>
-            <a href="/game/parfait/" class="next" rel="next" title="女仆咖啡帕露菲">女仆咖啡帕露菲<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/game/g-senjou_no_maou/" class="prev" rel="prev" title="G线上的魔王"><i class="fas fa-angle-left fa-fw"></i>G线上的魔王</a><a href="/game/parfait/" class="next" rel="next" title="女仆咖啡帕露菲">女仆咖啡帕露菲<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

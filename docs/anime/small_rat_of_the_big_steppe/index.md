@@ -1,7 +1,7 @@
 # 大草原上的小老鼠
 
 
-> <u>**[大草原上的小老鼠](https://bgm.tv/subject/25711)**</u>，又名：Small rat of the big steppe
+> <u>**[大草原上的小老鼠](https://bgm.lat/subject/25711)**</u>，又名：Small rat of the big steppe
 
 ## 简介
 
@@ -9,12 +9,12 @@
 
 
 **制作人员：**
-- 美术监督：[曲建方](https://bgm.tv/person/22220)
-- 企画プロデューサー  企画営業プロデューサー：[曲建方](https://bgm.tv/person/22220)
-- 制片人：[曲建方](https://bgm.tv/person/22220)
-- 导演：[陆成法](https://bgm.tv/person/38824)、[严定宪](https://bgm.tv/person/15678)、[林文肖](https://bgm.tv/person/15680)、[顾建国](https://bgm.tv/person/22336)、[姚光华](https://bgm.tv/person/60504)
-- 剪辑：[肖淮海](https://bgm.tv/person/41548)
-- 製作：[Saban](https://bgm.tv/person/61519)
+- 美术监督：[曲建方](https://bgm.lat/person/22220)
+- 企画プロデューサー  企画営業プロデューサー：[曲建方](https://bgm.lat/person/22220)
+- 制片人：[曲建方](https://bgm.lat/person/22220)
+- 导演：[陆成法](https://bgm.lat/person/38824)、[严定宪](https://bgm.lat/person/15678)、[林文肖](https://bgm.lat/person/15680)、[顾建国](https://bgm.lat/person/22336)、[姚光华](https://bgm.lat/person/60504)
+- 剪辑：[肖淮海](https://bgm.lat/person/41548)
+- 製作：[Saban](https://bgm.lat/person/61519)
 
 
 
@@ -22,7 +22,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[大草原上的小老鼠](https://bgm.tv/subject/25711)| 1996-01-01 | 52 | [bilibili](https://www.bilibili.com/bangumi/play/ep335774) |
+| 1 |[大草原上的小老鼠](https://bgm.lat/subject/25711)| 1996-01-01 | 52 | [bilibili](https://www.bilibili.com/bangumi/play/ep335774) |
 
 
 

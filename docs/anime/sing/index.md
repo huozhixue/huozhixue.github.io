@@ -1,7 +1,7 @@
 # 欢乐好声音
 
 
-> <u>**[欢乐好声音](https://bgm.tv/subject/183590)**</u>，又名：Sing、歌唱秀、动物园好声音、星夢動物園（港）、歌唱、演唱
+> <u>**[欢乐好声音](https://bgm.lat/subject/183590)**</u>，又名：Sing、歌唱秀、动物园好声音、星夢動物園（港）、歌唱、演唱
 
 ## 简介
 
@@ -10,22 +10,22 @@
 他们有着各自难以逾越的障碍，而为了各自的梦想，有竭尽全力，追逐哪怕一点点微茫的希望……
 
 **制作人员：**
-- 动画制作：[Illumination Entertainment](https://bgm.tv/person/44240)
-- 背景设定：[Raymond S. Persi](https://bgm.tv/person/44649)
-- 製作：[Illumination Entertainment](https://bgm.tv/person/44240)
+- 动画制作：[Illumination Entertainment](https://bgm.lat/person/44240)
+- 背景设定：[Raymond S. Persi](https://bgm.lat/person/44649)
+- 製作：[Illumination Entertainment](https://bgm.lat/person/44240)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [艾什](https://bgm.tv/character/90925) | Ash | 雌 | [Scarlett Johansson](https://bgm.tv/person/35108) |
-| 2 | [月伯乐](https://bgm.tv/character/98866) | Buster Moon | 雄 | [Matthew McConaughey](https://bgm.tv/person/42374) |
-| 3 | [Mike](https://bgm.tv/character/98893) |  | 雄 | [Seth MacFarlane](https://bgm.tv/person/42383) |
-| 4 | [罗茜塔](https://bgm.tv/character/99910) | Rosita | 雌 |  |
-| 5 | [米娜](https://bgm.tv/character/99911) | Meena | 雌 |  |
-| 6 | [乔尼](https://bgm.tv/character/99913) | Johnny | 雄 | [Taron Egerton](https://bgm.tv/person/56769) |
-| 7 | [埃迪](https://bgm.tv/character/99051) | Eddie Noodleman | 雄 | [John C. Reilly](https://bgm.tv/person/42419) |
-| 8 | [甘特](https://bgm.tv/character/99912) | Gunter | 雄 |  |
+| 1 | [艾什](https://bgm.lat/character/90925) | Ash | 雌 | [Scarlett Johansson](https://bgm.lat/person/35108) |
+| 2 | [月伯乐](https://bgm.lat/character/98866) | Buster Moon | 雄 | [Matthew McConaughey](https://bgm.lat/person/42374) |
+| 3 | [Mike](https://bgm.lat/character/98893) |  | 雄 | [Seth MacFarlane](https://bgm.lat/person/42383) |
+| 4 | [罗茜塔](https://bgm.lat/character/99910) | Rosita | 雌 |  |
+| 5 | [米娜](https://bgm.lat/character/99911) | Meena | 雌 |  |
+| 6 | [乔尼](https://bgm.lat/character/99913) | Johnny | 雄 | [Taron Egerton](https://bgm.lat/person/56769) |
+| 7 | [埃迪](https://bgm.lat/character/99051) | Eddie Noodleman | 雄 | [John C. Reilly](https://bgm.lat/person/42419) |
+| 8 | [甘特](https://bgm.lat/character/99912) | Gunter | 雄 |  |
 
 {{< slide "34/5c/90925_crt_oWWRt,d1/de/98866_crt_XoUGF,13/06/98893_crt_u2D62,4b/0c/99910_crt_l38l8,4e/f2/99911_crt_CzYgB,9d/4e/99913_crt_bZE3t,ab/43/99051_crt_yyZ4n,4d/51/99912_crt_IOd85" >}}
 
@@ -33,7 +33,7 @@
 
 |     | 系列名   | 首播时间       | 话数/时长 | 观看地址                                                     |
 | :-- | :---- | :--------- | :---- | :------------------------------------------------------- |
-| 1   |[欢乐好声音](https://bgm.tv/subject/183590)| 2016-12-21 | 1     | [keke1](https://www.keke1.app/play/178283-4-116122.html) |
+| 1   |[欢乐好声音](https://bgm.lat/subject/183590)| 2016-12-21 | 1     | [keke1](https://www.keke1.app/play/178283-4-116122.html) |
 
 
 

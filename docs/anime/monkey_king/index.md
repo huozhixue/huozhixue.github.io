@@ -1,7 +1,7 @@
 # 西游记之大圣归来
 
 
-> <u>**[西游记之大圣归来](https://bgm.tv/subject/123281)**</u>，又名：Monkey King: Hero is Back、CUG: King of Heroes、大圣归来、猴王
+> <u>**[西游记之大圣归来](https://bgm.lat/subject/123281)**</u>，又名：Monkey King: Hero is Back、CUG: King of Heroes、大圣归来、猴王
 
 ## 简介
 
@@ -14,17 +14,17 @@
 日全食之日，在悬空寺，妖王准备将童男童女投入丹炉中，江流儿却冲进了道场，最后一战开始了……
 
 **制作人员：**
-- 配音监督：[滕奎兴](https://bgm.tv/person/64736)
-- 製作：[十月文化](https://bgm.tv/person/35130)
-- 音乐：[黃英華](https://bgm.tv/person/16598)
-- 脚本：[田晓鹏](https://bgm.tv/person/50107)
-- 导演：[田晓鹏](https://bgm.tv/person/50107)
-- 动画制作：[大千阳光](https://bgm.tv/person/57353)、[十月文化](https://bgm.tv/person/35130)
-- 主题歌作词：[田晓鹏](https://bgm.tv/person/50107)
-- 主题歌作曲：[黃英華](https://bgm.tv/person/16598)
-- 主题歌演出：[陈洁仪](https://bgm.tv/person/17279)
-- 音乐制作：[黃英華](https://bgm.tv/person/16598)
-- 美术设计：[朱老ber](https://bgm.tv/person/58833)
+- 配音监督：[滕奎兴](https://bgm.lat/person/64736)
+- 製作：[十月文化](https://bgm.lat/person/35130)
+- 音乐：[黃英華](https://bgm.lat/person/16598)
+- 脚本：[田晓鹏](https://bgm.lat/person/50107)
+- 导演：[田晓鹏](https://bgm.lat/person/50107)
+- 动画制作：[大千阳光](https://bgm.lat/person/57353)、[十月文化](https://bgm.lat/person/35130)
+- 主题歌作词：[田晓鹏](https://bgm.lat/person/50107)
+- 主题歌作曲：[黃英華](https://bgm.lat/person/16598)
+- 主题歌演出：[陈洁仪](https://bgm.lat/person/17279)
+- 音乐制作：[黃英華](https://bgm.lat/person/16598)
+- 美术设计：[朱老ber](https://bgm.lat/person/58833)
 
 
 
@@ -32,7 +32,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[西游记之大圣归来](https://bgm.tv/subject/123281)| 2015-07-10 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep116206)  |
+| 1 |[西游记之大圣归来](https://bgm.lat/subject/123281)| 2015-07-10 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep116206)  |
 
 
 

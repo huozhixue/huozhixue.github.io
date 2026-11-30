@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg, https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/df/68/18618_0g99l.jpg?x=1"
         title="　　讲的是正气村里的故事。剪子大侠、石头兄弟、布头弟和正气大侠代表的正义一方同“坏小子”代表的“邪恶”方作战。正气大侠有个正气棒，他女友也是有个魔法棒，总是在一些时候帮助他。而反方的“坏小子”是个富家子弟，经常通过发明创造来和正气大侠作对，他的女仆则对他死心塌地。“坏小子”的父母则是感情颇好的一对中年夫妻，从来不发脾气。正气大侠还有个爷爷，总是说些富有哲理的话。仿佛正气大侠的妈妈也出现过。
 　　每次到每集的高潮部分就是正气大侠汇聚全世界猜“剪刀、石头、布”的能量，来打败“坏小子”！" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -164,20 +189,20 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/18618" target="_blank" rel="noopener noreffer">正气大侠</a></strong></u>，又名：ジャンケンマン、包剪槌小飞侠、Jankenman</p>
+<p><u><strong><a href="https://bgm.lat/subject/18618" target="_blank" rel="noopener noreffer">正气大侠</a></strong></u>，又名：ジャンケンマン、包剪槌小飞侠、Jankenman</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>讲的是正气村里的故事。剪子大侠、石头兄弟、布头弟和正气大侠代表的正义一方同“坏小子”代表的“邪恶”方作战。正气大侠有个正气棒，他女友也是有个魔法棒，总是在一些时候帮助他。而反方的“坏小子”是个富家子弟，经常通过发明创造来和正气大侠作对，他的女仆则对他死心塌地。“坏小子”的父母则是感情颇好的一对中年夫妻，从来不发脾气。正气大侠还有个爷爷，总是说些富有哲理的话。仿佛正气大侠的妈妈也出现过。</p>
 <p>每次到每集的高潮部分就是正气大侠汇聚全世界猜“剪刀、石头、布”的能量，来打败“坏小子”！</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>脚本：<a href="https://bgm.tv/person/246" target="_blank" rel="noopener noreffer">あかほりさとる</a>、<a href="https://bgm.tv/person/74" target="_blank" rel="noopener noreffer">荒川稔久</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/1418" target="_blank" rel="noopener noreffer">羽原信義</a></li>
-<li>演出：<a href="https://bgm.tv/person/161" target="_blank" rel="noopener noreffer">高橋ナオヒト</a></li>
-<li>分镜：<a href="https://bgm.tv/person/161" target="_blank" rel="noopener noreffer">高橋ナオヒト</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/246" target="_blank" rel="noopener noreffer">あかほりさとる</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/162" target="_blank" rel="noopener noreffer">千羽由利子</a></li>
-<li>原画：<a href="https://bgm.tv/person/12160" target="_blank" rel="noopener noreffer">岩根雅明</a></li>
+<li>脚本：<a href="https://bgm.lat/person/246" target="_blank" rel="noopener noreffer">あかほりさとる</a>、<a href="https://bgm.lat/person/74" target="_blank" rel="noopener noreffer">荒川稔久</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/1418" target="_blank" rel="noopener noreffer">羽原信義</a></li>
+<li>演出：<a href="https://bgm.lat/person/161" target="_blank" rel="noopener noreffer">高橋ナオヒト</a></li>
+<li>分镜：<a href="https://bgm.lat/person/161" target="_blank" rel="noopener noreffer">高橋ナオヒト</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/246" target="_blank" rel="noopener noreffer">あかほりさとる</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/162" target="_blank" rel="noopener noreffer">千羽由利子</a></li>
+<li>原画：<a href="https://bgm.lat/person/12160" target="_blank" rel="noopener noreffer">岩根雅明</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -193,7 +218,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/18618" target="_blank" rel="noopener noreffer">正气大侠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/18618" target="_blank" rel="noopener noreffer">正气大侠</a></td>
 <td style="text-align:left">1991-04-04</td>
 <td style="text-align:left">51</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Ms411v7Hb" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -225,8 +250,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/jing_hua_yuan/" class="prev" rel="prev" title="镜花缘"><i class="fas fa-angle-left fa-fw"></i>镜花缘</a>
-            <a href="/anime/shin_seiki_gpx/" class="next" rel="next" title="高智能方程式">高智能方程式<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/jing_hua_yuan/" class="prev" rel="prev" title="镜花缘"><i class="fas fa-angle-left fa-fw"></i>镜花缘</a><a href="/anime/shin_seiki_gpx/" class="next" rel="next" title="高智能方程式">高智能方程式<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

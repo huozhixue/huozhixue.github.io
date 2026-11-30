@@ -1,7 +1,7 @@
 # 铁扇公主
 
 
-> <u>**[铁扇公主](https://bgm.tv/subject/23573)**</u>，又名：鐵扇公主、Tie Shan Gongzhu、西遊記 鉄扇公主の巻、The Princess Of Iron Fan
+> <u>**[铁扇公主](https://bgm.lat/subject/23573)**</u>，又名：鐵扇公主、Tie Shan Gongzhu、西遊記 鉄扇公主の巻、The Princess Of Iron Fan
 
 ## 简介
 
@@ -14,8 +14,8 @@
 这部影片获得成功后，万氏兄弟萌生出将《西游记》中的精彩段落大闹天宫搬上银幕的想法。虽然后来万籁鸣、万古蟾制定了《大闹天宫》的制作计划，并得到了新华联合影业公司经理张善琨的投资，但在开拍之际，由于太平洋战争的爆发，张善琨突然毁约，使该片的拍摄夭折，直至1961年《大闹天宫》才由上海美术电影制片厂完成。
 
 **制作人员：**
-- 导演：[万古蟾](https://bgm.tv/person/15676)、[万籁鸣](https://bgm.tv/person/15675)
-- 脚本：[王乾白](https://bgm.tv/person/40054)
+- 导演：[万古蟾](https://bgm.lat/person/15676)、[万籁鸣](https://bgm.lat/person/15675)
+- 脚本：[王乾白](https://bgm.lat/person/40054)
 
 
 
@@ -23,7 +23,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[铁扇公主](https://bgm.tv/subject/23573)| 1941-11-19 | 72m | [bilibili](https://www.bilibili.com/bangumi/play/ep313127) |
+| 1 |[铁扇公主](https://bgm.lat/subject/23573)| 1941-11-19 | 72m | [bilibili](https://www.bilibili.com/bangumi/play/ep313127) |
 
 
 

@@ -1,7 +1,7 @@
 # 恐怖美术馆
 
 
-> <u>**[恐怖美术馆](https://bgm.tv/subject/39512)**</u>，又名：Ib、イヴ
+> <u>**[恐怖美术馆](https://bgm.lat/subject/39512)**</u>，又名：Ib、イヴ
 
 ## 简介
 
@@ -39,9 +39,9 @@
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [イヴ](https://bgm.tv/character/15843) | Ib | 女 |  |
-| 2 | [ギャリー](https://bgm.tv/character/15844) | Garry | 用女性口气说话的男性 |  |
-| 3 | [メアリー](https://bgm.tv/character/15845) | Mary | 女 |  |
+| 1 | [イヴ](https://bgm.lat/character/15843) | Ib | 女 |  |
+| 2 | [ギャリー](https://bgm.lat/character/15844) | Garry | 用女性口气说话的男性 |  |
+| 3 | [メアリー](https://bgm.lat/character/15845) | Mary | 女 |  |
 
 {{< slide "06/2a/15843_crt_QQkFN,ef/7d/15844_crt_8A79a,8b/1e/15845_crt_yY5jI" >}}
 
@@ -49,7 +49,7 @@
 
 |     |   系列名   |   发行时间  |
 |:---   |:------  |:----      |
-| 1 | [恐怖美术馆](http://bgm.tv/subject/39512) | 2012-02-27 |
+| 1 | [恐怖美术馆](https://bgm.lat/subject/39512) | 2012-02-27 |
 
 
 ## MAD

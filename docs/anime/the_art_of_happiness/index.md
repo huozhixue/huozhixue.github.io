@@ -1,7 +1,7 @@
 # 寻找隐世快乐
 
 
-> <u>**[寻找隐世快乐](https://bgm.tv/subject/121476)**</u>，又名：L'arte della Felicità、The Art of Happiness
+> <u>**[寻找隐世快乐](https://bgm.lat/subject/121476)**</u>，又名：L'arte della Felicità、The Art of Happiness
 
 ## 简介
 
@@ -15,7 +15,7 @@
 
 |     | 系列名    | 首播时间       | 话数/时长 | 观看地址                                                     |
 | :-- | :----- | :--------- | :---- | :------------------------------------------------------- |
-| 1   |[寻找隐世快乐](https://bgm.tv/subject/121476)| 2013-11-21 | 1     | [dailymotion](https://www.dailymotion.com/video/x8zddjm) |
+| 1   |[寻找隐世快乐](https://bgm.lat/subject/121476)| 2013-11-21 | 1     | [dailymotion](https://www.dailymotion.com/video/x8zddjm) |
 
 
 ## 配乐

@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -161,34 +186,34 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/10598" target="_blank" rel="noopener noreffer">高地人：复仇之旅</a></strong></u>，又名：Highlander: The Search for Vengeance、ハイランダー、HIGHLANDER ハイランダー 〜ディレクターズカット版〜</p>
+<p><u><strong><a href="https://bgm.lat/subject/10598" target="_blank" rel="noopener noreffer">高地人：复仇之旅</a></strong></u>，又名：Highlander: The Search for Vengeance、ハイランダー、HIGHLANDER ハイランダー 〜ディレクターズカット版〜</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>近未来的纽约，在荒凉的曼哈顿岛上出现了一个男人。他的名字叫科林麦克劳德。身为不死者的他，只要不被斩首就不会死。他在两千多年间经历无数次的生死轮回，一直追赶着杀害他爱妻的宿敌马库斯。另一方面，在纽约地下抵抗组织工作的女子达丽雅，为拯救被流行病毒所威胁的同胞，决定前往军阀居住的巨塔夺取疫苗。在偶然的情况下，科林与达丽雅相遇了。在得知城市的统治者是马库斯之后，他和达丽雅怀着共同的目标一起闯进了城市的巨塔，开始了生死难料的行动。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>背景美术：<a href="https://bgm.tv/person/27305" target="_blank" rel="noopener noreffer">美峰</a>、<a href="https://bgm.tv/person/5990" target="_blank" rel="noopener noreffer">加藤浩</a>、<a href="https://bgm.tv/person/11362" target="_blank" rel="noopener noreffer">串田達也</a>、<a href="https://bgm.tv/person/11681" target="_blank" rel="noopener noreffer">男鹿和雄</a>、<a href="https://bgm.tv/person/3471" target="_blank" rel="noopener noreffer">山本二三</a>、<a href="https://bgm.tv/person/11836" target="_blank" rel="noopener noreffer">小倉宏昌</a>、<a href="https://bgm.tv/person/18542" target="_blank" rel="noopener noreffer">小倉工房</a>、<a href="https://bgm.tv/person/6157" target="_blank" rel="noopener noreffer">竹田悠介</a>、<a href="https://bgm.tv/person/11389" target="_blank" rel="noopener noreffer">DR MOVIE</a></li>
-<li>原画：<a href="https://bgm.tv/person/6886" target="_blank" rel="noopener noreffer">石田可奈</a>、<a href="https://bgm.tv/person/804" target="_blank" rel="noopener noreffer">川尻善昭</a>、<a href="https://bgm.tv/person/1208" target="_blank" rel="noopener noreffer">浜崎博嗣</a>、<a href="https://bgm.tv/person/36" target="_blank" rel="noopener noreffer">阿部恒</a>、<a href="https://bgm.tv/person/2758" target="_blank" rel="noopener noreffer">田﨑聡</a>、<a href="https://bgm.tv/person/1999" target="_blank" rel="noopener noreffer">箕輪豊</a>、<a href="https://bgm.tv/person/1732" target="_blank" rel="noopener noreffer">芦野芳晴</a>、<a href="https://bgm.tv/person/2186" target="_blank" rel="noopener noreffer">高岡淳一</a>、<a href="https://bgm.tv/person/755" target="_blank" rel="noopener noreffer">ふくだのりゆき</a>、<a href="https://bgm.tv/person/4" target="_blank" rel="noopener noreffer">新井浩一</a>、<a href="https://bgm.tv/person/11358" target="_blank" rel="noopener noreffer">山内英子</a>、<a href="https://bgm.tv/person/753" target="_blank" rel="noopener noreffer">兼森義則</a>、<a href="https://bgm.tv/person/455" target="_blank" rel="noopener noreffer">高橋しんや</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/6154" target="_blank" rel="noopener noreffer">尾崎隆晴</a></li>
-<li>音响：<a href="https://bgm.tv/person/23711" target="_blank" rel="noopener noreffer">テクノサウンド</a></li>
-<li>音效：<a href="https://bgm.tv/person/6076" target="_blank" rel="noopener noreffer">倉橋静男</a></li>
-<li>执行制片人：<a href="https://bgm.tv/person/49008" target="_blank" rel="noopener noreffer">丸田順悟</a></li>
-<li>录音：<a href="https://bgm.tv/person/32105" target="_blank" rel="noopener noreffer">アオイスタジオ</a></li>
-<li>製作：<a href="https://bgm.tv/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a>、<a href="https://bgm.tv/person/65141" target="_blank" rel="noopener noreffer">意馬國際</a></li>
-<li>主动画师：<a href="https://bgm.tv/person/29435" target="_blank" rel="noopener noreffer">阿比留隆彦</a></li>
-<li>动画检查：<a href="https://bgm.tv/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a>、<a href="https://bgm.tv/person/15431" target="_blank" rel="noopener noreffer">OH!プロダクション</a></li>
-<li>作画监督助理：<a href="https://bgm.tv/person/1709" target="_blank" rel="noopener noreffer">藤田しげる</a>、<a href="https://bgm.tv/person/1999" target="_blank" rel="noopener noreffer">箕輪豊</a></li>
-<li>设定：<a href="https://bgm.tv/person/1999" target="_blank" rel="noopener noreffer">箕輪豊</a></li>
-<li>总作画监督：<a href="https://bgm.tv/person/36" target="_blank" rel="noopener noreffer">阿部恒</a></li>
-<li>联合制片人：<a href="https://bgm.tv/person/914" target="_blank" rel="noopener noreffer">丸山正雄</a></li>
-<li>导演：<a href="https://bgm.tv/person/804" target="_blank" rel="noopener noreffer">川尻善昭</a></li>
-<li>分镜：<a href="https://bgm.tv/person/804" target="_blank" rel="noopener noreffer">川尻善昭</a>、<a href="https://bgm.tv/person/1208" target="_blank" rel="noopener noreffer">浜崎博嗣</a></li>
-<li>演出：<a href="https://bgm.tv/person/1208" target="_blank" rel="noopener noreffer">浜崎博嗣</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/36" target="_blank" rel="noopener noreffer">阿部恒</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/2758" target="_blank" rel="noopener noreffer">田﨑聡</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/42" target="_blank" rel="noopener noreffer">三間雅文</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a></li>
-<li>动画制片人：<a href="https://bgm.tv/person/55158" target="_blank" rel="noopener noreffer">齋藤優一郎</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/27305" target="_blank" rel="noopener noreffer">美峰</a>、<a href="https://bgm.lat/person/5990" target="_blank" rel="noopener noreffer">加藤浩</a>、<a href="https://bgm.lat/person/11362" target="_blank" rel="noopener noreffer">串田達也</a>、<a href="https://bgm.lat/person/11681" target="_blank" rel="noopener noreffer">男鹿和雄</a>、<a href="https://bgm.lat/person/3471" target="_blank" rel="noopener noreffer">山本二三</a>、<a href="https://bgm.lat/person/11836" target="_blank" rel="noopener noreffer">小倉宏昌</a>、<a href="https://bgm.lat/person/18542" target="_blank" rel="noopener noreffer">小倉工房</a>、<a href="https://bgm.lat/person/6157" target="_blank" rel="noopener noreffer">竹田悠介</a>、<a href="https://bgm.lat/person/11389" target="_blank" rel="noopener noreffer">DR MOVIE</a></li>
+<li>原画：<a href="https://bgm.lat/person/6886" target="_blank" rel="noopener noreffer">石田可奈</a>、<a href="https://bgm.lat/person/804" target="_blank" rel="noopener noreffer">川尻善昭</a>、<a href="https://bgm.lat/person/1208" target="_blank" rel="noopener noreffer">浜崎博嗣</a>、<a href="https://bgm.lat/person/36" target="_blank" rel="noopener noreffer">阿部恒</a>、<a href="https://bgm.lat/person/2758" target="_blank" rel="noopener noreffer">田﨑聡</a>、<a href="https://bgm.lat/person/1999" target="_blank" rel="noopener noreffer">箕輪豊</a>、<a href="https://bgm.lat/person/1732" target="_blank" rel="noopener noreffer">芦野芳晴</a>、<a href="https://bgm.lat/person/2186" target="_blank" rel="noopener noreffer">高岡淳一</a>、<a href="https://bgm.lat/person/755" target="_blank" rel="noopener noreffer">ふくだのりゆき</a>、<a href="https://bgm.lat/person/4" target="_blank" rel="noopener noreffer">新井浩一</a>、<a href="https://bgm.lat/person/11358" target="_blank" rel="noopener noreffer">山内英子</a>、<a href="https://bgm.lat/person/753" target="_blank" rel="noopener noreffer">兼森義則</a>、<a href="https://bgm.lat/person/455" target="_blank" rel="noopener noreffer">高橋しんや</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/6154" target="_blank" rel="noopener noreffer">尾崎隆晴</a></li>
+<li>音响：<a href="https://bgm.lat/person/23711" target="_blank" rel="noopener noreffer">テクノサウンド</a></li>
+<li>音效：<a href="https://bgm.lat/person/6076" target="_blank" rel="noopener noreffer">倉橋静男</a></li>
+<li>执行制片人：<a href="https://bgm.lat/person/49008" target="_blank" rel="noopener noreffer">丸田順悟</a></li>
+<li>录音：<a href="https://bgm.lat/person/32105" target="_blank" rel="noopener noreffer">アオイスタジオ</a></li>
+<li>製作：<a href="https://bgm.lat/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a>、<a href="https://bgm.lat/person/65141" target="_blank" rel="noopener noreffer">意馬國際</a></li>
+<li>主动画师：<a href="https://bgm.lat/person/29435" target="_blank" rel="noopener noreffer">阿比留隆彦</a></li>
+<li>动画检查：<a href="https://bgm.lat/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a>、<a href="https://bgm.lat/person/15431" target="_blank" rel="noopener noreffer">OH!プロダクション</a></li>
+<li>作画监督助理：<a href="https://bgm.lat/person/1709" target="_blank" rel="noopener noreffer">藤田しげる</a>、<a href="https://bgm.lat/person/1999" target="_blank" rel="noopener noreffer">箕輪豊</a></li>
+<li>设定：<a href="https://bgm.lat/person/1999" target="_blank" rel="noopener noreffer">箕輪豊</a></li>
+<li>总作画监督：<a href="https://bgm.lat/person/36" target="_blank" rel="noopener noreffer">阿部恒</a></li>
+<li>联合制片人：<a href="https://bgm.lat/person/914" target="_blank" rel="noopener noreffer">丸山正雄</a></li>
+<li>导演：<a href="https://bgm.lat/person/804" target="_blank" rel="noopener noreffer">川尻善昭</a></li>
+<li>分镜：<a href="https://bgm.lat/person/804" target="_blank" rel="noopener noreffer">川尻善昭</a>、<a href="https://bgm.lat/person/1208" target="_blank" rel="noopener noreffer">浜崎博嗣</a></li>
+<li>演出：<a href="https://bgm.lat/person/1208" target="_blank" rel="noopener noreffer">浜崎博嗣</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/36" target="_blank" rel="noopener noreffer">阿部恒</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/2758" target="_blank" rel="noopener noreffer">田﨑聡</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/42" target="_blank" rel="noopener noreffer">三間雅文</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a></li>
+<li>动画制片人：<a href="https://bgm.lat/person/55158" target="_blank" rel="noopener noreffer">齋藤優一郎</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -204,36 +229,36 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/110311" target="_blank" rel="noopener noreffer">科林·麦克劳德</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/110311" target="_blank" rel="noopener noreffer">科林·麦克劳德</a></td>
 <td style="text-align:left">Colin MacLeod、コリン・マクラウド</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/9468" target="_blank" rel="noopener noreffer">小栗旬</a>、<a href="https://bgm.tv/person/48032" target="_blank" rel="noopener noreffer">Alistair Abell</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/9468" target="_blank" rel="noopener noreffer">小栗旬</a>、<a href="https://bgm.lat/person/48032" target="_blank" rel="noopener noreffer">Alistair Abell</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/116365" target="_blank" rel="noopener noreffer">达丽雅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/116365" target="_blank" rel="noopener noreffer">达丽雅</a></td>
 <td style="text-align:left">Dahlia、ダリア</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4027" target="_blank" rel="noopener noreffer">朴璐美</a>、<a href="https://bgm.tv/person/48041" target="_blank" rel="noopener noreffer">Debi Mae West</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4027" target="_blank" rel="noopener noreffer">朴璐美</a>、<a href="https://bgm.lat/person/48041" target="_blank" rel="noopener noreffer">Debi Mae West</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/110312" target="_blank" rel="noopener noreffer">马库斯·奥克塔维厄斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/110312" target="_blank" rel="noopener noreffer">马库斯·奥克塔维厄斯</a></td>
 <td style="text-align:left">Marcus Octavius、マルカス・オクタビウス</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3914" target="_blank" rel="noopener noreffer">山寺宏一</a>、<a href="https://bgm.tv/person/45125" target="_blank" rel="noopener noreffer">Nolan North</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3914" target="_blank" rel="noopener noreffer">山寺宏一</a>、<a href="https://bgm.lat/person/45125" target="_blank" rel="noopener noreffer">Nolan North</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/116366" target="_blank" rel="noopener noreffer">Kyala</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/116366" target="_blank" rel="noopener noreffer">Kyala</a></td>
 <td style="text-align:left">伽羅</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3919" target="_blank" rel="noopener noreffer">林原めぐみ</a>、<a href="https://bgm.tv/person/52294" target="_blank" rel="noopener noreffer">Janyse Jaud</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3919" target="_blank" rel="noopener noreffer">林原めぐみ</a>、<a href="https://bgm.lat/person/52294" target="_blank" rel="noopener noreffer">Janyse Jaud</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/73/8c/110311_crt_0G7H1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ec/02/116365_crt_LgDt1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b7/aa/110312_crt_ZSC9y.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ac/16/116366_crt_cZsRi.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/73/8c/110311_crt_0G7H1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ec/02/116365_crt_LgDt1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b7/aa/110312_crt_ZSC9y.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ac/16/116366_crt_cZsRi.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -249,7 +274,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/10598" target="_blank" rel="noopener noreffer">高地人 复仇之旅</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/10598" target="_blank" rel="noopener noreffer">高地人 复仇之旅</a></td>
 <td style="text-align:left">2007-06-05</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/177665-4-68117.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -281,8 +306,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/school_days/" class="prev" rel="prev" title="日在校园"><i class="fas fa-angle-left fa-fw"></i>日在校园</a>
-            <a href="/anime/ani_kuri_15/" class="next" rel="next" title="NHK15个动画短片">NHK15个动画短片<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/school_days/" class="prev" rel="prev" title="日在校园"><i class="fas fa-angle-left fa-fw"></i>日在校园</a><a href="/anime/ani_kuri_15/" class="next" rel="next" title="NHK15个动画短片">NHK15个动画短片<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -1,7 +1,7 @@
 # 梦日记
 
 
-> <u>**[梦日记](https://bgm.tv/subject/3623)**</u>，又名：ゆめにっき、Yume Nikki、夢日記
+> <u>**[梦日记](https://bgm.lat/subject/3623)**</u>，又名：ゆめにっき、Yume Nikki、夢日記
 
 ## 简介
 
@@ -17,7 +17,7 @@
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [附窗子](https://bgm.tv/character/14364) | 窓付き、Madotsuki、窗子 | 女 |  |
+| 1 | [附窗子](https://bgm.lat/character/14364) | 窓付き、Madotsuki、窗子 | 女 |  |
 
 {{< slide "40/73/14364_crt_HexSb" >}}
 
@@ -25,7 +25,7 @@
 
 |     |   系列名   |   发行时间  |
 |:---   |:------  |:----      |
-| 1 | [梦日记](http://bgm.tv/subject/3623) | 2004-06-26 |
+| 1 | [梦日记](https://bgm.lat/subject/3623) | 2004-06-26 |
 
 
 ## MAD

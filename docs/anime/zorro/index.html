@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg, https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/b5/d1/10965_7fC7x.jpg?x=1"
         title="基于Johnston McCulley所著传奇英雄佐罗的小说，以在日本国外播放为前提所制作的动画，1990年在日本以外各国播放，日本则到1996年才在电视台播出。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,23 +186,23 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/10965" target="_blank" rel="noopener noreffer">佐罗的传说</a></strong></u>，又名：快傑ゾロ、The Legend of Zorro、Kaiketsu Zorro、黑龍俠影、蒙面俠蘇洛傳</p>
+<p><u><strong><a href="https://bgm.lat/subject/10965" target="_blank" rel="noopener noreffer">佐罗的传说</a></strong></u>，又名：快傑ゾロ、The Legend of Zorro、Kaiketsu Zorro、黑龍俠影、蒙面俠蘇洛傳</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>基于Johnston McCulley所著传奇英雄佐罗的小说，以在日本国外播放为前提所制作的动画，1990年在日本以外各国播放，日本则到1996年才在电视台播出。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>美术监督：<a href="https://bgm.tv/person/6256" target="_blank" rel="noopener noreffer">宮前光春</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/486" target="_blank" rel="noopener noreffer">富田祐弘</a></li>
-<li>音乐：<a href="https://bgm.tv/person/1008" target="_blank" rel="noopener noreffer">飛澤宏元</a></li>
-<li>演出：<a href="https://bgm.tv/person/2305" target="_blank" rel="noopener noreffer">片渕須直</a>、<a href="https://bgm.tv/person/692" target="_blank" rel="noopener noreffer">新房昭之</a></li>
-<li>脚本：<a href="https://bgm.tv/person/486" target="_blank" rel="noopener noreffer">富田祐弘</a></li>
-<li>分镜：<a href="https://bgm.tv/person/2305" target="_blank" rel="noopener noreffer">片渕須直</a>、<a href="https://bgm.tv/person/692" target="_blank" rel="noopener noreffer">新房昭之</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/6722" target="_blank" rel="noopener noreffer">遠藤正明</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/2265" target="_blank" rel="noopener noreffer">葦プロダクション</a></li>
-<li>製作：<a href="https://bgm.tv/person/985" target="_blank" rel="noopener noreffer">東宝</a></li>
-<li>原画：<a href="https://bgm.tv/person/1592" target="_blank" rel="noopener noreffer">安藤雅司</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/98" target="_blank" rel="noopener noreffer">田中英行</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/6256" target="_blank" rel="noopener noreffer">宮前光春</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/486" target="_blank" rel="noopener noreffer">富田祐弘</a></li>
+<li>音乐：<a href="https://bgm.lat/person/1008" target="_blank" rel="noopener noreffer">飛澤宏元</a></li>
+<li>演出：<a href="https://bgm.lat/person/2305" target="_blank" rel="noopener noreffer">片渕須直</a>、<a href="https://bgm.lat/person/692" target="_blank" rel="noopener noreffer">新房昭之</a></li>
+<li>脚本：<a href="https://bgm.lat/person/486" target="_blank" rel="noopener noreffer">富田祐弘</a></li>
+<li>分镜：<a href="https://bgm.lat/person/2305" target="_blank" rel="noopener noreffer">片渕須直</a>、<a href="https://bgm.lat/person/692" target="_blank" rel="noopener noreffer">新房昭之</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/6722" target="_blank" rel="noopener noreffer">遠藤正明</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/2265" target="_blank" rel="noopener noreffer">葦プロダクション</a></li>
+<li>製作：<a href="https://bgm.lat/person/985" target="_blank" rel="noopener noreffer">東宝</a></li>
+<li>原画：<a href="https://bgm.lat/person/1592" target="_blank" rel="noopener noreffer">安藤雅司</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/98" target="_blank" rel="noopener noreffer">田中英行</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -193,36 +218,36 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/97792" target="_blank" rel="noopener noreffer">佐罗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/97792" target="_blank" rel="noopener noreffer">佐罗</a></td>
 <td style="text-align:left">ゾロ、ドン·ディエゴ·ベガ、Don Diego de la Vega、ディエゴ、迪亚哥、快侠佐罗、苏洛、Zorro、快傑ゾロ</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3854" target="_blank" rel="noopener noreffer">関俊彦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3854" target="_blank" rel="noopener noreffer">関俊彦</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/97796" target="_blank" rel="noopener noreffer">洛丽塔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/97796" target="_blank" rel="noopener noreffer">洛丽塔</a></td>
 <td style="text-align:left">ロリタ・プリド、Lolita Prideaux、Rorita Purido</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4186" target="_blank" rel="noopener noreffer">川村万梨阿</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4186" target="_blank" rel="noopener noreffer">川村万梨阿</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/97797" target="_blank" rel="noopener noreffer">伯纳德</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/97797" target="_blank" rel="noopener noreffer">伯纳德</a></td>
 <td style="text-align:left">ベルナルド、Bernard、Berunarudo</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4205" target="_blank" rel="noopener noreffer">松本梨香</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4205" target="_blank" rel="noopener noreffer">松本梨香</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/97798" target="_blank" rel="noopener noreffer">雷蒙德上校</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/97798" target="_blank" rel="noopener noreffer">雷蒙德上校</a></td>
 <td style="text-align:left">レイモン、Captain Raymond</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4302" target="_blank" rel="noopener noreffer">小杉十郎太</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4302" target="_blank" rel="noopener noreffer">小杉十郎太</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bb/c3/97792_crt_2IIq3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7e/39/97796_crt_0PY15.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/33/1a/97797_crt_gWv66.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f5/e4/97798_crt_dL46z.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bb/c3/97792_crt_2IIq3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7e/39/97796_crt_0PY15.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/33/1a/97797_crt_gWv66.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f5/e4/97798_crt_dL46z.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -238,7 +263,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/10965" target="_blank" rel="noopener noreffer">佐罗的传说</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/10965" target="_blank" rel="noopener noreffer">佐罗的传说</a></td>
 <td style="text-align:left">1996-04-05</td>
 <td style="text-align:left">52</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss2296" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -270,8 +295,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/beast_wars/" class="prev" rel="prev" title="超能勇士"><i class="fas fa-angle-left fa-fw"></i>超能勇士</a>
-            <a href="/anime/conan/" class="next" rel="next" title="名侦探柯南">名侦探柯南<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/beast_wars/" class="prev" rel="prev" title="超能勇士"><i class="fas fa-angle-left fa-fw"></i>超能勇士</a><a href="/anime/conan/" class="next" rel="next" title="名侦探柯南">名侦探柯南<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

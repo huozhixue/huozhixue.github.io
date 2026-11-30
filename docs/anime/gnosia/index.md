@@ -1,7 +1,7 @@
 # 古诺希亚
 
 
-> <u>**[古诺希亚](https://bgm.tv/subject/526448)**</u>，又名：グノーシア、宇宙人狼、GNOSIA
+> <u>**[古诺希亚](https://bgm.lat/subject/526448)**</u>，又名：グノーシア、宇宙人狼、GNOSIA
 
 ## 简介
 
@@ -17,38 +17,38 @@
 
 
 **制作人员：**
-- 製作：[高橋祐馬](https://bgm.tv/person/31685)、[淀明子](https://bgm.tv/person/12056)、[照井健](https://bgm.tv/person/70059)、[TOKYO MX](https://bgm.tv/person/27644)、[日本BS放送](https://bgm.tv/person/28584)、[足立和紀](https://bgm.tv/person/56457)、[プチデポット](https://bgm.tv/person/41830)、[鳥羽洋典](https://bgm.tv/person/39868)、[三宅将典](https://bgm.tv/person/41510)、[PLAYISM](https://bgm.tv/person/30525)、[大和田智之](https://bgm.tv/person/42868)、[Q flavor](https://bgm.tv/person/71957)、[Aniplex](https://bgm.tv/person/645)、[岡田武士](https://bgm.tv/person/81249)、[外川明宏](https://bgm.tv/person/42827)、[清水博之](https://bgm.tv/person/30820)、[ムービック](https://bgm.tv/person/310)、[ドメリカ](https://bgm.tv/person/22501)
-- 音乐监督：[安谷屋光生](https://bgm.tv/person/49315)
-- 音乐制作人：[山内真治](https://bgm.tv/person/55080)
-- 制作协力：[NAMU Animation](https://bgm.tv/person/24355)
-- 3DCG：[寺田良介](https://bgm.tv/person/85131)
-- 动画制作：[ドメリカ](https://bgm.tv/person/22501)
-- 音乐制作：[ミラクル・バス](https://bgm.tv/person/29527)、[Aniplex](https://bgm.tv/person/645)
-- 制片人：[木村吉隆](https://bgm.tv/person/70762)
-- 音响：[スタジオマウス](https://bgm.tv/person/20894)
-- 音响监督：[納谷僚介](https://bgm.tv/person/13042)
-- 企画：[佐藤真紀](https://bgm.tv/person/8874)、[岩上敦宏](https://bgm.tv/person/5782)、[市川量也](https://bgm.tv/person/2778)
-- 主题歌演出：[ギガP](https://bgm.tv/person/9124)、[凛として時雨](https://bgm.tv/person/8346)、[MAISONdes](https://bgm.tv/person/48628)、[TeddyLoid](https://bgm.tv/person/10799)
-- 系列构成：[花田十輝](https://bgm.tv/person/262)
-- 音乐：[深澤秀行](https://bgm.tv/person/3217)
-- 分镜：[福島宏之](https://bgm.tv/person/1058)、[寺田良介](https://bgm.tv/person/85131)、[西澤晋](https://bgm.tv/person/316)
-- 脚本：[花田十輝](https://bgm.tv/person/262)
-- 导演：[市川量也](https://bgm.tv/person/2778)
-- 原作：[プチデポット](https://bgm.tv/person/41830)
-- 录音工作室：[スタジオマウス](https://bgm.tv/person/20894)
+- 製作：[高橋祐馬](https://bgm.lat/person/31685)、[淀明子](https://bgm.lat/person/12056)、[照井健](https://bgm.lat/person/70059)、[TOKYO MX](https://bgm.lat/person/27644)、[日本BS放送](https://bgm.lat/person/28584)、[足立和紀](https://bgm.lat/person/56457)、[プチデポット](https://bgm.lat/person/41830)、[鳥羽洋典](https://bgm.lat/person/39868)、[三宅将典](https://bgm.lat/person/41510)、[PLAYISM](https://bgm.lat/person/30525)、[大和田智之](https://bgm.lat/person/42868)、[Q flavor](https://bgm.lat/person/71957)、[Aniplex](https://bgm.lat/person/645)、[岡田武士](https://bgm.lat/person/81249)、[外川明宏](https://bgm.lat/person/42827)、[清水博之](https://bgm.lat/person/30820)、[ムービック](https://bgm.lat/person/310)、[ドメリカ](https://bgm.lat/person/22501)
+- 音乐监督：[安谷屋光生](https://bgm.lat/person/49315)
+- 音乐制作人：[山内真治](https://bgm.lat/person/55080)
+- 制作协力：[NAMU Animation](https://bgm.lat/person/24355)
+- 3DCG：[寺田良介](https://bgm.lat/person/85131)
+- 动画制作：[ドメリカ](https://bgm.lat/person/22501)
+- 音乐制作：[ミラクル・バス](https://bgm.lat/person/29527)、[Aniplex](https://bgm.lat/person/645)
+- 制片人：[木村吉隆](https://bgm.lat/person/70762)
+- 音响：[スタジオマウス](https://bgm.lat/person/20894)
+- 音响监督：[納谷僚介](https://bgm.lat/person/13042)
+- 企画：[佐藤真紀](https://bgm.lat/person/8874)、[岩上敦宏](https://bgm.lat/person/5782)、[市川量也](https://bgm.lat/person/2778)
+- 主题歌演出：[ギガP](https://bgm.lat/person/9124)、[凛として時雨](https://bgm.lat/person/8346)、[MAISONdes](https://bgm.lat/person/48628)、[TeddyLoid](https://bgm.lat/person/10799)
+- 系列构成：[花田十輝](https://bgm.lat/person/262)
+- 音乐：[深澤秀行](https://bgm.lat/person/3217)
+- 分镜：[福島宏之](https://bgm.lat/person/1058)、[寺田良介](https://bgm.lat/person/85131)、[西澤晋](https://bgm.lat/person/316)
+- 脚本：[花田十輝](https://bgm.lat/person/262)
+- 导演：[市川量也](https://bgm.lat/person/2778)
+- 原作：[プチデポット](https://bgm.lat/person/41830)
+- 录音工作室：[スタジオマウス](https://bgm.lat/person/20894)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [塞思](https://bgm.tv/character/91523) | セツ、Setsu、セツ、セツ、Setsu | 汎 | [長谷川育美](https://bgm.tv/person/30858) |
-| 2 | [SQ](https://bgm.tv/character/91524) |  | 女 | [鬼頭明里](https://bgm.tv/person/19339) |
-| 3 | [拉琪奥](https://bgm.tv/character/91527) | ラキオ、Raqio、Racio | 汎 | [七海ひろき](https://bgm.tv/person/14221) |
-| 4 | [吉娜](https://bgm.tv/character/91528) | ジナ、Gina、ジナ、ジナ、Jina | 女 | [瀬戸麻沙美](https://bgm.tv/person/5766) |
-| 5 | [史戴拉](https://bgm.tv/character/91530) | ステラ、Stella、ステラ、ステラ | 女 | [早見沙織](https://bgm.tv/person/4895) |
-| 6 | [乔纳斯](https://bgm.tv/character/91531) | ジョナス | 男 | [津田健次郎](https://bgm.tv/person/3977) |
-| 7 | [柯梅特](https://bgm.tv/character/91532) | コメット | 女 | [佐倉綾音](https://bgm.tv/person/5745) |
-| 8 | [希皮](https://bgm.tv/character/91534) | シピ | 男 | [中村悠一](https://bgm.tv/person/4724) |
+| 1 | [塞思](https://bgm.lat/character/91523) | セツ、Setsu、セツ、セツ、Setsu | 汎 | [長谷川育美](https://bgm.lat/person/30858) |
+| 2 | [SQ](https://bgm.lat/character/91524) |  | 女 | [鬼頭明里](https://bgm.lat/person/19339) |
+| 3 | [拉琪奥](https://bgm.lat/character/91527) | ラキオ、Raqio、Racio | 汎 | [七海ひろき](https://bgm.lat/person/14221) |
+| 4 | [吉娜](https://bgm.lat/character/91528) | ジナ、Gina、ジナ、ジナ、Jina | 女 | [瀬戸麻沙美](https://bgm.lat/person/5766) |
+| 5 | [史戴拉](https://bgm.lat/character/91530) | ステラ、Stella、ステラ、ステラ | 女 | [早見沙織](https://bgm.lat/person/4895) |
+| 6 | [乔纳斯](https://bgm.lat/character/91531) | ジョナス | 男 | [津田健次郎](https://bgm.lat/person/3977) |
+| 7 | [柯梅特](https://bgm.lat/character/91532) | コメット | 女 | [佐倉綾音](https://bgm.lat/person/5745) |
+| 8 | [希皮](https://bgm.lat/character/91534) | シピ | 男 | [中村悠一](https://bgm.lat/person/4724) |
 
 {{< slide "ab/0b/91523_crt_voqqV,f2/c3/91524_crt_3Q001,b2/bf/91527_crt_qSWoQ,53/63/91528_crt_r6D2w,37/68/91530_crt_0o7ko,f6/98/91531_crt_xaV3c,a9/d4/91532_crt_L8G1G,65/2d/91534_crt_ptJGt" >}}
 
@@ -56,7 +56,7 @@
 
 |     | 系列名                                   | 首播时间       | 话数/时长 | 观看地址                                                         |
 | :-- | :------------------------------------ | :--------- | :---- | :----------------------------------------------------------- |
-| 1   | [古诺希亚](https://bgm.tv/subject/526448) | 2025-10-11 | 21    | [kkys01](https://www.kkys01.com/play/306018-41-2462135.html) |
+| 1   | [古诺希亚](https://bgm.lat/subject/526448) | 2025-10-11 | 21    | [kkys01](https://www.kkys01.com/play/306018-41-2462135.html) |
 
 <!--
 

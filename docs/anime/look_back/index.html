@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -169,7 +194,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/480441" target="_blank" rel="noopener noreffer">蓦然回首</a></strong></u>，又名：ルックバック、Look Back、Look Back -驀然回首-</p>
+<p><u><strong><a href="https://bgm.lat/subject/480441" target="_blank" rel="noopener noreffer">蓦然回首</a></strong></u>，又名：ルックバック、Look Back、Look Back -驀然回首-</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>在年级报纸上连载着四格漫画的小学四年级学生藤野。被同班同学高度评价、对自己的画工抱有绝对的自信的藤野，她在某天看到了不去上学的同级生京本于年级报纸上首次发表的4格漫画，并对其高超的画工感到震惊。从那时起，只顾着继续专心画漫画的藤野被完全无法企及的与京本之间的画工差距所压倒、放弃了画漫画的念头。</p>
@@ -177,34 +202,34 @@
 <p>以曾经一度放弃画漫画为契机的京本与这次一起开始画漫画的藤野。将两名少女联系在一起的，是她们对于漫画的执着。然而在某天，却发生了粉碎一切的事件……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>友情協力：<a href="https://bgm.tv/person/45090" target="_blank" rel="noopener noreffer">鈴木麻里</a>、<a href="https://bgm.tv/person/13116" target="_blank" rel="noopener noreffer">大薮芳広</a></li>
-<li>动画制片人：<a href="https://bgm.tv/person/43573" target="_blank" rel="noopener noreffer">永野優希</a></li>
-<li>摄影：<a href="https://bgm.tv/person/33300" target="_blank" rel="noopener noreffer">T2 Studio</a></li>
-<li>协力：<a href="https://bgm.tv/person/48674" target="_blank" rel="noopener noreffer">細野修平</a>、<a href="https://bgm.tv/person/18789" target="_blank" rel="noopener noreffer">森公美子</a>、<a href="https://bgm.tv/person/20087" target="_blank" rel="noopener noreffer">Sound City Studio</a>、<a href="https://bgm.tv/person/18167" target="_blank" rel="noopener noreffer">少年ジャンプ＋</a>、<a href="https://bgm.tv/person/20075" target="_blank" rel="noopener noreffer">青葉台スタジオ</a>、<a href="https://bgm.tv/person/70586" target="_blank" rel="noopener noreffer">MGM</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/43572" target="_blank" rel="noopener noreffer">Studio DURIAN</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/14945" target="_blank" rel="noopener noreffer">avex pictures</a></li>
-<li>联合制片人：<a href="https://bgm.tv/person/36263" target="_blank" rel="noopener noreffer">木田和哉</a></li>
-<li>制片人：<a href="https://bgm.tv/person/48635" target="_blank" rel="noopener noreffer">林士平</a>、<a href="https://bgm.tv/person/53412" target="_blank" rel="noopener noreffer">松村一人</a>、<a href="https://bgm.tv/person/43070" target="_blank" rel="noopener noreffer">大山良</a></li>
-<li>执行制片人：<a href="https://bgm.tv/person/37908" target="_blank" rel="noopener noreffer">大好誠</a></li>
-<li>补间动画：<a href="https://bgm.tv/person/63783" target="_blank" rel="noopener noreffer">坂本遥紀</a>、<a href="https://bgm.tv/person/12593" target="_blank" rel="noopener noreffer">押山清高</a>、<a href="https://bgm.tv/person/17957" target="_blank" rel="noopener noreffer">秦綾子</a>、<a href="https://bgm.tv/person/2177" target="_blank" rel="noopener noreffer">井上俊之</a>、<a href="https://bgm.tv/person/59558" target="_blank" rel="noopener noreffer">上田咲紀</a>、<a href="https://bgm.tv/person/33924" target="_blank" rel="noopener noreffer">新沼拓也</a>、<a href="https://bgm.tv/person/2045" target="_blank" rel="noopener noreffer">小原秀一</a>、<a href="https://bgm.tv/person/12610" target="_blank" rel="noopener noreffer">北田勝彦</a></li>
-<li>音响：<a href="https://bgm.tv/person/1285" target="_blank" rel="noopener noreffer">東北新社</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/2577" target="_blank" rel="noopener noreffer">木村絵理子</a></li>
-<li>製作：<a href="https://bgm.tv/person/14945" target="_blank" rel="noopener noreffer">avex pictures</a>、<a href="https://bgm.tv/person/12593" target="_blank" rel="noopener noreffer">押山清高</a>、<a href="https://bgm.tv/person/43572" target="_blank" rel="noopener noreffer">Studio DURIAN</a>、<a href="https://bgm.tv/person/2857" target="_blank" rel="noopener noreffer">勝股英夫</a>、<a href="https://bgm.tv/person/38447" target="_blank" rel="noopener noreffer">瓶子吉久</a>、<a href="https://bgm.tv/person/1307" target="_blank" rel="noopener noreffer">集英社</a>、<a href="https://bgm.tv/person/48710" target="_blank" rel="noopener noreffer">飯泉朝一</a>、<a href="https://bgm.tv/person/59825" target="_blank" rel="noopener noreffer">Amazon MGM Studios</a></li>
-<li>企画：<a href="https://bgm.tv/person/43070" target="_blank" rel="noopener noreffer">大山良</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/9572" target="_blank" rel="noopener noreffer">Haruka Nakamura</a></li>
-<li>主题歌编曲：<a href="https://bgm.tv/person/9572" target="_blank" rel="noopener noreffer">Haruka Nakamura</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/23031" target="_blank" rel="noopener noreffer">廣瀬清志</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/28646" target="_blank" rel="noopener noreffer">劉雨軒</a>、<a href="https://bgm.tv/person/11748" target="_blank" rel="noopener noreffer">金子雄司</a>、<a href="https://bgm.tv/person/11681" target="_blank" rel="noopener noreffer">男鹿和雄</a>、<a href="https://bgm.tv/person/14773" target="_blank" rel="noopener noreffer">大野広司</a>、<a href="https://bgm.tv/person/11362" target="_blank" rel="noopener noreffer">串田達也</a></li>
-<li>第二原画：<a href="https://bgm.tv/person/2176" target="_blank" rel="noopener noreffer">小西賢一</a>、<a href="https://bgm.tv/person/12524" target="_blank" rel="noopener noreffer">小島崇史</a></li>
-<li>原画：<a href="https://bgm.tv/person/12610" target="_blank" rel="noopener noreffer">北田勝彦</a>、<a href="https://bgm.tv/person/2177" target="_blank" rel="noopener noreffer">井上俊之</a>、<a href="https://bgm.tv/person/33924" target="_blank" rel="noopener noreffer">新沼拓也</a>、<a href="https://bgm.tv/person/12593" target="_blank" rel="noopener noreffer">押山清高</a>、<a href="https://bgm.tv/person/17957" target="_blank" rel="noopener noreffer">秦綾子</a>、<a href="https://bgm.tv/person/2045" target="_blank" rel="noopener noreffer">小原秀一</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/14378" target="_blank" rel="noopener noreffer">出水田和人</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
-<li>音乐：<a href="https://bgm.tv/person/9572" target="_blank" rel="noopener noreffer">Haruka Nakamura</a></li>
-<li>分镜：<a href="https://bgm.tv/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
-<li>脚本：<a href="https://bgm.tv/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
-<li>导演：<a href="https://bgm.tv/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
-<li>原作：<a href="https://bgm.tv/person/23155" target="_blank" rel="noopener noreffer">藤本タツキ</a></li>
+<li>友情協力：<a href="https://bgm.lat/person/45090" target="_blank" rel="noopener noreffer">鈴木麻里</a>、<a href="https://bgm.lat/person/13116" target="_blank" rel="noopener noreffer">大薮芳広</a></li>
+<li>动画制片人：<a href="https://bgm.lat/person/43573" target="_blank" rel="noopener noreffer">永野優希</a></li>
+<li>摄影：<a href="https://bgm.lat/person/33300" target="_blank" rel="noopener noreffer">T2 Studio</a></li>
+<li>协力：<a href="https://bgm.lat/person/48674" target="_blank" rel="noopener noreffer">細野修平</a>、<a href="https://bgm.lat/person/18789" target="_blank" rel="noopener noreffer">森公美子</a>、<a href="https://bgm.lat/person/20087" target="_blank" rel="noopener noreffer">Sound City Studio</a>、<a href="https://bgm.lat/person/18167" target="_blank" rel="noopener noreffer">少年ジャンプ＋</a>、<a href="https://bgm.lat/person/20075" target="_blank" rel="noopener noreffer">青葉台スタジオ</a>、<a href="https://bgm.lat/person/70586" target="_blank" rel="noopener noreffer">MGM</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/43572" target="_blank" rel="noopener noreffer">Studio DURIAN</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/14945" target="_blank" rel="noopener noreffer">avex pictures</a></li>
+<li>联合制片人：<a href="https://bgm.lat/person/36263" target="_blank" rel="noopener noreffer">木田和哉</a></li>
+<li>制片人：<a href="https://bgm.lat/person/48635" target="_blank" rel="noopener noreffer">林士平</a>、<a href="https://bgm.lat/person/53412" target="_blank" rel="noopener noreffer">松村一人</a>、<a href="https://bgm.lat/person/43070" target="_blank" rel="noopener noreffer">大山良</a></li>
+<li>执行制片人：<a href="https://bgm.lat/person/37908" target="_blank" rel="noopener noreffer">大好誠</a></li>
+<li>补间动画：<a href="https://bgm.lat/person/63783" target="_blank" rel="noopener noreffer">坂本遥紀</a>、<a href="https://bgm.lat/person/12593" target="_blank" rel="noopener noreffer">押山清高</a>、<a href="https://bgm.lat/person/17957" target="_blank" rel="noopener noreffer">秦綾子</a>、<a href="https://bgm.lat/person/2177" target="_blank" rel="noopener noreffer">井上俊之</a>、<a href="https://bgm.lat/person/59558" target="_blank" rel="noopener noreffer">上田咲紀</a>、<a href="https://bgm.lat/person/33924" target="_blank" rel="noopener noreffer">新沼拓也</a>、<a href="https://bgm.lat/person/2045" target="_blank" rel="noopener noreffer">小原秀一</a>、<a href="https://bgm.lat/person/12610" target="_blank" rel="noopener noreffer">北田勝彦</a></li>
+<li>音响：<a href="https://bgm.lat/person/1285" target="_blank" rel="noopener noreffer">東北新社</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/2577" target="_blank" rel="noopener noreffer">木村絵理子</a></li>
+<li>製作：<a href="https://bgm.lat/person/14945" target="_blank" rel="noopener noreffer">avex pictures</a>、<a href="https://bgm.lat/person/12593" target="_blank" rel="noopener noreffer">押山清高</a>、<a href="https://bgm.lat/person/43572" target="_blank" rel="noopener noreffer">Studio DURIAN</a>、<a href="https://bgm.lat/person/2857" target="_blank" rel="noopener noreffer">勝股英夫</a>、<a href="https://bgm.lat/person/38447" target="_blank" rel="noopener noreffer">瓶子吉久</a>、<a href="https://bgm.lat/person/1307" target="_blank" rel="noopener noreffer">集英社</a>、<a href="https://bgm.lat/person/48710" target="_blank" rel="noopener noreffer">飯泉朝一</a>、<a href="https://bgm.lat/person/59825" target="_blank" rel="noopener noreffer">Amazon MGM Studios</a></li>
+<li>企画：<a href="https://bgm.lat/person/43070" target="_blank" rel="noopener noreffer">大山良</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/9572" target="_blank" rel="noopener noreffer">Haruka Nakamura</a></li>
+<li>主题歌编曲：<a href="https://bgm.lat/person/9572" target="_blank" rel="noopener noreffer">Haruka Nakamura</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/23031" target="_blank" rel="noopener noreffer">廣瀬清志</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/28646" target="_blank" rel="noopener noreffer">劉雨軒</a>、<a href="https://bgm.lat/person/11748" target="_blank" rel="noopener noreffer">金子雄司</a>、<a href="https://bgm.lat/person/11681" target="_blank" rel="noopener noreffer">男鹿和雄</a>、<a href="https://bgm.lat/person/14773" target="_blank" rel="noopener noreffer">大野広司</a>、<a href="https://bgm.lat/person/11362" target="_blank" rel="noopener noreffer">串田達也</a></li>
+<li>第二原画：<a href="https://bgm.lat/person/2176" target="_blank" rel="noopener noreffer">小西賢一</a>、<a href="https://bgm.lat/person/12524" target="_blank" rel="noopener noreffer">小島崇史</a></li>
+<li>原画：<a href="https://bgm.lat/person/12610" target="_blank" rel="noopener noreffer">北田勝彦</a>、<a href="https://bgm.lat/person/2177" target="_blank" rel="noopener noreffer">井上俊之</a>、<a href="https://bgm.lat/person/33924" target="_blank" rel="noopener noreffer">新沼拓也</a>、<a href="https://bgm.lat/person/12593" target="_blank" rel="noopener noreffer">押山清高</a>、<a href="https://bgm.lat/person/17957" target="_blank" rel="noopener noreffer">秦綾子</a>、<a href="https://bgm.lat/person/2045" target="_blank" rel="noopener noreffer">小原秀一</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/14378" target="_blank" rel="noopener noreffer">出水田和人</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
+<li>音乐：<a href="https://bgm.lat/person/9572" target="_blank" rel="noopener noreffer">Haruka Nakamura</a></li>
+<li>分镜：<a href="https://bgm.lat/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
+<li>脚本：<a href="https://bgm.lat/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
+<li>导演：<a href="https://bgm.lat/person/12593" target="_blank" rel="noopener noreffer">押山清高</a></li>
+<li>原作：<a href="https://bgm.lat/person/23155" target="_blank" rel="noopener noreffer">藤本タツキ</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -220,22 +245,22 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/106397" target="_blank" rel="noopener noreffer">藤野步</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/106397" target="_blank" rel="noopener noreffer">藤野步</a></td>
 <td style="text-align:left">藤野歩、藤野キョウ、Fujino Ayumu</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/62008" target="_blank" rel="noopener noreffer">河合優実</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/62008" target="_blank" rel="noopener noreffer">河合優実</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/106398" target="_blank" rel="noopener noreffer">京本</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/106398" target="_blank" rel="noopener noreffer">京本</a></td>
 <td style="text-align:left">Kyomoto</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/62009" target="_blank" rel="noopener noreffer">吉田美月喜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/62009" target="_blank" rel="noopener noreffer">吉田美月喜</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/50/71/106397_crt_5AZwT.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/92/90/106398_crt_TIx8s.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/50/71/106397_crt_5AZwT.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/92/90/106398_crt_TIx8s.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -251,7 +276,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/480441" target="_blank" rel="noopener noreffer">蓦然回首</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/480441" target="_blank" rel="noopener noreffer">蓦然回首</a></td>
 <td style="text-align:left">2024-06-28</td>
 <td style="text-align:left">58分钟、75分钟（加访谈版）</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/238091-32-900073.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -294,8 +319,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/alya_sometimes_hides_her_feelings_in_russian/" class="prev" rel="prev" title="不时轻声地以俄语遮羞的邻座艾莉同学"><i class="fas fa-angle-left fa-fw"></i>不时轻声地以俄语遮羞的邻座艾莉同学</a>
-            <a href="/anime/kaijuu_8_gou/" class="next" rel="next" title="怪兽8号">怪兽8号<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/alya_sometimes_hides_her_feelings_in_russian/" class="prev" rel="prev" title="不时轻声地以俄语遮羞的邻座艾莉同学"><i class="fas fa-angle-left fa-fw"></i>不时轻声地以俄语遮羞的邻座艾莉同学</a><a href="/anime/kaijuu_8_gou/" class="next" rel="next" title="怪兽8号">怪兽8号<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

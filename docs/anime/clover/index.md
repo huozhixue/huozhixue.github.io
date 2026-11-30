@@ -1,7 +1,7 @@
 # 三叶草
 
 
-> <u>**[三叶草](https://bgm.tv/subject/18575)**</u>，又名：CLOVER
+> <u>**[三叶草](https://bgm.lat/subject/18575)**</u>，又名：CLOVER
 
 ## 简介
 
@@ -11,25 +11,25 @@
 
 
 **制作人员：**
-- 企画：[渡辺繁](https://bgm.tv/person/655)
-- 作画监督：[結城信輝](https://bgm.tv/person/479)
-- 美术监督：[山本二三](https://bgm.tv/person/3471)
-- 人物设定：[結城信輝](https://bgm.tv/person/479)
-- 音乐：[橋本一子](https://bgm.tv/person/45)
-- 演出：[松尾衡](https://bgm.tv/person/2567)
-- 动画制作：[MADHOUSE](https://bgm.tv/person/603)
-- 动画制片人：[諸澤昌男](https://bgm.tv/person/2179)
-- 色彩设计：[橋本賢](https://bgm.tv/person/2073)
-- 原作：[CLAMP](https://bgm.tv/person/39)
-- 导演：[高坂希太郎](https://bgm.tv/person/1665)
-- 製作：[バンダイビジュアル](https://bgm.tv/person/56)
+- 企画：[渡辺繁](https://bgm.lat/person/655)
+- 作画监督：[結城信輝](https://bgm.lat/person/479)
+- 美术监督：[山本二三](https://bgm.lat/person/3471)
+- 人物设定：[結城信輝](https://bgm.lat/person/479)
+- 音乐：[橋本一子](https://bgm.lat/person/45)
+- 演出：[松尾衡](https://bgm.lat/person/2567)
+- 动画制作：[MADHOUSE](https://bgm.lat/person/603)
+- 动画制片人：[諸澤昌男](https://bgm.lat/person/2179)
+- 色彩设计：[橋本賢](https://bgm.lat/person/2073)
+- 原作：[CLAMP](https://bgm.lat/person/39)
+- 导演：[高坂希太郎](https://bgm.lat/person/1665)
+- 製作：[バンダイビジュアル](https://bgm.lat/person/56)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [素](https://bgm.tv/character/16551) | スウ、Suu | 女 | [坂本真綾](https://bgm.tv/person/3877) |
-| 2 | [蓝](https://bgm.tv/character/115901) | 藍、Ran、らん | 男 | [谷山紀章](https://bgm.tv/person/4678) |
+| 1 | [素](https://bgm.lat/character/16551) | スウ、Suu | 女 | [坂本真綾](https://bgm.lat/person/3877) |
+| 2 | [蓝](https://bgm.lat/character/115901) | 藍、Ran、らん | 男 | [谷山紀章](https://bgm.lat/person/4678) |
 
 {{< slide "5f/4b/16551_crt_Nzw35,2e/4a/115901_crt_6PxqX" >}}
 
@@ -37,7 +37,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[三叶草](https://bgm.tv/subject/18575)| 1999-08-21 | 06:35 | [bilibili](https://www.bilibili.com/video/BV1Bs411Y7GC)  |
+| 1 |[三叶草](https://bgm.lat/subject/18575)| 1999-08-21 | 06:35 | [bilibili](https://www.bilibili.com/video/BV1Bs411Y7GC)  |
 
 
 ## MAD

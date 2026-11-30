@@ -142,6 +142,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -176,7 +201,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/10857" target="_blank" rel="noopener noreffer">来自虞美人之坡</a></strong></u>，又名：コクリコ坂から、来自红花坂、紅花坂上的海、From Up On Poppy Hill、虞美人盛开的山坡</p>
+<p><u><strong><a href="https://bgm.lat/subject/10857" target="_blank" rel="noopener noreffer">来自虞美人之坡</a></strong></u>，又名：コクリコ坂から、来自红花坂、紅花坂上的海、From Up On Poppy Hill、虞美人盛开的山坡</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>1963年，日本横滨。在可以望见海港的小山丘上，松崎家的三姐弟居住于此。她们的父亲亡故，母亲又忙于工作，16岁的长女松崎海不仅肩负起照顾弟弟妹妹的重任，还要负责照料寄宿于家中的客人们的起居。每天早晨，松崎海面朝大海，为过往的船只升起信号旗，衷心祈愿平安航行。乘坐拖船上学的17岁男孩风间俊，每日见证着信号旗迎风飞舞。</p>
@@ -186,23 +211,23 @@
 战争的残酷，战后的混乱，以及父辈们的爱恋周转，无不左右着海和俊的未来。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>制片人：<a href="https://bgm.tv/person/2215" target="_blank" rel="noopener noreffer">鈴木敏夫</a></li>
-<li>配音监督：<a href="https://bgm.tv/person/2577" target="_blank" rel="noopener noreffer">木村絵理子</a></li>
-<li>企画：<a href="https://bgm.tv/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
-<li>助理制片协调：<a href="https://bgm.tv/person/15786" target="_blank" rel="noopener noreffer">居村健治</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/4771" target="_blank" rel="noopener noreffer">手嶌葵</a></li>
-<li>原画：<a href="https://bgm.tv/person/11680" target="_blank" rel="noopener noreffer">二木真希子</a>、<a href="https://bgm.tv/person/21472" target="_blank" rel="noopener noreffer">山森英司</a>、<a href="https://bgm.tv/person/2068" target="_blank" rel="noopener noreffer">賀川愛</a>、<a href="https://bgm.tv/person/3075" target="_blank" rel="noopener noreffer">青山浩行</a>、<a href="https://bgm.tv/person/1383" target="_blank" rel="noopener noreffer">本田雄</a>、<a href="https://bgm.tv/person/3426" target="_blank" rel="noopener noreffer">橋本敬史</a>、<a href="https://bgm.tv/person/11679" target="_blank" rel="noopener noreffer">田中敦子</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/1044" target="_blank" rel="noopener noreffer">奥井敦</a></li>
-<li>音响：<a href="https://bgm.tv/person/15476" target="_blank" rel="noopener noreffer">笠松広司</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/1417" target="_blank" rel="noopener noreffer">山下明彦</a>、<a href="https://bgm.tv/person/1665" target="_blank" rel="noopener noreffer">高坂希太郎</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/15473" target="_blank" rel="noopener noreffer">吉田昇</a>、<a href="https://bgm.tv/person/29125" target="_blank" rel="noopener noreffer">髙松洋平</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/2109" target="_blank" rel="noopener noreffer">近藤勝也</a></li>
-<li>音乐：<a href="https://bgm.tv/person/8000" target="_blank" rel="noopener noreffer">武部聡志</a></li>
-<li>脚本：<a href="https://bgm.tv/person/15340" target="_blank" rel="noopener noreffer">丹羽圭子</a>、<a href="https://bgm.tv/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
-<li>导演：<a href="https://bgm.tv/person/3098" target="_blank" rel="noopener noreffer">宮崎吾朗</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/2216" target="_blank" rel="noopener noreffer">スタジオジブリ</a></li>
-<li>演出助理：<a href="https://bgm.tv/person/23560" target="_blank" rel="noopener noreffer">仲澤慎太郎</a></li>
-<li>製作：<a href="https://bgm.tv/person/60290" target="_blank" rel="noopener noreffer">島谷能成</a>、<a href="https://bgm.tv/person/61420" target="_blank" rel="noopener noreffer">高橋雅美</a>、<a href="https://bgm.tv/person/59570" target="_blank" rel="noopener noreffer">塚越隆行</a>、<a href="https://bgm.tv/person/61544" target="_blank" rel="noopener noreffer">星野康二</a></li>
+<li>制片人：<a href="https://bgm.lat/person/2215" target="_blank" rel="noopener noreffer">鈴木敏夫</a></li>
+<li>配音监督：<a href="https://bgm.lat/person/2577" target="_blank" rel="noopener noreffer">木村絵理子</a></li>
+<li>企画：<a href="https://bgm.lat/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
+<li>助理制片协调：<a href="https://bgm.lat/person/15786" target="_blank" rel="noopener noreffer">居村健治</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/4771" target="_blank" rel="noopener noreffer">手嶌葵</a></li>
+<li>原画：<a href="https://bgm.lat/person/11680" target="_blank" rel="noopener noreffer">二木真希子</a>、<a href="https://bgm.lat/person/21472" target="_blank" rel="noopener noreffer">山森英司</a>、<a href="https://bgm.lat/person/2068" target="_blank" rel="noopener noreffer">賀川愛</a>、<a href="https://bgm.lat/person/3075" target="_blank" rel="noopener noreffer">青山浩行</a>、<a href="https://bgm.lat/person/1383" target="_blank" rel="noopener noreffer">本田雄</a>、<a href="https://bgm.lat/person/3426" target="_blank" rel="noopener noreffer">橋本敬史</a>、<a href="https://bgm.lat/person/11679" target="_blank" rel="noopener noreffer">田中敦子</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/1044" target="_blank" rel="noopener noreffer">奥井敦</a></li>
+<li>音响：<a href="https://bgm.lat/person/15476" target="_blank" rel="noopener noreffer">笠松広司</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/1417" target="_blank" rel="noopener noreffer">山下明彦</a>、<a href="https://bgm.lat/person/1665" target="_blank" rel="noopener noreffer">高坂希太郎</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/15473" target="_blank" rel="noopener noreffer">吉田昇</a>、<a href="https://bgm.lat/person/29125" target="_blank" rel="noopener noreffer">髙松洋平</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/2109" target="_blank" rel="noopener noreffer">近藤勝也</a></li>
+<li>音乐：<a href="https://bgm.lat/person/8000" target="_blank" rel="noopener noreffer">武部聡志</a></li>
+<li>脚本：<a href="https://bgm.lat/person/15340" target="_blank" rel="noopener noreffer">丹羽圭子</a>、<a href="https://bgm.lat/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
+<li>导演：<a href="https://bgm.lat/person/3098" target="_blank" rel="noopener noreffer">宮崎吾朗</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/2216" target="_blank" rel="noopener noreffer">スタジオジブリ</a></li>
+<li>演出助理：<a href="https://bgm.lat/person/23560" target="_blank" rel="noopener noreffer">仲澤慎太郎</a></li>
+<li>製作：<a href="https://bgm.lat/person/60290" target="_blank" rel="noopener noreffer">島谷能成</a>、<a href="https://bgm.lat/person/61420" target="_blank" rel="noopener noreffer">高橋雅美</a>、<a href="https://bgm.lat/person/59570" target="_blank" rel="noopener noreffer">塚越隆行</a>、<a href="https://bgm.lat/person/61544" target="_blank" rel="noopener noreffer">星野康二</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -218,7 +243,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/10857" target="_blank" rel="noopener noreffer">来自虞美人之坡</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/10857" target="_blank" rel="noopener noreffer">来自虞美人之坡</a></td>
 <td style="text-align:left">2011-07-16</td>
 <td style="text-align:left">1:30:51</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/39920-4-369574.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -250,8 +275,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/carnival_phantasm/" class="prev" rel="prev" title="幻想嘉年华"><i class="fas fa-angle-left fa-fw"></i>幻想嘉年华</a>
-            <a href="/anime/penguin_drum/" class="next" rel="next" title="回转企鹅罐">回转企鹅罐<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/carnival_phantasm/" class="prev" rel="prev" title="幻想嘉年华"><i class="fas fa-angle-left fa-fw"></i>幻想嘉年华</a><a href="/anime/penguin_drum/" class="next" rel="next" title="回转企鹅罐">回转企鹅罐<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

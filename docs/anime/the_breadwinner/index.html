@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -150,10 +175,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg, https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/fd/8d/221994_5WY55.jpg?x=1"
         title="塔利班残酷统治下的阿富汗，平民百姓尤其是女性过着水深火热犹如地狱一般的生活。倔强的小女孩帕瓦娜（莎拉·乔德利 Saara Chaudry 配音）随父亲（Ali Rizvi Badshah 配音）外出挣钱养家，不仅目睹了父亲被昔日的学生辱骂羞辱，更和家人目击了父亲遭到非法逮捕的一幕。家中有病弱的母亲、成年的姐姐以及嗷嗷待哺的弟弟，年幼的帕瓦娜只能剪去秀发，伪装成男孩走出家门，踏上生死未卜的养家之路。在此过程中，她遇到了同样扮成男孩的昔日伙伴，也与一名沉默魁梧的塔利班分子成为朋友。当战争的阴影再度逼近时，帕瓦娜想方设法要找到下落不明的父亲，将他带回家中……  
 
 本片根据黛博拉·艾里斯的同名小说改编。" /></div><div class="details toc" id="toc-static"  kept="">
@@ -168,15 +193,15 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/221994" target="_blank" rel="noopener noreffer">养家之人</a></strong></u>，又名：The Breadwinner、养家的人、持家小木兰</p>
+<p><u><strong><a href="https://bgm.lat/subject/221994" target="_blank" rel="noopener noreffer">养家之人</a></strong></u>，又名：The Breadwinner、养家的人、持家小木兰</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>塔利班残酷统治下的阿富汗，平民百姓尤其是女性过着水深火热犹如地狱一般的生活。倔强的小女孩帕瓦娜（莎拉·乔德利 Saara Chaudry 配音）随父亲（Ali Rizvi Badshah 配音）外出挣钱养家，不仅目睹了父亲被昔日的学生辱骂羞辱，更和家人目击了父亲遭到非法逮捕的一幕。家中有病弱的母亲、成年的姐姐以及嗷嗷待哺的弟弟，年幼的帕瓦娜只能剪去秀发，伪装成男孩走出家门，踏上生死未卜的养家之路。在此过程中，她遇到了同样扮成男孩的昔日伙伴，也与一名沉默魁梧的塔利班分子成为朋友。当战争的阴影再度逼近时，帕瓦娜想方设法要找到下落不明的父亲，将他带回家中……</p>
 <p>本片根据黛博拉·艾里斯的同名小说改编。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>制片人：<a href="https://bgm.tv/person/33502" target="_blank" rel="noopener noreffer">Angelina Jolie</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/48067" target="_blank" rel="noopener noreffer">Cartoon Saloon</a></li>
+<li>制片人：<a href="https://bgm.lat/person/33502" target="_blank" rel="noopener noreffer">Angelina Jolie</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/48067" target="_blank" rel="noopener noreffer">Cartoon Saloon</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -192,7 +217,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/221994" target="_blank" rel="noopener noreffer">养家之人</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/221994" target="_blank" rel="noopener noreffer">养家之人</a></td>
 <td style="text-align:left">2017-09-08</td>
 <td style="text-align:left">01:32:55</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/18189-4-118153.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -224,8 +249,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/juni_taisen/" class="prev" rel="prev" title="十二大战"><i class="fas fa-angle-left fa-fw"></i>十二大战</a>
-            <a href="/anime/fireworks/" class="next" rel="next" title="烟花">烟花<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/juni_taisen/" class="prev" rel="prev" title="十二大战"><i class="fas fa-angle-left fa-fw"></i>十二大战</a><a href="/anime/fireworks/" class="next" rel="next" title="烟花">烟花<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -1,7 +1,7 @@
 # 小门神
 
 
-> <u>**[小门神](https://bgm.tv/subject/130747)**</u>，又名：Little Door Gods
+> <u>**[小门神](https://bgm.lat/subject/130747)**</u>，又名：Little Door Gods
 
 ## 简介
 
@@ -10,13 +10,13 @@
 门神神荼和郁垒是两兄弟。因为近年人间不再关注神仙，神界经济萧条，门神、土地爷、八仙等等小神们面临下岗失业的危险。门神郁垒决定去人间，做一番惊天动地的事情，证明门神的价值。郁垒和神荼先后来到人间，遇到了小镇上的单亲母女小英和雨儿，之后发生了一系列意想不到的有趣惊险故事……
 
 **制作人员：**
-- 制片人：[于洲](https://bgm.tv/person/61903)
-- 配音监督：[陈家恒](https://bgm.tv/person/38518)
-- 製作：[阿里影业](https://bgm.tv/person/59699)、[追光动画](https://bgm.tv/person/23763)、[企鹅影视](https://bgm.tv/person/32042)
-- 剪辑：[赵霁](https://bgm.tv/person/46122)
-- 脚本：[王微](https://bgm.tv/person/47797)
-- 导演：[王微](https://bgm.tv/person/47797)
-- 动画制作：[追光动画](https://bgm.tv/person/23763)
+- 制片人：[于洲](https://bgm.lat/person/61903)
+- 配音监督：[陈家恒](https://bgm.lat/person/38518)
+- 製作：[阿里影业](https://bgm.lat/person/59699)、[追光动画](https://bgm.lat/person/23763)、[企鹅影视](https://bgm.lat/person/32042)
+- 剪辑：[赵霁](https://bgm.lat/person/46122)
+- 脚本：[王微](https://bgm.lat/person/47797)
+- 导演：[王微](https://bgm.lat/person/47797)
+- 动画制作：[追光动画](https://bgm.lat/person/23763)
 
 
 
@@ -24,7 +24,7 @@
 
 |     | 系列名 | 首播时间       | 话数/时长 | 观看地址                                                  |
 | :-- | :-- | :--------- | :---- | :---------------------------------------------------- |
-| 1   |[小门神](https://bgm.tv/subject/130747)| 2016-01-01 | 1     | [keke1](https://www.keke1.app/play/7884-4-49964.html) |
+| 1   |[小门神](https://bgm.lat/subject/130747)| 2016-01-01 | 1     | [keke1](https://www.keke1.app/play/7884-4-49964.html) |
 
 
 

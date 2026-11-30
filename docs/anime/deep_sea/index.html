@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -150,10 +175,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg, https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/f6/94/151101_zQq20.jpg?x=1"
         title="电影《深海》是田晓鹏导演继《大圣归来》后执导的原创动画长片新作，也是十月文化一次具有探索意义的三维动画创作。在近年来古风盛行的国漫作品中，《深海》将另辟蹊径，用独特的东方美学演绎一个现代背景的奇幻故事。
 
 电影《深海》构建了一个不同于以往的全新海底世界，讲述了一位少女在神秘海底世界中追寻探索，邂逅一段独特生命旅程的故事。海报中呈现的巨大旋涡、奇特鱼群、旋涡中的眼睛等意象，都展现出奇幻“深海”世界的冰山一角，而主角少女坚定地向旋涡深处游去的姿态，也刚好印证了海报上“心之所往，比海更深”的标语。" /></div><div class="details toc" id="toc-static"  kept="">
@@ -170,22 +195,22 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/151101" target="_blank" rel="noopener noreffer">深海</a></strong></u>，又名：Deep Sea、深海之驭海人</p>
+<p><u><strong><a href="https://bgm.lat/subject/151101" target="_blank" rel="noopener noreffer">深海</a></strong></u>，又名：Deep Sea、深海之驭海人</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>电影《深海》是田晓鹏导演继《大圣归来》后执导的原创动画长片新作，也是十月文化一次具有探索意义的三维动画创作。在近年来古风盛行的国漫作品中，《深海》将另辟蹊径，用独特的东方美学演绎一个现代背景的奇幻故事。</p>
 <p>电影《深海》构建了一个不同于以往的全新海底世界，讲述了一位少女在神秘海底世界中追寻探索，邂逅一段独特生命旅程的故事。海报中呈现的巨大旋涡、奇特鱼群、旋涡中的眼睛等意象，都展现出奇幻“深海”世界的冰山一角，而主角少女坚定地向旋涡深处游去的姿态，也刚好印证了海报上“心之所往，比海更深”的标语。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>製作：<a href="https://bgm.tv/person/32141" target="_blank" rel="noopener noreffer">光线影业</a>、<a href="https://bgm.tv/person/35130" target="_blank" rel="noopener noreffer">十月文化</a></li>
-<li>宣传：<a href="https://bgm.tv/person/32142" target="_blank" rel="noopener noreffer">彩条屋</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/35130" target="_blank" rel="noopener noreffer">十月文化</a></li>
-<li>企画プロデューサー  企画営業プロデューサー：<a href="https://bgm.tv/person/57836" target="_blank" rel="noopener noreffer">王长田</a>、<a href="https://bgm.tv/person/57837" target="_blank" rel="noopener noreffer">易巧</a></li>
-<li>脚本：<a href="https://bgm.tv/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
-<li>导演：<a href="https://bgm.tv/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
-<li>制片人：<a href="https://bgm.tv/person/57837" target="_blank" rel="noopener noreffer">易巧</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/66061" target="_blank" rel="noopener noreffer">王冲</a></li>
-<li>执行制片人：<a href="https://bgm.tv/person/66260" target="_blank" rel="noopener noreffer">张元强</a></li>
+<li>製作：<a href="https://bgm.lat/person/32141" target="_blank" rel="noopener noreffer">光线影业</a>、<a href="https://bgm.lat/person/35130" target="_blank" rel="noopener noreffer">十月文化</a></li>
+<li>宣传：<a href="https://bgm.lat/person/32142" target="_blank" rel="noopener noreffer">彩条屋</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/35130" target="_blank" rel="noopener noreffer">十月文化</a></li>
+<li>企画プロデューサー  企画営業プロデューサー：<a href="https://bgm.lat/person/57836" target="_blank" rel="noopener noreffer">王长田</a>、<a href="https://bgm.lat/person/57837" target="_blank" rel="noopener noreffer">易巧</a></li>
+<li>脚本：<a href="https://bgm.lat/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
+<li>导演：<a href="https://bgm.lat/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
+<li>制片人：<a href="https://bgm.lat/person/57837" target="_blank" rel="noopener noreffer">易巧</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/66061" target="_blank" rel="noopener noreffer">王冲</a></li>
+<li>执行制片人：<a href="https://bgm.lat/person/66260" target="_blank" rel="noopener noreffer">张元强</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -201,7 +226,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/151101" target="_blank" rel="noopener noreffer">深海</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/151101" target="_blank" rel="noopener noreffer">深海</a></td>
 <td style="text-align:left">2023-01-22</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep741421" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -259,8 +284,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/boku_no_kokoro_no_yabai_yatsu/" class="prev" rel="prev" title="我心里危险的东西"><i class="fas fa-angle-left fa-fw"></i>我心里危险的东西</a>
-            <a href="/anime/zhong_guo_qi_tan/" class="next" rel="next" title="中国奇谭">中国奇谭<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/boku_no_kokoro_no_yabai_yatsu/" class="prev" rel="prev" title="我心里危险的东西"><i class="fas fa-angle-left fa-fw"></i>我心里危险的东西</a><a href="/anime/zhong_guo_qi_tan/" class="next" rel="next" title="中国奇谭">中国奇谭<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

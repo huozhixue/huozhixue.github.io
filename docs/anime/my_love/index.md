@@ -1,7 +1,7 @@
 # 春之觉醒
 
 
-> <u>**[春之觉醒](https://bgm.tv/subject/36338)**</u>，又名：Моя любовь、初恋、Moya lyubov、My Love
+> <u>**[春之觉醒](https://bgm.lat/subject/36338)**</u>，又名：Моя любовь、初恋、Moya lyubov、My Love
 
 ## 简介
 
@@ -10,7 +10,7 @@
 亚历山大·彼德洛夫的动画都是用油彩在玻璃上直接绘制的，画出的油画有一股特别的韵味，尤其是表现与水相关的场景更是别具一格，堪称动画版的“青春残酷物语”。
 
 **制作人员：**
-- 导演：[Александр Константинович Петров](https://bgm.tv/person/16201)
+- 导演：[Александр Константинович Петров](https://bgm.lat/person/16201)
 
 
 
@@ -18,7 +18,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[春之觉醒](https://bgm.tv/subject/36338)| 2006-08-27 | 1 | [bilibili](https://www.bilibili.com/video/BV1Zs411U7Xr/)  |
+| 1 |[春之觉醒](https://bgm.lat/subject/36338)| 2006-08-27 | 1 | [bilibili](https://www.bilibili.com/video/BV1Zs411U7Xr/)  |
 
 
 

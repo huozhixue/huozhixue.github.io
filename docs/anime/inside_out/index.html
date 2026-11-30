@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg, https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/ab/31/400730_kqi7s.jpg?x=1"
         title="主角莱莉因为父亲工作的因素举家搬迁至旧金山，要准备适应新环境，但就在此时，莱莉脑中控制欢乐与忧伤的两位脑内大臣乐乐与忧忧迷失在茫茫脑海中，大脑总部只剩下掌管愤怒、害怕与厌恶的三位干部负责，导致本来乐观的莱莉变成愤世忌俗少女。乐乐与忧忧必须要尽快在复杂的脑中世界回到大脑总部，让莱莉重拾原本快乐正常的情绪……" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -160,16 +185,16 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/119035" target="_blank" rel="noopener noreffer">头脑特工队</a></strong></u>，又名：Inside Out、头脑大作战、由内而外、大脑内外、脑筋急转弯(台)、玩转脑朋友(港)、大脑环游记、脑中小小人、インサイド・ヘッド</p>
+<p><u><strong><a href="https://bgm.lat/subject/119035" target="_blank" rel="noopener noreffer">头脑特工队</a></strong></u>，又名：Inside Out、头脑大作战、由内而外、大脑内外、脑筋急转弯(台)、玩转脑朋友(港)、大脑环游记、脑中小小人、インサイド・ヘッド</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>主角莱莉因为父亲工作的因素举家搬迁至旧金山，要准备适应新环境，但就在此时，莱莉脑中控制欢乐与忧伤的两位脑内大臣乐乐与忧忧迷失在茫茫脑海中，大脑总部只剩下掌管愤怒、害怕与厌恶的三位干部负责，导致本来乐观的莱莉变成愤世忌俗少女。乐乐与忧忧必须要尽快在复杂的脑中世界回到大脑总部，让莱莉重拾原本快乐正常的情绪……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>脚本：<a href="https://bgm.tv/person/15531" target="_blank" rel="noopener noreffer">Pete Docter</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/7960" target="_blank" rel="noopener noreffer">Pixar Animation Studios</a></li>
-<li>製作：<a href="https://bgm.tv/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
-<li>导演：<a href="https://bgm.tv/person/15531" target="_blank" rel="noopener noreffer">Pete Docter</a></li>
+<li>脚本：<a href="https://bgm.lat/person/15531" target="_blank" rel="noopener noreffer">Pete Docter</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/7960" target="_blank" rel="noopener noreffer">Pixar Animation Studios</a></li>
+<li>製作：<a href="https://bgm.lat/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
+<li>导演：<a href="https://bgm.lat/person/15531" target="_blank" rel="noopener noreffer">Pete Docter</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -185,7 +210,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/119035" target="_blank" rel="noopener noreffer">头脑特工队</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/119035" target="_blank" rel="noopener noreffer">头脑特工队</a></td>
 <td style="text-align:left">2015-06-19</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/43606-4-404736.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -217,8 +242,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/classroom_crisis/" class="prev" rel="prev" title="教室☆危机"><i class="fas fa-angle-left fa-fw"></i>教室☆危机</a>
-            <a href="/anime/punch_line/" class="next" rel="next" title="Punch Line">Punch Line<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/classroom_crisis/" class="prev" rel="prev" title="教室☆危机"><i class="fas fa-angle-left fa-fw"></i>教室☆危机</a><a href="/anime/punch_line/" class="next" rel="next" title="Punch Line">Punch Line<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -1,7 +1,7 @@
 # 碧蓝之海
 
 
-> <u>**[碧蓝之海](https://bgm.tv/subject/235130)**</u>，又名：ぐらんぶる、GRAND BLUE
+> <u>**[碧蓝之海](https://bgm.lat/subject/235130)**</u>，又名：ぐらんぶる、GRAND BLUE
 
 ## 简介
 
@@ -16,47 +16,47 @@
 在可爱的全裸笨蛋们的包围之下，伊织的大学生活究竟会变得如何……。
 
 **制作人员：**
-- 制片人：[鈴木寿広](https://bgm.tv/person/48953)、[前田俊博](https://bgm.tv/person/5774)、[松村一人](https://bgm.tv/person/53412)、[髙橋和彰](https://bgm.tv/person/48944)、[相島豪太](https://bgm.tv/person/50029)、[古川慎](https://bgm.tv/person/36256)
-- 补间动画：[宮岡結](https://bgm.tv/person/58576)
-- 制作协力：[Production I.G](https://bgm.tv/person/1286)、[朱夏](https://bgm.tv/person/14324)
-- OP・ED 分镜：[高松信司](https://bgm.tv/person/1280)
-- 音响监督：[高松信司](https://bgm.tv/person/1280)
-- 製作：[キュー・テック](https://bgm.tv/person/77973)、[ゼロジー](https://bgm.tv/person/22498)、[毎日放送](https://bgm.tv/person/2847)、[NBCユニバーサル・エンターテイメント](https://bgm.tv/person/3750)、[avex pictures](https://bgm.tv/person/14945)、[講談社](https://bgm.tv/person/128)、[GYAO!](https://bgm.tv/person/48866)、[ジェイアール東日本企画](https://bgm.tv/person/48406)
-- 音效：[出雲範子](https://bgm.tv/person/12381)
-- 音响：[セイバーリンクス](https://bgm.tv/person/37189)
-- 宣传：[鈴木健太](https://bgm.tv/person/49713)
-- 企画：[弓矢政法](https://bgm.tv/person/37840)、[角田真敏](https://bgm.tv/person/50013)、[古迫智典](https://bgm.tv/person/49988)、[丸山博雄](https://bgm.tv/person/5783)、[勝股英夫](https://bgm.tv/person/2857)
-- 主题歌演出：[水樹奈々](https://bgm.tv/person/1)、[小西克幸](https://bgm.tv/person/3861)、[内田雄馬](https://bgm.tv/person/15390)、[湘南乃風](https://bgm.tv/person/24956)、[安元洋貴](https://bgm.tv/person/4483)、[木村良平](https://bgm.tv/person/4994)
-- 主题歌作词：[藤永龍太郎](https://bgm.tv/person/20113)、[湘南乃風](https://bgm.tv/person/24956)
-- 主题歌作曲：[湘南乃風](https://bgm.tv/person/24956)、[末益涼太](https://bgm.tv/person/29719)
-- 主题歌编曲：[湘南乃風](https://bgm.tv/person/24956)、[末益涼太](https://bgm.tv/person/29719)
-- 背景美术：[スタジオじゃっく](https://bgm.tv/person/11891)
-- 第二原画：[江端恭平](https://bgm.tv/person/49058)、[谷本馨](https://bgm.tv/person/57655)
-- 原画：[量山祐衣](https://bgm.tv/person/58140)、[西村元秀](https://bgm.tv/person/52126)
-- 色彩设计：[松山愛子](https://bgm.tv/person/2614)
-- 美术监督：[秋葉みのる](https://bgm.tv/person/26479)
-- 音乐：[マニュアル・オブ・エラーズ](https://bgm.tv/person/33023)
-- 演出：[高松信司](https://bgm.tv/person/1280)、[河原龍太](https://bgm.tv/person/26741)
-- 分镜：[高本宣弘](https://bgm.tv/person/451)、[高松信司](https://bgm.tv/person/1280)
-- 脚本：[井上堅二](https://bgm.tv/person/3815)、[高松信司](https://bgm.tv/person/1280)
-- 原作：[井上堅二](https://bgm.tv/person/3815)、[吉岡公威](https://bgm.tv/person/15044)
-- 音乐制作：[NBCユニバーサル・エンターテイメント](https://bgm.tv/person/3750)
-- 动画制作：[ゼロジー](https://bgm.tv/person/22498)
-- 演出助理：[倉谷涼一](https://bgm.tv/person/19156)
-- 导演：[高松信司](https://bgm.tv/person/1280)
+- 制片人：[鈴木寿広](https://bgm.lat/person/48953)、[前田俊博](https://bgm.lat/person/5774)、[松村一人](https://bgm.lat/person/53412)、[髙橋和彰](https://bgm.lat/person/48944)、[相島豪太](https://bgm.lat/person/50029)、[古川慎](https://bgm.lat/person/36256)
+- 补间动画：[宮岡結](https://bgm.lat/person/58576)
+- 制作协力：[Production I.G](https://bgm.lat/person/1286)、[朱夏](https://bgm.lat/person/14324)
+- OP・ED 分镜：[高松信司](https://bgm.lat/person/1280)
+- 音响监督：[高松信司](https://bgm.lat/person/1280)
+- 製作：[キュー・テック](https://bgm.lat/person/77973)、[ゼロジー](https://bgm.lat/person/22498)、[毎日放送](https://bgm.lat/person/2847)、[NBCユニバーサル・エンターテイメント](https://bgm.lat/person/3750)、[avex pictures](https://bgm.lat/person/14945)、[講談社](https://bgm.lat/person/128)、[GYAO!](https://bgm.lat/person/48866)、[ジェイアール東日本企画](https://bgm.lat/person/48406)
+- 音效：[出雲範子](https://bgm.lat/person/12381)
+- 音响：[セイバーリンクス](https://bgm.lat/person/37189)
+- 宣传：[鈴木健太](https://bgm.lat/person/49713)
+- 企画：[弓矢政法](https://bgm.lat/person/37840)、[角田真敏](https://bgm.lat/person/50013)、[古迫智典](https://bgm.lat/person/49988)、[丸山博雄](https://bgm.lat/person/5783)、[勝股英夫](https://bgm.lat/person/2857)
+- 主题歌演出：[水樹奈々](https://bgm.lat/person/1)、[小西克幸](https://bgm.lat/person/3861)、[内田雄馬](https://bgm.lat/person/15390)、[湘南乃風](https://bgm.lat/person/24956)、[安元洋貴](https://bgm.lat/person/4483)、[木村良平](https://bgm.lat/person/4994)
+- 主题歌作词：[藤永龍太郎](https://bgm.lat/person/20113)、[湘南乃風](https://bgm.lat/person/24956)
+- 主题歌作曲：[湘南乃風](https://bgm.lat/person/24956)、[末益涼太](https://bgm.lat/person/29719)
+- 主题歌编曲：[湘南乃風](https://bgm.lat/person/24956)、[末益涼太](https://bgm.lat/person/29719)
+- 背景美术：[スタジオじゃっく](https://bgm.lat/person/11891)
+- 第二原画：[江端恭平](https://bgm.lat/person/49058)、[谷本馨](https://bgm.lat/person/57655)
+- 原画：[量山祐衣](https://bgm.lat/person/58140)、[西村元秀](https://bgm.lat/person/52126)
+- 色彩设计：[松山愛子](https://bgm.lat/person/2614)
+- 美术监督：[秋葉みのる](https://bgm.lat/person/26479)
+- 音乐：[マニュアル・オブ・エラーズ](https://bgm.lat/person/33023)
+- 演出：[高松信司](https://bgm.lat/person/1280)、[河原龍太](https://bgm.lat/person/26741)
+- 分镜：[高本宣弘](https://bgm.lat/person/451)、[高松信司](https://bgm.lat/person/1280)
+- 脚本：[井上堅二](https://bgm.lat/person/3815)、[高松信司](https://bgm.lat/person/1280)
+- 原作：[井上堅二](https://bgm.lat/person/3815)、[吉岡公威](https://bgm.lat/person/15044)
+- 音乐制作：[NBCユニバーサル・エンターテイメント](https://bgm.lat/person/3750)
+- 动画制作：[ゼロジー](https://bgm.lat/person/22498)
+- 演出助理：[倉谷涼一](https://bgm.lat/person/19156)
+- 导演：[高松信司](https://bgm.lat/person/1280)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [北原伊织](https://bgm.tv/character/43535) | 北原伊織、北原 伊織、きたはら いおり、Kitahara Iori | 男 | [内田雄馬](https://bgm.tv/person/15390) |
-| 2 | [古手川千纱](https://bgm.tv/character/43536) | 古手川千紗、古手川 千紗、こてがわ ちさ、Kotegawa Chisa | 女 | [安済知佳](https://bgm.tv/person/11485) |
-| 3 | [吉原爱菜](https://bgm.tv/character/43539) | 吉原愛菜、吉原 愛菜、よしわら あいな、Yoshiwara Aina、ケバ子 | 女 | [阿澄佳奈](https://bgm.tv/person/4868) |
-| 4 | [今村耕平](https://bgm.tv/character/43540) | 今村 耕平、いまむら こうへい、Imamura Kouhei | 男 | [木村良平](https://bgm.tv/person/4994) |
-| 5 | [古手川奈奈华](https://bgm.tv/character/43537) | 古手川奈々華、古手川 奈々華、こてがわ ななか、Kotegawa Nanaka | 女 | [内田真礼](https://bgm.tv/person/6724) |
-| 6 | [滨冈梓](https://bgm.tv/character/43538) | 浜岡梓、浜岡 梓、はまおか あずさ、Hamaoka Azusa | 女 | [行成とあ](https://bgm.tv/person/8808) |
-| 7 | [时田信治](https://bgm.tv/character/43541) | 時田信治、時田 信治、ときた しんじ、Tokita Shinji | 男 | [安元洋貴](https://bgm.tv/person/4483) |
-| 8 | [寿龙次郎](https://bgm.tv/character/43542) | 寿竜次郎、寿 竜次郎、ことぶき りゅうじろう、Kotobuki Ryuujirou | 男 | [小西克幸](https://bgm.tv/person/3861) |
+| 1 | [北原伊织](https://bgm.lat/character/43535) | 北原伊織、北原 伊織、きたはら いおり、Kitahara Iori | 男 | [内田雄馬](https://bgm.lat/person/15390) |
+| 2 | [古手川千纱](https://bgm.lat/character/43536) | 古手川千紗、古手川 千紗、こてがわ ちさ、Kotegawa Chisa | 女 | [安済知佳](https://bgm.lat/person/11485) |
+| 3 | [吉原爱菜](https://bgm.lat/character/43539) | 吉原愛菜、吉原 愛菜、よしわら あいな、Yoshiwara Aina、ケバ子 | 女 | [阿澄佳奈](https://bgm.lat/person/4868) |
+| 4 | [今村耕平](https://bgm.lat/character/43540) | 今村 耕平、いまむら こうへい、Imamura Kouhei | 男 | [木村良平](https://bgm.lat/person/4994) |
+| 5 | [古手川奈奈华](https://bgm.lat/character/43537) | 古手川奈々華、古手川 奈々華、こてがわ ななか、Kotegawa Nanaka | 女 | [内田真礼](https://bgm.lat/person/6724) |
+| 6 | [滨冈梓](https://bgm.lat/character/43538) | 浜岡梓、浜岡 梓、はまおか あずさ、Hamaoka Azusa | 女 | [行成とあ](https://bgm.lat/person/8808) |
+| 7 | [时田信治](https://bgm.lat/character/43541) | 時田信治、時田 信治、ときた しんじ、Tokita Shinji | 男 | [安元洋貴](https://bgm.lat/person/4483) |
+| 8 | [寿龙次郎](https://bgm.lat/character/43542) | 寿竜次郎、寿 竜次郎、ことぶき りゅうじろう、Kotobuki Ryuujirou | 男 | [小西克幸](https://bgm.lat/person/3861) |
 
 {{< slide "9e/90/43535_crt_6zk26,70/22/43536_crt_HBtM0,fb/d9/43539_crt_yLkro,86/ee/43540_crt_abUTV,93/e5/43537_crt_9tQ9R,9a/21/43538_crt_vPT6A,3d/7b/43541_crt_eceAE,46/6f/43542_crt_gUZYg" >}}
 
@@ -64,8 +64,8 @@
 
 |     | 系列名                                       | 首播时间       | 话数/时长 | 观看地址                                                       |
 | :-- | :---------------------------------------- | :--------- | :---- | :--------------------------------------------------------- |
-| 1   | [碧蓝之海](https://bgm.tv/subject/235130)     | 2018-07-13 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss24581)  |
-| 2   | [碧蓝之海 第二季](https://bgm.tv/subject/515880) | 2025-07-07 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss102891) |
+| 1   | [碧蓝之海](https://bgm.lat/subject/235130)     | 2018-07-13 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss24581)  |
+| 2   | [碧蓝之海 第二季](https://bgm.lat/subject/515880) | 2025-07-07 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss102891) |
 
 
 

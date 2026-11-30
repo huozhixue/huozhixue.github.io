@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg, https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/ab/a5/12943_a440t.jpg?x=1"
         title="《十二生肖》是由上海美术电影制片厂出品的国产动画片。描写了古代时世界被十二个凶残的妖魔轮流统治，为了解救人类，一位勇敢的青年勇士和他的朋友鼠、牛、虎、兔、龙、蛇、马、羊、猴、鸡、狗、猪十二个动物与妖魔们展开生死博斗，最终把人类从灾难中解放出来的故事。每消灭一个妖怪就有一个动物献出生命，为了纪念牺牲的动物，人们将它们定为十二生肖。本片制作精良，画质优美，情节感人，中国传统文化气息颇为浓厚，是一部将神话、历史、文化、民俗完美结合的一部不可多得的动画精品。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -160,18 +185,18 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/12943" target="_blank" rel="noopener noreffer">十二生肖</a></strong></u></p>
+<p><u><strong><a href="https://bgm.lat/subject/12943" target="_blank" rel="noopener noreffer">十二生肖</a></strong></u></p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《十二生肖》是由上海美术电影制片厂出品的国产动画片。描写了古代时世界被十二个凶残的妖魔轮流统治，为了解救人类，一位勇敢的青年勇士和他的朋友鼠、牛、虎、兔、龙、蛇、马、羊、猴、鸡、狗、猪十二个动物与妖魔们展开生死博斗，最终把人类从灾难中解放出来的故事。每消灭一个妖怪就有一个动物献出生命，为了纪念牺牲的动物，人们将它们定为十二生肖。本片制作精良，画质优美，情节感人，中国传统文化气息颇为浓厚，是一部将神话、历史、文化、民俗完美结合的一部不可多得的动画精品。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>人物设定：<a href="https://bgm.tv/person/22296" target="_blank" rel="noopener noreffer">刘泽岱</a></li>
-<li>音乐：<a href="https://bgm.tv/person/22165" target="_blank" rel="noopener noreffer">吴应炬</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
-<li>脚本：<a href="https://bgm.tv/person/22269" target="_blank" rel="noopener noreffer">凌纾</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/40592" target="_blank" rel="noopener noreffer">莫普忠</a></li>
-<li>导演：<a href="https://bgm.tv/person/65042" target="_blank" rel="noopener noreffer">伍仲文</a>、<a href="https://bgm.tv/person/65044" target="_blank" rel="noopener noreffer">沈如东</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/22296" target="_blank" rel="noopener noreffer">刘泽岱</a></li>
+<li>音乐：<a href="https://bgm.lat/person/22165" target="_blank" rel="noopener noreffer">吴应炬</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>脚本：<a href="https://bgm.lat/person/22269" target="_blank" rel="noopener noreffer">凌纾</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/40592" target="_blank" rel="noopener noreffer">莫普忠</a></li>
+<li>导演：<a href="https://bgm.lat/person/65042" target="_blank" rel="noopener noreffer">伍仲文</a>、<a href="https://bgm.lat/person/65044" target="_blank" rel="noopener noreffer">沈如东</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -187,7 +212,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/12943" target="_blank" rel="noopener noreffer">十二生肖</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/12943" target="_blank" rel="noopener noreffer">十二生肖</a></td>
 <td style="text-align:left">1993-01-01</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1SB4y1L7d8" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -219,8 +244,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/slam_dunk/" class="prev" rel="prev" title="灌篮高手"><i class="fas fa-angle-left fa-fw"></i>灌篮高手</a>
-            <a href="/anime/porco_rosso/" class="next" rel="next" title="红猪">红猪<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/slam_dunk/" class="prev" rel="prev" title="灌篮高手"><i class="fas fa-angle-left fa-fw"></i>灌篮高手</a><a href="/anime/porco_rosso/" class="next" rel="next" title="红猪">红猪<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

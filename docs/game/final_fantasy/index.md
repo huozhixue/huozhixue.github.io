@@ -1,7 +1,7 @@
 # 最终幻想系列
 
 
-> <u>**[最终幻想](https://bgm.tv/subject/13522)**</u>，又名：ファイナルファンタジー、最终幻想1、FINAL FANTASY
+> <u>**[最终幻想](https://bgm.lat/subject/13522)**</u>，又名：ファイナルファンタジー、最终幻想1、FINAL FANTASY
 
 ## 简介
 
@@ -14,18 +14,18 @@
 不曾想，游戏一经推出就备受玩家的注目。由此开始，FF一代一代的伴着无数玩家走了过来……
 
 **制作人员：**
-- 音乐：[植松伸夫](https://bgm.tv/person/3584)
-- 遊戲設計師：[河津秋敏](https://bgm.tv/person/38439)、[坂口博信](https://bgm.tv/person/2830)
-- 发行：[スクウェア](https://bgm.tv/person/18338)、[スクウェア・エニックス](https://bgm.tv/person/497)
-- 开发：[スクウェア](https://bgm.tv/person/18338)
-- 人物设定：[天野喜孝](https://bgm.tv/person/1601)
+- 音乐：[植松伸夫](https://bgm.lat/person/3584)
+- 遊戲設計師：[河津秋敏](https://bgm.lat/person/38439)、[坂口博信](https://bgm.lat/person/2830)
+- 发行：[スクウェア](https://bgm.lat/person/18338)、[スクウェア・エニックス](https://bgm.lat/person/497)
+- 开发：[スクウェア](https://bgm.lat/person/18338)
+- 人物设定：[天野喜孝](https://bgm.lat/person/1601)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [光之战士](https://bgm.tv/character/59460) | ウォーリア オブ ライト、ウォ-リア オブライト、ウォーリアオブライト、Warrior of Light、ウォーリア オブ ライト | 男 |  |
-| 2 | [加兰德](https://bgm.tv/character/59461) | ガーランド、ガ-ランド、伽兰德、加兰多、Garland、ガーランド | 男 |  |
+| 1 | [光之战士](https://bgm.lat/character/59460) | ウォーリア オブ ライト、ウォ-リア オブライト、ウォーリアオブライト、Warrior of Light、ウォーリア オブ ライト | 男 |  |
+| 2 | [加兰德](https://bgm.lat/character/59461) | ガーランド、ガ-ランド、伽兰德、加兰多、Garland、ガーランド | 男 |  |
 
 {{< slide "97/ed/59460_crt_r5CZA,0b/9c/59461_crt_zKLS9" >}}
 
@@ -33,15 +33,15 @@
 
 |     |   系列名   |   发行时间  |
 |:---   |:------  |:----      |
-| 1 | [最终幻想](http://bgm.tv/subject/13522) | 1987-12-18 |
-| 2 | [最终幻想5](http://bgm.tv/subject/709) | 1992-12-06 |
-| 3 | [最终幻想6](http://bgm.tv/subject/708) | 1994-04-02 |
-| 4 | [最终幻想7](http://bgm.tv/subject/1259) | 1997-01-31 |
-| 5 | [最终幻想8](http://bgm.tv/subject/3692) | 1999-02-11 |
-| 6 | [最终幻想9](http://bgm.tv/subject/11736) | 2000-07-07 |
-| 7 | [最终幻想10](http://bgm.tv/subject/2287) | 2001-07-19 |
-| 8 | [最终幻想12](http://bgm.tv/subject/2692) | 2006-03-16 |
-| 9 | [最终幻想7 重制版](http://bgm.tv/subject/137458) | 2020-04-10 |
+| 1 | [最终幻想](https://bgm.lat/subject/13522) | 1987-12-18 |
+| 2 | [最终幻想5](https://bgm.lat/subject/709) | 1992-12-06 |
+| 3 | [最终幻想6](https://bgm.lat/subject/708) | 1994-04-02 |
+| 4 | [最终幻想7](https://bgm.lat/subject/1259) | 1997-01-31 |
+| 5 | [最终幻想8](https://bgm.lat/subject/3692) | 1999-02-11 |
+| 6 | [最终幻想9](https://bgm.lat/subject/11736) | 2000-07-07 |
+| 7 | [最终幻想10](https://bgm.lat/subject/2287) | 2001-07-19 |
+| 8 | [最终幻想12](https://bgm.lat/subject/2692) | 2006-03-16 |
+| 9 | [最终幻想7 重制版](https://bgm.lat/subject/137458) | 2020-04-10 |
 
 ## 动画
 

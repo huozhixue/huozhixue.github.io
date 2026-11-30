@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -150,10 +175,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg, https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/87/db/36338_W6oNQ.jpg?x=1"
         title="影片改编自俄国文学家伊万·什梅廖夫（Ivan Shmelev）的短篇小说，故事背景是19世纪末的俄国，一座俄罗斯小镇上，主角是一个憧憬于屠格涅夫小说《初恋》的情窦初开的16岁少年学生Anton，他疯狂迷恋着住在隔壁的那个神秘、美丽的女人，而他家的女佣却在偷偷暗恋他。女佣的爱过于平凡，少年更痴迷于追求那个其实存在于他幻想中的“女神”，然而一天，当“女神”的面纱彻底揭开，失望至极的少年大病一场，初恋就这样随风而去。  
 
 亚历山大·彼德洛夫的动画都是用油彩在玻璃上直接绘制的，画出的油画有一股特别的韵味，尤其是表现与水相关的场景更是别具一格，堪称动画版的“青春残酷物语”。" /></div><div class="details toc" id="toc-static"  kept="">
@@ -168,14 +193,14 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/36338" target="_blank" rel="noopener noreffer">春之觉醒</a></strong></u>，又名：Моя любовь、初恋、Moya lyubov、My Love</p>
+<p><u><strong><a href="https://bgm.lat/subject/36338" target="_blank" rel="noopener noreffer">春之觉醒</a></strong></u>，又名：Моя любовь、初恋、Moya lyubov、My Love</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>影片改编自俄国文学家伊万·什梅廖夫（Ivan Shmelev）的短篇小说，故事背景是19世纪末的俄国，一座俄罗斯小镇上，主角是一个憧憬于屠格涅夫小说《初恋》的情窦初开的16岁少年学生Anton，他疯狂迷恋着住在隔壁的那个神秘、美丽的女人，而他家的女佣却在偷偷暗恋他。女佣的爱过于平凡，少年更痴迷于追求那个其实存在于他幻想中的“女神”，然而一天，当“女神”的面纱彻底揭开，失望至极的少年大病一场，初恋就这样随风而去。</p>
 <p>亚历山大·彼德洛夫的动画都是用油彩在玻璃上直接绘制的，画出的油画有一股特别的韵味，尤其是表现与水相关的场景更是别具一格，堪称动画版的“青春残酷物语”。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>导演：<a href="https://bgm.tv/person/16201" target="_blank" rel="noopener noreffer">Александр Константинович Петров</a></li>
+<li>导演：<a href="https://bgm.lat/person/16201" target="_blank" rel="noopener noreffer">Александр Константинович Петров</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -191,7 +216,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/36338" target="_blank" rel="noopener noreffer">春之觉醒</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/36338" target="_blank" rel="noopener noreffer">春之觉醒</a></td>
 <td style="text-align:left">2006-08-27</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Zs411U7Xr/" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -223,8 +248,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/death_note/" class="prev" rel="prev" title="死亡笔记"><i class="fas fa-angle-left fa-fw"></i>死亡笔记</a>
-            <a href="/anime/kemonozume/" class="next" rel="next" title="兽爪">兽爪<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/death_note/" class="prev" rel="prev" title="死亡笔记"><i class="fas fa-angle-left fa-fw"></i>死亡笔记</a><a href="/anime/kemonozume/" class="next" rel="next" title="兽爪">兽爪<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

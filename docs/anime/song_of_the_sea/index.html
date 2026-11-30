@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -164,16 +189,16 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/119356" target="_blank" rel="noopener noreffer">海洋之歌</a></strong></u>，又名：Song of the Sea、Le Chant de la Mer</p>
+<p><u><strong><a href="https://bgm.lat/subject/119356" target="_blank" rel="noopener noreffer">海洋之歌</a></strong></u>，又名：Song of the Sea、Le Chant de la Mer</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>故事背景设置在了现代社会，是有关于一个塞尔奇小精灵的民间传说，她是最后一个拥有着海豹外貌却能化为人形的生物，尝试着想要重新回到大海里——那是一个童话世界即将终结的时间点，所有只存在于民间传说中的生物全部在现代社会的影响下，愈加地堕落、腐败，他们根本就不想回去，可小精灵的歌声却是让他们回归的惟一办法……</p>
 <p>一个有点悲伤的故事，却以一种非常美好的方式呈现出来。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>导演：<a href="https://bgm.tv/person/28264" target="_blank" rel="noopener noreffer">Tomm Moore</a></li>
-<li>音乐：<a href="https://bgm.tv/person/40715" target="_blank" rel="noopener noreffer">Bruno Coulais</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/48067" target="_blank" rel="noopener noreffer">Cartoon Saloon</a></li>
+<li>导演：<a href="https://bgm.lat/person/28264" target="_blank" rel="noopener noreffer">Tomm Moore</a></li>
+<li>音乐：<a href="https://bgm.lat/person/40715" target="_blank" rel="noopener noreffer">Bruno Coulais</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/48067" target="_blank" rel="noopener noreffer">Cartoon Saloon</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -189,7 +214,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/119356" target="_blank" rel="noopener noreffer">海洋之歌</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/119356" target="_blank" rel="noopener noreffer">海洋之歌</a></td>
 <td style="text-align:left">2014-09-06</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/177041-4-32411.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -221,8 +246,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/danna_ga_nani/" class="prev" rel="prev" title="关于完全听不懂老公在说什么的事"><i class="fas fa-angle-left fa-fw"></i>关于完全听不懂老公在说什么的事</a>
-            <a href="/anime/dragon_nest/" class="next" rel="next" title="龙之谷：破晓奇兵">龙之谷：破晓奇兵<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/danna_ga_nani/" class="prev" rel="prev" title="关于完全听不懂老公在说什么的事"><i class="fas fa-angle-left fa-fw"></i>关于完全听不懂老公在说什么的事</a><a href="/anime/dragon_nest/" class="next" rel="next" title="龙之谷：破晓奇兵">龙之谷：破晓奇兵<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

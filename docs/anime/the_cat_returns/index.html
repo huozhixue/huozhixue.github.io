@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg, https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/ff/4d/506_M5B5S.jpg?x=1"
         title="内容描述一位平凡善良的高中女生小春，在一次上学途中救了一只猫，意外开启了一趟奇幻冒险经历。小春救的是猫王国的王子，“猫之国度”的猫国王为了报答她，不断送她礼物，并邀请小春到猫王国作客，希望她嫁给猫王子。困惑的小春向“猫事务所”的猫男爵巴隆（Baron）求助，遇到大肥猫胖胖（MUTA）、大乌鸦多多（TOTO）。突然，小春被一大群猫强行带往猫国，猫男爵和胖胖、多多紧追进入猫国。待在舒服的猫国中，小春渐渐地长出胡须和猫耳朵，小春快变成真正的猫了。在猫王的阻挠之下，小春、猫男爵和胖胖拼命的奔往迷宫出口，想在时间之内重回人类世界。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,26 +186,26 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/506" target="_blank" rel="noopener noreffer">猫的报恩</a></strong></u>，又名：猫の恩返し、The Cat Returns</p>
+<p><u><strong><a href="https://bgm.lat/subject/506" target="_blank" rel="noopener noreffer">猫的报恩</a></strong></u>，又名：猫の恩返し、The Cat Returns</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>内容描述一位平凡善良的高中女生小春，在一次上学途中救了一只猫，意外开启了一趟奇幻冒险经历。小春救的是猫王国的王子，“猫之国度”的猫国王为了报答她，不断送她礼物，并邀请小春到猫王国作客，希望她嫁给猫王子。困惑的小春向“猫事务所”的猫男爵巴隆（Baron）求助，遇到大肥猫胖胖（MUTA）、大乌鸦多多（TOTO）。突然，小春被一大群猫强行带往猫国，猫男爵和胖胖、多多紧追进入猫国。待在舒服的猫国中，小春渐渐地长出胡须和猫耳朵，小春快变成真正的猫了。在猫王的阻挠之下，小春、猫男爵和胖胖拼命的奔往迷宫出口，想在时间之内重回人类世界。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/2216" target="_blank" rel="noopener noreffer">スタジオジブリ</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/2217" target="_blank" rel="noopener noreffer">稲城和実</a></li>
-<li>制片人：<a href="https://bgm.tv/person/2215" target="_blank" rel="noopener noreffer">鈴木敏夫</a></li>
-<li>制作管理：<a href="https://bgm.tv/person/19591" target="_blank" rel="noopener noreffer">奥田誠治</a>、<a href="https://bgm.tv/person/15786" target="_blank" rel="noopener noreffer">居村健治</a></li>
-<li>企画：<a href="https://bgm.tv/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
-<li>原画：<a href="https://bgm.tv/person/1756" target="_blank" rel="noopener noreffer">平松禎史</a>、<a href="https://bgm.tv/person/643" target="_blank" rel="noopener noreffer">西尾鉄也</a>、<a href="https://bgm.tv/person/9239" target="_blank" rel="noopener noreffer">奥村正志</a>、<a href="https://bgm.tv/person/3075" target="_blank" rel="noopener noreffer">青山浩行</a>、<a href="https://bgm.tv/person/1549" target="_blank" rel="noopener noreffer">滝口禎一</a>、<a href="https://bgm.tv/person/734" target="_blank" rel="noopener noreffer">武内宣之</a>、<a href="https://bgm.tv/person/805" target="_blank" rel="noopener noreffer">三原三千夫</a>、<a href="https://bgm.tv/person/17957" target="_blank" rel="noopener noreffer">秦綾子</a>、<a href="https://bgm.tv/person/49822" target="_blank" rel="noopener noreffer">道籏義宣</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/11681" target="_blank" rel="noopener noreffer">男鹿和雄</a>、<a href="https://bgm.tv/person/11682" target="_blank" rel="noopener noreffer">武重洋二</a>、<a href="https://bgm.tv/person/18542" target="_blank" rel="noopener noreffer">小倉工房</a></li>
-<li>脚本：<a href="https://bgm.tv/person/508" target="_blank" rel="noopener noreffer">吉田玲子</a></li>
-<li>音乐：<a href="https://bgm.tv/person/2124" target="_blank" rel="noopener noreffer">野見祐二</a></li>
-<li>分镜：<a href="https://bgm.tv/person/2213" target="_blank" rel="noopener noreffer">森田宏幸</a></li>
-<li>导演：<a href="https://bgm.tv/person/2213" target="_blank" rel="noopener noreffer">森田宏幸</a></li>
-<li>原作：<a href="https://bgm.tv/person/2123" target="_blank" rel="noopener noreffer">柊あおい</a></li>
-<li>补间动画：<a href="https://bgm.tv/person/59376" target="_blank" rel="noopener noreffer">山田伸一郎</a></li>
-<li>製作：<a href="https://bgm.tv/person/60290" target="_blank" rel="noopener noreffer">島谷能成</a>、<a href="https://bgm.tv/person/61544" target="_blank" rel="noopener noreffer">星野康二</a>、<a href="https://bgm.tv/person/61716" target="_blank" rel="noopener noreffer">博報堂</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/2216" target="_blank" rel="noopener noreffer">スタジオジブリ</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/2217" target="_blank" rel="noopener noreffer">稲城和実</a></li>
+<li>制片人：<a href="https://bgm.lat/person/2215" target="_blank" rel="noopener noreffer">鈴木敏夫</a></li>
+<li>制作管理：<a href="https://bgm.lat/person/19591" target="_blank" rel="noopener noreffer">奥田誠治</a>、<a href="https://bgm.lat/person/15786" target="_blank" rel="noopener noreffer">居村健治</a></li>
+<li>企画：<a href="https://bgm.lat/person/1040" target="_blank" rel="noopener noreffer">宮崎駿</a></li>
+<li>原画：<a href="https://bgm.lat/person/1756" target="_blank" rel="noopener noreffer">平松禎史</a>、<a href="https://bgm.lat/person/643" target="_blank" rel="noopener noreffer">西尾鉄也</a>、<a href="https://bgm.lat/person/9239" target="_blank" rel="noopener noreffer">奥村正志</a>、<a href="https://bgm.lat/person/3075" target="_blank" rel="noopener noreffer">青山浩行</a>、<a href="https://bgm.lat/person/1549" target="_blank" rel="noopener noreffer">滝口禎一</a>、<a href="https://bgm.lat/person/734" target="_blank" rel="noopener noreffer">武内宣之</a>、<a href="https://bgm.lat/person/805" target="_blank" rel="noopener noreffer">三原三千夫</a>、<a href="https://bgm.lat/person/17957" target="_blank" rel="noopener noreffer">秦綾子</a>、<a href="https://bgm.lat/person/49822" target="_blank" rel="noopener noreffer">道籏義宣</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/11681" target="_blank" rel="noopener noreffer">男鹿和雄</a>、<a href="https://bgm.lat/person/11682" target="_blank" rel="noopener noreffer">武重洋二</a>、<a href="https://bgm.lat/person/18542" target="_blank" rel="noopener noreffer">小倉工房</a></li>
+<li>脚本：<a href="https://bgm.lat/person/508" target="_blank" rel="noopener noreffer">吉田玲子</a></li>
+<li>音乐：<a href="https://bgm.lat/person/2124" target="_blank" rel="noopener noreffer">野見祐二</a></li>
+<li>分镜：<a href="https://bgm.lat/person/2213" target="_blank" rel="noopener noreffer">森田宏幸</a></li>
+<li>导演：<a href="https://bgm.lat/person/2213" target="_blank" rel="noopener noreffer">森田宏幸</a></li>
+<li>原作：<a href="https://bgm.lat/person/2123" target="_blank" rel="noopener noreffer">柊あおい</a></li>
+<li>补间动画：<a href="https://bgm.lat/person/59376" target="_blank" rel="noopener noreffer">山田伸一郎</a></li>
+<li>製作：<a href="https://bgm.lat/person/60290" target="_blank" rel="noopener noreffer">島谷能成</a>、<a href="https://bgm.lat/person/61544" target="_blank" rel="noopener noreffer">星野康二</a>、<a href="https://bgm.lat/person/61716" target="_blank" rel="noopener noreffer">博報堂</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -196,21 +221,21 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/75910" target="_blank" rel="noopener noreffer">巴隆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/75910" target="_blank" rel="noopener noreffer">巴隆</a></td>
 <td style="text-align:left">バロン、フンベルト・フォン・ジッキンゲン、Baron Humbert von Gikkingen</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/21930" target="_blank" rel="noopener noreffer">袴田吉彦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/21930" target="_blank" rel="noopener noreffer">袴田吉彦</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/28119" target="_blank" rel="noopener noreffer">月牙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/28119" target="_blank" rel="noopener noreffer">月牙</a></td>
 <td style="text-align:left">ルーン、RUUN</td>
 <td style="text-align:left">公</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/16076" target="_blank" rel="noopener noreffer">山田孝之</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/16076" target="_blank" rel="noopener noreffer">山田孝之</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/75911" target="_blank" rel="noopener noreffer">ムタ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/75911" target="_blank" rel="noopener noreffer">ムタ</a></td>
 <td style="text-align:left">胖胖、ルナルド・ムーン</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
@@ -218,7 +243,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f4/2b/75910_crt_xYLxi.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7b/9a/28119_crt_CcEE1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e7/04/75911_crt_xX3S3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f4/2b/75910_crt_xYLxi.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7b/9a/28119_crt_CcEE1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e7/04/75911_crt_xX3S3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -234,7 +259,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/506" target="_blank" rel="noopener noreffer">猫的报恩</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/506" target="_blank" rel="noopener noreffer">猫的报恩</a></td>
 <td style="text-align:left">2002-07-20</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/179343-4-223202.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -266,8 +291,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/yukikaze/" class="prev" rel="prev" title="战斗妖精雪风"><i class="fas fa-angle-left fa-fw"></i>战斗妖精雪风</a>
-            <a href="/anime/hoshi_no_koe/" class="next" rel="next" title="星之声">星之声<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/yukikaze/" class="prev" rel="prev" title="战斗妖精雪风"><i class="fas fa-angle-left fa-fw"></i>战斗妖精雪风</a><a href="/anime/hoshi_no_koe/" class="next" rel="next" title="星之声">星之声<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

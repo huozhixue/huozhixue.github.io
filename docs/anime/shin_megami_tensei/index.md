@@ -1,25 +1,25 @@
 # 真女神转生 恶魔之子
 
 
-> <u>**[真女神转生 恶魔之子](https://bgm.tv/subject/40380)**</u>，又名：真・女神転生 デビルチルドレン、真女神转生 魔力宝贝、魔力宝贝
+> <u>**[真女神转生 恶魔之子](https://bgm.lat/subject/40380)**</u>，又名：真・女神転生 デビルチルドレン、真女神转生 魔力宝贝、魔力宝贝
 
 ## 简介
 
 竹内启雄魔鬼混血儿是指魔鬼与人类之间的孩子，因此，一到关键时刻，额头就会出现五角星，并能发挥神秘魔力。那是一种传说中的力量，足以毁灭世界。"刹那"与"未来"之所以能够驱使"德比拉泽" 和"比内高"与魔鬼敌人战斗交涉，召唤魔鬼同伴，就是因为他们是魔鬼混血儿。魔鬼混血儿"甲斐 刹那"和"要 未来"有何宿命？所有谜底都在魔界。
 
 **制作人员：**
-- 导演：[三沢伸](https://bgm.tv/person/1051)
-- 原作：[アトラス](https://bgm.tv/person/6913)
-- 系列构成：[藤田伸三](https://bgm.tv/person/218)
-- 分镜：[三沢伸](https://bgm.tv/person/1051)
-- 脚本：[吉村清子](https://bgm.tv/person/3546)
+- 导演：[三沢伸](https://bgm.lat/person/1051)
+- 原作：[アトラス](https://bgm.lat/person/6913)
+- 系列构成：[藤田伸三](https://bgm.lat/person/218)
+- 分镜：[三沢伸](https://bgm.lat/person/1051)
+- 脚本：[吉村清子](https://bgm.lat/person/3546)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [甲斐刹那](https://bgm.tv/character/49592) | 甲斐セツナ、Kai Setsuna | 男 | [森久保祥太郎](https://bgm.tv/person/4166) |
-| 2 | [要未来](https://bgm.tv/character/49593) | 要ミライ、Kaname Mirai | 女 | [ゆかな](https://bgm.tv/person/3824) |
+| 1 | [甲斐刹那](https://bgm.lat/character/49592) | 甲斐セツナ、Kai Setsuna | 男 | [森久保祥太郎](https://bgm.lat/person/4166) |
+| 2 | [要未来](https://bgm.lat/character/49593) | 要ミライ、Kaname Mirai | 女 | [ゆかな](https://bgm.lat/person/3824) |
 
 {{< slide "04/33/49592_crt_iDRuI,fe/29/49593_crt_A2NYs" >}}
 
@@ -27,7 +27,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[真女神转生 恶魔之子](https://bgm.tv/subject/40380)| 2000-10-07 | 50 | [bilibili](https://www.bilibili.com/bangumi/play/ep46988) |
+| 1 |[真女神转生 恶魔之子](https://bgm.lat/subject/40380)| 2000-10-07 | 50 | [bilibili](https://www.bilibili.com/bangumi/play/ep46988) |
 
 
 

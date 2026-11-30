@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -165,24 +190,24 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/3751" target="_blank" rel="noopener noreffer">再造基因</a></strong></u>，又名：D・N・A² 〜何処かで失くしたあいつのアイツ〜、DNA²、D・N・A² ～他到底失去了什么？～、～何処かで失くしたあいつのアイツ～</p>
+<p><u><strong><a href="https://bgm.lat/subject/3751" target="_blank" rel="noopener noreffer">再造基因</a></strong></u>，又名：D・N・A² 〜何処かで失くしたあいつのアイツ〜、DNA²、D・N・A² ～他到底失去了什么？～、～何処かで失くしたあいつのアイツ～</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>63年后的未来世界由于人口过多，甚至订定了生2个小孩为死刑的法律。在这样的时代里被称为“超级花花公子（メガプレイボーイ”的男人拥有100人以上的小孩，而且其DNA被继承了下来。
 政府派出了“DNA操作者”葵华林（葵加玲）来到过去的时代，企图改变这个男人的DNA。然而这个男人桃生纯太却是个不受女性青睐、不可靠，离超级花花公子10万8千里的人。华林本来应该是依照预定达查成了任务，但却弄错了改写DNA的子弹（DCM弹），使得纯太开始出现觉醒为超级花花公子的征兆。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>企画：<a href="https://bgm.tv/person/585" target="_blank" rel="noopener noreffer">落合茂一</a></li>
-<li>OP・ED 分镜：<a href="https://bgm.tv/person/40" target="_blank" rel="noopener noreffer">浅香守生</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/15746" target="_blank" rel="noopener noreffer">L&rsquo;Arc~en~Ciel</a></li>
-<li>原画：<a href="https://bgm.tv/person/12160" target="_blank" rel="noopener noreffer">岩根雅明</a>、<a href="https://bgm.tv/person/40" target="_blank" rel="noopener noreffer">浅香守生</a>、<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a>、<a href="https://bgm.tv/person/1459" target="_blank" rel="noopener noreffer">名倉靖博</a></li>
-<li>机械设定：<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/3214" target="_blank" rel="noopener noreffer">北尾勝</a>、<a href="https://bgm.tv/person/1191" target="_blank" rel="noopener noreffer">古賀誠</a>、<a href="https://bgm.tv/person/1132" target="_blank" rel="noopener noreffer">横田守</a>、<a href="https://bgm.tv/person/1640" target="_blank" rel="noopener noreffer">長森佳容</a></li>
-<li>演出：<a href="https://bgm.tv/person/3327" target="_blank" rel="noopener noreffer">田中洋之</a>、<a href="https://bgm.tv/person/502" target="_blank" rel="noopener noreffer">うえだしげる</a>、<a href="https://bgm.tv/person/1447" target="_blank" rel="noopener noreffer">西本由紀夫</a></li>
-<li>分镜：<a href="https://bgm.tv/person/631" target="_blank" rel="noopener noreffer">角銅博之</a>、<a href="https://bgm.tv/person/311" target="_blank" rel="noopener noreffer">福富博</a>、<a href="https://bgm.tv/person/801" target="_blank" rel="noopener noreffer">山内重保</a>、<a href="https://bgm.tv/person/1251" target="_blank" rel="noopener noreffer">加瀬充子</a>、<a href="https://bgm.tv/person/1047" target="_blank" rel="noopener noreffer">神戸守</a></li>
-<li>原作：<a href="https://bgm.tv/person/244" target="_blank" rel="noopener noreffer">桂正和</a></li>
-<li>配音监督：<a href="https://bgm.tv/person/269" target="_blank" rel="noopener noreffer">斯波重治</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a>、<a href="https://bgm.tv/person/181" target="_blank" rel="noopener noreffer">スタジオディーン</a></li>
+<li>企画：<a href="https://bgm.lat/person/585" target="_blank" rel="noopener noreffer">落合茂一</a></li>
+<li>OP・ED 分镜：<a href="https://bgm.lat/person/40" target="_blank" rel="noopener noreffer">浅香守生</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/15746" target="_blank" rel="noopener noreffer">L&rsquo;Arc~en~Ciel</a></li>
+<li>原画：<a href="https://bgm.lat/person/12160" target="_blank" rel="noopener noreffer">岩根雅明</a>、<a href="https://bgm.lat/person/40" target="_blank" rel="noopener noreffer">浅香守生</a>、<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a>、<a href="https://bgm.lat/person/1459" target="_blank" rel="noopener noreffer">名倉靖博</a></li>
+<li>机械设定：<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/3214" target="_blank" rel="noopener noreffer">北尾勝</a>、<a href="https://bgm.lat/person/1191" target="_blank" rel="noopener noreffer">古賀誠</a>、<a href="https://bgm.lat/person/1132" target="_blank" rel="noopener noreffer">横田守</a>、<a href="https://bgm.lat/person/1640" target="_blank" rel="noopener noreffer">長森佳容</a></li>
+<li>演出：<a href="https://bgm.lat/person/3327" target="_blank" rel="noopener noreffer">田中洋之</a>、<a href="https://bgm.lat/person/502" target="_blank" rel="noopener noreffer">うえだしげる</a>、<a href="https://bgm.lat/person/1447" target="_blank" rel="noopener noreffer">西本由紀夫</a></li>
+<li>分镜：<a href="https://bgm.lat/person/631" target="_blank" rel="noopener noreffer">角銅博之</a>、<a href="https://bgm.lat/person/311" target="_blank" rel="noopener noreffer">福富博</a>、<a href="https://bgm.lat/person/801" target="_blank" rel="noopener noreffer">山内重保</a>、<a href="https://bgm.lat/person/1251" target="_blank" rel="noopener noreffer">加瀬充子</a>、<a href="https://bgm.lat/person/1047" target="_blank" rel="noopener noreffer">神戸守</a></li>
+<li>原作：<a href="https://bgm.lat/person/244" target="_blank" rel="noopener noreffer">桂正和</a></li>
+<li>配音监督：<a href="https://bgm.lat/person/269" target="_blank" rel="noopener noreffer">斯波重治</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a>、<a href="https://bgm.lat/person/181" target="_blank" rel="noopener noreffer">スタジオディーン</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -198,15 +223,15 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/125213" target="_blank" rel="noopener noreffer">高梨ことみ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/125213" target="_blank" rel="noopener noreffer">高梨ことみ</a></td>
 <td style="text-align:left">たかなし　ことみ、Takanashi Kotomi</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4203" target="_blank" rel="noopener noreffer">椎名へきる</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4203" target="_blank" rel="noopener noreffer">椎名へきる</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/65/00/125213_crt_h9TUg.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/65/00/125213_crt_h9TUg.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -222,7 +247,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/3751" target="_blank" rel="noopener noreffer">再造基因</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/3751" target="_blank" rel="noopener noreffer">再造基因</a></td>
 <td style="text-align:left">1994-10-07</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep115983" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -254,8 +279,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/hai_er_xiong_di/" class="prev" rel="prev" title="海尔兄弟"><i class="fas fa-angle-left fa-fw"></i>海尔兄弟</a>
-            <a href="/anime/the_lion_king/" class="next" rel="next" title="狮子王">狮子王<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/hai_er_xiong_di/" class="prev" rel="prev" title="海尔兄弟"><i class="fas fa-angle-left fa-fw"></i>海尔兄弟</a><a href="/anime/the_lion_king/" class="next" rel="next" title="狮子王">狮子王<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

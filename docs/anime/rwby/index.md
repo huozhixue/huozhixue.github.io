@@ -1,7 +1,7 @@
 # RWBY
 
 
-> <u>**[RWBY预告片](https://bgm.tv/subject/57995)**</u>，又名：RWBY Trailers、红白黑黄 预告片、RWBY Trailer
+> <u>**[RWBY预告片](https://bgm.lat/subject/57995)**</u>，又名：RWBY Trailers、红白黑黄 预告片、RWBY Trailer
 
 ## 简介
 
@@ -11,23 +11,23 @@ RWBY是由外国知名同人（非职业）创作团队Monty Oum工作室制作�
 
 
 **制作人员：**
-- 音乐：[Jeff Williams](https://bgm.tv/person/16167)
-- 插入歌演出：[Casey Lee Williams](https://bgm.tv/person/26299)
-- 导演：[Monty Oum](https://bgm.tv/person/15189)
-- 动画制作：[Rooster Teeth Productions](https://bgm.tv/person/26298)
+- 音乐：[Jeff Williams](https://bgm.lat/person/16167)
+- 插入歌演出：[Casey Lee Williams](https://bgm.lat/person/26299)
+- 导演：[Monty Oum](https://bgm.lat/person/15189)
+- 动画制作：[Rooster Teeth Productions](https://bgm.lat/person/26298)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [露比·萝丝](https://bgm.tv/character/20631) | Ruby Rose、小红帽、ルビー・ローズ | 女 | [Lindsay Jones](https://bgm.tv/person/17371) |
-| 2 | [怀丝·雪倪](https://bgm.tv/character/20632) | Weiss Schnee、ワイス・シュニー | 女 | [Kara Eberle](https://bgm.tv/person/17374) |
-| 3 | [布蕾克·贝拉多娜](https://bgm.tv/character/20633) | Blake Belladonna、ブレイク・ベラドンナ | 女 | [Arryn Zech](https://bgm.tv/person/17376) |
-| 4 | [阳小龙](https://bgm.tv/character/20634) | Yang Xiao Long、ヤン・シャオロン | 女 | [Barbara Dunkelman](https://bgm.tv/person/17378) |
-| 5 | [亚当·托鲁斯](https://bgm.tv/character/26181) | Adam Taurus、アダム・トーラス | 男 | [Garrett Hunter](https://bgm.tv/person/17393) |
-| 6 | [Roman Torchwick](https://bgm.tv/character/21511) | ローマン・トーチウィック | 男 | [Gray G. Haddock](https://bgm.tv/person/17390) |
-| 7 | [黑熊](https://bgm.tv/character/21512) | Junior、Junior、ジュニア、Hei Xiong、ヘイ・ション | 男 | [Jack Pattillo](https://bgm.tv/person/17399) |
-| 8 | [Melanie Malachite](https://bgm.tv/character/21513) | メラニー・マラカイト |  |  |
+| 1 | [露比·萝丝](https://bgm.lat/character/20631) | Ruby Rose、小红帽、ルビー・ローズ | 女 | [Lindsay Jones](https://bgm.lat/person/17371) |
+| 2 | [怀丝·雪倪](https://bgm.lat/character/20632) | Weiss Schnee、ワイス・シュニー | 女 | [Kara Eberle](https://bgm.lat/person/17374) |
+| 3 | [布蕾克·贝拉多娜](https://bgm.lat/character/20633) | Blake Belladonna、ブレイク・ベラドンナ | 女 | [Arryn Zech](https://bgm.lat/person/17376) |
+| 4 | [阳小龙](https://bgm.lat/character/20634) | Yang Xiao Long、ヤン・シャオロン | 女 | [Barbara Dunkelman](https://bgm.lat/person/17378) |
+| 5 | [亚当·托鲁斯](https://bgm.lat/character/26181) | Adam Taurus、アダム・トーラス | 男 | [Garrett Hunter](https://bgm.lat/person/17393) |
+| 6 | [Roman Torchwick](https://bgm.lat/character/21511) | ローマン・トーチウィック | 男 | [Gray G. Haddock](https://bgm.lat/person/17390) |
+| 7 | [黑熊](https://bgm.lat/character/21512) | Junior、Junior、ジュニア、Hei Xiong、ヘイ・ション | 男 | [Jack Pattillo](https://bgm.lat/person/17399) |
+| 8 | [Melanie Malachite](https://bgm.lat/character/21513) | メラニー・マラカイト |  |  |
 
 {{< slide "eb/66/20631_crt_qvRlV,fa/89/20632_crt_2gRO0,3d/df/20633_crt_uUumf,e3/f1/20634_crt_y56id,f6/95/26181_crt_Oz15M,b2/a5/21511_crt_gG422,ea/93/21512_crt_ZhiVf,f7/71/21513_crt_2i0kk" >}}
 
@@ -35,9 +35,9 @@ RWBY是由外国知名同人（非职业）创作团队Monty Oum工作室制作�
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[RWBY预告片](https://bgm.tv/subject/57995)| 2012-11-07 | 4 | [下方](#id-1)  |
-| 2 |[红白黑黄](https://bgm.tv/subject/75055)| 2013-07-18 | 16 | [bilibili](https://www.bilibili.com/bangumi/play/ep426642)  |
-| 3 |[红白黑黄 第二季](https://bgm.tv/subject/95445)| 2014-07-24 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss41134)  |
+| 1 |[RWBY预告片](https://bgm.lat/subject/57995)| 2012-11-07 | 4 | [下方](#id-1)  |
+| 2 |[红白黑黄](https://bgm.lat/subject/75055)| 2013-07-18 | 16 | [bilibili](https://www.bilibili.com/bangumi/play/ep426642)  |
+| 3 |[红白黑黄 第二季](https://bgm.lat/subject/95445)| 2014-07-24 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss41134)  |
 
 
 {{< media auto="tv/rwby" >}}

@@ -1,7 +1,7 @@
 # 魔方大厦
 
 
-> <u>**[魔方大厦](https://bgm.tv/subject/2215)**</u>，又名：ルービック・キューブ
+> <u>**[魔方大厦](https://bgm.lat/subject/2215)**</u>，又名：ルービック・キューブ
 
 ## 简介
 
@@ -12,12 +12,12 @@
 《魔方大厦》原计划拍成26集，由于专业人才流失，资金匮乏，拍至10集暂告一段落。
 
 **制作人员：**
-- 脚本：[郑渊洁](https://bgm.tv/person/5978)
-- 背景美术：[吴怀泽](https://bgm.tv/person/22357)
-- 背景设定：[吴怀泽](https://bgm.tv/person/22357)
-- 导演：[顾汉昌](https://bgm.tv/person/22250)、[查侃](https://bgm.tv/person/22361)、[强小柏](https://bgm.tv/person/22360)
-- 原作：[郑渊洁](https://bgm.tv/person/5978)
-- 制作：[上海美术电影制片厂](https://bgm.tv/person/7499)
+- 脚本：[郑渊洁](https://bgm.lat/person/5978)
+- 背景美术：[吴怀泽](https://bgm.lat/person/22357)
+- 背景设定：[吴怀泽](https://bgm.lat/person/22357)
+- 导演：[顾汉昌](https://bgm.lat/person/22250)、[查侃](https://bgm.lat/person/22361)、[强小柏](https://bgm.lat/person/22360)
+- 原作：[郑渊洁](https://bgm.lat/person/5978)
+- 制作：[上海美术电影制片厂](https://bgm.lat/person/7499)
 
 
 
@@ -25,7 +25,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[魔方大厦](https://bgm.tv/subject/2215)| 1990-09-01 | 10 | [bilibili](https://www.bilibili.com/video/BV1nM4y1p7aR)  |
+| 1 |[魔方大厦](https://bgm.lat/subject/2215)| 1990-09-01 | 10 | [bilibili](https://www.bilibili.com/video/BV1nM4y1p7aR)  |
 
 
 

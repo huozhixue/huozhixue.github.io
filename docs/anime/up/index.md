@@ -1,7 +1,7 @@
 # 飞屋环游记
 
 
-> <u>**[飞屋环游记](https://bgm.tv/subject/11602)**</u>，又名：UP、飞屋历险记、沖天救兵、天外奇蹟
+> <u>**[飞屋环游记](https://bgm.lat/subject/11602)**</u>，又名：UP、飞屋历险记、沖天救兵、天外奇蹟
 
 ## 简介
 
@@ -14,13 +14,13 @@
 本片荣获第82届奥斯卡最佳动画长片、最佳配乐2项大奖。
 
 **制作人员：**
-- 导演：[Pete Docter](https://bgm.tv/person/15531)
-- 原案：[Pete Docter](https://bgm.tv/person/15531)
-- 脚本：[Pete Docter](https://bgm.tv/person/15531)
-- 製作：[Walt Disney Pictures](https://bgm.tv/person/6816)
-- 执行制片人：[Andrew Stanton](https://bgm.tv/person/13972)
-- 动画制作：[Pixar Animation Studios](https://bgm.tv/person/7960)
-- 音乐：[Michael Giacchino](https://bgm.tv/person/22009)
+- 导演：[Pete Docter](https://bgm.lat/person/15531)
+- 原案：[Pete Docter](https://bgm.lat/person/15531)
+- 脚本：[Pete Docter](https://bgm.lat/person/15531)
+- 製作：[Walt Disney Pictures](https://bgm.lat/person/6816)
+- 执行制片人：[Andrew Stanton](https://bgm.lat/person/13972)
+- 动画制作：[Pixar Animation Studios](https://bgm.lat/person/7960)
+- 音乐：[Michael Giacchino](https://bgm.lat/person/22009)
 
 
 
@@ -28,7 +28,7 @@
 
 |     | 系列名   | 首播时间       | 话数/时长 | 观看地址                                                     |
 | :-- | :---- | :--------- | :---- | :------------------------------------------------------- |
-| 1   |[飞屋环游记](https://bgm.tv/subject/11602)| 2009-05-29 | 1     | [keke1](https://www.keke1.app/play/180833-4-404737.html) |
+| 1   |[飞屋环游记](https://bgm.lat/subject/11602)| 2009-05-29 | 1     | [keke1](https://www.keke1.app/play/180833-4-404737.html) |
 
 
 

@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -161,7 +186,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/136905" target="_blank" rel="noopener noreffer">大力水手</a></strong></u>，又名：Popeye the Sailor with Betty Boop、Popeye the Sailor</p>
+<p><u><strong><a href="https://bgm.lat/subject/136905" target="_blank" rel="noopener noreffer">大力水手</a></strong></u>，又名：Popeye the Sailor with Betty Boop、Popeye the Sailor</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>弗莱舍出品，1933~1957年共 231 集。</p>
@@ -181,7 +206,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/85907" target="_blank" rel="noopener noreffer">大力水手</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/85907" target="_blank" rel="noopener noreffer">大力水手</a></td>
 <td style="text-align:left">Popeye the Sailor、Popeye、普派、波派、波佩、波比、波派、ポパイ</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
@@ -189,7 +214,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7f/c0/85907_crt_57oVl.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7f/c0/85907_crt_57oVl.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -205,7 +230,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/136905" target="_blank" rel="noopener noreffer">大力水手</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/136905" target="_blank" rel="noopener noreffer">大力水手</a></td>
 <td style="text-align:left">1933-07-14</td>
 <td style="text-align:left">231</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1sx411B7PZ" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -237,8 +262,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/donald_duck/" class="prev" rel="prev" title="唐老鸭编年史"><i class="fas fa-angle-left fa-fw"></i>唐老鸭编年史</a>
-            <a href="/anime/mgm/" class="next" rel="next" title="米高梅早期动画短片">米高梅早期动画短片<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/donald_duck/" class="prev" rel="prev" title="唐老鸭编年史"><i class="fas fa-angle-left fa-fw"></i>唐老鸭编年史</a><a href="/anime/mgm/" class="next" rel="next" title="米高梅早期动画短片">米高梅早期动画短片<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

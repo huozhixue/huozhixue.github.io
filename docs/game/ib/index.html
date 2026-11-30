@@ -151,6 +151,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -165,10 +190,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg, https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/4d/45/39512_VNGkK.jpg?x=1"
         title="女孩Ib和双亲来到了美术馆。
 在观赏各式各样的作品时，Ib发现这座美术馆突然空无一人只剩下了她而已。
 当她四处寻找有谁在的同时，也注意到美术馆的异变……
@@ -190,7 +215,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/39512" target="_blank" rel="noopener noreffer">恐怖美术馆</a></strong></u>，又名：Ib、イヴ</p>
+<p><u><strong><a href="https://bgm.lat/subject/39512" target="_blank" rel="noopener noreffer">恐怖美术馆</a></strong></u>，又名：Ib、イヴ</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>女孩Ib和双亲来到了美术馆。
@@ -231,21 +256,21 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/15843" target="_blank" rel="noopener noreffer">イヴ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/15843" target="_blank" rel="noopener noreffer">イヴ</a></td>
 <td style="text-align:left">Ib</td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/15844" target="_blank" rel="noopener noreffer">ギャリー</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/15844" target="_blank" rel="noopener noreffer">ギャリー</a></td>
 <td style="text-align:left">Garry</td>
 <td style="text-align:left">用女性口气说话的男性</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/15845" target="_blank" rel="noopener noreffer">メアリー</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/15845" target="_blank" rel="noopener noreffer">メアリー</a></td>
 <td style="text-align:left">Mary</td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
@@ -253,7 +278,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/2a/15843_crt_QQkFN.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ef/7d/15844_crt_8A79a.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/8b/1e/15845_crt_yY5jI.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/2a/15843_crt_QQkFN.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ef/7d/15844_crt_8A79a.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/8b/1e/15845_crt_yY5jI.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -267,7 +292,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="http://bgm.tv/subject/39512" target="_blank" rel="noopener noreffer">恐怖美术馆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/39512" target="_blank" rel="noopener noreffer">恐怖美术馆</a></td>
 <td style="text-align:left">2012-02-27</td>
 </tr>
 </tbody>
@@ -321,8 +346,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/game/seventh_coat/" class="prev" rel="prev" title="第七境"><i class="fas fa-angle-left fa-fw"></i>第七境</a>
-            <a href="/game/to_the_moon/" class="next" rel="next" title="去月球">去月球<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/game/seventh_coat/" class="prev" rel="prev" title="第七境"><i class="fas fa-angle-left fa-fw"></i>第七境</a><a href="/game/to_the_moon/" class="next" rel="next" title="去月球">去月球<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

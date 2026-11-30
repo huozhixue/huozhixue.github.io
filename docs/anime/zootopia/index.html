@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg, https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/9e/7c/419613_gqsTg.jpg?x=1"
         title="在这个没有人类，全由动物构成的大都会里，一只叫尼克的狐狸需要和一位兔子警官朱迪通力合作，揭开颠覆动物世界的巨大危机。不过他们好像并不容易相处……" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,20 +186,20 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/133860" target="_blank" rel="noopener noreffer">疯狂动物城</a></strong></u>，又名：Zootopia、ズートピア（日）、动物方城市(台)、優獸大都會(港)、Zootropolis、动物大都会、动物乌托邦</p>
+<p><u><strong><a href="https://bgm.lat/subject/133860" target="_blank" rel="noopener noreffer">疯狂动物城</a></strong></u>，又名：Zootopia、ズートピア（日）、动物方城市(台)、優獸大都會(港)、Zootropolis、动物大都会、动物乌托邦</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>在这个没有人类，全由动物构成的大都会里，一只叫尼克的狐狸需要和一位兔子警官朱迪通力合作，揭开颠覆动物世界的巨大危机。不过他们好像并不容易相处……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
-<li>制片人：<a href="https://bgm.tv/person/22008" target="_blank" rel="noopener noreffer">Clark Spencer</a>、<a href="https://bgm.tv/person/22013" target="_blank" rel="noopener noreffer">John Lasseter</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/22012" target="_blank" rel="noopener noreffer">Shakira</a></li>
-<li>原案：<a href="https://bgm.tv/person/22006" target="_blank" rel="noopener noreffer">Rich Moore</a>、<a href="https://bgm.tv/person/22010" target="_blank" rel="noopener noreffer">Jennifer Lee</a>、<a href="https://bgm.tv/person/22005" target="_blank" rel="noopener noreffer">Byron Howard</a></li>
-<li>音乐：<a href="https://bgm.tv/person/22009" target="_blank" rel="noopener noreffer">Michael Giacchino</a></li>
-<li>导演：<a href="https://bgm.tv/person/22006" target="_blank" rel="noopener noreffer">Rich Moore</a>、<a href="https://bgm.tv/person/22005" target="_blank" rel="noopener noreffer">Byron Howard</a></li>
-<li>製作：<a href="https://bgm.tv/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/58191" target="_blank" rel="noopener noreffer">김시윤</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
+<li>制片人：<a href="https://bgm.lat/person/22008" target="_blank" rel="noopener noreffer">Clark Spencer</a>、<a href="https://bgm.lat/person/22013" target="_blank" rel="noopener noreffer">John Lasseter</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/22012" target="_blank" rel="noopener noreffer">Shakira</a></li>
+<li>原案：<a href="https://bgm.lat/person/22006" target="_blank" rel="noopener noreffer">Rich Moore</a>、<a href="https://bgm.lat/person/22010" target="_blank" rel="noopener noreffer">Jennifer Lee</a>、<a href="https://bgm.lat/person/22005" target="_blank" rel="noopener noreffer">Byron Howard</a></li>
+<li>音乐：<a href="https://bgm.lat/person/22009" target="_blank" rel="noopener noreffer">Michael Giacchino</a></li>
+<li>导演：<a href="https://bgm.lat/person/22006" target="_blank" rel="noopener noreffer">Rich Moore</a>、<a href="https://bgm.lat/person/22005" target="_blank" rel="noopener noreffer">Byron Howard</a></li>
+<li>製作：<a href="https://bgm.lat/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/58191" target="_blank" rel="noopener noreffer">김시윤</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -190,64 +215,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39501" target="_blank" rel="noopener noreffer">尼克·王尔德</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39501" target="_blank" rel="noopener noreffer">尼克·王尔德</a></td>
 <td style="text-align:left">Nick Wilde、狐尼克、Nicholas Piberius Wilde</td>
 <td style="text-align:left">♂</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/17261" target="_blank" rel="noopener noreffer">黃子華</a>、<a href="https://bgm.tv/person/22454" target="_blank" rel="noopener noreffer">Jason Kent Bateman</a>、<a href="https://bgm.tv/person/28685" target="_blank" rel="noopener noreffer">Kath Soucie</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/17261" target="_blank" rel="noopener noreffer">黃子華</a>、<a href="https://bgm.lat/person/22454" target="_blank" rel="noopener noreffer">Jason Kent Bateman</a>、<a href="https://bgm.lat/person/28685" target="_blank" rel="noopener noreffer">Kath Soucie</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39502" target="_blank" rel="noopener noreffer">朱迪·霍普斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39502" target="_blank" rel="noopener noreffer">朱迪·霍普斯</a></td>
 <td style="text-align:left">Judy Hopps、兔朱迪、Officer Judy Hopps</td>
 <td style="text-align:left">♀</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22453" target="_blank" rel="noopener noreffer">Ginnifer Goodwin</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22453" target="_blank" rel="noopener noreffer">Ginnifer Goodwin</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39500" target="_blank" rel="noopener noreffer">闪电</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39500" target="_blank" rel="noopener noreffer">闪电</a></td>
 <td style="text-align:left">Flash、Flash</td>
 <td style="text-align:left">♂</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/44649" target="_blank" rel="noopener noreffer">Raymond S. Persi</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/44649" target="_blank" rel="noopener noreffer">Raymond S. Persi</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/95749" target="_blank" rel="noopener noreffer">杜克·威斯顿</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/95749" target="_blank" rel="noopener noreffer">杜克·威斯顿</a></td>
 <td style="text-align:left">Duke Weaselton</td>
 <td style="text-align:left">♂</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/41712" target="_blank" rel="noopener noreffer">Alan Tudyk</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/41712" target="_blank" rel="noopener noreffer">Alan Tudyk</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/102209" target="_blank" rel="noopener noreffer">大先生</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/102209" target="_blank" rel="noopener noreffer">大先生</a></td>
 <td style="text-align:left">Mr. Big</td>
 <td style="text-align:left">♂</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/35448" target="_blank" rel="noopener noreffer">Maurice LaMarche</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/35448" target="_blank" rel="noopener noreffer">Maurice LaMarche</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/121531" target="_blank" rel="noopener noreffer">Priscilla</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/121531" target="_blank" rel="noopener noreffer">Priscilla</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">♀</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/13837" target="_blank" rel="noopener noreffer">Kristen Bell</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/13837" target="_blank" rel="noopener noreffer">Kristen Bell</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/134273" target="_blank" rel="noopener noreffer">牛局长</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/134273" target="_blank" rel="noopener noreffer">牛局长</a></td>
 <td style="text-align:left">Chief Bogo、Chief Bogo、ボゴ署長</td>
 <td style="text-align:left">♂</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/56350" target="_blank" rel="noopener noreffer">Idris Elba</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/56350" target="_blank" rel="noopener noreffer">Idris Elba</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/135060" target="_blank" rel="noopener noreffer">夏奇羊</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/135060" target="_blank" rel="noopener noreffer">夏奇羊</a></td>
 <td style="text-align:left">Gazelle</td>
 <td style="text-align:left">♀</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22012" target="_blank" rel="noopener noreffer">Shakira</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22012" target="_blank" rel="noopener noreffer">Shakira</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/70/1d/39501_crt_Z6n93.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ab/ba/39502_crt_Qe36Q.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/10/e7/39500_crt_gplQ1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2a/0a/95749_crt_4RxpI.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4d/ee/102209_crt_dn7D2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/82/b0/121531_crt_570i1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e1/1f/134273_crt_KhTo3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e8/2b/135060_crt_2b3wr.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/70/1d/39501_crt_Z6n93.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ab/ba/39502_crt_Qe36Q.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/10/e7/39500_crt_gplQ1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2a/0a/95749_crt_4RxpI.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4d/ee/102209_crt_dn7D2.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/82/b0/121531_crt_570i1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e1/1f/134273_crt_KhTo3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e8/2b/135060_crt_2b3wr.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -263,7 +288,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/133860" target="_blank" rel="noopener noreffer">疯狂动物城</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/133860" target="_blank" rel="noopener noreffer">疯狂动物城</a></td>
 <td style="text-align:left">2016-03-04</td>
 <td style="text-align:left">108m</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/179190-4-208245.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -295,8 +320,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/uchuu_patrol_luluco/" class="prev" rel="prev" title="宇宙巡警露露子"><i class="fas fa-angle-left fa-fw"></i>宇宙巡警露露子</a>
-            <a href="/anime/ajin/" class="next" rel="next" title="亚人">亚人<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/uchuu_patrol_luluco/" class="prev" rel="prev" title="宇宙巡警露露子"><i class="fas fa-angle-left fa-fw"></i>宇宙巡警露露子</a><a href="/anime/ajin/" class="next" rel="next" title="亚人">亚人<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

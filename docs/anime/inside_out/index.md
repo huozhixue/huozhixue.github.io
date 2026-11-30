@@ -1,17 +1,17 @@
 # 头脑特工队
 
 
-> <u>**[头脑特工队](https://bgm.tv/subject/119035)**</u>，又名：Inside Out、头脑大作战、由内而外、大脑内外、脑筋急转弯(台)、玩转脑朋友(港)、大脑环游记、脑中小小人、インサイド・ヘッド
+> <u>**[头脑特工队](https://bgm.lat/subject/119035)**</u>，又名：Inside Out、头脑大作战、由内而外、大脑内外、脑筋急转弯(台)、玩转脑朋友(港)、大脑环游记、脑中小小人、インサイド・ヘッド
 
 ## 简介
 
 主角莱莉因为父亲工作的因素举家搬迁至旧金山，要准备适应新环境，但就在此时，莱莉脑中控制欢乐与忧伤的两位脑内大臣乐乐与忧忧迷失在茫茫脑海中，大脑总部只剩下掌管愤怒、害怕与厌恶的三位干部负责，导致本来乐观的莱莉变成愤世忌俗少女。乐乐与忧忧必须要尽快在复杂的脑中世界回到大脑总部，让莱莉重拾原本快乐正常的情绪……
 
 **制作人员：**
-- 脚本：[Pete Docter](https://bgm.tv/person/15531)
-- 动画制作：[Pixar Animation Studios](https://bgm.tv/person/7960)
-- 製作：[Walt Disney Pictures](https://bgm.tv/person/6816)
-- 导演：[Pete Docter](https://bgm.tv/person/15531)
+- 脚本：[Pete Docter](https://bgm.lat/person/15531)
+- 动画制作：[Pixar Animation Studios](https://bgm.lat/person/7960)
+- 製作：[Walt Disney Pictures](https://bgm.lat/person/6816)
+- 导演：[Pete Docter](https://bgm.lat/person/15531)
 
 
 
@@ -19,7 +19,7 @@
 
 |     | 系列名   | 首播时间       | 话数/时长 | 观看地址                                                    |
 | :-- | :---- | :--------- | :---- | :------------------------------------------------------ |
-| 1   |[头脑特工队](https://bgm.tv/subject/119035)| 2015-06-19 | 1     | [keke1](https://www.keke1.app/play/43606-4-404736.html) |
+| 1   |[头脑特工队](https://bgm.lat/subject/119035)| 2015-06-19 | 1     | [keke1](https://www.keke1.app/play/43606-4-404736.html) |
 
 
 

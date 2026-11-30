@@ -1,7 +1,7 @@
 # 飞天小女警
 
 
-> <u>**[飞天小女警](https://bgm.tv/subject/30627)**</u>，又名：The Powerpuff Girls
+> <u>**[飞天小女警](https://bgm.lat/subject/30627)**</u>，又名：The Powerpuff Girls
 
 ## 简介
 
@@ -12,15 +12,15 @@
 結尾畫面和結尾語亦為本作之特色，各故事皆有結尾畫面和結尾語。大部分的結尾畫面為飛天小女警三人，結尾語通常則是「一天又平安的過去了，感謝飛天小女警的努力！」但前兩者並非每集皆一成不變；較可能出現的會是解決該集紛爭最有助力的人、事、物，而也並非絕對單一個體（也可能複數）。
 
 **制作人员：**
-- 动画制作：[Cartoon Network Studios](https://bgm.tv/person/31983)、[Hanna-Barbera Productions, Inc.](https://bgm.tv/person/31984)
+- 动画制作：[Cartoon Network Studios](https://bgm.lat/person/31983)、[Hanna-Barbera Productions, Inc.](https://bgm.lat/person/31984)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [泡泡](https://bgm.tv/character/22511) | Bubbles | 女 | [Tara Strong](https://bgm.tv/person/18562) |
-| 2 | [花花](https://bgm.tv/character/33206) | Blossom | 女 |  |
-| 3 | [毛毛](https://bgm.tv/character/33207) | Buttercup | 女 |  |
+| 1 | [泡泡](https://bgm.lat/character/22511) | Bubbles | 女 | [Tara Strong](https://bgm.lat/person/18562) |
+| 2 | [花花](https://bgm.lat/character/33206) | Blossom | 女 |  |
+| 3 | [毛毛](https://bgm.lat/character/33207) | Buttercup | 女 |  |
 
 {{< slide "02/7e/22511_crt_28v8E,e0/25/33206_crt_iggiO,4f/29/33207_crt_JtQS2" >}}
 
@@ -28,7 +28,7 @@
 
 |     | 系列名                                   | 首播时间       | 话数/时长 | 观看地址                                                      |
 | :-- | :------------------------------------ | :--------- | :---- | :-------------------------------------------------------- |
-| 1   | [飞天小女警](https://bgm.tv/subject/30627) | 1998-11-18 | 13    | [bilibili](https://www.bilibili.com/bangumi/play/ss75403) |
+| 1   | [飞天小女警](https://bgm.lat/subject/30627) | 1998-11-18 | 13    | [bilibili](https://www.bilibili.com/bangumi/play/ss75403) |
 
 
 

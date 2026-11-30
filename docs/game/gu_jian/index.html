@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -171,7 +196,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/3870" target="_blank" rel="noopener noreffer">古剑奇谭 琴心剑魄今何在</a></strong></u>，又名：古剑奇谭、Gujian</p>
+<p><u><strong><a href="https://bgm.lat/subject/3870" target="_blank" rel="noopener noreffer">古剑奇谭 琴心剑魄今何在</a></strong></u>，又名：古剑奇谭、Gujian</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《古剑奇谭：琴心剑魄今何在》（《古剑奇谭》）由网元圣唐旗下上海烛龙自主研发，于2010年7月正式发行，是国内首部全程配音的大型3D仙侠类单机角色扮演游戏。</p>
@@ -181,14 +206,14 @@
 <p>天上人间，命途交错，看似遥不可及的终点，等待百里屠苏的又将是何种离奇的命运？</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>程序：<a href="https://bgm.tv/person/40553" target="_blank" rel="noopener noreffer">董广浩</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/16345" target="_blank" rel="noopener noreffer">寸身言</a></li>
-<li>音乐：<a href="https://bgm.tv/person/16344" target="_blank" rel="noopener noreffer">周志華</a>、<a href="https://bgm.tv/person/16343" target="_blank" rel="noopener noreffer">駱集益</a></li>
-<li>制作总指挥：<a href="https://bgm.tv/person/37940" target="_blank" rel="noopener noreffer">邵芸</a></li>
-<li>剧本：<a href="https://bgm.tv/person/37940" target="_blank" rel="noopener noreffer">邵芸</a></li>
-<li>发行：<a href="https://bgm.tv/person/8650" target="_blank" rel="noopener noreffer">网元圣唐</a></li>
-<li>遊戲設計師：<a href="https://bgm.tv/person/37940" target="_blank" rel="noopener noreffer">邵芸</a></li>
-<li>开发：<a href="https://bgm.tv/person/9301" target="_blank" rel="noopener noreffer">上海烛龙</a></li>
+<li>程序：<a href="https://bgm.lat/person/40553" target="_blank" rel="noopener noreffer">董广浩</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/16345" target="_blank" rel="noopener noreffer">寸身言</a></li>
+<li>音乐：<a href="https://bgm.lat/person/16344" target="_blank" rel="noopener noreffer">周志華</a>、<a href="https://bgm.lat/person/16343" target="_blank" rel="noopener noreffer">駱集益</a></li>
+<li>制作总指挥：<a href="https://bgm.lat/person/37940" target="_blank" rel="noopener noreffer">邵芸</a></li>
+<li>剧本：<a href="https://bgm.lat/person/37940" target="_blank" rel="noopener noreffer">邵芸</a></li>
+<li>发行：<a href="https://bgm.lat/person/8650" target="_blank" rel="noopener noreffer">网元圣唐</a></li>
+<li>遊戲設計師：<a href="https://bgm.lat/person/37940" target="_blank" rel="noopener noreffer">邵芸</a></li>
+<li>开发：<a href="https://bgm.lat/person/9301" target="_blank" rel="noopener noreffer">上海烛龙</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -204,64 +229,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10549" target="_blank" rel="noopener noreffer">百里屠苏</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10549" target="_blank" rel="noopener noreffer">百里屠苏</a></td>
 <td style="text-align:left">韩云溪、苏苏</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/38518" target="_blank" rel="noopener noreffer">陈家恒</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/38518" target="_blank" rel="noopener noreffer">陈家恒</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10551" target="_blank" rel="noopener noreffer">风晴雪</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10551" target="_blank" rel="noopener noreffer">风晴雪</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/18670" target="_blank" rel="noopener noreffer">朱雀橙</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/18670" target="_blank" rel="noopener noreffer">朱雀橙</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10552" target="_blank" rel="noopener noreffer">襄铃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10552" target="_blank" rel="noopener noreffer">襄铃</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/7282" target="_blank" rel="noopener noreffer">阎萌萌</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/7282" target="_blank" rel="noopener noreffer">阎萌萌</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10553" target="_blank" rel="noopener noreffer">方兰生</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10553" target="_blank" rel="noopener noreffer">方兰生</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10555" target="_blank" rel="noopener noreffer">红玉</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10555" target="_blank" rel="noopener noreffer">红玉</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10556" target="_blank" rel="noopener noreffer">尹千觞</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10556" target="_blank" rel="noopener noreffer">尹千觞</a></td>
 <td style="text-align:left">风广陌</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/7284" target="_blank" rel="noopener noreffer">陆揆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/7284" target="_blank" rel="noopener noreffer">陆揆</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/26001" target="_blank" rel="noopener noreffer">欧阳少恭</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/26001" target="_blank" rel="noopener noreffer">欧阳少恭</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/29647" target="_blank" rel="noopener noreffer">彭尧</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/29647" target="_blank" rel="noopener noreffer">彭尧</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10558" target="_blank" rel="noopener noreffer">陵越</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10558" target="_blank" rel="noopener noreffer">陵越</a></td>
 <td style="text-align:left">大师兄</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/7281" target="_blank" rel="noopener noreffer">边江</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/7281" target="_blank" rel="noopener noreffer">边江</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ba/9e/10549_crt_Plw3Y.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/96/6e/10551_crt_2j3UX.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/16/9f/10552_crt_oJCev.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a7/4b/10553_crt_1011O.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/07/5d/10555_crt_rRUfl.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e6/22/10556_crt_pz8h6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/95/df/26001_crt_NVWWz.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/43/5a/10558_crt_Abc9h.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ba/9e/10549_crt_Plw3Y.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/96/6e/10551_crt_2j3UX.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/16/9f/10552_crt_oJCev.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a7/4b/10553_crt_1011O.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/07/5d/10555_crt_rRUfl.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e6/22/10556_crt_pz8h6.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/95/df/26001_crt_NVWWz.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/43/5a/10558_crt_Abc9h.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -275,17 +300,17 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="http://bgm.tv/subject/3870" target="_blank" rel="noopener noreffer">古剑奇谭 琴心剑魄今何在</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/3870" target="_blank" rel="noopener noreffer">古剑奇谭 琴心剑魄今何在</a></td>
 <td style="text-align:left">2010-07-10</td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="http://bgm.tv/subject/59079" target="_blank" rel="noopener noreffer">古剑奇谭二 永夜初晗凝碧天</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/59079" target="_blank" rel="noopener noreffer">古剑奇谭二 永夜初晗凝碧天</a></td>
 <td style="text-align:left">2013-08-18</td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="http://bgm.tv/subject/237159" target="_blank" rel="noopener noreffer">古剑奇谭三 梦付千秋星垂野</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/237159" target="_blank" rel="noopener noreffer">古剑奇谭三 梦付千秋星垂野</a></td>
 <td style="text-align:left">2018-11-23</td>
 </tr>
 </tbody>
@@ -367,8 +392,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/game/catherine/" class="prev" rel="prev" title="凯瑟琳"><i class="fas fa-angle-left fa-fw"></i>凯瑟琳</a>
-            <a href="/game/ghost_trick/" class="next" rel="next" title="幽灵诡计">幽灵诡计<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/game/catherine/" class="prev" rel="prev" title="凯瑟琳"><i class="fas fa-angle-left fa-fw"></i>凯瑟琳</a><a href="/game/ghost_trick/" class="next" rel="next" title="幽灵诡计">幽灵诡计<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

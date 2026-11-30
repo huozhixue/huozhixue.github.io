@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg, https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/9f/21/490824_8oJpo.jpg?x=1"
         title="《哎咕岛消失的舔甜歌姬》（日语：エグミレガシー）是日本原创动画，由江口拓也担任人物原案，于2024年7月9日在AT-X电视台和各平台播出。在某一片海洋上，正漂浮着一座名为“EGU岛”的岛屿，大家唯一的娱乐就是倾听歌姬“世界末日”的歌声。但自从歌姬失踪事件发生后，岛上便开始出现各种愤怒、怀疑与不安等负面情绪。为了争夺传说中的“EGUMI遗产”，围绕“世界末日”的舔舔大战就此展开。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,28 +186,28 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/490824" target="_blank" rel="noopener noreffer">哎咕岛消失的舔甜歌姬</a></strong></u>，又名：エグミレガシー、Egumi Legacy</p>
+<p><u><strong><a href="https://bgm.lat/subject/490824" target="_blank" rel="noopener noreffer">哎咕岛消失的舔甜歌姬</a></strong></u>，又名：エグミレガシー、Egumi Legacy</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《哎咕岛消失的舔甜歌姬》（日语：エグミレガシー）是日本原创动画，由江口拓也担任人物原案，于2024年7月9日在AT-X电视台和各平台播出。</p>
 <p>在某一片海洋上，正漂浮着一座名为“EGU岛”的岛屿，大家唯一的娱乐就是倾听歌姬“世界末日”的歌声。但自从歌姬失踪事件发生后，岛上便开始出现各种愤怒、怀疑与不安等负面情绪。为了争夺传说中的“EGUMI遗产”，围绕“世界末日”的舔舔大战就此展开。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>3DCG：<a href="https://bgm.tv/person/46766" target="_blank" rel="noopener noreffer">タイプゼロ</a></li>
-<li>制片人：<a href="https://bgm.tv/person/65361" target="_blank" rel="noopener noreffer">紙谷零</a></li>
-<li>音响：<a href="https://bgm.tv/person/2662" target="_blank" rel="noopener noreffer">スワラ・プロ</a></li>
-<li>脚本：<a href="https://bgm.tv/person/46765" target="_blank" rel="noopener noreffer">モリ・マサ</a></li>
-<li>製作：<a href="https://bgm.tv/person/53256" target="_blank" rel="noopener noreffer">小西啓介</a>、<a href="https://bgm.tv/person/53211" target="_blank" rel="noopener noreffer">ハピネットファントム・スタジオ</a>、<a href="https://bgm.tv/person/68378" target="_blank" rel="noopener noreffer">Studio Outrigger</a></li>
-<li>插入歌演出：<a href="https://bgm.tv/person/13684" target="_blank" rel="noopener noreffer">青山吉能</a>、<a href="https://bgm.tv/person/24755" target="_blank" rel="noopener noreffer">駒田航</a>、<a href="https://bgm.tv/person/5872" target="_blank" rel="noopener noreffer">江口拓也</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/28722" target="_blank" rel="noopener noreffer">久下真音</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/28722" target="_blank" rel="noopener noreffer">久下真音</a></li>
-<li>主题歌编曲：<a href="https://bgm.tv/person/28722" target="_blank" rel="noopener noreffer">久下真音</a></li>
-<li>人物原案：<a href="https://bgm.tv/person/5872" target="_blank" rel="noopener noreffer">江口拓也</a></li>
-<li>音乐：<a href="https://bgm.tv/person/30191" target="_blank" rel="noopener noreffer">松野恭平</a></li>
-<li>导演：<a href="https://bgm.tv/person/46765" target="_blank" rel="noopener noreffer">モリ・マサ</a></li>
-<li>制作协力：<a href="https://bgm.tv/person/43050" target="_blank" rel="noopener noreffer">81プロデュース</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/68378" target="_blank" rel="noopener noreffer">Studio Outrigger</a></li>
-<li>企画：<a href="https://bgm.tv/person/68378" target="_blank" rel="noopener noreffer">Studio Outrigger</a></li>
+<li>3DCG：<a href="https://bgm.lat/person/46766" target="_blank" rel="noopener noreffer">タイプゼロ</a></li>
+<li>制片人：<a href="https://bgm.lat/person/65361" target="_blank" rel="noopener noreffer">紙谷零</a></li>
+<li>音响：<a href="https://bgm.lat/person/2662" target="_blank" rel="noopener noreffer">スワラ・プロ</a></li>
+<li>脚本：<a href="https://bgm.lat/person/46765" target="_blank" rel="noopener noreffer">モリ・マサ</a></li>
+<li>製作：<a href="https://bgm.lat/person/53256" target="_blank" rel="noopener noreffer">小西啓介</a>、<a href="https://bgm.lat/person/53211" target="_blank" rel="noopener noreffer">ハピネットファントム・スタジオ</a>、<a href="https://bgm.lat/person/68378" target="_blank" rel="noopener noreffer">Studio Outrigger</a></li>
+<li>插入歌演出：<a href="https://bgm.lat/person/13684" target="_blank" rel="noopener noreffer">青山吉能</a>、<a href="https://bgm.lat/person/24755" target="_blank" rel="noopener noreffer">駒田航</a>、<a href="https://bgm.lat/person/5872" target="_blank" rel="noopener noreffer">江口拓也</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/28722" target="_blank" rel="noopener noreffer">久下真音</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/28722" target="_blank" rel="noopener noreffer">久下真音</a></li>
+<li>主题歌编曲：<a href="https://bgm.lat/person/28722" target="_blank" rel="noopener noreffer">久下真音</a></li>
+<li>人物原案：<a href="https://bgm.lat/person/5872" target="_blank" rel="noopener noreffer">江口拓也</a></li>
+<li>音乐：<a href="https://bgm.lat/person/30191" target="_blank" rel="noopener noreffer">松野恭平</a></li>
+<li>导演：<a href="https://bgm.lat/person/46765" target="_blank" rel="noopener noreffer">モリ・マサ</a></li>
+<li>制作协力：<a href="https://bgm.lat/person/43050" target="_blank" rel="noopener noreffer">81プロデュース</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/68378" target="_blank" rel="noopener noreffer">Studio Outrigger</a></li>
+<li>企画：<a href="https://bgm.lat/person/68378" target="_blank" rel="noopener noreffer">Studio Outrigger</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -198,64 +223,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/160989" target="_blank" rel="noopener noreffer">传奇终结究极炸弹</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/160989" target="_blank" rel="noopener noreffer">传奇终结究极炸弹</a></td>
 <td style="text-align:left">レジェンダリー・ファイナル・クライマックス・ボム、Legendary Final Climax Boom</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5872" target="_blank" rel="noopener noreffer">江口拓也</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5872" target="_blank" rel="noopener noreffer">江口拓也</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/160990" target="_blank" rel="noopener noreffer">世界末日</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/160990" target="_blank" rel="noopener noreffer">世界末日</a></td>
 <td style="text-align:left">エンドオブザワールド、End of The World</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/13684" target="_blank" rel="noopener noreffer">青山吉能</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/13684" target="_blank" rel="noopener noreffer">青山吉能</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/160991" target="_blank" rel="noopener noreffer">冒失鬼八兵卫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/160991" target="_blank" rel="noopener noreffer">冒失鬼八兵卫</a></td>
 <td style="text-align:left">うっかりハチベー</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/14604" target="_blank" rel="noopener noreffer">斉藤壮馬</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/14604" target="_blank" rel="noopener noreffer">斉藤壮馬</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/160992" target="_blank" rel="noopener noreffer">黄金猎犬</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/160992" target="_blank" rel="noopener noreffer">黄金猎犬</a></td>
 <td style="text-align:left">ゴールデンレトリーバー、Golden Retriever</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/10035" target="_blank" rel="noopener noreffer">芹澤優</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/10035" target="_blank" rel="noopener noreffer">芹澤優</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/160993" target="_blank" rel="noopener noreffer">不速之客</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/160993" target="_blank" rel="noopener noreffer">不速之客</a></td>
 <td style="text-align:left">招かれざる客</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/16334" target="_blank" rel="noopener noreffer">西山宏太朗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/16334" target="_blank" rel="noopener noreffer">西山宏太朗</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/160994" target="_blank" rel="noopener noreffer">魔法师</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/160994" target="_blank" rel="noopener noreffer">魔法师</a></td>
 <td style="text-align:left">ウィザード、Wizard</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/25841" target="_blank" rel="noopener noreffer">神尾晋一郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/25841" target="_blank" rel="noopener noreffer">神尾晋一郎</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/160995" target="_blank" rel="noopener noreffer">被诅咒的吉他盒</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/160995" target="_blank" rel="noopener noreffer">被诅咒的吉他盒</a></td>
 <td style="text-align:left">呪いのギターケース</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/24755" target="_blank" rel="noopener noreffer">駒田航</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/24755" target="_blank" rel="noopener noreffer">駒田航</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/160996" target="_blank" rel="noopener noreffer">神之眼</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/160996" target="_blank" rel="noopener noreffer">神之眼</a></td>
 <td style="text-align:left">ゴッドアイ、God Eye</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4620" target="_blank" rel="noopener noreffer">羽多野渉</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4620" target="_blank" rel="noopener noreffer">羽多野渉</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/39/86/160989_crt_hIKcC.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4e/20/160990_crt_43z8j.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3f/27/160991_crt_0LRg0.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d8/7c/160992_crt_3B3mq.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2f/66/160993_crt_qgSzQ.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5d/d6/160994_crt_xBrfr.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e9/3a/160995_crt_Xz04U.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5a/ec/160996_crt_Tl5y5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/39/86/160989_crt_hIKcC.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4e/20/160990_crt_43z8j.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3f/27/160991_crt_0LRg0.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d8/7c/160992_crt_3B3mq.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2f/66/160993_crt_qgSzQ.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5d/d6/160994_crt_xBrfr.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e9/3a/160995_crt_Xz04U.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5a/ec/160996_crt_Tl5y5.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -271,7 +296,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/490824" target="_blank" rel="noopener noreffer">哎咕岛消失的舔甜歌姬</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/490824" target="_blank" rel="noopener noreffer">哎咕岛消失的舔甜歌姬</a></td>
 <td style="text-align:left">2024-07-09</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/240854-32-986176.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -314,8 +339,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/toooooo_many_losing_heroines/" class="prev" rel="prev" title="败犬女主太多了！"><i class="fas fa-angle-left fa-fw"></i>败犬女主太多了！</a>
-            <a href="/anime/the_elusive_samurai/" class="next" rel="next" title="擅长逃跑的殿下">擅长逃跑的殿下<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/toooooo_many_losing_heroines/" class="prev" rel="prev" title="败犬女主太多了！"><i class="fas fa-angle-left fa-fw"></i>败犬女主太多了！</a><a href="/anime/the_elusive_samurai/" class="next" rel="next" title="擅长逃跑的殿下">擅长逃跑的殿下<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

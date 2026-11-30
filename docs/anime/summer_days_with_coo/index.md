@@ -1,7 +1,7 @@
 # 河童之夏
 
 
-> <u>**[河童之夏](https://bgm.tv/subject/755)**</u>，又名：河童のクゥと夏休み
+> <u>**[河童之夏](https://bgm.lat/subject/755)**</u>，又名：河童のクゥと夏休み
 
 ## 简介
 
@@ -15,17 +15,17 @@
 为了摆脱让它害怕的人类，小咕爬上了东京塔。夏季的烈日照得它精疲力竭。小咕俯瞰着城市，独自低语道：“哪里都找不到一个安静的地方，这里是人类的窝。我已经不行了。我要去爸爸那里……”
 
 **制作人员：**
-- 原画：[末吉裕一郎](https://bgm.tv/person/2251)、[石井百合子](https://bgm.tv/person/3512)、[佐藤雅弘](https://bgm.tv/person/11489)、[関口可奈味](https://bgm.tv/person/318)、[平川哲生](https://bgm.tv/person/3798)、[牧原亮太郎](https://bgm.tv/person/12505)、[谷口淳一郎](https://bgm.tv/person/3063)、[柴山智隆](https://bgm.tv/person/21180)、[増田敏彦](https://bgm.tv/person/1818)、[霜山朋久](https://bgm.tv/person/13997)
-- 动画制作：[シンエイ動画](https://bgm.tv/person/626)
-- 作画监督：[末吉裕一郎](https://bgm.tv/person/2251)
-- 人物设定：[末吉裕一郎](https://bgm.tv/person/2251)
-- 音乐：[若草恵](https://bgm.tv/person/1227)
-- 分镜：[原恵一](https://bgm.tv/person/1243)
-- 脚本：[原恵一](https://bgm.tv/person/1243)
-- 导演：[原恵一](https://bgm.tv/person/1243)
-- 原作：[木暮正夫](https://bgm.tv/person/25721)
-- 剪辑：[三宅圭貴](https://bgm.tv/person/51210)
-- 製作：[梅澤道彦](https://bgm.tv/person/53494)
+- 原画：[末吉裕一郎](https://bgm.lat/person/2251)、[石井百合子](https://bgm.lat/person/3512)、[佐藤雅弘](https://bgm.lat/person/11489)、[関口可奈味](https://bgm.lat/person/318)、[平川哲生](https://bgm.lat/person/3798)、[牧原亮太郎](https://bgm.lat/person/12505)、[谷口淳一郎](https://bgm.lat/person/3063)、[柴山智隆](https://bgm.lat/person/21180)、[増田敏彦](https://bgm.lat/person/1818)、[霜山朋久](https://bgm.lat/person/13997)
+- 动画制作：[シンエイ動画](https://bgm.lat/person/626)
+- 作画监督：[末吉裕一郎](https://bgm.lat/person/2251)
+- 人物设定：[末吉裕一郎](https://bgm.lat/person/2251)
+- 音乐：[若草恵](https://bgm.lat/person/1227)
+- 分镜：[原恵一](https://bgm.lat/person/1243)
+- 脚本：[原恵一](https://bgm.lat/person/1243)
+- 导演：[原恵一](https://bgm.lat/person/1243)
+- 原作：[木暮正夫](https://bgm.lat/person/25721)
+- 剪辑：[三宅圭貴](https://bgm.lat/person/51210)
+- 製作：[梅澤道彦](https://bgm.lat/person/53494)
 
 
 
@@ -33,7 +33,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[河童之夏](https://bgm.tv/subject/755)| 2007-07-28 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss4760)  |
+| 1 |[河童之夏](https://bgm.lat/subject/755)| 2007-07-28 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss4760)  |
 
 
 

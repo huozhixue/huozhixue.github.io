@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -150,10 +175,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg, https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/ee/3d/105426_dOztK.jpg?x=1"
         title="有个宅男老公也许也是一件挺有趣的事吧？
 热心于工作的OL“薰”是个普通人，而她的老公则是沉迷于某大型网路留言版的阿宅，两人的虽然彼此都有不太合得来的部分但是仍然过得很恩爱的新婚生活。
 于是故事就围绕着这样的夫妻二人的日常展开。" /></div><div class="details toc" id="toc-static"  kept="">
@@ -169,7 +194,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/105426" target="_blank" rel="noopener noreffer">关于完全听不懂老公在说什么的事</a></strong></u>，又名：旦那が何を言っているかわからない件、关公说事</p>
+<p><u><strong><a href="https://bgm.lat/subject/105426" target="_blank" rel="noopener noreffer">关于完全听不懂老公在说什么的事</a></strong></u>，又名：旦那が何を言っているかわからない件、关公说事</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>有个宅男老公也许也是一件挺有趣的事吧？
@@ -177,15 +202,15 @@
 于是故事就围绕着这样的夫妻二人的日常展开。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>音乐制作：<a href="https://bgm.tv/person/6092" target="_blank" rel="noopener noreffer">ダックスプロダクション</a></li>
-<li>制作：<a href="https://bgm.tv/person/17839" target="_blank" rel="noopener noreffer">ドリームクリエイション</a></li>
-<li>原画：<a href="https://bgm.tv/person/2354" target="_blank" rel="noopener noreffer">いまざきいつき</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/2354" target="_blank" rel="noopener noreffer">いまざきいつき</a></li>
-<li>演出：<a href="https://bgm.tv/person/2354" target="_blank" rel="noopener noreffer">いまざきいつき</a>、<a href="https://bgm.tv/person/20242" target="_blank" rel="noopener noreffer">佐々木勅嘉</a></li>
-<li>分镜：<a href="https://bgm.tv/person/2354" target="_blank" rel="noopener noreffer">いまざきいつき</a></li>
-<li>原作：<a href="https://bgm.tv/person/14815" target="_blank" rel="noopener noreffer">クール教信者</a></li>
-<li>音乐：<a href="https://bgm.tv/person/31689" target="_blank" rel="noopener noreffer">ジーアングル</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/11933" target="_blank" rel="noopener noreffer">セブン</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/6092" target="_blank" rel="noopener noreffer">ダックスプロダクション</a></li>
+<li>制作：<a href="https://bgm.lat/person/17839" target="_blank" rel="noopener noreffer">ドリームクリエイション</a></li>
+<li>原画：<a href="https://bgm.lat/person/2354" target="_blank" rel="noopener noreffer">いまざきいつき</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/2354" target="_blank" rel="noopener noreffer">いまざきいつき</a></li>
+<li>演出：<a href="https://bgm.lat/person/2354" target="_blank" rel="noopener noreffer">いまざきいつき</a>、<a href="https://bgm.lat/person/20242" target="_blank" rel="noopener noreffer">佐々木勅嘉</a></li>
+<li>分镜：<a href="https://bgm.lat/person/2354" target="_blank" rel="noopener noreffer">いまざきいつき</a></li>
+<li>原作：<a href="https://bgm.lat/person/14815" target="_blank" rel="noopener noreffer">クール教信者</a></li>
+<li>音乐：<a href="https://bgm.lat/person/31689" target="_blank" rel="noopener noreffer">ジーアングル</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/11933" target="_blank" rel="noopener noreffer">セブン</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -201,64 +226,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27560" target="_blank" rel="noopener noreffer">薰</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27560" target="_blank" rel="noopener noreffer">薰</a></td>
 <td style="text-align:left">カオル、佐村薰、十薰、十カオル</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3965" target="_blank" rel="noopener noreffer">田村ゆかり</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3965" target="_blank" rel="noopener noreffer">田村ゆかり</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27561" target="_blank" rel="noopener noreffer">一</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27561" target="_blank" rel="noopener noreffer">一</a></td>
 <td style="text-align:left">ハジメ、志贵、Tsunashi Hajime、十一（つなし はじめ）</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4311" target="_blank" rel="noopener noreffer">鈴村健一</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4311" target="_blank" rel="noopener noreffer">鈴村健一</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27562" target="_blank" rel="noopener noreffer">树濑理乃</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27562" target="_blank" rel="noopener noreffer">树濑理乃</a></td>
 <td style="text-align:left">樹瀬リノ、じゅせ リノ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3936" target="_blank" rel="noopener noreffer">釘宮理恵</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3936" target="_blank" rel="noopener noreffer">釘宮理恵</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27563" target="_blank" rel="noopener noreffer">树濑望</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27563" target="_blank" rel="noopener noreffer">树濑望</a></td>
 <td style="text-align:left">樹瀬望</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/15894" target="_blank" rel="noopener noreffer">坂井俊文</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/15894" target="_blank" rel="noopener noreffer">坂井俊文</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27564" target="_blank" rel="noopener noreffer">蛋黄蛋</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27564" target="_blank" rel="noopener noreffer">蛋黄蛋</a></td>
 <td style="text-align:left">マヨタマ、阳太、十陽太（ようた）</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/13862" target="_blank" rel="noopener noreffer">堀野紗也加</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/13862" target="_blank" rel="noopener noreffer">堀野紗也加</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27565" target="_blank" rel="noopener noreffer">田中</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27565" target="_blank" rel="noopener noreffer">田中</a></td>
 <td style="text-align:left">田中さん</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4305" target="_blank" rel="noopener noreffer">新谷良子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4305" target="_blank" rel="noopener noreffer">新谷良子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27566" target="_blank" rel="noopener noreffer">山田</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27566" target="_blank" rel="noopener noreffer">山田</a></td>
 <td style="text-align:left">山田さん</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/15895" target="_blank" rel="noopener noreffer">外崎大輔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/15895" target="_blank" rel="noopener noreffer">外崎大輔</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27567" target="_blank" rel="noopener noreffer">三木</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27567" target="_blank" rel="noopener noreffer">三木</a></td>
 <td style="text-align:left">デスティニーファッカー（Destiny Fucker）</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3838" target="_blank" rel="noopener noreffer">清水香里</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3838" target="_blank" rel="noopener noreffer">清水香里</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bf/68/27560_crt_YhgCU.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/80/b9/27561_crt_cexCR.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/47/c8/27562_crt_obrBG.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d3/49/27563_crt_1Md4G.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1c/d9/27564_crt_DozoR.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/16/7b/27565_crt_OBcP0.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b7/bd/27566_crt_64rvL.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/48/00/27567_crt_e8zJ5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bf/68/27560_crt_YhgCU.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/80/b9/27561_crt_cexCR.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/47/c8/27562_crt_obrBG.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d3/49/27563_crt_1Md4G.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1c/d9/27564_crt_DozoR.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/16/7b/27565_crt_OBcP0.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b7/bd/27566_crt_64rvL.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/48/00/27567_crt_e8zJ5.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -274,14 +299,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/105426" target="_blank" rel="noopener noreffer">关于完全听不懂老公在说什么的事</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/105426" target="_blank" rel="noopener noreffer">关于完全听不懂老公在说什么的事</a></td>
 <td style="text-align:left">2014-10-02</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep28675" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/121108" target="_blank" rel="noopener noreffer">关于完全听不懂老公在说什么的事 第二季</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/121108" target="_blank" rel="noopener noreffer">关于完全听不懂老公在说什么的事 第二季</a></td>
 <td style="text-align:left">2015-04-02</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss1655" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -313,8 +338,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/sora_no_method/" class="prev" rel="prev" title="天体的秩序"><i class="fas fa-angle-left fa-fw"></i>天体的秩序</a>
-            <a href="/anime/song_of_the_sea/" class="next" rel="next" title="海洋之歌">海洋之歌<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/sora_no_method/" class="prev" rel="prev" title="天体的秩序"><i class="fas fa-angle-left fa-fw"></i>天体的秩序</a><a href="/anime/song_of_the_sea/" class="next" rel="next" title="海洋之歌">海洋之歌<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

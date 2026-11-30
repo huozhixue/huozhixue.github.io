@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -150,10 +175,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg, https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/02/e6/2215_9Gfbo.jpg?x=1"
         title="来克在玩魔方的时候，魔方突然变大了。好奇的来克进入到魔方世界里。原来魔方大厦是由二十六个“方国”组成的，有装在罐头里的家长、玻璃国、火车国和星座号油轮等等非常有趣的国家。来克在这些国家里开始了一系列神奇的历险。
 该影片第1集《玻璃城》、第2集《装在罐头里的爸爸妈妈》、第3集《神奇的日历》获第二届中国影视动画展播二等奖，第八集《头盔城》获1993年广播电影电视部优秀影片奖和第十四届中国电影“金鸡奖”提名。
 《魔方大厦》原计划拍成26集，由于专业人才流失，资金匮乏，拍至10集暂告一段落。" /></div><div class="details toc" id="toc-static"  kept="">
@@ -168,7 +193,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/2215" target="_blank" rel="noopener noreffer">魔方大厦</a></strong></u>，又名：ルービック・キューブ</p>
+<p><u><strong><a href="https://bgm.lat/subject/2215" target="_blank" rel="noopener noreffer">魔方大厦</a></strong></u>，又名：ルービック・キューブ</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>来克在玩魔方的时候，魔方突然变大了。好奇的来克进入到魔方世界里。原来魔方大厦是由二十六个“方国”组成的，有装在罐头里的家长、玻璃国、火车国和星座号油轮等等非常有趣的国家。来克在这些国家里开始了一系列神奇的历险。</p>
@@ -176,12 +201,12 @@
 <p>《魔方大厦》原计划拍成26集，由于专业人才流失，资金匮乏，拍至10集暂告一段落。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>脚本：<a href="https://bgm.tv/person/5978" target="_blank" rel="noopener noreffer">郑渊洁</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
-<li>背景设定：<a href="https://bgm.tv/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
-<li>导演：<a href="https://bgm.tv/person/22250" target="_blank" rel="noopener noreffer">顾汉昌</a>、<a href="https://bgm.tv/person/22361" target="_blank" rel="noopener noreffer">查侃</a>、<a href="https://bgm.tv/person/22360" target="_blank" rel="noopener noreffer">强小柏</a></li>
-<li>原作：<a href="https://bgm.tv/person/5978" target="_blank" rel="noopener noreffer">郑渊洁</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>脚本：<a href="https://bgm.lat/person/5978" target="_blank" rel="noopener noreffer">郑渊洁</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
+<li>背景设定：<a href="https://bgm.lat/person/22357" target="_blank" rel="noopener noreffer">吴怀泽</a></li>
+<li>导演：<a href="https://bgm.lat/person/22250" target="_blank" rel="noopener noreffer">顾汉昌</a>、<a href="https://bgm.lat/person/22361" target="_blank" rel="noopener noreffer">查侃</a>、<a href="https://bgm.lat/person/22360" target="_blank" rel="noopener noreffer">强小柏</a></li>
+<li>原作：<a href="https://bgm.lat/person/5978" target="_blank" rel="noopener noreffer">郑渊洁</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -197,7 +222,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/2215" target="_blank" rel="noopener noreffer">魔方大厦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/2215" target="_blank" rel="noopener noreffer">魔方大厦</a></td>
 <td style="text-align:left">1990-09-01</td>
 <td style="text-align:left">10</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1nM4y1p7aR" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -229,8 +254,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/shin_seiki_gpx/" class="prev" rel="prev" title="高智能方程式"><i class="fas fa-angle-left fa-fw"></i>高智能方程式</a>
-            <a href="/anime/the_flying_superboard/" class="next" rel="next" title="百变孙悟空">百变孙悟空<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/shin_seiki_gpx/" class="prev" rel="prev" title="高智能方程式"><i class="fas fa-angle-left fa-fw"></i>高智能方程式</a><a href="/anime/the_flying_superboard/" class="next" rel="next" title="百变孙悟空">百变孙悟空<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

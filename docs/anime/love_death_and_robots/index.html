@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg, https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/68/b8/274613_sx1iX.jpg?x=1"
         title="这个 NSFW 动画系列剧中充满了可怕的生物、令人惊讶的情节以及黑色幽默，由蒂姆·米勒和大卫·芬奇打造。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -160,16 +185,16 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/274613" target="_blank" rel="noopener noreffer">爱、死亡 &amp; 机器人</a></strong></u>，又名：Love, Death &amp; Robots、爱死机、Love Death and Robots、愛 x 死 x 機器人、爱、死亡和机器人</p>
+<p><u><strong><a href="https://bgm.lat/subject/274613" target="_blank" rel="noopener noreffer">爱、死亡 &amp; 机器人</a></strong></u>，又名：Love, Death &amp; Robots、爱死机、Love Death and Robots、愛 x 死 x 機器人、爱、死亡和机器人</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>这个 NSFW 动画系列剧中充满了可怕的生物、令人惊讶的情节以及黑色幽默，由蒂姆·米勒和大卫·芬奇打造。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>製作：<a href="https://bgm.tv/person/18567" target="_blank" rel="noopener noreffer">Netflix</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/46507" target="_blank" rel="noopener noreffer">Red Dog Culture House</a>、<a href="https://bgm.tv/person/56236" target="_blank" rel="noopener noreffer">Studio La Cachette</a></li>
-<li>执行制片人：<a href="https://bgm.tv/person/41885" target="_blank" rel="noopener noreffer">David Fincher</a></li>
-<li>音乐：<a href="https://bgm.tv/person/57077" target="_blank" rel="noopener noreffer">Junkie XL</a></li>
+<li>製作：<a href="https://bgm.lat/person/18567" target="_blank" rel="noopener noreffer">Netflix</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/46507" target="_blank" rel="noopener noreffer">Red Dog Culture House</a>、<a href="https://bgm.lat/person/56236" target="_blank" rel="noopener noreffer">Studio La Cachette</a></li>
+<li>执行制片人：<a href="https://bgm.lat/person/41885" target="_blank" rel="noopener noreffer">David Fincher</a></li>
+<li>音乐：<a href="https://bgm.lat/person/57077" target="_blank" rel="noopener noreffer">Junkie XL</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -185,21 +210,21 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/274613" target="_blank" rel="noopener noreffer">爱、死亡 &amp; 机器人</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/274613" target="_blank" rel="noopener noreffer">爱、死亡 &amp; 机器人</a></td>
 <td style="text-align:left">2019-03-15</td>
 <td style="text-align:left">18</td>
 <td style="text-align:left"><a href="https://www.kkys01.com/play/26204-4-216587.html" target="_blank" rel="noopener noreffer">kkys01</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/284428" target="_blank" rel="noopener noreffer">爱、死亡 &amp; 机器人 第二季</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/284428" target="_blank" rel="noopener noreffer">爱、死亡 &amp; 机器人 第二季</a></td>
 <td style="text-align:left">2021-05-14</td>
 <td style="text-align:left">8</td>
 <td style="text-align:left"><a href="https://www.kkys01.com/play/26201-4-216577.html" target="_blank" rel="noopener noreffer">kkys01</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/333707" target="_blank" rel="noopener noreffer">爱、死亡 &amp; 机器人 第三季</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/333707" target="_blank" rel="noopener noreffer">爱、死亡 &amp; 机器人 第三季</a></td>
 <td style="text-align:left">2022-05-20</td>
 <td style="text-align:left">9</td>
 <td style="text-align:left"><a href="https://www.kkys01.com/play/26206-4-216613.html" target="_blank" rel="noopener noreffer">kkys01</a></td>
@@ -231,8 +256,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/kimetsu_no_yaiba/" class="prev" rel="prev" title="鬼灭之刃"><i class="fas fa-angle-left fa-fw"></i>鬼灭之刃</a>
-            <a href="/anime/kaguya_love/" class="next" rel="next" title="辉夜大小姐想让我告白～天才们的恋爱头脑战～">辉夜大小姐想让我告白～天才们的恋爱头脑战～<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/kimetsu_no_yaiba/" class="prev" rel="prev" title="鬼灭之刃"><i class="fas fa-angle-left fa-fw"></i>鬼灭之刃</a><a href="/anime/kaguya_love/" class="next" rel="next" title="辉夜大小姐想让我告白～天才们的恋爱头脑战～">辉夜大小姐想让我告白～天才们的恋爱头脑战～<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

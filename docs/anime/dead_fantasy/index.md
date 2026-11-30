@@ -1,7 +1,7 @@
 # 死或生VS最终幻想
 
 
-> <u>**[死或生VS最终幻想](https://bgm.tv/subject/75898)**</u>，又名：DEAD FANTASY、DOA VS FF 同人
+> <u>**[死或生VS最终幻想](https://bgm.lat/subject/75898)**</u>，又名：DEAD FANTASY、DOA VS FF 同人
 
 ## 简介
 
@@ -14,8 +14,8 @@
 Monty之后在A-Kon 22上发表评论表示在DF10之前不会再提及莉诺雅的故事。然而随着Monty的过世，DF系列成为了真正的绝唱。
 
 **制作人员：**
-- 导演：[Monty Oum](https://bgm.tv/person/15189)
-- 原作：[Monty Oum](https://bgm.tv/person/15189)
+- 导演：[Monty Oum](https://bgm.lat/person/15189)
+- 原作：[Monty Oum](https://bgm.lat/person/15189)
 
 
 
@@ -23,6 +23,6 @@ Monty之后在A-Kon 22上发表评论表示在DF10之前不会再提及莉诺雅
 
 |     | 系列名       | 首播时间       | 话数/时长 | 观看地址        |
 |:----|:----------|:-----------|:------|:------------|
-| 1   |[死或生VS最终幻想](https://bgm.tv/subject/75898)| 2007-10-15 | 6     | [下方](#id-1) |
+| 1   |[死或生VS最终幻想](https://bgm.lat/subject/75898)| 2007-10-15 | 6     | [下方](#id-1) |
 
 {{< media auto="tv/dead_fantasy" >}}

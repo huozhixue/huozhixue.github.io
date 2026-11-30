@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -150,10 +175,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg, https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/af/b7/37396_fA8hd.jpg?x=1"
         title="     《西游记》是中央电视台动画部和中国国际电视总公司火炬动画分公司联合投资、制作的，耗资巨大历时6年才大功告成。整个制作过程中，有2000多名动画制作及电脑技术人员倾心参与。他们绘制了近100万张动画，设计了2万张背景，创造了500多个人物造型。每一集时长大约22分钟，整部片子52集，全长1114分钟。制作人员从现代审美要求出发，对原著局部情节上作了删节和修改，使这部动画片既能保留古典文学名著的精髓，又体现出鲜明的当代风格。
 
 　　动画片对一些主要人物的造型都很有自己的特点，孙悟空不但保持了原著的优点，而且更具有儿童的天真气质。情节的略微改动，也基本上符合故事的发展与人物的思想。例如在流沙河擒拿沙和尚的一集中，加上了沙和尚抢走了猪八戒的小包裹，小包裹中写给高老庄高小姐的情书，这不但使沙和尚知道了他们正是要等待的、从东土去西天取经的和尚，使得他和猪八戒的再一次交战有了喜剧性的效果，也很好地反映了猪八戒的不能脱俗的感情，真是妙笔生花。动画片也没有把唐僧画成只会挨抓，等妖精摆布的窝囊废，在与黄风怪斗争时，唐僧还配合了孙悟空，哄骗引出了黄风怪说出能降他怪风的灵吉菩萨来。" /></div><div class="details toc" id="toc-static"  kept="">
@@ -168,24 +193,24 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/37396" target="_blank" rel="noopener noreffer">西游记</a></strong></u></p>
+<p><u><strong><a href="https://bgm.lat/subject/37396" target="_blank" rel="noopener noreffer">西游记</a></strong></u></p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《西游记》是中央电视台动画部和中国国际电视总公司火炬动画分公司联合投资、制作的，耗资巨大历时6年才大功告成。整个制作过程中，有2000多名动画制作及电脑技术人员倾心参与。他们绘制了近100万张动画，设计了2万张背景，创造了500多个人物造型。每一集时长大约22分钟，整部片子52集，全长1114分钟。制作人员从现代审美要求出发，对原著局部情节上作了删节和修改，使这部动画片既能保留古典文学名著的精髓，又体现出鲜明的当代风格。</p>
 <p>动画片对一些主要人物的造型都很有自己的特点，孙悟空不但保持了原著的优点，而且更具有儿童的天真气质。情节的略微改动，也基本上符合故事的发展与人物的思想。例如在流沙河擒拿沙和尚的一集中，加上了沙和尚抢走了猪八戒的小包裹，小包裹中写给高老庄高小姐的情书，这不但使沙和尚知道了他们正是要等待的、从东土去西天取经的和尚，使得他和猪八戒的再一次交战有了喜剧性的效果，也很好地反映了猪八戒的不能脱俗的感情，真是妙笔生花。动画片也没有把唐僧画成只会挨抓，等妖精摆布的窝囊废，在与黄风怪斗争时，唐僧还配合了孙悟空，哄骗引出了黄风怪说出能降他怪风的灵吉菩萨来。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>脚本：<a href="https://bgm.tv/person/22269" target="_blank" rel="noopener noreffer">凌纾</a></li>
-<li>美术设计：<a href="https://bgm.tv/person/59725" target="_blank" rel="noopener noreffer">耿少波</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/7428" target="_blank" rel="noopener noreffer">辉煌动画</a>、<a href="https://bgm.tv/person/10526" target="_blank" rel="noopener noreffer">央视动漫集团</a></li>
-<li>制片人：<a href="https://bgm.tv/person/22258" target="_blank" rel="noopener noreffer">方润南</a>、<a href="https://bgm.tv/person/64943" target="_blank" rel="noopener noreffer">周凤英</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/63877" target="_blank" rel="noopener noreffer">肖白</a></li>
-<li>配音监督：<a href="https://bgm.tv/person/39806" target="_blank" rel="noopener noreffer">程玉珠</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/63876" target="_blank" rel="noopener noreffer">张藜</a></li>
-<li>总导演：<a href="https://bgm.tv/person/22258" target="_blank" rel="noopener noreffer">方润南</a></li>
-<li>导演：<a href="https://bgm.tv/person/10527" target="_blank" rel="noopener noreffer">陈家奇</a></li>
-<li>原画：<a href="https://bgm.tv/person/52867" target="_blank" rel="noopener noreffer">母一辉</a></li>
-<li>分镜：<a href="https://bgm.tv/person/65134" target="_blank" rel="noopener noreffer">刘左锋</a></li>
+<li>脚本：<a href="https://bgm.lat/person/22269" target="_blank" rel="noopener noreffer">凌纾</a></li>
+<li>美术设计：<a href="https://bgm.lat/person/59725" target="_blank" rel="noopener noreffer">耿少波</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/7428" target="_blank" rel="noopener noreffer">辉煌动画</a>、<a href="https://bgm.lat/person/10526" target="_blank" rel="noopener noreffer">央视动漫集团</a></li>
+<li>制片人：<a href="https://bgm.lat/person/22258" target="_blank" rel="noopener noreffer">方润南</a>、<a href="https://bgm.lat/person/64943" target="_blank" rel="noopener noreffer">周凤英</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/63877" target="_blank" rel="noopener noreffer">肖白</a></li>
+<li>配音监督：<a href="https://bgm.lat/person/39806" target="_blank" rel="noopener noreffer">程玉珠</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/63876" target="_blank" rel="noopener noreffer">张藜</a></li>
+<li>总导演：<a href="https://bgm.lat/person/22258" target="_blank" rel="noopener noreffer">方润南</a></li>
+<li>导演：<a href="https://bgm.lat/person/10527" target="_blank" rel="noopener noreffer">陈家奇</a></li>
+<li>原画：<a href="https://bgm.lat/person/52867" target="_blank" rel="noopener noreffer">母一辉</a></li>
+<li>分镜：<a href="https://bgm.lat/person/65134" target="_blank" rel="noopener noreffer">刘左锋</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -201,7 +226,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/37396" target="_blank" rel="noopener noreffer">西游记</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/37396" target="_blank" rel="noopener noreffer">西游记</a></td>
 <td style="text-align:left">1999-07-23</td>
 <td style="text-align:left">52</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1pg411d7Ln/" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -233,8 +258,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/bao_lian_deng/" class="prev" rel="prev" title="宝莲灯"><i class="fas fa-angle-left fa-fw"></i>宝莲灯</a>
-            <a href="/anime/feng_shen_bang/" class="next" rel="next" title="封神榜传奇">封神榜传奇<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/bao_lian_deng/" class="prev" rel="prev" title="宝莲灯"><i class="fas fa-angle-left fa-fw"></i>宝莲灯</a><a href="/anime/feng_shen_bang/" class="next" rel="next" title="封神榜传奇">封神榜传奇<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

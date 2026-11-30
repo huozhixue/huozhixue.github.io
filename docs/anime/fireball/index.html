@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -169,7 +194,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/3515" target="_blank" rel="noopener noreffer">火球</a></strong></u>，又名：ファイアボール、Fireball</p>
+<p><u><strong><a href="https://bgm.lat/subject/3515" target="_blank" rel="noopener noreffer">火球</a></strong></u>，又名：ファイアボール、Fireball</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>在遥远的未来，一颗普通的行星上——
@@ -177,7 +202,7 @@
 在与世隔绝的住宅中，两位机器人——Flügel公爵的女儿Drossel，及其管家Gedächtnis，展开了琐碎的“日常”对话。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>製作：<a href="https://bgm.tv/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a>、<a href="https://bgm.tv/person/50996" target="_blank" rel="noopener noreffer">ウォルト・ディズニー・ジャパン</a></li>
+<li>製作：<a href="https://bgm.lat/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a>、<a href="https://bgm.lat/person/50996" target="_blank" rel="noopener noreffer">ウォルト・ディズニー・ジャパン</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -193,22 +218,22 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/6009" target="_blank" rel="noopener noreffer">ゲデヒトニス</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/6009" target="_blank" rel="noopener noreffer">ゲデヒトニス</a></td>
 <td style="text-align:left">Gedächtnis、Gedachtnis</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4131" target="_blank" rel="noopener noreffer">大川透</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4131" target="_blank" rel="noopener noreffer">大川透</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/12456" target="_blank" rel="noopener noreffer">多罗丝赛露</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/12456" target="_blank" rel="noopener noreffer">多罗丝赛露</a></td>
 <td style="text-align:left">ドロッセル・フォン・フリューゲル、Drossel von Flügel、大小姐</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5077" target="_blank" rel="noopener noreffer">川庄美雪</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5077" target="_blank" rel="noopener noreffer">川庄美雪</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/37/d7/6009_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a8/c1/12456_crt_UJsjY.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/37/d7/6009_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a8/c1/12456_crt_UJsjY.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -224,28 +249,28 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/3515" target="_blank" rel="noopener noreffer">火球</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/3515" target="_blank" rel="noopener noreffer">火球</a></td>
 <td style="text-align:left">2008-04-07</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss3232" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/14996" target="_blank" rel="noopener noreffer">火球 魅力之章</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/14996" target="_blank" rel="noopener noreffer">火球 魅力之章</a></td>
 <td style="text-align:left">2011-04-04</td>
 <td style="text-align:left">13</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss2885" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/223134" target="_blank" rel="noopener noreffer">火球 幽默之章</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/223134" target="_blank" rel="noopener noreffer">火球 幽默之章</a></td>
 <td style="text-align:left">2017-10-06</td>
 <td style="text-align:left">3</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss20603" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/316612" target="_blank" rel="noopener noreffer">火球最终章</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/316612" target="_blank" rel="noopener noreffer">火球最终章</a></td>
 <td style="text-align:left">2020-11-08</td>
 <td style="text-align:left">10</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1d44y1479t/" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -277,8 +302,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/kaiba/" class="prev" rel="prev" title="海马"><i class="fas fa-angle-left fa-fw"></i>海马</a>
-            <a href="/anime/daughters_of_mnemosyne/" class="next" rel="next" title="记忆女神的女儿们">记忆女神的女儿们<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/kaiba/" class="prev" rel="prev" title="海马"><i class="fas fa-angle-left fa-fw"></i>海马</a><a href="/anime/daughters_of_mnemosyne/" class="next" rel="next" title="记忆女神的女儿们">记忆女神的女儿们<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

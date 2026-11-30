@@ -354,7 +354,104 @@ body[theme="dark"] .tf-combo-option:hover {
 	}
 }
 
-/* 404 / 无链接提示页：主题用 transform 下移内容但不占布局高度，补回间距避免与页脚重叠 */
+/* 链接不存在提示页 */
 #content-404 {
-	margin-bottom: 30vh;
+	--nf-accent: #2d96bd;
+	--nf-surface: rgba(127, 127, 127, .08);
+	--nf-border: rgba(127, 127, 127, .18);
+	--nf-muted: #6c6c72;
+	box-sizing: border-box;
+	margin: 0 auto;
+	padding: 4rem 1rem 1rem;
+	transform: none;
+	font-size: 1rem;
+	line-height: 1.6;
+	text-align: center;
+}
+body[theme=dark] #content-404 {
+	--nf-accent: #6fc3e8;
+	--nf-surface: rgba(255, 255, 255, .05);
+	--nf-border: rgba(255, 255, 255, .14);
+	--nf-muted: #a9a9b3;
+}
+.link-missing-card {
+	box-sizing: border-box;
+	width: min(100%, 34rem);
+	margin: 0 auto;
+	padding: 1.15rem 1.4rem;
+	background: var(--nf-surface);
+	border: 1px solid var(--nf-border);
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, .05);
+}
+.link-missing-code {
+	margin-bottom: 1.6rem;
+	color: var(--nf-accent);
+	font-size: 2.2rem;
+	font-weight: 700;
+	letter-spacing: .12em;
+	line-height: 1.2;
+}
+.link-missing-desc {
+	margin: 0;
+	font-size: 1.35rem;
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+}
+.link-missing-actions {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: .75rem;
+	margin-top: 1rem;
+}
+.link-missing-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 7.5rem;
+	padding: .55rem 1.2rem;
+	border: 1px solid var(--nf-border);
+	border-radius: 999px;
+	color: inherit;
+	font-size: .9rem;
+	text-decoration: none;
+	transition: color .2s, border-color .2s, background-color .2s, transform .2s;
+}
+.link-missing-btn:hover,
+.link-missing-btn:focus {
+	border-color: var(--nf-accent);
+	color: var(--nf-accent);
+	text-decoration: none;
+	transform: translateY(-1px);
+}
+.link-missing-btn.primary {
+	border-color: var(--nf-accent);
+	background: var(--nf-accent);
+	color: #fff;
+}
+.link-missing-btn.primary:hover,
+.link-missing-btn.primary:focus {
+	background: transparent;
+	color: var(--nf-accent);
+}
+/* 提示页留白较多，隐藏看板娘控件，避免小屏上遮住按钮和页脚 */
+.page-link-not-found #waifu,
+.page-link-not-found #waifu-toggle {
+	display: none !important;
+}
+@media (max-width: 576px) {
+	#content-404 {
+		padding: 3.75rem .75rem .75rem;
+	}
+	.link-missing-card {
+		padding: 1.1rem 1.1rem;
+	}
+	.link-missing-desc {
+		font-size: 1.2rem;
+	}
+	.link-missing-btn {
+		min-width: 0;
+		padding: .5rem .9rem;
+	}
 }

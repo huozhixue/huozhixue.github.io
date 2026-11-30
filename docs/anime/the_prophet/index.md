@@ -1,7 +1,7 @@
 # 先知
 
 
-> <u>**[先知](https://bgm.tv/subject/161364)**</u>，又名：Kahlil Gibran's The Prophet、The Prophet
+> <u>**[先知](https://bgm.lat/subject/161364)**</u>，又名：Kahlil Gibran's The Prophet、The Prophet
 
 ## 简介
 
@@ -15,7 +15,7 @@
 
 |     | 系列名 | 首播时间       | 话数/时长 | 观看地址                                                     |
 | :-- | :-- | :--------- | :---- | :------------------------------------------------------- |
-| 1   |[先知](https://bgm.tv/subject/161364)| 2014-05-17 | 1     | [keke1](https://www.keke1.app/play/98761-34-213165.html) |
+| 1   |[先知](https://bgm.lat/subject/161364)| 2014-05-17 | 1     | [keke1](https://www.keke1.app/play/98761-34-213165.html) |
 
 
 

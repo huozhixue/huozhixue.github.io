@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -166,23 +191,23 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1760" target="_blank" rel="noopener noreffer">夏娃的时间</a></strong></u>，又名：イヴの時間、Time of Eve</p>
+<p><u><strong><a href="https://bgm.lat/subject/1760" target="_blank" rel="noopener noreffer">夏娃的时间</a></strong></u>，又名：イヴの時間、Time of Eve</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>夏娃的时间（日语：イヴの時間）是2008年8月的一部科幻在线动画。讲述了未来的日本，机器人十分普及的情况。主人公陆夫偶然间发现了一间咖啡店，在里面人与机器人是平等的。
 （Via wikipedia）</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/3427" target="_blank" rel="noopener noreffer">スタジオ六花</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>剪辑：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>演出：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>分镜：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>脚本：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>导演：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>原作：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
-<li>3DCG：<a href="https://bgm.tv/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/3427" target="_blank" rel="noopener noreffer">スタジオ六花</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>剪辑：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>演出：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>分镜：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>脚本：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>导演：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>原作：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
+<li>3DCG：<a href="https://bgm.lat/person/3083" target="_blank" rel="noopener noreffer">吉浦康裕</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -198,64 +223,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/15130" target="_blank" rel="noopener noreffer">サミイ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/15130" target="_blank" rel="noopener noreffer">サミイ</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3862" target="_blank" rel="noopener noreffer">田中理恵</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3862" target="_blank" rel="noopener noreffer">田中理恵</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73285" target="_blank" rel="noopener noreffer">向坂陆夫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73285" target="_blank" rel="noopener noreffer">向坂陆夫</a></td>
 <td style="text-align:left">向坂リクオ</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3818" target="_blank" rel="noopener noreffer">福山潤</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3818" target="_blank" rel="noopener noreffer">福山潤</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73286" target="_blank" rel="noopener noreffer">真崎正和</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73286" target="_blank" rel="noopener noreffer">真崎正和</a></td>
 <td style="text-align:left">真崎マサカズ、マサキ</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3850" target="_blank" rel="noopener noreffer">野島健児</a>、<a href="https://bgm.tv/person/4667" target="_blank" rel="noopener noreffer">三瓶由布子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3850" target="_blank" rel="noopener noreffer">野島健児</a>、<a href="https://bgm.lat/person/4667" target="_blank" rel="noopener noreffer">三瓶由布子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73287" target="_blank" rel="noopener noreffer">凪</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73287" target="_blank" rel="noopener noreffer">凪</a></td>
 <td style="text-align:left">ナギ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4670" target="_blank" rel="noopener noreffer">佐藤利奈</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4670" target="_blank" rel="noopener noreffer">佐藤利奈</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73288" target="_blank" rel="noopener noreffer">亚纪子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73288" target="_blank" rel="noopener noreffer">亚纪子</a></td>
 <td style="text-align:left">アキコ</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3824" target="_blank" rel="noopener noreffer">ゆかな</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3824" target="_blank" rel="noopener noreffer">ゆかな</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73289" target="_blank" rel="noopener noreffer">耕次</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73289" target="_blank" rel="noopener noreffer">耕次</a></td>
 <td style="text-align:left">コージ</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4763" target="_blank" rel="noopener noreffer">中尾みち雄</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4763" target="_blank" rel="noopener noreffer">中尾みち雄</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73290" target="_blank" rel="noopener noreffer">莉娜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73290" target="_blank" rel="noopener noreffer">莉娜</a></td>
 <td style="text-align:left">リナ</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4332" target="_blank" rel="noopener noreffer">伊藤美紀</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4332" target="_blank" rel="noopener noreffer">伊藤美紀</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/73291" target="_blank" rel="noopener noreffer">千惠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/73291" target="_blank" rel="noopener noreffer">千惠</a></td>
 <td style="text-align:left">チエ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4244" target="_blank" rel="noopener noreffer">沢城みゆき</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4244" target="_blank" rel="noopener noreffer">沢城みゆき</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/70/f6/15130_crt_Fx3xx.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/44/73285_crt_1xuu0.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0c/76/73286_crt_lBLmr.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cc/4f/73287_crt_ffOw5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2c/10/73288_crt_6YpY1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5f/62/73289_crt_M5SSJ.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c8/9c/73290_crt_atc8B.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7a/a9/73291_crt_2N57W.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/70/f6/15130_crt_Fx3xx.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/44/73285_crt_1xuu0.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0c/76/73286_crt_lBLmr.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cc/4f/73287_crt_ffOw5.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/2c/10/73288_crt_6YpY1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5f/62/73289_crt_M5SSJ.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c8/9c/73290_crt_atc8B.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7a/a9/73291_crt_2N57W.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -271,7 +296,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/1760" target="_blank" rel="noopener noreffer">夏娃的时间</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1760" target="_blank" rel="noopener noreffer">夏娃的时间</a></td>
 <td style="text-align:left">2008-08-01</td>
 <td style="text-align:left">6</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep83917" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -327,8 +352,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/the_sky_crawlers/" class="prev" rel="prev" title="空中杀手"><i class="fas fa-angle-left fa-fw"></i>空中杀手</a>
-            <a href="/anime/ponyo/" class="next" rel="next" title="崖上的波妞">崖上的波妞<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/the_sky_crawlers/" class="prev" rel="prev" title="空中杀手"><i class="fas fa-angle-left fa-fw"></i>空中杀手</a><a href="/anime/ponyo/" class="next" rel="next" title="崖上的波妞">崖上的波妞<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -1,7 +1,7 @@
 # 魔王勇者
 
 
-> <u>**[魔王勇者](https://bgm.tv/subject/43197)**</u>，又名：まおゆう魔王勇者、Maoyuu Maou Yuusha、Maoyu: Archenemy &amp; Hero
+> <u>**[魔王勇者](https://bgm.lat/subject/43197)**</u>，又名：まおゆう魔王勇者、Maoyuu Maou Yuusha、Maoyu: Archenemy &amp; Hero
 
 ## 简介
 
@@ -12,40 +12,40 @@
 魔王本人希冀的是新的可能性——既不是战争结束后的悲惨结局，也不是使战争继续延续下去。勇者在明白了魔王为何需要他的协助之后，决定接受她的契约，帮助她完成心愿。于是，勇者和魔王隐藏了各自的真实身份，以一介剑士和一名学者的名义，开始改革这个世界。
 
 **制作人员：**
-- 副导演：[さんぺい聖](https://bgm.tv/person/13718)
-- 动画制作：[ARMS](https://bgm.tv/person/1436)
-- 制片人：[石黒達也](https://bgm.tv/person/49513)、[ジェンコ](https://bgm.tv/person/220)
-- 音响监督：[亀山俊樹](https://bgm.tv/person/77)
-- 製作：[アニマックスブロードキャスト・ジャパン](https://bgm.tv/person/3683)、[ムービック](https://bgm.tv/person/310)、[ドコモ・アニメストア](https://bgm.tv/person/34080)、[エンターブレイン](https://bgm.tv/person/1581)、[角川書店](https://bgm.tv/person/518)、[ジェンコ](https://bgm.tv/person/220)、[クロックワークス](https://bgm.tv/person/1492)、[ポニーキャニオン](https://bgm.tv/person/64)、[フライングドッグ](https://bgm.tv/person/3440)
-- 原画：[西村元秀](https://bgm.tv/person/52126)、[一居一平](https://bgm.tv/person/19478)、[梅津泰臣](https://bgm.tv/person/1354)、[菊池勉](https://bgm.tv/person/25662)
-- 音乐制作：[フライングドッグ](https://bgm.tv/person/3440)
-- 企画：[佐々木史朗](https://bgm.tv/person/79)、[福場一義](https://bgm.tv/person/3595)、[安田猛](https://bgm.tv/person/710)、[大澤信博](https://bgm.tv/person/3548)
-- 主题歌演出：[新居昭乃](https://bgm.tv/person/6281)
-- 背景美术：[美峰](https://bgm.tv/person/27305)
-- 作画监督：[一居一平](https://bgm.tv/person/19478)、[飯野まこと](https://bgm.tv/person/18772)
-- 系列构成：[荒川稔久](https://bgm.tv/person/74)
-- 人物设定：[工藤昌史](https://bgm.tv/person/2562)
-- 人物原案：[toi8](https://bgm.tv/person/6860)
-- 音乐：[はまたけし](https://bgm.tv/person/9470)
-- 演出：[さんぺい聖](https://bgm.tv/person/13718)、[渡部穏寛](https://bgm.tv/person/23345)、[末田宜史](https://bgm.tv/person/14755)
-- 分镜：[下田正美](https://bgm.tv/person/278)、[高橋丈夫](https://bgm.tv/person/1611)
-- 脚本：[荒川稔久](https://bgm.tv/person/74)
-- 导演：[高橋丈夫](https://bgm.tv/person/1611)
-- 原作：[橙乃ままれ](https://bgm.tv/person/8015)
-- OP・ED 分镜：[高橋丈夫](https://bgm.tv/person/1611)
+- 副导演：[さんぺい聖](https://bgm.lat/person/13718)
+- 动画制作：[ARMS](https://bgm.lat/person/1436)
+- 制片人：[石黒達也](https://bgm.lat/person/49513)、[ジェンコ](https://bgm.lat/person/220)
+- 音响监督：[亀山俊樹](https://bgm.lat/person/77)
+- 製作：[アニマックスブロードキャスト・ジャパン](https://bgm.lat/person/3683)、[ムービック](https://bgm.lat/person/310)、[ドコモ・アニメストア](https://bgm.lat/person/34080)、[エンターブレイン](https://bgm.lat/person/1581)、[角川書店](https://bgm.lat/person/518)、[ジェンコ](https://bgm.lat/person/220)、[クロックワークス](https://bgm.lat/person/1492)、[ポニーキャニオン](https://bgm.lat/person/64)、[フライングドッグ](https://bgm.lat/person/3440)
+- 原画：[西村元秀](https://bgm.lat/person/52126)、[一居一平](https://bgm.lat/person/19478)、[梅津泰臣](https://bgm.lat/person/1354)、[菊池勉](https://bgm.lat/person/25662)
+- 音乐制作：[フライングドッグ](https://bgm.lat/person/3440)
+- 企画：[佐々木史朗](https://bgm.lat/person/79)、[福場一義](https://bgm.lat/person/3595)、[安田猛](https://bgm.lat/person/710)、[大澤信博](https://bgm.lat/person/3548)
+- 主题歌演出：[新居昭乃](https://bgm.lat/person/6281)
+- 背景美术：[美峰](https://bgm.lat/person/27305)
+- 作画监督：[一居一平](https://bgm.lat/person/19478)、[飯野まこと](https://bgm.lat/person/18772)
+- 系列构成：[荒川稔久](https://bgm.lat/person/74)
+- 人物设定：[工藤昌史](https://bgm.lat/person/2562)
+- 人物原案：[toi8](https://bgm.lat/person/6860)
+- 音乐：[はまたけし](https://bgm.lat/person/9470)
+- 演出：[さんぺい聖](https://bgm.lat/person/13718)、[渡部穏寛](https://bgm.lat/person/23345)、[末田宜史](https://bgm.lat/person/14755)
+- 分镜：[下田正美](https://bgm.lat/person/278)、[高橋丈夫](https://bgm.lat/person/1611)
+- 脚本：[荒川稔久](https://bgm.lat/person/74)
+- 导演：[高橋丈夫](https://bgm.lat/person/1611)
+- 原作：[橙乃ままれ](https://bgm.lat/person/8015)
+- OP・ED 分镜：[高橋丈夫](https://bgm.lat/person/1611)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [魔王](https://bgm.tv/character/17203) | Maou、まおう | 女 | [小清水亜美](https://bgm.tv/person/4474) |
-| 2 | [勇者](https://bgm.tv/character/17204) | Yuusha、ゆうしゃ | 男 | [福山潤](https://bgm.tv/person/3818) |
-| 3 | [女骑士](https://bgm.tv/character/17882) | 女騎士、Female Knight、おんなきし、Onna Kishi | 女 | [沢城みゆき](https://bgm.tv/person/4244) |
-| 4 | [女仆长](https://bgm.tv/character/18076) | メイド長、Chief Maid、メイドちょう、Maid Chou | 女 | [斎藤千和](https://bgm.tv/person/4249) |
-| 5 | [女仆姐](https://bgm.tv/character/18077) | メイド姉、Big Sister Maid、メイドあね、Maid Ane | 女 | [戸松遥](https://bgm.tv/person/4856) |
-| 6 | [女仆妹](https://bgm.tv/character/18078) | メイド妹、Little Sister Maid、メイドいもうと、Maid Imouto | 女 | [東山奈央](https://bgm.tv/person/6010) |
-| 7 | [女魔法使](https://bgm.tv/character/18079) | 女魔法使い、おんなまほうつかい、Onna Mahoutsukai | 女 | [福圓美里](https://bgm.tv/person/4372) |
-| 8 | [火龙公女](https://bgm.tv/character/18397) | 火竜公女 | 女 | [伊藤静](https://bgm.tv/person/4272) |
+| 1 | [魔王](https://bgm.lat/character/17203) | Maou、まおう | 女 | [小清水亜美](https://bgm.lat/person/4474) |
+| 2 | [勇者](https://bgm.lat/character/17204) | Yuusha、ゆうしゃ | 男 | [福山潤](https://bgm.lat/person/3818) |
+| 3 | [女骑士](https://bgm.lat/character/17882) | 女騎士、Female Knight、おんなきし、Onna Kishi | 女 | [沢城みゆき](https://bgm.lat/person/4244) |
+| 4 | [女仆长](https://bgm.lat/character/18076) | メイド長、Chief Maid、メイドちょう、Maid Chou | 女 | [斎藤千和](https://bgm.lat/person/4249) |
+| 5 | [女仆姐](https://bgm.lat/character/18077) | メイド姉、Big Sister Maid、メイドあね、Maid Ane | 女 | [戸松遥](https://bgm.lat/person/4856) |
+| 6 | [女仆妹](https://bgm.lat/character/18078) | メイド妹、Little Sister Maid、メイドいもうと、Maid Imouto | 女 | [東山奈央](https://bgm.lat/person/6010) |
+| 7 | [女魔法使](https://bgm.lat/character/18079) | 女魔法使い、おんなまほうつかい、Onna Mahoutsukai | 女 | [福圓美里](https://bgm.lat/person/4372) |
+| 8 | [火龙公女](https://bgm.lat/character/18397) | 火竜公女 | 女 | [伊藤静](https://bgm.lat/person/4272) |
 
 {{< slide "de/4d/17203_crt_SwRiz,1c/5c/17204_crt_rPCCz,06/6b/17882_crt_7UJcR,7b/8d/18076_crt_a4SAl,ab/77/18077_crt_EJugG,5e/98/18078_crt_5Znxa,23/15/18079_crt_zZR7i,e2/98/18397_crt_i5iHi" >}}
 
@@ -53,7 +53,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[魔王勇者](https://bgm.tv/subject/43197)| 2013-01-04 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep8244)  |
+| 1 |[魔王勇者](https://bgm.lat/subject/43197)| 2013-01-04 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep8244)  |
 
 ## 配乐
 

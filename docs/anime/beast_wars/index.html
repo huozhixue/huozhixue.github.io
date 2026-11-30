@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg, https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/f4/d3/25716_kKmL9.jpg?x=1"
         title="一共52集动画。由美国方面制作推出，采取革命性的3D动画模式，日本版本为美版的配音输出版本。美版动画将其划分为第一季26集（SEASON 1），第二季13集（SEASON 2），第三季13集（SEASON 3）。日版动画则把第二季和第三季一共26集称为“BEASWT WARS METALS”。国内引进时全部一起播出，翻译为“超能勇士”。
 　　汽车人后代巨无霸（港译：密斯姆）与霸天虎后代原始兽（港译：巴达乾）继续战斗着。巨无霸领袖黑猩猩（港译：奥迪武）率领分队追击原始兽的霸王龙（港译：麦卡顿），双方穿梭时空来到史前地球并坠毁在地球上。为了抵御地球的能量乾扰，他们都使自己变形为野兽，开始了一场野兽战争BEAST WARS。双方在地球上陆续发现外星人的机关，在与外星人较量中，部分变形金刚转化为恒定的金属变体（TRANS METALS），战斗异常激烈。霸王龙发现古老的战舰方舟号，并试图摧毁未苏醒的擎天柱而改变历史。黑猩猩在对战中吸收了擎天柱的力量而进化为TRANS METAL 2，霸王龙也通过吸收威震天的力量而进化成红色火龙。外星人介入，但被消灭。霸王龙最后找到了霸天虎的古老战舰报应号，并试图驾驶它摧毁方舟。最后报应号被击落，霸王龙被抓获，巨无霸返回塞伯坦　　 " /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -165,15 +190,15 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/25716" target="_blank" rel="noopener noreffer">超能勇士：变形金刚</a></strong></u>，又名：Beast Wars: Transformers、野兽之战：变形金刚、百变金钢(台)、特种变形勇士(港)、ビーストウォーズ 超生命体トランスフォーマー</p>
+<p><u><strong><a href="https://bgm.lat/subject/25716" target="_blank" rel="noopener noreffer">超能勇士：变形金刚</a></strong></u>，又名：Beast Wars: Transformers、野兽之战：变形金刚、百变金钢(台)、特种变形勇士(港)、ビーストウォーズ 超生命体トランスフォーマー</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>一共52集动画。由美国方面制作推出，采取革命性的3D动画模式，日本版本为美版的配音输出版本。美版动画将其划分为第一季26集（SEASON 1），第二季13集（SEASON 2），第三季13集（SEASON 3）。日版动画则把第二季和第三季一共26集称为“BEASWT WARS METALS”。国内引进时全部一起播出，翻译为“超能勇士”。</p>
 <p>汽车人后代巨无霸（港译：密斯姆）与霸天虎后代原始兽（港译：巴达乾）继续战斗着。巨无霸领袖黑猩猩（港译：奥迪武）率领分队追击原始兽的霸王龙（港译：麦卡顿），双方穿梭时空来到史前地球并坠毁在地球上。为了抵御地球的能量乾扰，他们都使自己变形为野兽，开始了一场野兽战争BEAST WARS。双方在地球上陆续发现外星人的机关，在与外星人较量中，部分变形金刚转化为恒定的金属变体（TRANS METALS），战斗异常激烈。霸王龙发现古老的战舰方舟号，并试图摧毁未苏醒的擎天柱而改变历史。黑猩猩在对战中吸收了擎天柱的力量而进化为TRANS METAL 2，霸王龙也通过吸收威震天的力量而进化成红色火龙。外星人介入，但被消灭。霸王龙最后找到了霸天虎的古老战舰报应号，并试图驾驶它摧毁方舟。最后报应号被击落，霸王龙被抓获，巨无霸返回塞伯坦</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>製作：<a href="https://bgm.tv/person/188" target="_blank" rel="noopener noreffer">テレビ東京</a>、<a href="https://bgm.tv/person/48190" target="_blank" rel="noopener noreffer">イオンエンターテイメント</a>、<a href="https://bgm.tv/person/38691" target="_blank" rel="noopener noreffer">Hasbro</a>、<a href="https://bgm.tv/person/16284" target="_blank" rel="noopener noreffer">タカラ</a>、<a href="https://bgm.tv/person/65558" target="_blank" rel="noopener noreffer">Allspark</a></li>
-<li>原作：<a href="https://bgm.tv/person/38691" target="_blank" rel="noopener noreffer">Hasbro</a>、<a href="https://bgm.tv/person/3008" target="_blank" rel="noopener noreffer">タカラトミー</a></li>
+<li>製作：<a href="https://bgm.lat/person/188" target="_blank" rel="noopener noreffer">テレビ東京</a>、<a href="https://bgm.lat/person/48190" target="_blank" rel="noopener noreffer">イオンエンターテイメント</a>、<a href="https://bgm.lat/person/38691" target="_blank" rel="noopener noreffer">Hasbro</a>、<a href="https://bgm.lat/person/16284" target="_blank" rel="noopener noreffer">タカラ</a>、<a href="https://bgm.lat/person/65558" target="_blank" rel="noopener noreffer">Allspark</a></li>
+<li>原作：<a href="https://bgm.lat/person/38691" target="_blank" rel="noopener noreffer">Hasbro</a>、<a href="https://bgm.lat/person/3008" target="_blank" rel="noopener noreffer">タカラトミー</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -189,43 +214,43 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/159020" target="_blank" rel="noopener noreffer">猩猩队长</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/159020" target="_blank" rel="noopener noreffer">猩猩队长</a></td>
 <td style="text-align:left">Optimus Primal、金刚王、擎天圣</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/64789" target="_blank" rel="noopener noreffer">Garry Chalk</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/64789" target="_blank" rel="noopener noreffer">Garry Chalk</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/109971" target="_blank" rel="noopener noreffer">Airazor</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/109971" target="_blank" rel="noopener noreffer">Airazor</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/159027" target="_blank" rel="noopener noreffer">恐龙勇士</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/159027" target="_blank" rel="noopener noreffer">恐龙勇士</a></td>
 <td style="text-align:left">Dinobot</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/64801" target="_blank" rel="noopener noreffer">Scott McNeil</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/64801" target="_blank" rel="noopener noreffer">Scott McNeil</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/70772" target="_blank" rel="noopener noreffer">擎天柱</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/70772" target="_blank" rel="noopener noreffer">擎天柱</a></td>
 <td style="text-align:left">Optimus Prime、柯柏文、柯博文、コンボイ</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/70775" target="_blank" rel="noopener noreffer">威震天</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/70775" target="_blank" rel="noopener noreffer">威震天</a></td>
 <td style="text-align:left">Megatron、买个床、麦加登</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/64789" target="_blank" rel="noopener noreffer">Garry Chalk</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/64789" target="_blank" rel="noopener noreffer">Garry Chalk</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/ab/159020_crt_eaEvy.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/9f/b1/109971_crt_4vVL4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6b/94/159027_crt_BJz5M.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ee/49/70772_crt_EIACB.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5c/4f/70775_crt_Emz28.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/ab/159020_crt_eaEvy.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/9f/b1/109971_crt_4vVL4.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6b/94/159027_crt_BJz5M.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ee/49/70772_crt_EIACB.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5c/4f/70775_crt_Emz28.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -241,14 +266,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/25716" target="_blank" rel="noopener noreffer">超能勇士</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/25716" target="_blank" rel="noopener noreffer">超能勇士</a></td>
 <td style="text-align:left">1996-09-16</td>
 <td style="text-align:left">52</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1rx411q7M8" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/32215" target="_blank" rel="noopener noreffer">猛兽侠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/32215" target="_blank" rel="noopener noreffer">猛兽侠</a></td>
 <td style="text-align:left">1999-09-18</td>
 <td style="text-align:left">26</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1rx411q7M8?p=53" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -280,8 +305,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/spring_and_chaos/" class="prev" rel="prev" title="贤治之春"><i class="fas fa-angle-left fa-fw"></i>贤治之春</a>
-            <a href="/anime/zorro/" class="next" rel="next" title="佐罗的传说">佐罗的传说<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/spring_and_chaos/" class="prev" rel="prev" title="贤治之春"><i class="fas fa-angle-left fa-fw"></i>贤治之春</a><a href="/anime/zorro/" class="next" rel="next" title="佐罗的传说">佐罗的传说<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

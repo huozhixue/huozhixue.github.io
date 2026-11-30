@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg, https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/53/42/4723_Kggk3.jpg?x=1"
         title="NDS推理AVG游戏《幽灵欺诈》是由《逆转裁判》系列的制作者“巧舟”制作推出的完全新作，玩家要扮演已经死了的“幽灵侦探”西塞鲁，追踪自己死亡的真相。游戏的风格类似《时空之穴》，画风则与著名逃脱游戏《EXIT》类似。(via TGBUS)" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -162,17 +187,17 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/4723" target="_blank" rel="noopener noreffer">幽灵诡计</a></strong></u>，又名：ゴーストトリック、幽灵戏法、幽靈偵探、幽灵欺诈、Ghost Trick: Phantom Detective</p>
+<p><u><strong><a href="https://bgm.lat/subject/4723" target="_blank" rel="noopener noreffer">幽灵诡计</a></strong></u>，又名：ゴーストトリック、幽灵戏法、幽靈偵探、幽灵欺诈、Ghost Trick: Phantom Detective</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>NDS推理AVG游戏《幽灵欺诈》是由《逆转裁判》系列的制作者“巧舟”制作推出的完全新作，玩家要扮演已经死了的“幽灵侦探”西塞鲁，追踪自己死亡的真相。游戏的风格类似《时空之穴》，画风则与著名逃脱游戏《EXIT》类似。(via TGBUS)</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>制作总指挥：<a href="https://bgm.tv/person/10304" target="_blank" rel="noopener noreffer">稲船敬二</a></li>
-<li>导演：<a href="https://bgm.tv/person/6200" target="_blank" rel="noopener noreffer">巧舟</a></li>
-<li>发行：<a href="https://bgm.tv/person/471" target="_blank" rel="noopener noreffer">CAPCOM</a></li>
-<li>音乐：<a href="https://bgm.tv/person/24101" target="_blank" rel="noopener noreffer">杉森雅和</a></li>
-<li>开发：<a href="https://bgm.tv/person/471" target="_blank" rel="noopener noreffer">CAPCOM</a></li>
+<li>制作总指挥：<a href="https://bgm.lat/person/10304" target="_blank" rel="noopener noreffer">稲船敬二</a></li>
+<li>导演：<a href="https://bgm.lat/person/6200" target="_blank" rel="noopener noreffer">巧舟</a></li>
+<li>发行：<a href="https://bgm.lat/person/471" target="_blank" rel="noopener noreffer">CAPCOM</a></li>
+<li>音乐：<a href="https://bgm.lat/person/24101" target="_blank" rel="noopener noreffer">杉森雅和</a></li>
+<li>开发：<a href="https://bgm.lat/person/471" target="_blank" rel="noopener noreffer">CAPCOM</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -188,56 +213,56 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/14274" target="_blank" rel="noopener noreffer">西塞路</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/14274" target="_blank" rel="noopener noreffer">西塞路</a></td>
 <td style="text-align:left">シセル、西塞尔、Sissel</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/14275" target="_blank" rel="noopener noreffer">琳奈</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/14275" target="_blank" rel="noopener noreffer">琳奈</a></td>
 <td style="text-align:left">リンネ、Lynne</td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/14277" target="_blank" rel="noopener noreffer">导弹</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/14277" target="_blank" rel="noopener noreffer">导弹</a></td>
 <td style="text-align:left">ミサイル、米赛璐、Missile</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/14276" target="_blank" rel="noopener noreffer">卡农</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/14276" target="_blank" rel="noopener noreffer">卡农</a></td>
 <td style="text-align:left">カノン、Kanon</td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/14278" target="_blank" rel="noopener noreffer">库内里</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/14278" target="_blank" rel="noopener noreffer">库内里</a></td>
 <td style="text-align:left">クネリ、Kuneri</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/127484" target="_blank" rel="noopener noreffer">卡巴尼拉警长</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/127484" target="_blank" rel="noopener noreffer">卡巴尼拉警长</a></td>
 <td style="text-align:left">カバネラ警部、Inspector Cabanela</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/127485" target="_blank" rel="noopener noreffer">本部長</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/127485" target="_blank" rel="noopener noreffer">本部長</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/127486" target="_blank" rel="noopener noreffer">マッコー刑事</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/127486" target="_blank" rel="noopener noreffer">マッコー刑事</a></td>
 <td style="text-align:left">Detective McCaw</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
@@ -245,7 +270,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/31/14274_crt_GvKbB.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bc/f7/14275_crt_qoHK9.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b2/b2/14277_crt_OzCPG.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4e/d0/14276_crt_TtT7J.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f7/64/14278_crt_CEx45.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/8d/47/127484_crt_U3UNi.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e8/65/127485_crt_11893.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/52/be/127486_crt_z2gAj.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/06/31/14274_crt_GvKbB.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/bc/f7/14275_crt_qoHK9.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b2/b2/14277_crt_OzCPG.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4e/d0/14276_crt_TtT7J.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f7/64/14278_crt_CEx45.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/8d/47/127484_crt_U3UNi.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/e8/65/127485_crt_11893.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/52/be/127486_crt_z2gAj.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -259,7 +284,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="http://bgm.tv/subject/4723" target="_blank" rel="noopener noreffer">幽灵诡计</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/4723" target="_blank" rel="noopener noreffer">幽灵诡计</a></td>
 <td style="text-align:left">2010-06-24</td>
 </tr>
 </tbody>
@@ -313,8 +338,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/game/gu_jian/" class="prev" rel="prev" title="古剑系列"><i class="fas fa-angle-left fa-fw"></i>古剑系列</a>
-            <a href="/game/eden/" class="next" rel="next" title="eden*">eden*<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/game/gu_jian/" class="prev" rel="prev" title="古剑系列"><i class="fas fa-angle-left fa-fw"></i>古剑系列</a><a href="/game/eden/" class="next" rel="next" title="eden*">eden*<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

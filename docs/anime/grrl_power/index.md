@@ -1,7 +1,7 @@
 # 海豚便利店
 
 
-> <u>**[海豚便利店](https://bgm.tv/subject/13823)**</u>，又名：まかせてイルか!、海豚便利屋、Grrl POWER!
+> <u>**[海豚便利店](https://bgm.lat/subject/13823)**</u>，又名：まかせてイルか!、海豚便利屋、Grrl POWER!
 
 ## 简介
 
@@ -12,30 +12,30 @@
 在湘南最棒的便利屋“海豚屋”中发生的充满活力，搞笑，感动和泪水的大地丙太郎的“自主制作作品”《海豚便利屋》是由日本动画界首屈一指的监督——大地丙太郎的漫画为原作，在大地监督的主导下找来了相关的工作人员，完全不倚赖制作公司的支持，只靠着工作人员的个别努力而完成之大地丙太郎的“自主制作作品”。同时，这也是日本史上第一部的手语动画，并向一般人所认为很难以动画完整呈现出来的手语描绘进行挑战。片子开头就有“小碧”（听障人士）用大段的手语给一个企业老板计算经营成本的场面，这个手语并不是摆个花架子而已，是真正标准的手语。当初也就是因为这个地方制作难度很大，所以没有厂商愿意出资投拍。后来大地丙太郎经朋友提醒，凭借人脉拉来了各个制作单位的人员后亲自上阵投入制作，这也是“大地丙太郎自主作品”名称的由来。2004年，这部作品从294部参赛作品中脱颖而出，荣获日本“第8届文化厅媒体艺术祭”动画部门优秀奖。
 
 **制作人员：**
-- 企画：[大地丙太郎](https://bgm.tv/person/143)
-- 主题歌作词：[大地丙太郎](https://bgm.tv/person/143)
-- 剪辑：[大山佳久](https://bgm.tv/person/2552)
-- 制作协力：[GAINAX](https://bgm.tv/person/93)、[亜細亜堂](https://bgm.tv/person/2715)
-- 背景美术：[スタジオカノン](https://bgm.tv/person/36854)
-- 原画：[錦織敦史](https://bgm.tv/person/3223)、[島村秀一](https://bgm.tv/person/1361)、[青山浩行](https://bgm.tv/person/3075)、[すしお](https://bgm.tv/person/2649)、[白石亜由美](https://bgm.tv/person/22658)、[中村章子](https://bgm.tv/person/3310)、[林明美](https://bgm.tv/person/146)
-- 摄影监督：[大山佳久](https://bgm.tv/person/2552)
-- 作画监督：[柴田由香](https://bgm.tv/person/3780)
-- 人物设定：[柴田由香](https://bgm.tv/person/3780)
-- 音乐：[武藤星児](https://bgm.tv/person/144)、[安部純](https://bgm.tv/person/145)
-- 演出：[大塚雅彦](https://bgm.tv/person/760)
-- 分镜：[大地丙太郎](https://bgm.tv/person/143)
-- 导演：[大地丙太郎](https://bgm.tv/person/143)
-- 原作：[大地丙太郎](https://bgm.tv/person/143)
-- 动画制作：[CoMix Wave Films](https://bgm.tv/person/2153)
-- 制片人：[大地丙太郎](https://bgm.tv/person/143)
+- 企画：[大地丙太郎](https://bgm.lat/person/143)
+- 主题歌作词：[大地丙太郎](https://bgm.lat/person/143)
+- 剪辑：[大山佳久](https://bgm.lat/person/2552)
+- 制作协力：[GAINAX](https://bgm.lat/person/93)、[亜細亜堂](https://bgm.lat/person/2715)
+- 背景美术：[スタジオカノン](https://bgm.lat/person/36854)
+- 原画：[錦織敦史](https://bgm.lat/person/3223)、[島村秀一](https://bgm.lat/person/1361)、[青山浩行](https://bgm.lat/person/3075)、[すしお](https://bgm.lat/person/2649)、[白石亜由美](https://bgm.lat/person/22658)、[中村章子](https://bgm.lat/person/3310)、[林明美](https://bgm.lat/person/146)
+- 摄影监督：[大山佳久](https://bgm.lat/person/2552)
+- 作画监督：[柴田由香](https://bgm.lat/person/3780)
+- 人物设定：[柴田由香](https://bgm.lat/person/3780)
+- 音乐：[武藤星児](https://bgm.lat/person/144)、[安部純](https://bgm.lat/person/145)
+- 演出：[大塚雅彦](https://bgm.lat/person/760)
+- 分镜：[大地丙太郎](https://bgm.lat/person/143)
+- 导演：[大地丙太郎](https://bgm.lat/person/143)
+- 原作：[大地丙太郎](https://bgm.lat/person/143)
+- 动画制作：[CoMix Wave Films](https://bgm.lat/person/2153)
+- 制片人：[大地丙太郎](https://bgm.lat/person/143)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [空](https://bgm.tv/character/12612) | Sora、そら、sora | 女 | [齋藤彩夏](https://bgm.tv/person/3950) |
-| 2 | [海](https://bgm.tv/character/12614) | Wumi、うみ、wumi | 女 | [東野佑美](https://bgm.tv/person/6536) |
-| 3 | [碧](https://bgm.tv/character/12615) | Ao、あお、ao | 女 | [名塚佳織](https://bgm.tv/person/3922) |
+| 1 | [空](https://bgm.lat/character/12612) | Sora、そら、sora | 女 | [齋藤彩夏](https://bgm.lat/person/3950) |
+| 2 | [海](https://bgm.lat/character/12614) | Wumi、うみ、wumi | 女 | [東野佑美](https://bgm.lat/person/6536) |
+| 3 | [碧](https://bgm.lat/character/12615) | Ao、あお、ao | 女 | [名塚佳織](https://bgm.lat/person/3922) |
 
 {{< slide "2a/e9/12612_crt_Xo633,87/26/12614_crt_jyiVH,3a/90/12615_crt_qlLQK" >}}
 
@@ -43,7 +43,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[海豚便利店](https://bgm.tv/subject/13823)| 2004-06-10 | 1 | [bilibili](https://www.bilibili.com/video/BV1xx411u7Vc/)  |
+| 1 |[海豚便利店](https://bgm.lat/subject/13823)| 2004-06-10 | 1 | [bilibili](https://www.bilibili.com/video/BV1xx411u7Vc/)  |
 
 
 

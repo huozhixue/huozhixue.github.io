@@ -1,7 +1,7 @@
 # 花园墙外
 
 
-> <u>**[花园墙外](https://bgm.tv/subject/118262)**</u>，又名：Over the Garden Wall、园墙之上
+> <u>**[花园墙外](https://bgm.lat/subject/118262)**</u>，又名：Over the Garden Wall、园墙之上
 
 ## 简介
 
@@ -15,7 +15,7 @@ CARTOON NETWORK出品 讲述了两兄弟在一片神秘的森林中迷失，并�
 
 |     | 系列名  | 首播时间       | 话数/时长 | 观看地址                                                      |
 | :-- | :--- | :--------- | :---- | :-------------------------------------------------------- |
-| 1   |[花园墙外](https://bgm.tv/subject/118262)| 2014-11-03 | 10    | [keke1](https://www.keke1.app/play/185344-31-450555.html) |
+| 1   |[花园墙外](https://bgm.lat/subject/118262)| 2014-11-03 | 10    | [keke1](https://www.keke1.app/play/185344-31-450555.html) |
 
 
 

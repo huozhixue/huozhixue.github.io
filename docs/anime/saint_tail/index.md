@@ -1,7 +1,7 @@
 # 怪盗圣少女
 
 
-> <u>**[怪盗圣少女](https://bgm.tv/subject/11132)**</u>，又名：怪盗セイント・テール、圣少女、怪盗St. Tail
+> <u>**[怪盗圣少女](https://bgm.lat/subject/11132)**</u>，又名：怪盗セイント・テール、圣少女、怪盗St. Tail
 
 ## 简介
 
@@ -14,26 +14,26 @@
 在故事结尾，飞鸟被人掳走。芽美为救走飞鸟，决定变身成怪盗圣少女救飞鸟。芽美行动前也循例发出挑战书，示意飞鸟“怪盗圣少女将会偷走他”，也是最后一次任务。飞鸟和芽美于8年后结婚。
 
 **制作人员：**
-- 原画：[鈴木典光](https://bgm.tv/person/11528)、[岩根雅明](https://bgm.tv/person/12160)、[山下将仁](https://bgm.tv/person/11234)、[石野聡](https://bgm.tv/person/114)、[西澤晋](https://bgm.tv/person/316)、[木﨑文智](https://bgm.tv/person/869)、[加藤やすひさ](https://bgm.tv/person/138)、[堀井久美](https://bgm.tv/person/2834)、[石原恵治](https://bgm.tv/person/2884)
-- 分镜：[越智一裕](https://bgm.tv/person/537)、[西澤晋](https://bgm.tv/person/316)、[まついひとゆき](https://bgm.tv/person/621)、[鍋島修](https://bgm.tv/person/1066)
-- 演出：[越智一裕](https://bgm.tv/person/537)、[まついひとゆき](https://bgm.tv/person/621)、[鍋島修](https://bgm.tv/person/1066)
-- 作画监督：[越智一裕](https://bgm.tv/person/537)、[石野聡](https://bgm.tv/person/114)
-- 美术监督：[小林七郎](https://bgm.tv/person/6333)
-- 音乐：[松尾早人](https://bgm.tv/person/2087)
-- 导演：[鍋島修](https://bgm.tv/person/1066)
-- 原作：[立川恵](https://bgm.tv/person/13014)
-- 动画制作：[トムス・エンタテインメント](https://bgm.tv/person/1537)
-- 制作管理：[豊田智紀](https://bgm.tv/person/49645)
+- 原画：[鈴木典光](https://bgm.lat/person/11528)、[岩根雅明](https://bgm.lat/person/12160)、[山下将仁](https://bgm.lat/person/11234)、[石野聡](https://bgm.lat/person/114)、[西澤晋](https://bgm.lat/person/316)、[木﨑文智](https://bgm.lat/person/869)、[加藤やすひさ](https://bgm.lat/person/138)、[堀井久美](https://bgm.lat/person/2834)、[石原恵治](https://bgm.lat/person/2884)
+- 分镜：[越智一裕](https://bgm.lat/person/537)、[西澤晋](https://bgm.lat/person/316)、[まついひとゆき](https://bgm.lat/person/621)、[鍋島修](https://bgm.lat/person/1066)
+- 演出：[越智一裕](https://bgm.lat/person/537)、[まついひとゆき](https://bgm.lat/person/621)、[鍋島修](https://bgm.lat/person/1066)
+- 作画监督：[越智一裕](https://bgm.lat/person/537)、[石野聡](https://bgm.lat/person/114)
+- 美术监督：[小林七郎](https://bgm.lat/person/6333)
+- 音乐：[松尾早人](https://bgm.lat/person/2087)
+- 导演：[鍋島修](https://bgm.lat/person/1066)
+- 原作：[立川恵](https://bgm.lat/person/13014)
+- 动画制作：[トムス・エンタテインメント](https://bgm.lat/person/1537)
+- 制作管理：[豊田智紀](https://bgm.lat/person/49645)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [羽丘芽美](https://bgm.tv/character/6867) | 羽丘芽美 / 怪盗セイント・テール、圣少女、Saint Tail、セイント★テール、はねおか めいみ、Haneoka Meimi | 女 | [櫻井智](https://bgm.tv/person/5954) |
-| 2 | [飞鸟大贵/飞鸟二世](https://bgm.tv/character/14027) | 飛鳥大貴/アスカJr.、アスカ・ジュニア、Asuka Junior、あすか だいき | 男 | [岡野浩介](https://bgm.tv/person/3937) |
-| 3 | [佐渡真人](https://bgm.tv/character/62396) | 佐渡 真人、さわたり まなと | 男 | [森川智之](https://bgm.tv/person/3822) |
-| 4 | [深森圣良](https://bgm.tv/character/62397) | 深森聖良、深森 聖良、みもり せいら | 女 | [井上喜久子](https://bgm.tv/person/3945) |
-| 5 | [高宫丽娜](https://bgm.tv/character/62398) | 高宮リナ、たかみや リナ | 女 | [永島由子](https://bgm.tv/person/3902) |
+| 1 | [羽丘芽美](https://bgm.lat/character/6867) | 羽丘芽美 / 怪盗セイント・テール、圣少女、Saint Tail、セイント★テール、はねおか めいみ、Haneoka Meimi | 女 | [櫻井智](https://bgm.lat/person/5954) |
+| 2 | [飞鸟大贵/飞鸟二世](https://bgm.lat/character/14027) | 飛鳥大貴/アスカJr.、アスカ・ジュニア、Asuka Junior、あすか だいき | 男 | [岡野浩介](https://bgm.lat/person/3937) |
+| 3 | [佐渡真人](https://bgm.lat/character/62396) | 佐渡 真人、さわたり まなと | 男 | [森川智之](https://bgm.lat/person/3822) |
+| 4 | [深森圣良](https://bgm.lat/character/62397) | 深森聖良、深森 聖良、みもり せいら | 女 | [井上喜久子](https://bgm.lat/person/3945) |
+| 5 | [高宫丽娜](https://bgm.lat/character/62398) | 高宮リナ、たかみや リナ | 女 | [永島由子](https://bgm.lat/person/3902) |
 
 {{< slide "9c/d7/6867_crt_anidb,15/61/14027_crt_dsLvl,79/cc/62396_crt_OaSOm,86/16/62397_crt_Ar7w3,57/22/62398_crt_PJZjW" >}}
 
@@ -41,7 +41,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[怪盗圣少女](https://bgm.tv/subject/11132)| 1995-10-12 | 43 | [bilibili](https://www.bilibili.com/bangumi/play/ss2321)  |
+| 1 |[怪盗圣少女](https://bgm.lat/subject/11132)| 1995-10-12 | 43 | [bilibili](https://www.bilibili.com/bangumi/play/ss2321)  |
 
 <!--
 

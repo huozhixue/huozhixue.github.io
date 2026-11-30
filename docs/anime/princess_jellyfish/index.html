@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -162,28 +187,28 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/6811" target="_blank" rel="noopener noreffer">海月姬</a></strong></u>，又名：海月姫</p>
+<p><u><strong><a href="https://bgm.lat/subject/6811" target="_blank" rel="noopener noreffer">海月姬</a></strong></u>，又名：海月姫</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>仓下月海是一名梦想着成为插画家，并且非常喜欢水母的女孩。她为了梦想而来到东京，后入住了女生公寓“天水馆”，这里的住客大多是宅女，对她们来讲拥有时尚感的人就全是她们的敌人。一天，为了营救水母，月海遇到了一名超美的伪娘。于是发生在宅女、伪娘之间的故事就此展开。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/3329" target="_blank" rel="noopener noreffer">Brain&rsquo;s Base</a></li>
-<li>总制片：<a href="https://bgm.tv/person/24336" target="_blank" rel="noopener noreffer">山本幸治</a></li>
-<li>第二原画：<a href="https://bgm.tv/person/12580" target="_blank" rel="noopener noreffer">米山舞</a></li>
-<li>OP・ED 分镜：<a href="https://bgm.tv/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
-<li>原画：<a href="https://bgm.tv/person/12763" target="_blank" rel="noopener noreffer">矢向宏志</a>、<a href="https://bgm.tv/person/12631" target="_blank" rel="noopener noreffer">斎藤敦史</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/3122" target="_blank" rel="noopener noreffer">田村仁</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/13998" target="_blank" rel="noopener noreffer">岸友洋</a>、<a href="https://bgm.tv/person/12238" target="_blank" rel="noopener noreffer">伊藤秀樹</a>、<a href="https://bgm.tv/person/3313" target="_blank" rel="noopener noreffer">飯塚晴子</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/262" target="_blank" rel="noopener noreffer">花田十輝</a></li>
-<li>音乐：<a href="https://bgm.tv/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
-<li>演出：<a href="https://bgm.tv/person/21312" target="_blank" rel="noopener noreffer">梅本唯</a>、<a href="https://bgm.tv/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
-<li>分镜：<a href="https://bgm.tv/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a>、<a href="https://bgm.tv/person/21312" target="_blank" rel="noopener noreffer">梅本唯</a>、<a href="https://bgm.tv/person/3033" target="_blank" rel="noopener noreffer">若林厚史</a></li>
-<li>脚本：<a href="https://bgm.tv/person/262" target="_blank" rel="noopener noreffer">花田十輝</a>、<a href="https://bgm.tv/person/922" target="_blank" rel="noopener noreffer">待田堂子</a></li>
-<li>导演：<a href="https://bgm.tv/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
-<li>原作：<a href="https://bgm.tv/person/9525" target="_blank" rel="noopener noreffer">東村アキコ</a></li>
-<li>音效：<a href="https://bgm.tv/person/28239" target="_blank" rel="noopener noreffer">奥田維城</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/3329" target="_blank" rel="noopener noreffer">Brain&rsquo;s Base</a></li>
+<li>总制片：<a href="https://bgm.lat/person/24336" target="_blank" rel="noopener noreffer">山本幸治</a></li>
+<li>第二原画：<a href="https://bgm.lat/person/12580" target="_blank" rel="noopener noreffer">米山舞</a></li>
+<li>OP・ED 分镜：<a href="https://bgm.lat/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
+<li>原画：<a href="https://bgm.lat/person/12763" target="_blank" rel="noopener noreffer">矢向宏志</a>、<a href="https://bgm.lat/person/12631" target="_blank" rel="noopener noreffer">斎藤敦史</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/3122" target="_blank" rel="noopener noreffer">田村仁</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/13998" target="_blank" rel="noopener noreffer">岸友洋</a>、<a href="https://bgm.lat/person/12238" target="_blank" rel="noopener noreffer">伊藤秀樹</a>、<a href="https://bgm.lat/person/3313" target="_blank" rel="noopener noreffer">飯塚晴子</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/262" target="_blank" rel="noopener noreffer">花田十輝</a></li>
+<li>音乐：<a href="https://bgm.lat/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
+<li>演出：<a href="https://bgm.lat/person/21312" target="_blank" rel="noopener noreffer">梅本唯</a>、<a href="https://bgm.lat/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
+<li>分镜：<a href="https://bgm.lat/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a>、<a href="https://bgm.lat/person/21312" target="_blank" rel="noopener noreffer">梅本唯</a>、<a href="https://bgm.lat/person/3033" target="_blank" rel="noopener noreffer">若林厚史</a></li>
+<li>脚本：<a href="https://bgm.lat/person/262" target="_blank" rel="noopener noreffer">花田十輝</a>、<a href="https://bgm.lat/person/922" target="_blank" rel="noopener noreffer">待田堂子</a></li>
+<li>导演：<a href="https://bgm.lat/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
+<li>原作：<a href="https://bgm.lat/person/9525" target="_blank" rel="noopener noreffer">東村アキコ</a></li>
+<li>音效：<a href="https://bgm.lat/person/28239" target="_blank" rel="noopener noreffer">奥田維城</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -199,64 +224,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10797" target="_blank" rel="noopener noreffer">仓下月海</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10797" target="_blank" rel="noopener noreffer">仓下月海</a></td>
 <td style="text-align:left">倉下月海、くらした つきみ、Kurashita Tsukimi</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4765" target="_blank" rel="noopener noreffer">花澤香菜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4765" target="_blank" rel="noopener noreffer">花澤香菜</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10798" target="_blank" rel="noopener noreffer">鲤渊藏之介</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10798" target="_blank" rel="noopener noreffer">鲤渊藏之介</a></td>
 <td style="text-align:left">鯉淵藏之介、こいぶち くらのすけ、Koibuchi Kuranosuke、藏子</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3924" target="_blank" rel="noopener noreffer">斎賀みつき</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3924" target="_blank" rel="noopener noreffer">斎賀みつき</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10799" target="_blank" rel="noopener noreffer">鲤渊修</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10799" target="_blank" rel="noopener noreffer">鲤渊修</a></td>
 <td style="text-align:left">鯉淵修、こいぶち しゅう、Koibuchi Shuu、修修</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3864" target="_blank" rel="noopener noreffer">諏訪部順一</a>、<a href="https://bgm.tv/person/18389" target="_blank" rel="noopener noreffer">野浜たまこ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3864" target="_blank" rel="noopener noreffer">諏訪部順一</a>、<a href="https://bgm.lat/person/18389" target="_blank" rel="noopener noreffer">野浜たまこ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10800" target="_blank" rel="noopener noreffer">千绘子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10800" target="_blank" rel="noopener noreffer">千绘子</a></td>
 <td style="text-align:left">千繪子</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4517" target="_blank" rel="noopener noreffer">斉藤貴美子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4517" target="_blank" rel="noopener noreffer">斉藤貴美子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10801" target="_blank" rel="noopener noreffer">玛亚亚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10801" target="_blank" rel="noopener noreffer">玛亚亚</a></td>
 <td style="text-align:left">まやや</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4170" target="_blank" rel="noopener noreffer">岡村明美</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4170" target="_blank" rel="noopener noreffer">岡村明美</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10803" target="_blank" rel="noopener noreffer">邦邦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10803" target="_blank" rel="noopener noreffer">邦邦</a></td>
 <td style="text-align:left">ばんばさん</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4056" target="_blank" rel="noopener noreffer">くまいもとこ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4056" target="_blank" rel="noopener noreffer">くまいもとこ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10804" target="_blank" rel="noopener noreffer">吉吉</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10804" target="_blank" rel="noopener noreffer">吉吉</a></td>
 <td style="text-align:left">ジジ樣</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3827" target="_blank" rel="noopener noreffer">能登麻美子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3827" target="_blank" rel="noopener noreffer">能登麻美子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10807" target="_blank" rel="noopener noreffer">Kurara</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10807" target="_blank" rel="noopener noreffer">Kurara</a></td>
 <td style="text-align:left">クララ</td>
 <td style="text-align:left">雌？</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5107" target="_blank" rel="noopener noreffer">諸星すみれ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5107" target="_blank" rel="noopener noreffer">諸星すみれ</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/09/0c/10797_crt_v9UMI.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b2/ba/10798_crt_n3WI2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/30/f3/10799_crt_9ul1l.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6d/6a/10800_crt_4eZic.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/86/54/10801_crt_X44IS.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/85/30/10803_crt_TfawW.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3f/9f/10804_crt_Ictnc.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ef/63/10807_crt_NyPJN.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/09/0c/10797_crt_v9UMI.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b2/ba/10798_crt_n3WI2.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/30/f3/10799_crt_9ul1l.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/6d/6a/10800_crt_4eZic.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/86/54/10801_crt_X44IS.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/85/30/10803_crt_TfawW.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3f/9f/10804_crt_Ictnc.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ef/63/10807_crt_NyPJN.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -272,7 +297,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/6811" target="_blank" rel="noopener noreffer">海月姬</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/6811" target="_blank" rel="noopener noreffer">海月姬</a></td>
 <td style="text-align:left">2010-10-14</td>
 <td style="text-align:left">11</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss995" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -328,8 +353,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/heart_and_yummie/" class="prev" rel="prev" title="你看起来很好吃"><i class="fas fa-angle-left fa-fw"></i>你看起来很好吃</a>
-            <a href="/anime/redline/" class="next" rel="next" title="红线">红线<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/heart_and_yummie/" class="prev" rel="prev" title="你看起来很好吃"><i class="fas fa-angle-left fa-fw"></i>你看起来很好吃</a><a href="/anime/redline/" class="next" rel="next" title="红线">红线<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

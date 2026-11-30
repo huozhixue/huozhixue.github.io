@@ -1,7 +1,7 @@
 # 去月球
 
 
-> <u>**[去月球](https://bgm.tv/subject/29340)**</u>，又名：To the Moon
+> <u>**[去月球](https://bgm.lat/subject/29340)**</u>，又名：To the Moon
 
 ## 简介
 
@@ -14,19 +14,19 @@
 然而，并非一切都照计划进行，两位医生发现 Johnny 的愿望、过去和他已故的妻子 River 都藏着巨大的玄机。随着时间的一分一秒的流失，Rosalene博士 和 Watts博士 必须在 Johnny 死前解开他过去的秘密，并不惜一切代价将他送往月球。
 
 **制作人员：**
-- 插入歌演出：[Laura Shigihara](https://bgm.tv/person/7524)
-- 主题歌演出：[Laura Shigihara](https://bgm.tv/person/7524)
-- 发行：[Freebird Games](https://bgm.tv/person/24774)
-- 开发：[Freebird Games](https://bgm.tv/person/24774)
+- 插入歌演出：[Laura Shigihara](https://bgm.lat/person/7524)
+- 主题歌演出：[Laura Shigihara](https://bgm.lat/person/7524)
+- 发行：[Freebird Games](https://bgm.lat/person/24774)
+- 开发：[Freebird Games](https://bgm.lat/person/24774)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [Neil Watts](https://bgm.tv/character/59785) |  | 男 |  |
-| 2 | [Eva Rosalene](https://bgm.tv/character/59786) |  | 女 |  |
-| 3 | [Johnathan Wyles](https://bgm.tv/character/59792) | Johnny H. Wyles | 男 |  |
-| 4 | [River E. Wyles](https://bgm.tv/character/59793) | River Elisabeth Wyles | 女 |  |
+| 1 | [Neil Watts](https://bgm.lat/character/59785) |  | 男 |  |
+| 2 | [Eva Rosalene](https://bgm.lat/character/59786) |  | 女 |  |
+| 3 | [Johnathan Wyles](https://bgm.lat/character/59792) | Johnny H. Wyles | 男 |  |
+| 4 | [River E. Wyles](https://bgm.lat/character/59793) | River Elisabeth Wyles | 女 |  |
 
 {{< slide "c0/2a/59785_crt_1i0Vw,6b/9b/59786_crt_bPCdC,ec/ec/59792_crt_uM8bP,d0/19/59793_crt_T0Sz0" >}}
 
@@ -34,7 +34,7 @@
 
 |     |   系列名   |   发行时间  |
 |:---   |:------  |:----      |
-| 1 | [去月球](http://bgm.tv/subject/29340) | 2011-11-01 |
+| 1 | [去月球](https://bgm.lat/subject/29340) | 2011-11-01 |
 
 
 

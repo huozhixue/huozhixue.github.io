@@ -139,6 +139,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -153,10 +178,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg, https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/f6/d4/47630_Q32yQ.jpg?x=1"
         title="森林中生活着一只小白虎和她的妈妈。有一天，小白虎在玩耍时，不慎落入了偷猎者胆小和小胆设下的陷阱。偷猎者在运送小虎的途中，连人带车落入悬崖。
 　　小虎被训虎师燕燕和一心想当训兽员的大龙发现后误当作小猫收留。胆小、小胆跟踪而至。小虎在与小胆、胆小的争斗中，终未逃脱偷猎者的追捕，与大龙失散。此时燕燕也得知小虎是只珍贵的白虎及小胆兄弟的真实身份，为小虎的安危他们一路追寻小虎踪迹。
 　　小虎被捕获后，认识了同样不幸的小野驴奔奔，在偷猎者做着发财梦的时候，小虎、奔奔逃脱，误入马戏团，结识马戏班的两只老虎。小虎从中知道了白虎的预言和生存的意义。小虎和奔奔决定走向大自然回到自己的家乡去，归乡途中它们遇到了许多不同的朋友，有的热情、有的充满敌意，而勇敢顽强的小虎和奔奔用自己的智慧，与困难作了一次又一次的斗争。它们帮助貂熊老独躲过了陷阱；从洪水中救出了小河狸；智斗胆小兄弟并救下了好强的小骆驼……
@@ -172,7 +197,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/47630" target="_blank" rel="noopener noreffer">小虎还乡</a></strong></u></p>
+<p><u><strong><a href="https://bgm.lat/subject/47630" target="_blank" rel="noopener noreffer">小虎还乡</a></strong></u></p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>森林中生活着一只小白虎和她的妈妈。有一天，小白虎在玩耍时，不慎落入了偷猎者胆小和小胆设下的陷阱。偷猎者在运送小虎的途中，连人带车落入悬崖。</p>
@@ -181,7 +206,7 @@
 经历了无数的艰难险阻，可爱而顽强的小虎终于回到了自己的家乡。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/10526" target="_blank" rel="noopener noreffer">央视动漫集团</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/10526" target="_blank" rel="noopener noreffer">央视动漫集团</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -197,7 +222,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/47630" target="_blank" rel="noopener noreffer">小虎还乡</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/47630" target="_blank" rel="noopener noreffer">小虎还乡</a></td>
 <td style="text-align:left">2003-01-01</td>
 <td style="text-align:left">78</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1hE411k77D" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -229,8 +254,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/kaleido_star/" class="prev" rel="prev" title="百变之星"><i class="fas fa-angle-left fa-fw"></i>百变之星</a>
-            <a href="/anime/haibane_renmei/" class="next" rel="next" title="灰羽联盟">灰羽联盟<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/kaleido_star/" class="prev" rel="prev" title="百变之星"><i class="fas fa-angle-left fa-fw"></i>百变之星</a><a href="/anime/haibane_renmei/" class="next" rel="next" title="灰羽联盟">灰羽联盟<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -1,7 +1,7 @@
 # 乐高大电影
 
 
-> <u>**[乐高大电影](https://bgm.tv/subject/95784)**</u>，又名：The Lego Movie、Lego: The Piece of Resistance、乐高玩电影(台)、LEGO英雄传(港)
+> <u>**[乐高大电影](https://bgm.lat/subject/95784)**</u>，又名：The Lego Movie、Lego: The Piece of Resistance、乐高玩电影(台)、LEGO英雄传(港)
 
 ## 简介
 
@@ -10,7 +10,7 @@
 暴风雨般的迫害袭向创意大师们，想象力贫乏的艾米特能否担此重任？
 
 **制作人员：**
-- 製作：[Village Roadshow Pictures](https://bgm.tv/person/58746)
+- 製作：[Village Roadshow Pictures](https://bgm.lat/person/58746)
 
 
 
@@ -18,5 +18,5 @@
 
 |     | 系列名   | 首播时间       | 话数/时长 | 观看地址                                                    |
 | :-- | :---- | :--------- | :---- | :------------------------------------------------------ |
-| 1   |[乐高大电影](https://bgm.tv/subject/95784)| 2014-02-07 | 1     | [keke1](https://www.keke1.app/play/177043-4-32453.html) |
+| 1   |[乐高大电影](https://bgm.lat/subject/95784)| 2014-02-07 | 1     | [keke1](https://www.keke1.app/play/177043-4-32453.html) |
 

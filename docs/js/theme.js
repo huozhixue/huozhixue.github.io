@@ -643,7 +643,11 @@ class Theme {
         var embedUrl = curData[0], linkUrl = curData[2], kind = curData[3];
         var player = ``;
         if (type === 'music') {
-            player = `<meting-js auto="${linkUrl}" list-max-height="263px" order="random"></meting-js>`;
+            // injahow 节点不支持 album（返回 {"error":"unknown type"}），
+            // 网易云专辑链接单独走仍支持 album 的 i-meto；playlist 继续用 injahow。
+            const isAlbum = /music\.163\.com\/(?:#\/)?album\?id=\d+/i.test(linkUrl);
+            const albumApi = isAlbum ? ' api="https://api.i-meto.com/meting/api?server=:server&type=:type&id=:id&r=:r"' : '';
+            player = `<meting-js auto="${linkUrl}"${albumApi} list-max-height="263px" order="random"></meting-js>`;
         } else if (kind === 'bili') {
             // 标准播放器 + 防跳转 sandbox；原网站链接统一放在控制行。
             player = `<div class="bilibili"><iframe src="${embedUrl}" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" sandbox="allow-top-navigation allow-same-origin allow-forms allow-scripts"></iframe></div>`;
@@ -1226,6 +1230,9 @@ $(document).on('pjax:error', function(event, xhr, textStatus, errorThrown, optio
     });
 });
 // 不监听 ready：首次加载已由上面的 $(function) 调用 init()，再监听会重复初始化。
-$(document).on('pjax:end', function() {const theme = new Theme(); theme.init2();})
+$(document).on('pjax:end', function() {
+    document.body.classList.toggle('page-link-not-found', !!document.getElementById('content-404'));
+    const theme = new Theme(); theme.init2();
+})
 $(document).on('pjax:click', function() {if (currentTheme && currentTheme.closeSearch) {currentTheme.closeSearch();} window.config.data = {}; window.config.media={};})
 /*pjax ends*/

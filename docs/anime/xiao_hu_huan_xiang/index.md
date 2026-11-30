@@ -1,7 +1,7 @@
 # 小虎还乡
 
 
-> <u>**[小虎还乡](https://bgm.tv/subject/47630)**</u>
+> <u>**[小虎还乡](https://bgm.lat/subject/47630)**</u>
 
 ## 简介
 
@@ -13,7 +13,7 @@
 经历了无数的艰难险阻，可爱而顽强的小虎终于回到了自己的家乡。
 
 **制作人员：**
-- 动画制作：[央视动漫集团](https://bgm.tv/person/10526)
+- 动画制作：[央视动漫集团](https://bgm.lat/person/10526)
 
 
 
@@ -21,7 +21,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[小虎还乡](https://bgm.tv/subject/47630)| 2003-01-01 | 78 | [bilibili](https://www.bilibili.com/video/BV1hE411k77D)  |
+| 1 |[小虎还乡](https://bgm.lat/subject/47630)| 2003-01-01 | 78 | [bilibili](https://www.bilibili.com/video/BV1hE411k77D)  |
 
 
 

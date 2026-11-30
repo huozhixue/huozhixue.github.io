@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -162,7 +187,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1126" target="_blank" rel="noopener noreffer">时空轮回</a></strong></u>，又名：Ever17 -the out of infinity-、E17、Ever17：无限轮回的脱出、エバー・セブンティーン ジ・アウト・オブ・インフィニティ、时空轮回：无限轮回的脱出、時光的羈絆</p>
+<p><u><strong><a href="https://bgm.lat/subject/1126" target="_blank" rel="noopener noreffer">时空轮回</a></strong></u>，又名：Ever17 -the out of infinity-、E17、Ever17：无限轮回的脱出、エバー・セブンティーン ジ・アウト・オブ・インフィニティ、时空轮回：无限轮回的脱出、時光的羈絆</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>infinity系列第二部
@@ -192,18 +217,18 @@ LeMU的壁墙被深海的水压无情地迫挤
 最后，到底映着的是什么……？</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>系列构成：<a href="https://bgm.tv/person/6176" target="_blank" rel="noopener noreffer">打越鋼太郎</a></li>
-<li>导演：<a href="https://bgm.tv/person/6175" target="_blank" rel="noopener noreffer">中澤工</a></li>
-<li>原画：<a href="https://bgm.tv/person/10793" target="_blank" rel="noopener noreffer">松尾ゆきひろ</a>、<a href="https://bgm.tv/person/3332" target="_blank" rel="noopener noreffer">川村敏江</a>、<a href="https://bgm.tv/person/746" target="_blank" rel="noopener noreffer">橘秀樹</a>、<a href="https://bgm.tv/person/9799" target="_blank" rel="noopener noreffer">bomi</a>、<a href="https://bgm.tv/person/8012" target="_blank" rel="noopener noreffer">滝川悠</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/4319" target="_blank" rel="noopener noreffer">KAORI.</a>、<a href="https://bgm.tv/person/3899" target="_blank" rel="noopener noreffer">笠原弘子</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/2748" target="_blank" rel="noopener noreffer">磯江俊道</a>、<a href="https://bgm.tv/person/417" target="_blank" rel="noopener noreffer">志倉千代丸</a>、<a href="https://bgm.tv/person/10977" target="_blank" rel="noopener noreffer">吉原かつみ</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/417" target="_blank" rel="noopener noreffer">志倉千代丸</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/8012" target="_blank" rel="noopener noreffer">滝川悠</a></li>
-<li>音乐：<a href="https://bgm.tv/person/7337" target="_blank" rel="noopener noreffer">阿保剛</a></li>
-<li>剧本：<a href="https://bgm.tv/person/6176" target="_blank" rel="noopener noreffer">打越鋼太郎</a>、<a href="https://bgm.tv/person/6175" target="_blank" rel="noopener noreffer">中澤工</a></li>
-<li>发行：<a href="https://bgm.tv/person/8017" target="_blank" rel="noopener noreffer">サイバーフロント</a>、<a href="https://bgm.tv/person/37494" target="_blank" rel="noopener noreffer">娱乐通</a>、<a href="https://bgm.tv/person/415" target="_blank" rel="noopener noreffer">KID</a>、<a href="https://bgm.tv/person/32699" target="_blank" rel="noopener noreffer">光譜資訊</a>、<a href="https://bgm.tv/person/10817" target="_blank" rel="noopener noreffer">サクセス</a></li>
-<li>开发：<a href="https://bgm.tv/person/415" target="_blank" rel="noopener noreffer">KID</a>、<a href="https://bgm.tv/person/7934" target="_blank" rel="noopener noreffer">レジスタ</a></li>
-<li>企画：<a href="https://bgm.tv/person/6176" target="_blank" rel="noopener noreffer">打越鋼太郎</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/6176" target="_blank" rel="noopener noreffer">打越鋼太郎</a></li>
+<li>导演：<a href="https://bgm.lat/person/6175" target="_blank" rel="noopener noreffer">中澤工</a></li>
+<li>原画：<a href="https://bgm.lat/person/10793" target="_blank" rel="noopener noreffer">松尾ゆきひろ</a>、<a href="https://bgm.lat/person/3332" target="_blank" rel="noopener noreffer">川村敏江</a>、<a href="https://bgm.lat/person/746" target="_blank" rel="noopener noreffer">橘秀樹</a>、<a href="https://bgm.lat/person/9799" target="_blank" rel="noopener noreffer">bomi</a>、<a href="https://bgm.lat/person/8012" target="_blank" rel="noopener noreffer">滝川悠</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/4319" target="_blank" rel="noopener noreffer">KAORI.</a>、<a href="https://bgm.lat/person/3899" target="_blank" rel="noopener noreffer">笠原弘子</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/2748" target="_blank" rel="noopener noreffer">磯江俊道</a>、<a href="https://bgm.lat/person/417" target="_blank" rel="noopener noreffer">志倉千代丸</a>、<a href="https://bgm.lat/person/10977" target="_blank" rel="noopener noreffer">吉原かつみ</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/417" target="_blank" rel="noopener noreffer">志倉千代丸</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/8012" target="_blank" rel="noopener noreffer">滝川悠</a></li>
+<li>音乐：<a href="https://bgm.lat/person/7337" target="_blank" rel="noopener noreffer">阿保剛</a></li>
+<li>剧本：<a href="https://bgm.lat/person/6176" target="_blank" rel="noopener noreffer">打越鋼太郎</a>、<a href="https://bgm.lat/person/6175" target="_blank" rel="noopener noreffer">中澤工</a></li>
+<li>发行：<a href="https://bgm.lat/person/8017" target="_blank" rel="noopener noreffer">サイバーフロント</a>、<a href="https://bgm.lat/person/37494" target="_blank" rel="noopener noreffer">娱乐通</a>、<a href="https://bgm.lat/person/415" target="_blank" rel="noopener noreffer">KID</a>、<a href="https://bgm.lat/person/32699" target="_blank" rel="noopener noreffer">光譜資訊</a>、<a href="https://bgm.lat/person/10817" target="_blank" rel="noopener noreffer">サクセス</a></li>
+<li>开发：<a href="https://bgm.lat/person/415" target="_blank" rel="noopener noreffer">KID</a>、<a href="https://bgm.lat/person/7934" target="_blank" rel="noopener noreffer">レジスタ</a></li>
+<li>企画：<a href="https://bgm.lat/person/6176" target="_blank" rel="noopener noreffer">打越鋼太郎</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -219,57 +244,57 @@ LeMU的壁墙被深海的水压无情地迫挤
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11716" target="_blank" rel="noopener noreffer">仓成武</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11716" target="_blank" rel="noopener noreffer">仓成武</a></td>
 <td style="text-align:left">倉成武、くらなり たけし、Kuranari Takeshi、武 仓成先生</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3884" target="_blank" rel="noopener noreffer">保志総一朗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3884" target="_blank" rel="noopener noreffer">保志総一朗</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11717" target="_blank" rel="noopener noreffer">少年</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11717" target="_blank" rel="noopener noreffer">少年</a></td>
 <td style="text-align:left">Shonen</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/13698" target="_blank" rel="noopener noreffer">？？？</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/13698" target="_blank" rel="noopener noreffer">？？？</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11718" target="_blank" rel="noopener noreffer">田中优美清春香菜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11718" target="_blank" rel="noopener noreffer">田中优美清春香菜</a></td>
 <td style="text-align:left">田中優美清春香菜、たなか ゆうびせいはるかな、Tanaka Yubiseiharukana、优春</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4471" target="_blank" rel="noopener noreffer">下屋則子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4471" target="_blank" rel="noopener noreffer">下屋則子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11720" target="_blank" rel="noopener noreffer">小町鸫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11720" target="_blank" rel="noopener noreffer">小町鸫</a></td>
 <td style="text-align:left">小町つぐみ、こまち つぐみ、Komachi Tsugumi</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3958" target="_blank" rel="noopener noreffer">浅川悠</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3958" target="_blank" rel="noopener noreffer">浅川悠</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11721" target="_blank" rel="noopener noreffer">茜崎空</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11721" target="_blank" rel="noopener noreffer">茜崎空</a></td>
 <td style="text-align:left">茜ヶ崎空、あかねがさき そら、Akanegasaki Sora、空</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3899" target="_blank" rel="noopener noreffer">笠原弘子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3899" target="_blank" rel="noopener noreffer">笠原弘子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11722" target="_blank" rel="noopener noreffer">松永沙罗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11722" target="_blank" rel="noopener noreffer">松永沙罗</a></td>
 <td style="text-align:left">松永沙羅、まつなが さら、Matsunaga Sara、沙罗</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4263" target="_blank" rel="noopener noreffer">植田佳奈</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4263" target="_blank" rel="noopener noreffer">植田佳奈</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/11723" target="_blank" rel="noopener noreffer">八神可可</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/11723" target="_blank" rel="noopener noreffer">八神可可</a></td>
 <td style="text-align:left">八神ココ、やがみ ここ、Yagami Coco</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4161" target="_blank" rel="noopener noreffer">望月久代</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4161" target="_blank" rel="noopener noreffer">望月久代</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/47/85/11716_crt_L0bC9.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/74/30/11717_crt_O1FJ8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/76/ac/11718_crt_HRkJd.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/af/d2/11720_crt_IsxZM.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/92/43/11721_crt_7Gc88.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b6/30/11722_crt_47xIz.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f6/b8/11723_crt_ENEIz.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/47/85/11716_crt_L0bC9.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/74/30/11717_crt_O1FJ8.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/76/ac/11718_crt_HRkJd.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/af/d2/11720_crt_IsxZM.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/92/43/11721_crt_7Gc88.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b6/30/11722_crt_47xIz.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/f6/b8/11723_crt_ENEIz.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -283,7 +308,7 @@ LeMU的壁墙被深海的水压无情地迫挤
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="http://bgm.tv/subject/1126" target="_blank" rel="noopener noreffer">时空轮回</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1126" target="_blank" rel="noopener noreffer">时空轮回</a></td>
 <td style="text-align:left">2002-08-29</td>
 </tr>
 </tbody>
@@ -344,8 +369,7 @@ LeMU的壁墙被深海的水压无情地迫挤
         </section>
     </div>
 
-    <div class="post-nav"><a href="/game/dota/" class="prev" rel="prev" title="DotA"><i class="fas fa-angle-left fa-fw"></i>DotA</a>
-            <a href="/game/you_cheng/" class="next" rel="next" title="幽城幻剑录">幽城幻剑录<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/game/dota/" class="prev" rel="prev" title="DotA"><i class="fas fa-angle-left fa-fw"></i>DotA</a><a href="/game/you_cheng/" class="next" rel="next" title="幽城幻剑录">幽城幻剑录<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

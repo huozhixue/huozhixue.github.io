@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg, https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/22/02/13097_IzKk8.jpg?x=1"
         title="名为葛索（Gothel）的老妇目睹纯净的阳光滴下坠落地面，生出一朵神奇的花，为它歌唱就能保持自己年轻不老。几年后，邻近王国的皇后怀孕体弱，可能会难产。国王下令寻找传说中神秘的花，守卫找到后，烹煮花治愈了皇后，顺利生下一名金发女婴乐佩（Rapunzel）。葛索得知乐佩的金色头发拥有了花的治疗能力，但剪下后魔力消失会变回棕发，所以她带走女婴，闭关在高塔与世隔绝，作为自己的女儿抚养长大。然而，每年乐佩的生日，王国发送成千上万的天灯在天空，期望有朝一日能引导失踪的公主回国。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,15 +186,15 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/13097" target="_blank" rel="noopener noreffer">魔发奇缘</a></strong></u>，又名：Tangled、塔の上のラプンツェル、长发公主</p>
+<p><u><strong><a href="https://bgm.lat/subject/13097" target="_blank" rel="noopener noreffer">魔发奇缘</a></strong></u>，又名：Tangled、塔の上のラプンツェル、长发公主</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>名为葛索（Gothel）的老妇目睹纯净的阳光滴下坠落地面，生出一朵神奇的花，为它歌唱就能保持自己年轻不老。几年后，邻近王国的皇后怀孕体弱，可能会难产。国王下令寻找传说中神秘的花，守卫找到后，烹煮花治愈了皇后，顺利生下一名金发女婴乐佩（Rapunzel）。葛索得知乐佩的金色头发拥有了花的治疗能力，但剪下后魔力消失会变回棕发，所以她带走女婴，闭关在高塔与世隔绝，作为自己的女儿抚养长大。然而，每年乐佩的生日，王国发送成千上万的天灯在天空，期望有朝一日能引导失踪的公主回国。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
-<li>导演：<a href="https://bgm.tv/person/22005" target="_blank" rel="noopener noreffer">Byron Howard</a></li>
-<li>製作：<a href="https://bgm.tv/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/13956" target="_blank" rel="noopener noreffer">Walt Disney Animation Studios</a></li>
+<li>导演：<a href="https://bgm.lat/person/22005" target="_blank" rel="noopener noreffer">Byron Howard</a></li>
+<li>製作：<a href="https://bgm.lat/person/6816" target="_blank" rel="noopener noreffer">Walt Disney Pictures</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -185,14 +210,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/70109" target="_blank" rel="noopener noreffer">乐佩</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/70109" target="_blank" rel="noopener noreffer">乐佩</a></td>
 <td style="text-align:left">Rapunzel、瑞普兹、蕾芬洁、萝庞柔、ラプンツェル</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5107" target="_blank" rel="noopener noreffer">諸星すみれ</a>、<a href="https://bgm.tv/person/6320" target="_blank" rel="noopener noreffer">中川翔子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5107" target="_blank" rel="noopener noreffer">諸星すみれ</a>、<a href="https://bgm.lat/person/6320" target="_blank" rel="noopener noreffer">中川翔子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/70110" target="_blank" rel="noopener noreffer">尤金·费兹柏特</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/70110" target="_blank" rel="noopener noreffer">尤金·费兹柏特</a></td>
 <td style="text-align:left">Eugene Fitzherbert、Flynn Rider、フリン・ライダー、费林·雷德、ユージーン・フィッツハーバート</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
@@ -200,7 +225,7 @@
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/55/e0/70109_crt_w2fTW.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0b/6c/70110_crt_uthug.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/55/e0/70109_crt_w2fTW.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0b/6c/70110_crt_uthug.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -216,7 +241,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/13097" target="_blank" rel="noopener noreffer">魔发奇缘</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/13097" target="_blank" rel="noopener noreffer">魔发奇缘</a></td>
 <td style="text-align:left">2010-11-24</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/179357-4-223227.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -248,8 +273,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/2010/" class="prev" rel="prev" title="2010 年终盘点"><i class="fas fa-angle-left fa-fw"></i>2010 年终盘点</a>
-            <a href="/anime/heart_and_yummie/" class="next" rel="next" title="你看起来很好吃">你看起来很好吃<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/2010/" class="prev" rel="prev" title="2010 年终盘点"><i class="fas fa-angle-left fa-fw"></i>2010 年终盘点</a><a href="/anime/heart_and_yummie/" class="next" rel="next" title="你看起来很好吃">你看起来很好吃<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

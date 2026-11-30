@@ -142,6 +142,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -156,10 +181,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg, https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/c1/c1/36186_79dW7.jpg?x=1"
         title="一天，看守天书《如意宝册》的袁公踏云巡山，突然天空飞过的鸟儿投下一颗不同寻常的石蛋。袁公将石蛋投入到炼丹炉中修炼。由于玉帝与各路大仙都去赴宴蟠桃会了，袁公趁机偷偷翻看了天书，并将天书的内容刻在了仙洞的石壁上，因此泄露了天机而遭到了天界的逮捕，袁公认为天道无私，既有天书何不理当传授于人。后在太白金星的劝说下，袁公被判免除死罪，革除天职，并罚他终身看守着石壁天书。一次趁袁公不在时，三只已窥视许久的狐狸精趁机溜进了洞府，并偷吃了仙丹从而幻化为人形，不仅发现了石壁上的天书，还偷走了丹炉里的那个石蛋。袁公回洞后，发现石蛋不见了，从镜子中看到原来是三只妖狐搞的鬼。石蛋从三只妖狐手中溜走，并被寺庙里的和尚打井时给捞了上来。后来三只妖狐赶来夺走了石蛋，并将石蛋埋在了荒郊野外，几天后石蛋破土而出变成了个小男孩。后来袁公找到了蛋生，为了将天书流传于人间，他吩咐蛋生等到白云洞口香炉升起彩烟时，将带上白纸，抄下洞中石壁上的天书。袁公便开始指点蛋生天书中的奥秘，让他运用天书中的知识造福于百姓。蛋生勤于研究天书，为民除害，由于三只妖狐憎恨蛋生阻止他们作恶，便施计企图去窃取天书，并且还勾结官府，继续祸害于黎民百姓。蛋生为了保护天书几经与妖狐斗法，当天书即将被狐狸精夺走时，袁公及时赶到，并收回了天书，还将三只狐狸精镇压在云梦山下。
 
 袁公自知难逃天庭法网，并将天书托付于蛋生，便叮嘱他急忙把天书文字永记在心里。然后袁公用一把神火将天书完全焚烧了。霎时间空中电闪雷鸣，玉帝下达圣旨，将袁公再次缉拿于天庭问罪。
@@ -177,7 +202,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/36186" target="_blank" rel="noopener noreffer">天书奇谭</a></strong></u>，又名：The Legend of Sealed Book</p>
+<p><u><strong><a href="https://bgm.lat/subject/36186" target="_blank" rel="noopener noreffer">天书奇谭</a></strong></u>，又名：The Legend of Sealed Book</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>一天，看守天书《如意宝册》的袁公踏云巡山，突然天空飞过的鸟儿投下一颗不同寻常的石蛋。袁公将石蛋投入到炼丹炉中修炼。由于玉帝与各路大仙都去赴宴蟠桃会了，袁公趁机偷偷翻看了天书，并将天书的内容刻在了仙洞的石壁上，因此泄露了天机而遭到了天界的逮捕，袁公认为天道无私，既有天书何不理当传授于人。后在太白金星的劝说下，袁公被判免除死罪，革除天职，并罚他终身看守着石壁天书。一次趁袁公不在时，三只已窥视许久的狐狸精趁机溜进了洞府，并偷吃了仙丹从而幻化为人形，不仅发现了石壁上的天书，还偷走了丹炉里的那个石蛋。袁公回洞后，发现石蛋不见了，从镜子中看到原来是三只妖狐搞的鬼。石蛋从三只妖狐手中溜走，并被寺庙里的和尚打井时给捞了上来。后来三只妖狐赶来夺走了石蛋，并将石蛋埋在了荒郊野外，几天后石蛋破土而出变成了个小男孩。后来袁公找到了蛋生，为了将天书流传于人间，他吩咐蛋生等到白云洞口香炉升起彩烟时，将带上白纸，抄下洞中石壁上的天书。袁公便开始指点蛋生天书中的奥秘，让他运用天书中的知识造福于百姓。蛋生勤于研究天书，为民除害，由于三只妖狐憎恨蛋生阻止他们作恶，便施计企图去窃取天书，并且还勾结官府，继续祸害于黎民百姓。蛋生为了保护天书几经与妖狐斗法，当天书即将被狐狸精夺走时，袁公及时赶到，并收回了天书，还将三只狐狸精镇压在云梦山下。</p>
@@ -185,17 +210,17 @@
 <p>该片是中国史上第三部长片动画电影，是迄今为止上海美术电影制片厂的六部经典动画长片中唯一一部具有原创情节的动画。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>美术设计：<a href="https://bgm.tv/person/41544" target="_blank" rel="noopener noreffer">黄炜</a>、<a href="https://bgm.tv/person/22291" target="_blank" rel="noopener noreffer">马克宣</a>、<a href="https://bgm.tv/person/22191" target="_blank" rel="noopener noreffer">秦一真</a></li>
-<li>摄影：<a href="https://bgm.tv/person/22235" target="_blank" rel="noopener noreffer">金志成</a>、<a href="https://bgm.tv/person/39255" target="_blank" rel="noopener noreffer">王世荣</a></li>
-<li>台词编辑：<a href="https://bgm.tv/person/22250" target="_blank" rel="noopener noreffer">顾汉昌</a></li>
-<li>总制片：<a href="https://bgm.tv/person/22292" target="_blank" rel="noopener noreffer">熊南清</a></li>
-<li>制作：<a href="https://bgm.tv/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
-<li>原画：<a href="https://bgm.tv/person/41540" target="_blank" rel="noopener noreffer">陈光明</a>、<a href="https://bgm.tv/person/22354" target="_blank" rel="noopener noreffer">薛梅君</a>、<a href="https://bgm.tv/person/40055" target="_blank" rel="noopener noreffer">陆青</a>、<a href="https://bgm.tv/person/22440" target="_blank" rel="noopener noreffer">庄敏瑾</a>、<a href="https://bgm.tv/person/22335" target="_blank" rel="noopener noreffer">范马迪</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/22246" target="_blank" rel="noopener noreffer">柯明</a></li>
-<li>音乐：<a href="https://bgm.tv/person/22165" target="_blank" rel="noopener noreffer">吴应炬</a></li>
-<li>脚本：<a href="https://bgm.tv/person/22171" target="_blank" rel="noopener noreffer">包蕾</a>、<a href="https://bgm.tv/person/22132" target="_blank" rel="noopener noreffer">王树忱</a></li>
-<li>导演：<a href="https://bgm.tv/person/22132" target="_blank" rel="noopener noreffer">王树忱</a>、<a href="https://bgm.tv/person/22213" target="_blank" rel="noopener noreffer">钱运达</a></li>
-<li>原作：<a href="https://bgm.tv/person/50695" target="_blank" rel="noopener noreffer">冯梦龙</a>、<a href="https://bgm.tv/person/17961" target="_blank" rel="noopener noreffer">羅貫中</a></li>
+<li>美术设计：<a href="https://bgm.lat/person/41544" target="_blank" rel="noopener noreffer">黄炜</a>、<a href="https://bgm.lat/person/22291" target="_blank" rel="noopener noreffer">马克宣</a>、<a href="https://bgm.lat/person/22191" target="_blank" rel="noopener noreffer">秦一真</a></li>
+<li>摄影：<a href="https://bgm.lat/person/22235" target="_blank" rel="noopener noreffer">金志成</a>、<a href="https://bgm.lat/person/39255" target="_blank" rel="noopener noreffer">王世荣</a></li>
+<li>台词编辑：<a href="https://bgm.lat/person/22250" target="_blank" rel="noopener noreffer">顾汉昌</a></li>
+<li>总制片：<a href="https://bgm.lat/person/22292" target="_blank" rel="noopener noreffer">熊南清</a></li>
+<li>制作：<a href="https://bgm.lat/person/7499" target="_blank" rel="noopener noreffer">上海美术电影制片厂</a></li>
+<li>原画：<a href="https://bgm.lat/person/41540" target="_blank" rel="noopener noreffer">陈光明</a>、<a href="https://bgm.lat/person/22354" target="_blank" rel="noopener noreffer">薛梅君</a>、<a href="https://bgm.lat/person/40055" target="_blank" rel="noopener noreffer">陆青</a>、<a href="https://bgm.lat/person/22440" target="_blank" rel="noopener noreffer">庄敏瑾</a>、<a href="https://bgm.lat/person/22335" target="_blank" rel="noopener noreffer">范马迪</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/22246" target="_blank" rel="noopener noreffer">柯明</a></li>
+<li>音乐：<a href="https://bgm.lat/person/22165" target="_blank" rel="noopener noreffer">吴应炬</a></li>
+<li>脚本：<a href="https://bgm.lat/person/22171" target="_blank" rel="noopener noreffer">包蕾</a>、<a href="https://bgm.lat/person/22132" target="_blank" rel="noopener noreffer">王树忱</a></li>
+<li>导演：<a href="https://bgm.lat/person/22132" target="_blank" rel="noopener noreffer">王树忱</a>、<a href="https://bgm.lat/person/22213" target="_blank" rel="noopener noreffer">钱运达</a></li>
+<li>原作：<a href="https://bgm.lat/person/50695" target="_blank" rel="noopener noreffer">冯梦龙</a>、<a href="https://bgm.lat/person/17961" target="_blank" rel="noopener noreffer">羅貫中</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -211,43 +236,43 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39473" target="_blank" rel="noopener noreffer">蛋生</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39473" target="_blank" rel="noopener noreffer">蛋生</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22322" target="_blank" rel="noopener noreffer">丁建华</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22322" target="_blank" rel="noopener noreffer">丁建华</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39474" target="_blank" rel="noopener noreffer">袁公</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39474" target="_blank" rel="noopener noreffer">袁公</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22242" target="_blank" rel="noopener noreffer">毕克</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22242" target="_blank" rel="noopener noreffer">毕克</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39475" target="_blank" rel="noopener noreffer">老狐精</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39475" target="_blank" rel="noopener noreffer">老狐精</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22323" target="_blank" rel="noopener noreffer">苏秀</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22323" target="_blank" rel="noopener noreffer">苏秀</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39478" target="_blank" rel="noopener noreffer">美女狐精</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39478" target="_blank" rel="noopener noreffer">美女狐精</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22324" target="_blank" rel="noopener noreffer">程晓桦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22324" target="_blank" rel="noopener noreffer">程晓桦</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39479" target="_blank" rel="noopener noreffer">独脚狐精</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39479" target="_blank" rel="noopener noreffer">独脚狐精</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/22325" target="_blank" rel="noopener noreffer">施融</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/22325" target="_blank" rel="noopener noreffer">施融</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fe/e5/39473_crt_1Ym78.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/80/48/39474_crt_x1k1F.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/88/39475_crt_fFGgN.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a5/3d/39478_crt_gMD9G.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/dc/ea/39479_crt_VuDx1.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fe/e5/39473_crt_1Ym78.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/80/48/39474_crt_x1k1F.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d1/88/39475_crt_fFGgN.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a5/3d/39478_crt_gMD9G.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/dc/ea/39479_crt_VuDx1.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -263,7 +288,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/36186" target="_blank" rel="noopener noreffer">天书奇谭</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/36186" target="_blank" rel="noopener noreffer">天书奇谭</a></td>
 <td style="text-align:left">1983-01-01</td>
 <td style="text-align:left">01:40:37</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep446571" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -295,8 +320,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/captain_tsubasa/" class="prev" rel="prev" title="足球小将"><i class="fas fa-angle-left fa-fw"></i>足球小将</a>
-            <a href="/anime/astro_boy/" class="next" rel="next" title="铁臂阿童木">铁臂阿童木<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/captain_tsubasa/" class="prev" rel="prev" title="足球小将"><i class="fas fa-angle-left fa-fw"></i>足球小将</a><a href="/anime/astro_boy/" class="next" rel="next" title="铁臂阿童木">铁臂阿童木<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

@@ -139,6 +139,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -153,10 +178,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg, https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/02/74/170242_5m8HA.jpg?x=1"
         title="1555年，时为战国时代。
 有位青年怀抱着远大的梦想，被人称作大傻瓜的他正是后来的织田信长。
 有一位仰慕着青年的少女，被信长的梦想所吸引的她笑着说道“我要成为信长大人的忍者！”
@@ -173,7 +198,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/170242" target="_blank" rel="noopener noreffer">信长的忍者</a></strong></u>，又名：信長の忍び、忍者少女千鸟</p>
+<p><u><strong><a href="https://bgm.lat/subject/170242" target="_blank" rel="noopener noreffer">信长的忍者</a></strong></u>，又名：信長の忍び、忍者少女千鸟</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>1555年，时为战国时代。
@@ -182,18 +207,18 @@
 目标只有一个，那就是天下布武！</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>OP・ED 分镜：<a href="https://bgm.tv/person/143" target="_blank" rel="noopener noreffer">大地丙太郎</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/38" target="_blank" rel="noopener noreffer">たなかかずや</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/1537" target="_blank" rel="noopener noreffer">トムス・エンタテインメント</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/8225" target="_blank" rel="noopener noreffer">VALSHE</a>、<a href="https://bgm.tv/person/18926" target="_blank" rel="noopener noreffer">蓮花</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/8225" target="_blank" rel="noopener noreffer">VALSHE</a>、<a href="https://bgm.tv/person/18926" target="_blank" rel="noopener noreffer">蓮花</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/8225" target="_blank" rel="noopener noreffer">VALSHE</a></li>
-<li>原画：<a href="https://bgm.tv/person/287" target="_blank" rel="noopener noreffer">本橋秀之</a></li>
-<li>演出：<a href="https://bgm.tv/person/20175" target="_blank" rel="noopener noreffer">赤城博昭</a>、<a href="https://bgm.tv/person/26523" target="_blank" rel="noopener noreffer">山口ひかる</a>、<a href="https://bgm.tv/person/143" target="_blank" rel="noopener noreffer">大地丙太郎</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/287" target="_blank" rel="noopener noreffer">本橋秀之</a></li>
-<li>音乐：<a href="https://bgm.tv/person/113" target="_blank" rel="noopener noreffer">増田俊郎</a></li>
-<li>分镜：<a href="https://bgm.tv/person/143" target="_blank" rel="noopener noreffer">大地丙太郎</a></li>
-<li>导演：<a href="https://bgm.tv/person/143" target="_blank" rel="noopener noreffer">大地丙太郎</a></li>
+<li>OP・ED 分镜：<a href="https://bgm.lat/person/143" target="_blank" rel="noopener noreffer">大地丙太郎</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/38" target="_blank" rel="noopener noreffer">たなかかずや</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/1537" target="_blank" rel="noopener noreffer">トムス・エンタテインメント</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/8225" target="_blank" rel="noopener noreffer">VALSHE</a>、<a href="https://bgm.lat/person/18926" target="_blank" rel="noopener noreffer">蓮花</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/8225" target="_blank" rel="noopener noreffer">VALSHE</a>、<a href="https://bgm.lat/person/18926" target="_blank" rel="noopener noreffer">蓮花</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/8225" target="_blank" rel="noopener noreffer">VALSHE</a></li>
+<li>原画：<a href="https://bgm.lat/person/287" target="_blank" rel="noopener noreffer">本橋秀之</a></li>
+<li>演出：<a href="https://bgm.lat/person/20175" target="_blank" rel="noopener noreffer">赤城博昭</a>、<a href="https://bgm.lat/person/26523" target="_blank" rel="noopener noreffer">山口ひかる</a>、<a href="https://bgm.lat/person/143" target="_blank" rel="noopener noreffer">大地丙太郎</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/287" target="_blank" rel="noopener noreffer">本橋秀之</a></li>
+<li>音乐：<a href="https://bgm.lat/person/113" target="_blank" rel="noopener noreffer">増田俊郎</a></li>
+<li>分镜：<a href="https://bgm.lat/person/143" target="_blank" rel="noopener noreffer">大地丙太郎</a></li>
+<li>导演：<a href="https://bgm.lat/person/143" target="_blank" rel="noopener noreffer">大地丙太郎</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -209,64 +234,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39825" target="_blank" rel="noopener noreffer">千鸟</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39825" target="_blank" rel="noopener noreffer">千鸟</a></td>
 <td style="text-align:left">千鳥、ちどり、Chidori</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/10868" target="_blank" rel="noopener noreffer">水瀬いのり</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/10868" target="_blank" rel="noopener noreffer">水瀬いのり</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39826" target="_blank" rel="noopener noreffer">织田信长</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39826" target="_blank" rel="noopener noreffer">织田信长</a></td>
 <td style="text-align:left">織田信長、おだ のぶなが、Oda Nobunaga</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4620" target="_blank" rel="noopener noreffer">羽多野渉</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4620" target="_blank" rel="noopener noreffer">羽多野渉</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39827" target="_blank" rel="noopener noreffer">木下秀吉</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39827" target="_blank" rel="noopener noreffer">木下秀吉</a></td>
 <td style="text-align:left">きのした ひでよし、Kinoshita Hideyoshi</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3900" target="_blank" rel="noopener noreffer">山口勝平</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3900" target="_blank" rel="noopener noreffer">山口勝平</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39828" target="_blank" rel="noopener noreffer">助藏</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39828" target="_blank" rel="noopener noreffer">助藏</a></td>
 <td style="text-align:left">助蔵、すけぞう、Sukezō</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/8253" target="_blank" rel="noopener noreffer">村瀬歩</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/8253" target="_blank" rel="noopener noreffer">村瀬歩</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39829" target="_blank" rel="noopener noreffer">归蝶</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39829" target="_blank" rel="noopener noreffer">归蝶</a></td>
 <td style="text-align:left">帰蝶、きちょう、Kichō</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4604" target="_blank" rel="noopener noreffer">たかはし智秋</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4604" target="_blank" rel="noopener noreffer">たかはし智秋</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39830" target="_blank" rel="noopener noreffer">阿市</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39830" target="_blank" rel="noopener noreffer">阿市</a></td>
 <td style="text-align:left">お市、おいち、Oichi</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/6707" target="_blank" rel="noopener noreffer">三森すずこ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/6707" target="_blank" rel="noopener noreffer">三森すずこ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/39831" target="_blank" rel="noopener noreffer">宁宁</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/39831" target="_blank" rel="noopener noreffer">宁宁</a></td>
 <td style="text-align:left">ねね、ねね、Nene</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3936" target="_blank" rel="noopener noreffer">釘宮理恵</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3936" target="_blank" rel="noopener noreffer">釘宮理恵</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/43592" target="_blank" rel="noopener noreffer">柴田胜家</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/43592" target="_blank" rel="noopener noreffer">柴田胜家</a></td>
 <td style="text-align:left">柴田勝家、しばた かついえ、Shibata Katsuie</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4131" target="_blank" rel="noopener noreffer">大川透</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4131" target="_blank" rel="noopener noreffer">大川透</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ab/d3/39825_crt_oLlY8.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cc/c6/39826_crt_or1r3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c7/8b/39827_crt_rtS0s.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/17/64/39828_crt_SGNRN.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/23/c3/39829_crt_7IIxG.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/67/78/39830_crt_2JLee.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c0/ba/39831_crt_8Er28.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cf/d8/43592_crt_6x08o.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ab/d3/39825_crt_oLlY8.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cc/c6/39826_crt_or1r3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c7/8b/39827_crt_rtS0s.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/17/64/39828_crt_SGNRN.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/23/c3/39829_crt_7IIxG.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/67/78/39830_crt_2JLee.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c0/ba/39831_crt_8Er28.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cf/d8/43592_crt_6x08o.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -282,21 +307,21 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/170242" target="_blank" rel="noopener noreffer">信长的忍者</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/170242" target="_blank" rel="noopener noreffer">信长的忍者</a></td>
 <td style="text-align:left">2016-10-04</td>
 <td style="text-align:left">26</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep96285" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/209839" target="_blank" rel="noopener noreffer">信长的忍者 伊势·金崎篇</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/209839" target="_blank" rel="noopener noreffer">信长的忍者 伊势·金崎篇</a></td>
 <td style="text-align:left">2017-04-07</td>
 <td style="text-align:left">26</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep103383" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/235421" target="_blank" rel="noopener noreffer">信长的忍者 姊川·石山篇</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/235421" target="_blank" rel="noopener noreffer">信长的忍者 姊川·石山篇</a></td>
 <td style="text-align:left">2018-04-06</td>
 <td style="text-align:left">26</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss23857" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -328,8 +353,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/to_be_hero/" class="prev" rel="prev" title="凸变英雄"><i class="fas fa-angle-left fa-fw"></i>凸变英雄</a>
-            <a href="/anime/your_name/" class="next" rel="next" title="你的名字。">你的名字。<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/to_be_hero/" class="prev" rel="prev" title="凸变英雄"><i class="fas fa-angle-left fa-fw"></i>凸变英雄</a><a href="/anime/your_name/" class="next" rel="next" title="你的名字。">你的名字。<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

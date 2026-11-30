@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -162,29 +187,29 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/43310" target="_blank" rel="noopener noreffer">AURA ～魔龙院光牙最后的战斗～</a></strong></u>，又名：AURA 〜魔竜院光牙最後の闘い〜</p>
+<p><u><strong><a href="https://bgm.lat/subject/43310" target="_blank" rel="noopener noreffer">AURA ～魔龙院光牙最后的战斗～</a></strong></u>，又名：AURA 〜魔竜院光牙最後の闘い〜</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>刚升上高中一年级的佐藤一郎，某天在晚上潜入学校拿东西时，遇见了身穿蓝色斗篷，拿着金属杖的美少女。自从遇到她之后，佐藤期望的平稳学生生活渐渐的离他而去。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>主题歌演出：<a href="https://bgm.tv/person/4387" target="_blank" rel="noopener noreffer">rino</a>、<a href="https://bgm.tv/person/8479" target="_blank" rel="noopener noreffer">能登有沙</a></li>
-<li>音响：<a href="https://bgm.tv/person/29859" target="_blank" rel="noopener noreffer">デルファイサウンド</a></li>
-<li>原画：<a href="https://bgm.tv/person/7519" target="_blank" rel="noopener noreffer">和田高明</a>、<a href="https://bgm.tv/person/26264" target="_blank" rel="noopener noreffer">安田祥子</a>、<a href="https://bgm.tv/person/11712" target="_blank" rel="noopener noreffer">清水空翔</a>、<a href="https://bgm.tv/person/14527" target="_blank" rel="noopener noreffer">深川可純</a>、<a href="https://bgm.tv/person/1966" target="_blank" rel="noopener noreffer">伊藤浩二</a>、<a href="https://bgm.tv/person/26482" target="_blank" rel="noopener noreffer">斉藤健吾</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/12251" target="_blank" rel="noopener noreffer">道解慎太郎</a>、<a href="https://bgm.tv/person/12235" target="_blank" rel="noopener noreffer">進藤優</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/1599" target="_blank" rel="noopener noreffer">上江洲誠</a></li>
-<li>人物原案：<a href="https://bgm.tv/person/6609" target="_blank" rel="noopener noreffer">mebae</a></li>
-<li>演出：<a href="https://bgm.tv/person/1092" target="_blank" rel="noopener noreffer">小坂春女</a>、<a href="https://bgm.tv/person/1447" target="_blank" rel="noopener noreffer">西本由紀夫</a>、<a href="https://bgm.tv/person/12248" target="_blank" rel="noopener noreffer">田口智久</a></li>
-<li>分镜：<a href="https://bgm.tv/person/3486" target="_blank" rel="noopener noreffer">斎藤久</a>、<a href="https://bgm.tv/person/12248" target="_blank" rel="noopener noreffer">田口智久</a></li>
-<li>脚本：<a href="https://bgm.tv/person/9215" target="_blank" rel="noopener noreffer">熊谷純</a></li>
-<li>音乐：<a href="https://bgm.tv/person/457" target="_blank" rel="noopener noreffer">大島ミチル</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/2642" target="_blank" rel="noopener noreffer">飯田里樹</a></li>
-<li>音效：<a href="https://bgm.tv/person/28239" target="_blank" rel="noopener noreffer">奥田維城</a></li>
-<li>制片人：<a href="https://bgm.tv/person/3666" target="_blank" rel="noopener noreffer">櫻井優香</a></li>
-<li>制作：<a href="https://bgm.tv/person/402" target="_blank" rel="noopener noreffer">AIC</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/29036" target="_blank" rel="noopener noreffer">AIC ASTA</a></li>
-<li>原作：<a href="https://bgm.tv/person/6149" target="_blank" rel="noopener noreffer">田中ロミオ</a></li>
-<li>导演：<a href="https://bgm.tv/person/1656" target="_blank" rel="noopener noreffer">岸誠二</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/4387" target="_blank" rel="noopener noreffer">rino</a>、<a href="https://bgm.lat/person/8479" target="_blank" rel="noopener noreffer">能登有沙</a></li>
+<li>音响：<a href="https://bgm.lat/person/29859" target="_blank" rel="noopener noreffer">デルファイサウンド</a></li>
+<li>原画：<a href="https://bgm.lat/person/7519" target="_blank" rel="noopener noreffer">和田高明</a>、<a href="https://bgm.lat/person/26264" target="_blank" rel="noopener noreffer">安田祥子</a>、<a href="https://bgm.lat/person/11712" target="_blank" rel="noopener noreffer">清水空翔</a>、<a href="https://bgm.lat/person/14527" target="_blank" rel="noopener noreffer">深川可純</a>、<a href="https://bgm.lat/person/1966" target="_blank" rel="noopener noreffer">伊藤浩二</a>、<a href="https://bgm.lat/person/26482" target="_blank" rel="noopener noreffer">斉藤健吾</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/12251" target="_blank" rel="noopener noreffer">道解慎太郎</a>、<a href="https://bgm.lat/person/12235" target="_blank" rel="noopener noreffer">進藤優</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/1599" target="_blank" rel="noopener noreffer">上江洲誠</a></li>
+<li>人物原案：<a href="https://bgm.lat/person/6609" target="_blank" rel="noopener noreffer">mebae</a></li>
+<li>演出：<a href="https://bgm.lat/person/1092" target="_blank" rel="noopener noreffer">小坂春女</a>、<a href="https://bgm.lat/person/1447" target="_blank" rel="noopener noreffer">西本由紀夫</a>、<a href="https://bgm.lat/person/12248" target="_blank" rel="noopener noreffer">田口智久</a></li>
+<li>分镜：<a href="https://bgm.lat/person/3486" target="_blank" rel="noopener noreffer">斎藤久</a>、<a href="https://bgm.lat/person/12248" target="_blank" rel="noopener noreffer">田口智久</a></li>
+<li>脚本：<a href="https://bgm.lat/person/9215" target="_blank" rel="noopener noreffer">熊谷純</a></li>
+<li>音乐：<a href="https://bgm.lat/person/457" target="_blank" rel="noopener noreffer">大島ミチル</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/2642" target="_blank" rel="noopener noreffer">飯田里樹</a></li>
+<li>音效：<a href="https://bgm.lat/person/28239" target="_blank" rel="noopener noreffer">奥田維城</a></li>
+<li>制片人：<a href="https://bgm.lat/person/3666" target="_blank" rel="noopener noreffer">櫻井優香</a></li>
+<li>制作：<a href="https://bgm.lat/person/402" target="_blank" rel="noopener noreffer">AIC</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/29036" target="_blank" rel="noopener noreffer">AIC ASTA</a></li>
+<li>原作：<a href="https://bgm.lat/person/6149" target="_blank" rel="noopener noreffer">田中ロミオ</a></li>
+<li>导演：<a href="https://bgm.lat/person/1656" target="_blank" rel="noopener noreffer">岸誠二</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -200,22 +225,22 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/18001" target="_blank" rel="noopener noreffer">佐藤良子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/18001" target="_blank" rel="noopener noreffer">佐藤良子</a></td>
 <td style="text-align:left">佐藤　良子、さとう　りょうこ、Satou Ryouko</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4765" target="_blank" rel="noopener noreffer">花澤香菜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4765" target="_blank" rel="noopener noreffer">花澤香菜</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/27087" target="_blank" rel="noopener noreffer">佐藤一郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/27087" target="_blank" rel="noopener noreffer">佐藤一郎</a></td>
 <td style="text-align:left">Men&rsquo;s佐藤、魔龙院光牙、佐藤 一郎、さとう いちろう</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/7392" target="_blank" rel="noopener noreffer">島﨑信長</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/7392" target="_blank" rel="noopener noreffer">島﨑信長</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/63/fe/18001_crt_PGPNJ.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ec/f3/27087_crt_cR4J5.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/63/fe/18001_crt_PGPNJ.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ec/f3/27087_crt_cR4J5.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -231,7 +256,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/43310" target="_blank" rel="noopener noreffer">AURA ～魔龙院光牙最后的战斗～</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/43310" target="_blank" rel="noopener noreffer">AURA ～魔龙院光牙最后的战斗～</a></td>
 <td style="text-align:left">2013-04-13</td>
 <td style="text-align:left">83m</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss4422" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -287,8 +312,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/its_such_a_beautiful_day/" class="prev" rel="prev" title="如此美好的一天"><i class="fas fa-angle-left fa-fw"></i>如此美好的一天</a>
-            <a href="/anime/shingeki_no_kyojin/" class="next" rel="next" title="进击的巨人">进击的巨人<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/its_such_a_beautiful_day/" class="prev" rel="prev" title="如此美好的一天"><i class="fas fa-angle-left fa-fw"></i>如此美好的一天</a><a href="/anime/shingeki_no_kyojin/" class="next" rel="next" title="进击的巨人">进击的巨人<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

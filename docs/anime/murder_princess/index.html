@@ -133,6 +133,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -147,10 +172,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg, https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/0c/e2/1265_4Axlo.jpg?x=1"
         title="故事讲述了一位公主被政变者的追杀，逃命途中不慎掉入悬崖与一位流氓大姐灵魂互换两人发觉互换了身体，从此踏上不同人生轨迹的故事。心怀祖国的公主恳求不幸变成公主的“大姐头”帮忙，拯救这个国家……从此，“大姐大”王女踏上了王女救国之路，其强悍的行事作风更为她赢得了“杀戮公主”之名，流传至今……。
 " /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -165,22 +190,22 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/1265" target="_blank" rel="noopener noreffer">杀戮公主</a></strong></u>，又名：MURDER PRINCESS、逆转公主、虐杀姬</p>
+<p><u><strong><a href="https://bgm.lat/subject/1265" target="_blank" rel="noopener noreffer">杀戮公主</a></strong></u>，又名：MURDER PRINCESS、逆转公主、虐杀姬</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>故事讲述了一位公主被政变者的追杀，逃命途中不慎掉入悬崖与一位流氓大姐灵魂互换两人发觉互换了身体，从此踏上不同人生轨迹的故事。心怀祖国的公主恳求不幸变成公主的“大姐头”帮忙，拯救这个国家……从此，“大姐大”王女踏上了王女救国之路，其强悍的行事作风更为她赢得了“杀戮公主”之名，流传至今……。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>音响监督：<a href="https://bgm.tv/person/87" target="_blank" rel="noopener noreffer">髙桑一</a></li>
-<li>企画：<a href="https://bgm.tv/person/66" target="_blank" rel="noopener noreffer">真下耕一</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/3694" target="_blank" rel="noopener noreffer">天﨑まなむ</a></li>
-<li>音乐：<a href="https://bgm.tv/person/3321" target="_blank" rel="noopener noreffer">福田康文</a></li>
-<li>演出：<a href="https://bgm.tv/person/12912" target="_blank" rel="noopener noreffer">黒川智之</a>、<a href="https://bgm.tv/person/7866" target="_blank" rel="noopener noreffer">川面真也</a></li>
-<li>分镜：<a href="https://bgm.tv/person/11876" target="_blank" rel="noopener noreffer">山本秀世</a>、<a href="https://bgm.tv/person/12912" target="_blank" rel="noopener noreffer">黒川智之</a>、<a href="https://bgm.tv/person/7866" target="_blank" rel="noopener noreffer">川面真也</a></li>
-<li>原作：<a href="https://bgm.tv/person/3320" target="_blank" rel="noopener noreffer">犬威赤彦</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/6346" target="_blank" rel="noopener noreffer">BeeTrain</a></li>
-<li>导演：<a href="https://bgm.tv/person/12912" target="_blank" rel="noopener noreffer">黒川智之</a></li>
-<li>原画：<a href="https://bgm.tv/person/23098" target="_blank" rel="noopener noreffer">肥塚正史</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/87" target="_blank" rel="noopener noreffer">髙桑一</a></li>
+<li>企画：<a href="https://bgm.lat/person/66" target="_blank" rel="noopener noreffer">真下耕一</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/3694" target="_blank" rel="noopener noreffer">天﨑まなむ</a></li>
+<li>音乐：<a href="https://bgm.lat/person/3321" target="_blank" rel="noopener noreffer">福田康文</a></li>
+<li>演出：<a href="https://bgm.lat/person/12912" target="_blank" rel="noopener noreffer">黒川智之</a>、<a href="https://bgm.lat/person/7866" target="_blank" rel="noopener noreffer">川面真也</a></li>
+<li>分镜：<a href="https://bgm.lat/person/11876" target="_blank" rel="noopener noreffer">山本秀世</a>、<a href="https://bgm.lat/person/12912" target="_blank" rel="noopener noreffer">黒川智之</a>、<a href="https://bgm.lat/person/7866" target="_blank" rel="noopener noreffer">川面真也</a></li>
+<li>原作：<a href="https://bgm.lat/person/3320" target="_blank" rel="noopener noreffer">犬威赤彦</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/6346" target="_blank" rel="noopener noreffer">BeeTrain</a></li>
+<li>导演：<a href="https://bgm.lat/person/12912" target="_blank" rel="noopener noreffer">黒川智之</a></li>
+<li>原画：<a href="https://bgm.lat/person/23098" target="_blank" rel="noopener noreffer">肥塚正史</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -196,64 +221,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/13859" target="_blank" rel="noopener noreffer">珐莉斯</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/13859" target="_blank" rel="noopener noreffer">珐莉斯</a></td>
 <td style="text-align:left">アリタ＝フォーランド</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4027" target="_blank" rel="noopener noreffer">朴璐美</a>、<a href="https://bgm.tv/person/4474" target="_blank" rel="noopener noreffer">小清水亜美</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4027" target="_blank" rel="noopener noreffer">朴璐美</a>、<a href="https://bgm.lat/person/4474" target="_blank" rel="noopener noreffer">小清水亜美</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/13860" target="_blank" rel="noopener noreffer">艾莉塔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/13860" target="_blank" rel="noopener noreffer">艾莉塔</a></td>
 <td style="text-align:left">ミラノ＝エントラシア</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4027" target="_blank" rel="noopener noreffer">朴璐美</a>、<a href="https://bgm.tv/person/4474" target="_blank" rel="noopener noreffer">小清水亜美</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4027" target="_blank" rel="noopener noreffer">朴璐美</a>、<a href="https://bgm.lat/person/4474" target="_blank" rel="noopener noreffer">小清水亜美</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/13861" target="_blank" rel="noopener noreffer">多米尼可夫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/13861" target="_blank" rel="noopener noreffer">多米尼可夫</a></td>
 <td style="text-align:left">ドミニコフ</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4085" target="_blank" rel="noopener noreffer">矢尾一樹</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4085" target="_blank" rel="noopener noreffer">矢尾一樹</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/13862" target="_blank" rel="noopener noreffer">皮特·阿姆斯特朗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/13862" target="_blank" rel="noopener noreffer">皮特·阿姆斯特朗</a></td>
 <td style="text-align:left">ピート＝アームストロング</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4025" target="_blank" rel="noopener noreffer">高瀬右光</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4025" target="_blank" rel="noopener noreffer">高瀬右光</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/13863" target="_blank" rel="noopener noreffer">乔多·安特拉希亚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/13863" target="_blank" rel="noopener noreffer">乔多·安特拉希亚</a></td>
 <td style="text-align:left">ジョドォ＝エントラシア</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4669" target="_blank" rel="noopener noreffer">石森達幸</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4669" target="_blank" rel="noopener noreffer">石森達幸</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/13864" target="_blank" rel="noopener noreffer">赤猿</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/13864" target="_blank" rel="noopener noreffer">赤猿</a></td>
 <td style="text-align:left">アカマシ</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4855" target="_blank" rel="noopener noreffer">土田大</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4855" target="_blank" rel="noopener noreffer">土田大</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/13865" target="_blank" rel="noopener noreffer">安娜&amp;尤娜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/13865" target="_blank" rel="noopener noreffer">安娜&amp;尤娜</a></td>
 <td style="text-align:left">アナ&amp;ユナ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4249" target="_blank" rel="noopener noreffer">斎藤千和</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4249" target="_blank" rel="noopener noreffer">斎藤千和</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/13866" target="_blank" rel="noopener noreffer">赛希莉亚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/13866" target="_blank" rel="noopener noreffer">赛希莉亚</a></td>
 <td style="text-align:left">セシリア</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3866" target="_blank" rel="noopener noreffer">豊口めぐみ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3866" target="_blank" rel="noopener noreffer">豊口めぐみ</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b1/ab/13859_crt_fU4Sy.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c2/24/13860_crt_KZ5d3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ef/e3/13861_crt_p6MxM.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0d/fb/13862_crt_trzDT.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/85/13/13863_crt_6QlLh.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/05/2e/13864_crt_xhz5C.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5e/fd/13865_crt_6DJX6.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/60/d8/13866_crt_H96Ff.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b1/ab/13859_crt_fU4Sy.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/c2/24/13860_crt_KZ5d3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ef/e3/13861_crt_p6MxM.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0d/fb/13862_crt_trzDT.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/85/13/13863_crt_6QlLh.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/05/2e/13864_crt_xhz5C.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5e/fd/13865_crt_6DJX6.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/60/d8/13866_crt_H96Ff.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -269,7 +294,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/1265" target="_blank" rel="noopener noreffer">杀戮公主</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/1265" target="_blank" rel="noopener noreffer">杀戮公主</a></td>
 <td style="text-align:left">2007-03-28</td>
 <td style="text-align:left">6</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss1787" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -301,8 +326,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/hayate_no_gotoku/" class="prev" rel="prev" title="旋风管家"><i class="fas fa-angle-left fa-fw"></i>旋风管家</a>
-            <a href="/anime/5_centimeters_per_second/" class="next" rel="next" title="秒速5厘米">秒速5厘米<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/hayate_no_gotoku/" class="prev" rel="prev" title="旋风管家"><i class="fas fa-angle-left fa-fw"></i>旋风管家</a><a href="/anime/5_centimeters_per_second/" class="next" rel="next" title="秒速5厘米">秒速5厘米<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

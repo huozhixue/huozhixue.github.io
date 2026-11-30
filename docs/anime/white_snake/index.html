@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg, https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/06/81/265554_Z3OCr.jpg?x=1"
         title="晚唐年间，国师发动民众大量捕蛇。前去刺杀国师的白蛇意外失忆，被捕蛇村少年救下。为帮助少女找回记忆，两人踏上了一段冒险旅程。冒险的过程让两人感情迅速升温，但少女蛇妖的身份也逐渐显露，另一边国师与蛇族之间不可避免的大战也即将打响，两人的爱情将要接受巨大考验。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -162,22 +187,22 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/265554" target="_blank" rel="noopener noreffer">白蛇：缘起</a></strong></u>，又名：White Snake、白蛇：縁起</p>
+<p><u><strong><a href="https://bgm.lat/subject/265554" target="_blank" rel="noopener noreffer">白蛇：缘起</a></strong></u>，又名：White Snake、白蛇：縁起</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>晚唐年间，国师发动民众大量捕蛇。前去刺杀国师的白蛇意外失忆，被捕蛇村少年救下。为帮助少女找回记忆，两人踏上了一段冒险旅程。冒险的过程让两人感情迅速升温，但少女蛇妖的身份也逐渐显露，另一边国师与蛇族之间不可避免的大战也即将打响，两人的爱情将要接受巨大考验。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>监制：<a href="https://bgm.tv/person/61903" target="_blank" rel="noopener noreffer">于洲</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/23763" target="_blank" rel="noopener noreffer">追光动画</a></li>
-<li>製作：<a href="https://bgm.tv/person/6814" target="_blank" rel="noopener noreffer">Warner Bros. Entertainment, Inc</a>、<a href="https://bgm.tv/person/64918" target="_blank" rel="noopener noreffer">卓然影业</a>、<a href="https://bgm.tv/person/47198" target="_blank" rel="noopener noreffer">猫眼影业</a>、<a href="https://bgm.tv/person/23763" target="_blank" rel="noopener noreffer">追光动画</a>、<a href="https://bgm.tv/person/64919" target="_blank" rel="noopener noreffer">横店影业</a>、<a href="https://bgm.tv/person/66062" target="_blank" rel="noopener noreffer">郑志昊</a></li>
-<li>制片人：<a href="https://bgm.tv/person/47797" target="_blank" rel="noopener noreffer">王微</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/30666" target="_blank" rel="noopener noreffer">周深</a></li>
-<li>脚本：<a href="https://bgm.tv/person/47797" target="_blank" rel="noopener noreffer">王微</a></li>
-<li>导演：<a href="https://bgm.tv/person/60810" target="_blank" rel="noopener noreffer">黄家康</a>、<a href="https://bgm.tv/person/46122" target="_blank" rel="noopener noreffer">赵霁</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/64927" target="_blank" rel="noopener noreffer">崔月梅</a></li>
-<li>音乐：<a href="https://bgm.tv/person/64928" target="_blank" rel="noopener noreffer">郭好为</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/64929" target="_blank" rel="noopener noreffer">好为原声</a></li>
+<li>监制：<a href="https://bgm.lat/person/61903" target="_blank" rel="noopener noreffer">于洲</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/23763" target="_blank" rel="noopener noreffer">追光动画</a></li>
+<li>製作：<a href="https://bgm.lat/person/6814" target="_blank" rel="noopener noreffer">Warner Bros. Entertainment, Inc</a>、<a href="https://bgm.lat/person/64918" target="_blank" rel="noopener noreffer">卓然影业</a>、<a href="https://bgm.lat/person/47198" target="_blank" rel="noopener noreffer">猫眼影业</a>、<a href="https://bgm.lat/person/23763" target="_blank" rel="noopener noreffer">追光动画</a>、<a href="https://bgm.lat/person/64919" target="_blank" rel="noopener noreffer">横店影业</a>、<a href="https://bgm.lat/person/66062" target="_blank" rel="noopener noreffer">郑志昊</a></li>
+<li>制片人：<a href="https://bgm.lat/person/47797" target="_blank" rel="noopener noreffer">王微</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/30666" target="_blank" rel="noopener noreffer">周深</a></li>
+<li>脚本：<a href="https://bgm.lat/person/47797" target="_blank" rel="noopener noreffer">王微</a></li>
+<li>导演：<a href="https://bgm.lat/person/60810" target="_blank" rel="noopener noreffer">黄家康</a>、<a href="https://bgm.lat/person/46122" target="_blank" rel="noopener noreffer">赵霁</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/64927" target="_blank" rel="noopener noreffer">崔月梅</a></li>
+<li>音乐：<a href="https://bgm.lat/person/64928" target="_blank" rel="noopener noreffer">郭好为</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/64929" target="_blank" rel="noopener noreffer">好为原声</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -193,64 +218,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/111272" target="_blank" rel="noopener noreffer">小白</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/111272" target="_blank" rel="noopener noreffer">小白</a></td>
 <td style="text-align:left">ハク</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/6707" target="_blank" rel="noopener noreffer">三森すずこ</a>、<a href="https://bgm.tv/person/29644" target="_blank" rel="noopener noreffer">张喆</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/6707" target="_blank" rel="noopener noreffer">三森すずこ</a>、<a href="https://bgm.lat/person/29644" target="_blank" rel="noopener noreffer">张喆</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/111273" target="_blank" rel="noopener noreffer">阿宣</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/111273" target="_blank" rel="noopener noreffer">阿宣</a></td>
 <td style="text-align:left">セン</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/26403" target="_blank" rel="noopener noreffer">杨天翔</a>、<a href="https://bgm.tv/person/45607" target="_blank" rel="noopener noreffer">佐久間大介</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/26403" target="_blank" rel="noopener noreffer">杨天翔</a>、<a href="https://bgm.lat/person/45607" target="_blank" rel="noopener noreffer">佐久間大介</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/111274" target="_blank" rel="noopener noreffer">肚兜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/111274" target="_blank" rel="noopener noreffer">肚兜</a></td>
 <td style="text-align:left">はらまき</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4513" target="_blank" rel="noopener noreffer">杉田智和</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4513" target="_blank" rel="noopener noreffer">杉田智和</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/111275" target="_blank" rel="noopener noreffer">宝青坊主</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/111275" target="_blank" rel="noopener noreffer">宝青坊主</a></td>
 <td style="text-align:left">宝青坊の主、ホウセイボウノヌシ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5076" target="_blank" rel="noopener noreffer">悠木碧</a>、<a href="https://bgm.tv/person/47088" target="_blank" rel="noopener noreffer">郑小璞</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5076" target="_blank" rel="noopener noreffer">悠木碧</a>、<a href="https://bgm.lat/person/47088" target="_blank" rel="noopener noreffer">郑小璞</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/111279" target="_blank" rel="noopener noreffer">小青</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/111279" target="_blank" rel="noopener noreffer">小青</a></td>
 <td style="text-align:left">セイ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5745" target="_blank" rel="noopener noreffer">佐倉綾音</a>、<a href="https://bgm.tv/person/41101" target="_blank" rel="noopener noreffer">唐小喜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5745" target="_blank" rel="noopener noreffer">佐倉綾音</a>、<a href="https://bgm.lat/person/41101" target="_blank" rel="noopener noreffer">唐小喜</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/111276" target="_blank" rel="noopener noreffer">道士</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/111276" target="_blank" rel="noopener noreffer">道士</a></td>
 <td style="text-align:left">ドウシ</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/9953" target="_blank" rel="noopener noreffer">石川界人</a>、<a href="https://bgm.tv/person/29572" target="_blank" rel="noopener noreffer">张博恒</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/9953" target="_blank" rel="noopener noreffer">石川界人</a>、<a href="https://bgm.lat/person/29572" target="_blank" rel="noopener noreffer">张博恒</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/111277" target="_blank" rel="noopener noreffer">蛇母</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/111277" target="_blank" rel="noopener noreffer">蛇母</a></td>
 <td style="text-align:left">ジャボ</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4872" target="_blank" rel="noopener noreffer">本田貴子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4872" target="_blank" rel="noopener noreffer">本田貴子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/111278" target="_blank" rel="noopener noreffer">国师</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/111278" target="_blank" rel="noopener noreffer">国师</a></td>
 <td style="text-align:left">国師、コクシ</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4350" target="_blank" rel="noopener noreffer">柴田秀勝</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4350" target="_blank" rel="noopener noreffer">柴田秀勝</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/39/47/111272_crt_m00f2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5d/3f/111273_crt_kAuLx.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3b/9f/111274_crt_gHOB7.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/db/62/111275_crt_0zJ3X.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/76/54/111279_crt_ViBcc.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/60/78/111276_crt_649mB.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1a/6f/111277_crt_YTvTX.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ae/66/111278_crt_9UtDk.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/39/47/111272_crt_m00f2.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5d/3f/111273_crt_kAuLx.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3b/9f/111274_crt_gHOB7.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/db/62/111275_crt_0zJ3X.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/76/54/111279_crt_ViBcc.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/60/78/111276_crt_649mB.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/1a/6f/111277_crt_YTvTX.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ae/66/111278_crt_9UtDk.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -266,7 +291,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/265554" target="_blank" rel="noopener noreffer">白蛇：缘起</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/265554" target="_blank" rel="noopener noreffer">白蛇：缘起</a></td>
 <td style="text-align:left">2019-01-11</td>
 <td style="text-align:left">99m</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/176573-4-1371.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -322,8 +347,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/kaguya_love/" class="prev" rel="prev" title="辉夜大小姐想让我告白～天才们的恋爱头脑战～"><i class="fas fa-angle-left fa-fw"></i>辉夜大小姐想让我告白～天才们的恋爱头脑战～</a>
-            <a href="/anime/2018/" class="next" rel="next" title="2018 年终盘点">2018 年终盘点<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/kaguya_love/" class="prev" rel="prev" title="辉夜大小姐想让我告白～天才们的恋爱头脑战～"><i class="fas fa-angle-left fa-fw"></i>辉夜大小姐想让我告白～天才们的恋爱头脑战～</a><a href="/anime/2018/" class="next" rel="next" title="2018 年终盘点">2018 年终盘点<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

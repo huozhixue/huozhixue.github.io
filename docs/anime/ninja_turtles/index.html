@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg, https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/96/8b/9570_rkZMd.jpg?x=1"
         title="《忍者神龟》讲述了在纽约市一条大街的地下管道里住着四只功夫高强的忍者神龟和他们的老师斯普林特—一只来自日本的超级大老鼠。神龟们各个骁勇善战，身怀绝技，为了维护正义，保卫城市家园，他们同狡猾的巴克斯特·斯多克曼博士、紫龙帮的坏蛋以及一伙神秘且训练有素的忍者（史莱德的部下）展开殊死搏斗……" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -161,13 +186,13 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/9570" target="_blank" rel="noopener noreffer">忍者神龟</a></strong></u>，又名：Teenage Mutant Ninja Turtles、Teenage Mutant Hero Turtles、TMNT</p>
+<p><u><strong><a href="https://bgm.lat/subject/9570" target="_blank" rel="noopener noreffer">忍者神龟</a></strong></u>，又名：Teenage Mutant Ninja Turtles、Teenage Mutant Hero Turtles、TMNT</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《忍者神龟》讲述了在纽约市一条大街的地下管道里住着四只功夫高强的忍者神龟和他们的老师斯普林特—一只来自日本的超级大老鼠。神龟们各个骁勇善战，身怀绝技，为了维护正义，保卫城市家园，他们同狡猾的巴克斯特·斯多克曼博士、紫龙帮的坏蛋以及一伙神秘且训练有素的忍者（史莱德的部下）展开殊死搏斗……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>脚本：<a href="https://bgm.tv/person/63857" target="_blank" rel="noopener noreffer">Marc Handler</a></li>
+<li>脚本：<a href="https://bgm.lat/person/63857" target="_blank" rel="noopener noreffer">Marc Handler</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -183,64 +208,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/4613" target="_blank" rel="noopener noreffer">多纳泰罗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/4613" target="_blank" rel="noopener noreffer">多纳泰罗</a></td>
 <td style="text-align:left">Donatello、ドナテロ、Donatello</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/17515" target="_blank" rel="noopener noreffer">列奥纳多</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/17515" target="_blank" rel="noopener noreffer">列奥纳多</a></td>
 <td style="text-align:left">Leonardo、李奥纳多、里奥纳多、达芬奇、レオナルド、Leonardo、Leo</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/44274" target="_blank" rel="noopener noreffer">Cam Clarke</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/44274" target="_blank" rel="noopener noreffer">Cam Clarke</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/17516" target="_blank" rel="noopener noreffer">米开朗基罗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/17516" target="_blank" rel="noopener noreffer">米开朗基罗</a></td>
 <td style="text-align:left">Michelangelo、米基、Michelangelo、Mikey</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/28305" target="_blank" rel="noopener noreffer">拉斐尔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/28305" target="_blank" rel="noopener noreffer">拉斐尔</a></td>
 <td style="text-align:left">Raphael、Raffaele、ラファエロ、Raph</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/33133" target="_blank" rel="noopener noreffer">Rob Paulsen</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/33133" target="_blank" rel="noopener noreffer">Rob Paulsen</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/81328" target="_blank" rel="noopener noreffer">艾蓓丽尔·奥尼尔</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/81328" target="_blank" rel="noopener noreffer">艾蓓丽尔·奥尼尔</a></td>
 <td style="text-align:left">April O&rsquo;Neil、埃菲尔·奥尼尔、爱波·欧尼尔</td>
 <td style="text-align:left">女</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/4614" target="_blank" rel="noopener noreffer">斯普林特</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/4614" target="_blank" rel="noopener noreffer">斯普林特</a></td>
 <td style="text-align:left">Splinter、吉野、史林特、滨户良、スプリンター、Hamato Yoshi</td>
 <td style="text-align:left">男</td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/81221" target="_blank" rel="noopener noreffer">斯莱德</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/81221" target="_blank" rel="noopener noreffer">斯莱德</a></td>
 <td style="text-align:left">Shredder、Oroku Saki</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/33092" target="_blank" rel="noopener noreffer">Jim Cummings</a>、<a href="https://bgm.tv/person/35444" target="_blank" rel="noopener noreffer">William E. Martin</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/33092" target="_blank" rel="noopener noreffer">Jim Cummings</a>、<a href="https://bgm.lat/person/35444" target="_blank" rel="noopener noreffer">William E. Martin</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/105913" target="_blank" rel="noopener noreffer">朗格</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/105913" target="_blank" rel="noopener noreffer">朗格</a></td>
 <td style="text-align:left">Krang</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/44296" target="_blank" rel="noopener noreffer">Pat Fraley</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/44296" target="_blank" rel="noopener noreffer">Pat Fraley</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ee/ae/4613_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3c/4e/17515_crt_4rt0J.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a4/4c/17516_crt_p3agj.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/61/d8/28305_crt_MpSvP.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/68/60/81328_crt_M1hVU.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0a/c0/4614_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fd/7d/81221_crt_AAf5H.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d8/be/105913_crt_xcXM3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ee/ae/4613_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/3c/4e/17515_crt_4rt0J.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/a4/4c/17516_crt_p3agj.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/61/d8/28305_crt_MpSvP.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/68/60/81328_crt_M1hVU.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/0a/c0/4614_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fd/7d/81221_crt_AAf5H.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d8/be/105913_crt_xcXM3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -256,7 +281,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/9570" target="_blank" rel="noopener noreffer">忍者神龟</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/9570" target="_blank" rel="noopener noreffer">忍者神龟</a></td>
 <td style="text-align:left">1987-12-14</td>
 <td style="text-align:left">193</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1Ts411273Q" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -288,8 +313,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/my_neighbor_totoro/" class="prev" rel="prev" title="龙猫"><i class="fas fa-angle-left fa-fw"></i>龙猫</a>
-            <a href="/anime/la_ta_da_wang/" class="next" rel="next" title="邋遢大王奇遇记">邋遢大王奇遇记<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/my_neighbor_totoro/" class="prev" rel="prev" title="龙猫"><i class="fas fa-angle-left fa-fw"></i>龙猫</a><a href="/anime/la_ta_da_wang/" class="next" rel="next" title="邋遢大王奇遇记">邋遢大王奇遇记<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

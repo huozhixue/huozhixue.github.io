@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -308,8 +333,7 @@ $$x =  (a_1 - a_2 + a_3 - a_4 + a_5 - &hellip;) + 11 * a_2 + 99 * a_3 + 1001 * a
         </section>
     </div>
 
-    <div class="post-nav"><a href="/leetcode/0864/" class="prev" rel="prev" title="0864：获取所有钥匙的最短路径（2258 分）"><i class="fas fa-angle-left fa-fw"></i>0864：获取所有钥匙的最短路径（2258 分）</a>
-            <a href="/leetcode/0862/" class="next" rel="next" title="0862：和至少为 K 的最短子数组（2306 分）">0862：和至少为 K 的最短子数组（2306 分）<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/leetcode/0864/" class="prev" rel="prev" title="0864：获取所有钥匙的最短路径（2258 分）"><i class="fas fa-angle-left fa-fw"></i>0864：获取所有钥匙的最短路径（2258 分）</a><a href="/leetcode/0862/" class="next" rel="next" title="0862：和至少为 K 的最短子数组（2306 分）">0862：和至少为 K 的最短子数组（2306 分）<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

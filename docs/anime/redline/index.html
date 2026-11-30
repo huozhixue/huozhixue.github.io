@@ -136,6 +136,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -150,10 +175,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg, https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/d6/f8/8726_C8wW0.jpg?x=1"
         title="　　这是一个关于遥远未来的故事。
 五年一度的宇宙速度对决“REDLINE”马上就要开幕！
 表面上看起来很酷，梳着飞机头身穿夹克的JP实际上是一个非常害羞的男性，为了得到初恋女孩索诺西的眷顾，JP参加了“REDLINE”的速度盛宴。“REDLINE”的比赛没有规则，为了取得胜利参赛者可以随身装载武器，这是一场赌上性命的对决。最糟的还不仅于此，这次比赛的举办场地竟然是号称史上最恶的军事国家罗伯瓦尔特（机器人世界），参赛者得知消息后纷纷退出比赛。然而，JP和他心仪的女孩索诺西毅然决定参加比赛。在比赛当天，JP的儿时玩伴天才机械师弗里斯彼为JP准备了最棒的跑车。但是跑车上却被安装了炸弹。弗里斯彼因为某个原因与人合谋了这场比赛。知道真相的JP毅然决然踩下了跑车的油门。这个时候，罗伯瓦尔特下达了阻止“REDLINE”开赛的出击命令。对索诺西的爱恋，与弗里斯彼的纠葛以及罗伯瓦尔特的妨碍，JP要如何打破这纠缠交错的命运！" /></div><div class="details toc" id="toc-static"  kept="">
@@ -170,7 +195,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/8726" target="_blank" rel="noopener noreffer">红线</a></strong></u>，又名：REDLINE、超时空甩尾(台)</p>
+<p><u><strong><a href="https://bgm.lat/subject/8726" target="_blank" rel="noopener noreffer">红线</a></strong></u>，又名：REDLINE、超时空甩尾(台)</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>这是一个关于遥远未来的故事。
@@ -178,30 +203,30 @@
 <p>表面上看起来很酷，梳着飞机头身穿夹克的JP实际上是一个非常害羞的男性，为了得到初恋女孩索诺西的眷顾，JP参加了“REDLINE”的速度盛宴。“REDLINE”的比赛没有规则，为了取得胜利参赛者可以随身装载武器，这是一场赌上性命的对决。最糟的还不仅于此，这次比赛的举办场地竟然是号称史上最恶的军事国家罗伯瓦尔特（机器人世界），参赛者得知消息后纷纷退出比赛。然而，JP和他心仪的女孩索诺西毅然决定参加比赛。在比赛当天，JP的儿时玩伴天才机械师弗里斯彼为JP准备了最棒的跑车。但是跑车上却被安装了炸弹。弗里斯彼因为某个原因与人合谋了这场比赛。知道真相的JP毅然决然踩下了跑车的油门。这个时候，罗伯瓦尔特下达了阻止“REDLINE”开赛的出击命令。对索诺西的爱恋，与弗里斯彼的纠葛以及罗伯瓦尔特的妨碍，JP要如何打破这纠缠交错的命运！</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制片人：<a href="https://bgm.tv/person/54030" target="_blank" rel="noopener noreffer">松尾亮一郎</a>、<a href="https://bgm.tv/person/2179" target="_blank" rel="noopener noreffer">諸澤昌男</a></li>
-<li>美术设计：<a href="https://bgm.tv/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a></li>
-<li>友情協力：<a href="https://bgm.tv/person/15476" target="_blank" rel="noopener noreffer">笠松広司</a>、<a href="https://bgm.tv/person/50237" target="_blank" rel="noopener noreffer">ギークピクチュアズ</a>、<a href="https://bgm.tv/person/1286" target="_blank" rel="noopener noreffer">Production I.G</a></li>
-<li>补间动画：<a href="https://bgm.tv/person/43623" target="_blank" rel="noopener noreffer">矢吹智美</a></li>
-<li>背景设定：<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a>、<a href="https://bgm.tv/person/30209" target="_blank" rel="noopener noreffer">森山洋</a>、<a href="https://bgm.tv/person/3563" target="_blank" rel="noopener noreffer">山本沙代</a></li>
-<li>音响：<a href="https://bgm.tv/person/1285" target="_blank" rel="noopener noreffer">東北新社</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/1819" target="_blank" rel="noopener noreffer">清水洋史</a>、<a href="https://bgm.tv/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
-<li>製作：<a href="https://bgm.tv/person/60236" target="_blank" rel="noopener noreffer">二宮清隆</a>、<a href="https://bgm.tv/person/1285" target="_blank" rel="noopener noreffer">東北新社</a>、<a href="https://bgm.tv/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a></li>
-<li>企画：<a href="https://bgm.tv/person/914" target="_blank" rel="noopener noreffer">丸山正雄</a></li>
-<li>第二原画：<a href="https://bgm.tv/person/24834" target="_blank" rel="noopener noreffer">Lee Min Bae</a>、<a href="https://bgm.tv/person/29435" target="_blank" rel="noopener noreffer">阿比留隆彦</a></li>
-<li>原画：<a href="https://bgm.tv/person/1999" target="_blank" rel="noopener noreffer">箕輪豊</a>、<a href="https://bgm.tv/person/14362" target="_blank" rel="noopener noreffer">林祐一郎</a>、<a href="https://bgm.tv/person/11178" target="_blank" rel="noopener noreffer">大平晋也</a>、<a href="https://bgm.tv/person/1755" target="_blank" rel="noopener noreffer">今石洋之</a>、<a href="https://bgm.tv/person/11849" target="_blank" rel="noopener noreffer">江本正弘</a>、<a href="https://bgm.tv/person/2610" target="_blank" rel="noopener noreffer">福田道生</a>、<a href="https://bgm.tv/person/30209" target="_blank" rel="noopener noreffer">森山洋</a>、<a href="https://bgm.tv/person/19948" target="_blank" rel="noopener noreffer">日向正樹</a>、<a href="https://bgm.tv/person/1208" target="_blank" rel="noopener noreffer">浜崎博嗣</a>、<a href="https://bgm.tv/person/3075" target="_blank" rel="noopener noreffer">青山浩行</a>、<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a>、<a href="https://bgm.tv/person/804" target="_blank" rel="noopener noreffer">川尻善昭</a>、<a href="https://bgm.tv/person/2899" target="_blank" rel="noopener noreffer">筱雅律</a>、<a href="https://bgm.tv/person/12189" target="_blank" rel="noopener noreffer">堀剛史</a>、<a href="https://bgm.tv/person/2649" target="_blank" rel="noopener noreffer">すしお</a></li>
-<li>道具设计：<a href="https://bgm.tv/person/30209" target="_blank" rel="noopener noreffer">森山洋</a></li>
-<li>机械设定：<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
-<li>作画监督：<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
-<li>系列构成：<a href="https://bgm.tv/person/411" target="_blank" rel="noopener noreffer">榎戸洋司</a></li>
-<li>人物设定：<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
-<li>人物原案：<a href="https://bgm.tv/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
-<li>音乐：<a href="https://bgm.tv/person/27902" target="_blank" rel="noopener noreffer">ジェイムス下地</a></li>
-<li>演出：<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
-<li>分镜：<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
-<li>脚本：<a href="https://bgm.tv/person/1907" target="_blank" rel="noopener noreffer">櫻井大樹</a>、<a href="https://bgm.tv/person/411" target="_blank" rel="noopener noreffer">榎戸洋司</a>、<a href="https://bgm.tv/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
-<li>导演：<a href="https://bgm.tv/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
-<li>原作：<a href="https://bgm.tv/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
+<li>动画制片人：<a href="https://bgm.lat/person/54030" target="_blank" rel="noopener noreffer">松尾亮一郎</a>、<a href="https://bgm.lat/person/2179" target="_blank" rel="noopener noreffer">諸澤昌男</a></li>
+<li>美术设计：<a href="https://bgm.lat/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a></li>
+<li>友情協力：<a href="https://bgm.lat/person/15476" target="_blank" rel="noopener noreffer">笠松広司</a>、<a href="https://bgm.lat/person/50237" target="_blank" rel="noopener noreffer">ギークピクチュアズ</a>、<a href="https://bgm.lat/person/1286" target="_blank" rel="noopener noreffer">Production I.G</a></li>
+<li>补间动画：<a href="https://bgm.lat/person/43623" target="_blank" rel="noopener noreffer">矢吹智美</a></li>
+<li>背景设定：<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a>、<a href="https://bgm.lat/person/30209" target="_blank" rel="noopener noreffer">森山洋</a>、<a href="https://bgm.lat/person/3563" target="_blank" rel="noopener noreffer">山本沙代</a></li>
+<li>音响：<a href="https://bgm.lat/person/1285" target="_blank" rel="noopener noreffer">東北新社</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/1819" target="_blank" rel="noopener noreffer">清水洋史</a>、<a href="https://bgm.lat/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
+<li>製作：<a href="https://bgm.lat/person/60236" target="_blank" rel="noopener noreffer">二宮清隆</a>、<a href="https://bgm.lat/person/1285" target="_blank" rel="noopener noreffer">東北新社</a>、<a href="https://bgm.lat/person/603" target="_blank" rel="noopener noreffer">MADHOUSE</a></li>
+<li>企画：<a href="https://bgm.lat/person/914" target="_blank" rel="noopener noreffer">丸山正雄</a></li>
+<li>第二原画：<a href="https://bgm.lat/person/24834" target="_blank" rel="noopener noreffer">Lee Min Bae</a>、<a href="https://bgm.lat/person/29435" target="_blank" rel="noopener noreffer">阿比留隆彦</a></li>
+<li>原画：<a href="https://bgm.lat/person/1999" target="_blank" rel="noopener noreffer">箕輪豊</a>、<a href="https://bgm.lat/person/14362" target="_blank" rel="noopener noreffer">林祐一郎</a>、<a href="https://bgm.lat/person/11178" target="_blank" rel="noopener noreffer">大平晋也</a>、<a href="https://bgm.lat/person/1755" target="_blank" rel="noopener noreffer">今石洋之</a>、<a href="https://bgm.lat/person/11849" target="_blank" rel="noopener noreffer">江本正弘</a>、<a href="https://bgm.lat/person/2610" target="_blank" rel="noopener noreffer">福田道生</a>、<a href="https://bgm.lat/person/30209" target="_blank" rel="noopener noreffer">森山洋</a>、<a href="https://bgm.lat/person/19948" target="_blank" rel="noopener noreffer">日向正樹</a>、<a href="https://bgm.lat/person/1208" target="_blank" rel="noopener noreffer">浜崎博嗣</a>、<a href="https://bgm.lat/person/3075" target="_blank" rel="noopener noreffer">青山浩行</a>、<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a>、<a href="https://bgm.lat/person/804" target="_blank" rel="noopener noreffer">川尻善昭</a>、<a href="https://bgm.lat/person/2899" target="_blank" rel="noopener noreffer">筱雅律</a>、<a href="https://bgm.lat/person/12189" target="_blank" rel="noopener noreffer">堀剛史</a>、<a href="https://bgm.lat/person/2649" target="_blank" rel="noopener noreffer">すしお</a></li>
+<li>道具设计：<a href="https://bgm.lat/person/30209" target="_blank" rel="noopener noreffer">森山洋</a></li>
+<li>机械设定：<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
+<li>作画监督：<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
+<li>系列构成：<a href="https://bgm.lat/person/411" target="_blank" rel="noopener noreffer">榎戸洋司</a></li>
+<li>人物设定：<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
+<li>人物原案：<a href="https://bgm.lat/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
+<li>音乐：<a href="https://bgm.lat/person/27902" target="_blank" rel="noopener noreffer">ジェイムス下地</a></li>
+<li>演出：<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
+<li>分镜：<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
+<li>脚本：<a href="https://bgm.lat/person/1907" target="_blank" rel="noopener noreffer">櫻井大樹</a>、<a href="https://bgm.lat/person/411" target="_blank" rel="noopener noreffer">榎戸洋司</a>、<a href="https://bgm.lat/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
+<li>导演：<a href="https://bgm.lat/person/1425" target="_blank" rel="noopener noreffer">小池健</a></li>
+<li>原作：<a href="https://bgm.lat/person/2856" target="_blank" rel="noopener noreffer">石井克人</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -217,29 +242,29 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/22144" target="_blank" rel="noopener noreffer">索诺西·玛格雷</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/22144" target="_blank" rel="noopener noreffer">索诺西·玛格雷</a></td>
 <td style="text-align:left">ソノシー・マクラーレン</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/13102" target="_blank" rel="noopener noreffer">蒼井優</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/13102" target="_blank" rel="noopener noreffer">蒼井優</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/26621" target="_blank" rel="noopener noreffer">JP</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/26621" target="_blank" rel="noopener noreffer">JP</a></td>
 <td style="text-align:left">Joshua Punkhead</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4505" target="_blank" rel="noopener noreffer">木村拓哉</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4505" target="_blank" rel="noopener noreffer">木村拓哉</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/8374" target="_blank" rel="noopener noreffer">Trava</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/8374" target="_blank" rel="noopener noreffer">Trava</a></td>
 <td style="text-align:left"></td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4453" target="_blank" rel="noopener noreffer">津田寛治</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4453" target="_blank" rel="noopener noreffer">津田寛治</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ca/64/22144_crt_X6ZOY.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5e/3a/26621_crt_edF2J.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/87/01/8374_crt_anidb.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ca/64/22144_crt_X6ZOY.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5e/3a/26621_crt_edF2J.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/87/01/8374_crt_anidb.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -255,7 +280,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/8726" target="_blank" rel="noopener noreffer">红线</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/8726" target="_blank" rel="noopener noreffer">红线</a></td>
 <td style="text-align:left">2010-10-09</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/video/BV1js411y7x6" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -311,8 +336,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/princess_jellyfish/" class="prev" rel="prev" title="海月姬"><i class="fas fa-angle-left fa-fw"></i>海月姬</a>
-            <a href="/anime/and_yet_the_town_moves/" class="next" rel="next" title="女仆咖啡厅">女仆咖啡厅<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/princess_jellyfish/" class="prev" rel="prev" title="海月姬"><i class="fas fa-angle-left fa-fw"></i>海月姬</a><a href="/anime/and_yet_the_town_moves/" class="next" rel="next" title="女仆咖啡厅">女仆咖啡厅<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

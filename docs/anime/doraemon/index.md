@@ -1,7 +1,7 @@
 # 哆啦A梦
 
 
-> <u>**[哆啦A梦 大山版](https://bgm.tv/subject/37460)**</u>，又名：ドラえもん、铜锣卫门、哆啦A梦 1979版、ドラえもん (1979年)、Doraemon
+> <u>**[哆啦A梦 大山版](https://bgm.lat/subject/37460)**</u>，又名：ドラえもん、铜锣卫门、哆啦A梦 1979版、ドラえもん (1979年)、Doraemon
 
 ## 简介
 
@@ -11,34 +11,34 @@
 大山羡代配音的哆啦a梦声音比较沙哑，而且比较沉稳。
 
 **制作人员：**
-- 动画制作：[シンエイ動画](https://bgm.tv/person/626)
-- 助理制片协调：[岡田麻衣子](https://bgm.tv/person/31629)
-- 补间动画：[中野圭哉](https://bgm.tv/person/13051)、[金子志津枝](https://bgm.tv/person/12617)、[池田晶子](https://bgm.tv/person/2032)
-- 音响监督：[浦上靖夫](https://bgm.tv/person/192)
-- 剪辑：[三宅圭貴](https://bgm.tv/person/51210)
-- 背景美术：[アトリエローク07](https://bgm.tv/person/62960)
-- 原画：[渡辺歩](https://bgm.tv/person/2670)、[末吉裕一郎](https://bgm.tv/person/2251)、[湯浅政明](https://bgm.tv/person/2280)、[金子志津枝](https://bgm.tv/person/12617)
-- 作画监督：[金子志津枝](https://bgm.tv/person/12617)、[渡辺歩](https://bgm.tv/person/2670)
-- 音乐：[菊池俊輔](https://bgm.tv/person/630)
-- 演出：[原恵一](https://bgm.tv/person/1243)、[渡辺歩](https://bgm.tv/person/2670)、[森脇真琴](https://bgm.tv/person/483)、[パク・キョンスン](https://bgm.tv/person/49904)
-- 分镜：[岡崎稔](https://bgm.tv/person/3051)、[森脇真琴](https://bgm.tv/person/483)、[金子伸吾](https://bgm.tv/person/650)、[大地丙太郎](https://bgm.tv/person/143)、[出崎哲](https://bgm.tv/person/1684)、[パク・キョンスン](https://bgm.tv/person/49904)、[高橋資祐](https://bgm.tv/person/2281)、[こだま兼嗣](https://bgm.tv/person/1400)、[石原立也](https://bgm.tv/person/1913)、[望月智充](https://bgm.tv/person/581)、[原恵一](https://bgm.tv/person/1243)、[渡辺歩](https://bgm.tv/person/2670)、[芝山努](https://bgm.tv/person/1524)、[須藤典彦](https://bgm.tv/person/407)
-- 脚本：[藤子・F・不二雄](https://bgm.tv/person/1523)
-- 导演：[芝山努](https://bgm.tv/person/1524)
-- 原作：[藤子・F・不二雄](https://bgm.tv/person/1523)
-- OP・ED 分镜：[渡辺歩](https://bgm.tv/person/2670)
+- 动画制作：[シンエイ動画](https://bgm.lat/person/626)
+- 助理制片协调：[岡田麻衣子](https://bgm.lat/person/31629)
+- 补间动画：[中野圭哉](https://bgm.lat/person/13051)、[金子志津枝](https://bgm.lat/person/12617)、[池田晶子](https://bgm.lat/person/2032)
+- 音响监督：[浦上靖夫](https://bgm.lat/person/192)
+- 剪辑：[三宅圭貴](https://bgm.lat/person/51210)
+- 背景美术：[アトリエローク07](https://bgm.lat/person/62960)
+- 原画：[渡辺歩](https://bgm.lat/person/2670)、[末吉裕一郎](https://bgm.lat/person/2251)、[湯浅政明](https://bgm.lat/person/2280)、[金子志津枝](https://bgm.lat/person/12617)
+- 作画监督：[金子志津枝](https://bgm.lat/person/12617)、[渡辺歩](https://bgm.lat/person/2670)
+- 音乐：[菊池俊輔](https://bgm.lat/person/630)
+- 演出：[原恵一](https://bgm.lat/person/1243)、[渡辺歩](https://bgm.lat/person/2670)、[森脇真琴](https://bgm.lat/person/483)、[パク・キョンスン](https://bgm.lat/person/49904)
+- 分镜：[岡崎稔](https://bgm.lat/person/3051)、[森脇真琴](https://bgm.lat/person/483)、[金子伸吾](https://bgm.lat/person/650)、[大地丙太郎](https://bgm.lat/person/143)、[出崎哲](https://bgm.lat/person/1684)、[パク・キョンスン](https://bgm.lat/person/49904)、[高橋資祐](https://bgm.lat/person/2281)、[こだま兼嗣](https://bgm.lat/person/1400)、[石原立也](https://bgm.lat/person/1913)、[望月智充](https://bgm.lat/person/581)、[原恵一](https://bgm.lat/person/1243)、[渡辺歩](https://bgm.lat/person/2670)、[芝山努](https://bgm.lat/person/1524)、[須藤典彦](https://bgm.lat/person/407)
+- 脚本：[藤子・F・不二雄](https://bgm.lat/person/1523)
+- 导演：[芝山努](https://bgm.lat/person/1524)
+- 原作：[藤子・F・不二雄](https://bgm.lat/person/1523)
+- OP・ED 分镜：[渡辺歩](https://bgm.lat/person/2670)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [哆啦A梦](https://bgm.tv/character/7251) | ドラえもん、机器猫、多拉A梦、小叮当、叮当、阿蒙、Doraemon、ドラえもん、どらえもん、Doraemon | 男 | [大山のぶ代](https://bgm.tv/person/4369)、[林保全](https://bgm.tv/person/7192) |
-| 2 | [野比大雄](https://bgm.tv/character/7259) | 野比のび太、叶大雄、野比太、康夫、大宝、Nobita Nobi、野比 のび太、のび のびた、Nobi Nobita | 男 |  |
-| 3 | [源静香](https://bgm.tv/character/7260) | 陈静香、静怡、静儿、静子、宜静、静静、小静、Shizuka Minamoto、源 静香、みなもと しずか、Minamoto Shizuka | 女 |  |
-| 4 | [刚田武](https://bgm.tv/character/7312) | 剛田武、刚田武志、刚田胖虎、Takeshi Goda、剛田 武、ごうだ たけし、Gouda Takeshi、ジャイアン／Giant／技安、胖虎、武胖虎、武技安、刚田技安、大熊、大雄 | 男 |  |
-| 5 | [骨川小夫](https://bgm.tv/character/7316) | 骨川スネ夫、王小夫、阿福、骨川阿福、强夫、Suneo Honekawa、骨川 スネ夫、ほねかわ スネお、Honekawa Suneo、小夫 | 男 | [劉傑](https://bgm.tv/person/7713) |
-| 6 | [哆啦美](https://bgm.tv/character/9670) | ドラミ、小叮铃、ドラミ、Dorami | 女 | [よこざわけい子](https://bgm.tv/person/4536) |
-| 7 | [野比大助](https://bgm.tv/character/26616) | 野比のび助、叶野比、叶大助、叶阿助、Nobisuke Nobi、野比 のび助、のび のびすけ、のび太のパパ | 男 |  |
-| 8 | [野比玉子](https://bgm.tv/character/26617) | 片岡玉子、野比のぶ子、叶美玉、片冈玉子、野比 玉子、のび たまこ、Nobi Tama ko、のび太のママ | 女 |  |
+| 1 | [哆啦A梦](https://bgm.lat/character/7251) | ドラえもん、机器猫、多拉A梦、小叮当、叮当、阿蒙、Doraemon、ドラえもん、どらえもん、Doraemon | 男 | [大山のぶ代](https://bgm.lat/person/4369)、[林保全](https://bgm.lat/person/7192) |
+| 2 | [野比大雄](https://bgm.lat/character/7259) | 野比のび太、叶大雄、野比太、康夫、大宝、Nobita Nobi、野比 のび太、のび のびた、Nobi Nobita | 男 |  |
+| 3 | [源静香](https://bgm.lat/character/7260) | 陈静香、静怡、静儿、静子、宜静、静静、小静、Shizuka Minamoto、源 静香、みなもと しずか、Minamoto Shizuka | 女 |  |
+| 4 | [刚田武](https://bgm.lat/character/7312) | 剛田武、刚田武志、刚田胖虎、Takeshi Goda、剛田 武、ごうだ たけし、Gouda Takeshi、ジャイアン／Giant／技安、胖虎、武胖虎、武技安、刚田技安、大熊、大雄 | 男 |  |
+| 5 | [骨川小夫](https://bgm.lat/character/7316) | 骨川スネ夫、王小夫、阿福、骨川阿福、强夫、Suneo Honekawa、骨川 スネ夫、ほねかわ スネお、Honekawa Suneo、小夫 | 男 | [劉傑](https://bgm.lat/person/7713) |
+| 6 | [哆啦美](https://bgm.lat/character/9670) | ドラミ、小叮铃、ドラミ、Dorami | 女 | [よこざわけい子](https://bgm.lat/person/4536) |
+| 7 | [野比大助](https://bgm.lat/character/26616) | 野比のび助、叶野比、叶大助、叶阿助、Nobisuke Nobi、野比 のび助、のび のびすけ、のび太のパパ | 男 |  |
+| 8 | [野比玉子](https://bgm.lat/character/26617) | 片岡玉子、野比のぶ子、叶美玉、片冈玉子、野比 玉子、のび たまこ、Nobi Tama ko、のび太のママ | 女 |  |
 
 {{< slide "72/d1/7251_crt_eKXkB,d0/4c/7259_crt_anidb,c7/05/7260_crt_anidb,c9/3e/7312_crt_F745q,5c/df/7316_crt_anidb,8c/74/9670_crt_anidb,11/df/26616_crt_wqSsb,a0/3f/26617_crt_N232U" >}}
 
@@ -46,10 +46,10 @@
 
 |     | 系列名       | 首播时间       | 话数/时长 | 观看地址                                                      |
 |:----|:----------|:-----------|:------|:----------------------------------------------------------|
-| 1   |[哆啦A梦 大山版](https://bgm.tv/subject/37460)| 1979-04-02 | 1787  | [bilibili](https://www.bilibili.com/video/BV1tx411D7Lp)   |
-| 2   |[哆啦A梦](https://bgm.tv/subject/18692)| 2005-04-15 | 连载中     | [bilibili](https://www.bilibili.com/video/BV18t411D7bs)   |
-| 3   |[哆啦A梦新剧场版](https://bgm.tv/subject/473)| 2006-03-04 | 10    | [bilibili](https://www.bilibili.com/video/BV1Js411o78A)   |
-| 4   |[哆啦A梦：伴我同行](https://bgm.tv/subject/95800)| 2014-08-08 | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss41235) |
+| 1   |[哆啦A梦 大山版](https://bgm.lat/subject/37460)| 1979-04-02 | 1787  | [bilibili](https://www.bilibili.com/video/BV1tx411D7Lp)   |
+| 2   |[哆啦A梦](https://bgm.lat/subject/18692)| 2005-04-15 | 连载中     | [bilibili](https://www.bilibili.com/video/BV18t411D7bs)   |
+| 3   |[哆啦A梦新剧场版](https://bgm.lat/subject/473)| 2006-03-04 | 10    | [bilibili](https://www.bilibili.com/video/BV1Js411o78A)   |
+| 4   |[哆啦A梦：伴我同行](https://bgm.lat/subject/95800)| 2014-08-08 | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss41235) |
 
 ## MAD
 

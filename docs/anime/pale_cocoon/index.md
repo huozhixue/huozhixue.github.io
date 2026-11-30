@@ -1,7 +1,7 @@
 # 苍之茧
 
 
-> <u>**[苍之茧](https://bgm.tv/subject/1898)**</u>，又名：ペイル・コクーン、记忆裂痕、PALE COCOON
+> <u>**[苍之茧](https://bgm.lat/subject/1898)**</u>，又名：ペイル・コクーン、记忆裂痕、PALE COCOON
 
 ## 简介
 
@@ -16,17 +16,17 @@
 主角面对所有记录，过去的世界历史被埋没着.....
 
 **制作人员：**
-- 动画制作：[スタジオ六花](https://bgm.tv/person/3427)
-- 音乐：[岡田徹](https://bgm.tv/person/247)
-- 导演：[吉浦康裕](https://bgm.tv/person/3083)
-- 原作：[吉浦康裕](https://bgm.tv/person/3083)
+- 动画制作：[スタジオ六花](https://bgm.lat/person/3427)
+- 音乐：[岡田徹](https://bgm.lat/person/247)
+- 导演：[吉浦康裕](https://bgm.lat/person/3083)
+- 原作：[吉浦康裕](https://bgm.lat/person/3083)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [ウラ](https://bgm.tv/character/8264) | Ura | 男 | [中尾みち雄](https://bgm.tv/person/4763) |
-| 2 | [リコ](https://bgm.tv/character/58500) | りこ、Riko | 女 |  |
+| 1 | [ウラ](https://bgm.lat/character/8264) | Ura | 男 | [中尾みち雄](https://bgm.lat/person/4763) |
+| 2 | [リコ](https://bgm.lat/character/58500) | りこ、Riko | 女 |  |
 
 {{< slide "b7/da/8264_crt_anidb,1f/96/58500_crt_O7nN3" >}}
 
@@ -34,7 +34,7 @@
 
 |     | 系列名                                | 首播时间       | 话数/时长 | 观看地址                                                    |
 | :-- | :--------------------------------- | :--------- | :---- | :------------------------------------------------------ |
-| 1   | [苍之茧](https://bgm.tv/subject/1898) | 2006-01-18 | 1     | [bilibili](https://www.bilibili.com/video/BV1As411y7uh) |
+| 1   | [苍之茧](https://bgm.lat/subject/1898) | 2006-01-18 | 1     | [bilibili](https://www.bilibili.com/video/BV1As411y7uh) |
 
 <!--
 

@@ -1,7 +1,7 @@
 # 黑猫警长
 
 
-> <u>**[黑猫警长](https://bgm.tv/subject/5868)**</u>，又名：Black cat Sheriff、Mr. Black
+> <u>**[黑猫警长](https://bgm.lat/subject/5868)**</u>，又名：Black cat Sheriff、Mr. Black
 
 ## 简介
 
@@ -11,26 +11,26 @@
 
 
 **制作人员：**
-- 动画制作：[戴铁郎](https://bgm.tv/person/22185)
-- 摄影：[段孝萱](https://bgm.tv/person/22190)
-- 制作：[上海美术电影制片厂](https://bgm.tv/person/7499)
-- 录音：[侯申康](https://bgm.tv/person/22352)
-- 剪辑：[强小柏](https://bgm.tv/person/22360)、[肖淮海](https://bgm.tv/person/41548)
-- 原画：[王根发](https://bgm.tv/person/22441)、[顾建国](https://bgm.tv/person/22336)
-- 人物设定：[顾建国](https://bgm.tv/person/22336)
-- 脚本：[戴铁郎](https://bgm.tv/person/22185)
-- 导演：[范马迪](https://bgm.tv/person/22335)、[熊南清](https://bgm.tv/person/22292)、[戴铁郎](https://bgm.tv/person/22185)
-- 原作：[诸志祥](https://bgm.tv/person/22334)
-- 美术设计：[戴铁郎](https://bgm.tv/person/22185)
+- 动画制作：[戴铁郎](https://bgm.lat/person/22185)
+- 摄影：[段孝萱](https://bgm.lat/person/22190)
+- 制作：[上海美术电影制片厂](https://bgm.lat/person/7499)
+- 录音：[侯申康](https://bgm.lat/person/22352)
+- 剪辑：[强小柏](https://bgm.lat/person/22360)、[肖淮海](https://bgm.lat/person/41548)
+- 原画：[王根发](https://bgm.lat/person/22441)、[顾建国](https://bgm.lat/person/22336)
+- 人物设定：[顾建国](https://bgm.lat/person/22336)
+- 脚本：[戴铁郎](https://bgm.lat/person/22185)
+- 导演：[范马迪](https://bgm.lat/person/22335)、[熊南清](https://bgm.lat/person/22292)、[戴铁郎](https://bgm.lat/person/22185)
+- 原作：[诸志祥](https://bgm.lat/person/22334)
+- 美术设计：[戴铁郎](https://bgm.lat/person/22185)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [黑猫警长](https://bgm.tv/character/13312) | 黒い猫警部 | ♂ | [史东敏](https://bgm.tv/person/22337) |
-| 2 | [一只耳](https://bgm.tv/character/13321) | 一匹の耳（误 | ♂ |  |
-| 3 | [白猫班长](https://bgm.tv/character/39489) |  |  | [王卫](https://bgm.tv/person/22338) |
-| 4 | [红裤兔](https://bgm.tv/character/39491) |  |  |  |
+| 1 | [黑猫警长](https://bgm.lat/character/13312) | 黒い猫警部 | ♂ | [史东敏](https://bgm.lat/person/22337) |
+| 2 | [一只耳](https://bgm.lat/character/13321) | 一匹の耳（误 | ♂ |  |
+| 3 | [白猫班长](https://bgm.lat/character/39489) |  |  | [王卫](https://bgm.lat/person/22338) |
+| 4 | [红裤兔](https://bgm.lat/character/39491) |  |  |  |
 
 {{< slide "98/a3/13312_crt_03frE,f7/ba/13321_crt_RctVt,5a/d8/39489_crt_jdECv,34/bb/39491_crt_8KJ82" >}}
 
@@ -38,7 +38,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[黑猫警长](https://bgm.tv/subject/5868)| 1984-01-01| 5 | [bilibili](https://www.bilibili.com/video/BV1aP411z7HG)  |
+| 1 |[黑猫警长](https://bgm.lat/subject/5868)| 1984-01-01| 5 | [bilibili](https://www.bilibili.com/video/BV1aP411z7HG)  |
 
 
 

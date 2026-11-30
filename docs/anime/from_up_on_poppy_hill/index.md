@@ -1,7 +1,7 @@
 # 来自虞美人之坡
 
 
-> <u>**[来自虞美人之坡](https://bgm.tv/subject/10857)**</u>，又名：コクリコ坂から、来自红花坂、紅花坂上的海、From Up On Poppy Hill、虞美人盛开的山坡
+> <u>**[来自虞美人之坡](https://bgm.lat/subject/10857)**</u>，又名：コクリコ坂から、来自红花坂、紅花坂上的海、From Up On Poppy Hill、虞美人盛开的山坡
 
 ## 简介
 
@@ -14,23 +14,23 @@
 战争的残酷，战后的混乱，以及父辈们的爱恋周转，无不左右着海和俊的未来。
 
 **制作人员：**
-- 制片人：[鈴木敏夫](https://bgm.tv/person/2215)
-- 配音监督：[木村絵理子](https://bgm.tv/person/2577)
-- 企画：[宮崎駿](https://bgm.tv/person/1040)
-- 助理制片协调：[居村健治](https://bgm.tv/person/15786)
-- 主题歌演出：[手嶌葵](https://bgm.tv/person/4771)
-- 原画：[二木真希子](https://bgm.tv/person/11680)、[山森英司](https://bgm.tv/person/21472)、[賀川愛](https://bgm.tv/person/2068)、[青山浩行](https://bgm.tv/person/3075)、[本田雄](https://bgm.tv/person/1383)、[橋本敬史](https://bgm.tv/person/3426)、[田中敦子](https://bgm.tv/person/11679)
-- 摄影监督：[奥井敦](https://bgm.tv/person/1044)
-- 音响：[笠松広司](https://bgm.tv/person/15476)
-- 作画监督：[山下明彦](https://bgm.tv/person/1417)、[高坂希太郎](https://bgm.tv/person/1665)
-- 美术监督：[吉田昇](https://bgm.tv/person/15473)、[髙松洋平](https://bgm.tv/person/29125)
-- 人物设定：[近藤勝也](https://bgm.tv/person/2109)
-- 音乐：[武部聡志](https://bgm.tv/person/8000)
-- 脚本：[丹羽圭子](https://bgm.tv/person/15340)、[宮崎駿](https://bgm.tv/person/1040)
-- 导演：[宮崎吾朗](https://bgm.tv/person/3098)
-- 动画制作：[スタジオジブリ](https://bgm.tv/person/2216)
-- 演出助理：[仲澤慎太郎](https://bgm.tv/person/23560)
-- 製作：[島谷能成](https://bgm.tv/person/60290)、[高橋雅美](https://bgm.tv/person/61420)、[塚越隆行](https://bgm.tv/person/59570)、[星野康二](https://bgm.tv/person/61544)
+- 制片人：[鈴木敏夫](https://bgm.lat/person/2215)
+- 配音监督：[木村絵理子](https://bgm.lat/person/2577)
+- 企画：[宮崎駿](https://bgm.lat/person/1040)
+- 助理制片协调：[居村健治](https://bgm.lat/person/15786)
+- 主题歌演出：[手嶌葵](https://bgm.lat/person/4771)
+- 原画：[二木真希子](https://bgm.lat/person/11680)、[山森英司](https://bgm.lat/person/21472)、[賀川愛](https://bgm.lat/person/2068)、[青山浩行](https://bgm.lat/person/3075)、[本田雄](https://bgm.lat/person/1383)、[橋本敬史](https://bgm.lat/person/3426)、[田中敦子](https://bgm.lat/person/11679)
+- 摄影监督：[奥井敦](https://bgm.lat/person/1044)
+- 音响：[笠松広司](https://bgm.lat/person/15476)
+- 作画监督：[山下明彦](https://bgm.lat/person/1417)、[高坂希太郎](https://bgm.lat/person/1665)
+- 美术监督：[吉田昇](https://bgm.lat/person/15473)、[髙松洋平](https://bgm.lat/person/29125)
+- 人物设定：[近藤勝也](https://bgm.lat/person/2109)
+- 音乐：[武部聡志](https://bgm.lat/person/8000)
+- 脚本：[丹羽圭子](https://bgm.lat/person/15340)、[宮崎駿](https://bgm.lat/person/1040)
+- 导演：[宮崎吾朗](https://bgm.lat/person/3098)
+- 动画制作：[スタジオジブリ](https://bgm.lat/person/2216)
+- 演出助理：[仲澤慎太郎](https://bgm.lat/person/23560)
+- 製作：[島谷能成](https://bgm.lat/person/60290)、[高橋雅美](https://bgm.lat/person/61420)、[塚越隆行](https://bgm.lat/person/59570)、[星野康二](https://bgm.lat/person/61544)
 
 
 
@@ -38,7 +38,7 @@
 
 |     | 系列名     | 首播时间       | 话数/时长   | 观看地址                                                    |
 | :-- | :------ | :--------- | :------ | :------------------------------------------------------ |
-| 1   |[来自虞美人之坡](https://bgm.tv/subject/10857)| 2011-07-16 | 1:30:51 | [keke1](https://www.keke1.app/play/39920-4-369574.html) |
+| 1   |[来自虞美人之坡](https://bgm.lat/subject/10857)| 2011-07-16 | 1:30:51 | [keke1](https://www.keke1.app/play/39920-4-369574.html) |
 
 
 

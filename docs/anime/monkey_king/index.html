@@ -139,6 +139,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -172,7 +197,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/123281" target="_blank" rel="noopener noreffer">西游记之大圣归来</a></strong></u>，又名：Monkey King: Hero is Back、CUG: King of Heroes、大圣归来、猴王</p>
+<p><u><strong><a href="https://bgm.lat/subject/123281" target="_blank" rel="noopener noreffer">西游记之大圣归来</a></strong></u>，又名：Monkey King: Hero is Back、CUG: King of Heroes、大圣归来、猴王</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>大闹天宫后四百年多年，齐天大圣成了一个传说，在山妖横行的长安城，孤儿江流儿（林子杰 配音）与行脚僧法明（吴文伦 配音）相依为命，小小少年常常神往大闹天宫的孙悟空（张磊 配音）。</p>
@@ -181,17 +206,17 @@
 <p>日全食之日，在悬空寺，妖王准备将童男童女投入丹炉中，江流儿却冲进了道场，最后一战开始了……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>配音监督：<a href="https://bgm.tv/person/64736" target="_blank" rel="noopener noreffer">滕奎兴</a></li>
-<li>製作：<a href="https://bgm.tv/person/35130" target="_blank" rel="noopener noreffer">十月文化</a></li>
-<li>音乐：<a href="https://bgm.tv/person/16598" target="_blank" rel="noopener noreffer">黃英華</a></li>
-<li>脚本：<a href="https://bgm.tv/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
-<li>导演：<a href="https://bgm.tv/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/57353" target="_blank" rel="noopener noreffer">大千阳光</a>、<a href="https://bgm.tv/person/35130" target="_blank" rel="noopener noreffer">十月文化</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/16598" target="_blank" rel="noopener noreffer">黃英華</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/17279" target="_blank" rel="noopener noreffer">陈洁仪</a></li>
-<li>音乐制作：<a href="https://bgm.tv/person/16598" target="_blank" rel="noopener noreffer">黃英華</a></li>
-<li>美术设计：<a href="https://bgm.tv/person/58833" target="_blank" rel="noopener noreffer">朱老ber</a></li>
+<li>配音监督：<a href="https://bgm.lat/person/64736" target="_blank" rel="noopener noreffer">滕奎兴</a></li>
+<li>製作：<a href="https://bgm.lat/person/35130" target="_blank" rel="noopener noreffer">十月文化</a></li>
+<li>音乐：<a href="https://bgm.lat/person/16598" target="_blank" rel="noopener noreffer">黃英華</a></li>
+<li>脚本：<a href="https://bgm.lat/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
+<li>导演：<a href="https://bgm.lat/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/57353" target="_blank" rel="noopener noreffer">大千阳光</a>、<a href="https://bgm.lat/person/35130" target="_blank" rel="noopener noreffer">十月文化</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/50107" target="_blank" rel="noopener noreffer">田晓鹏</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/16598" target="_blank" rel="noopener noreffer">黃英華</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/17279" target="_blank" rel="noopener noreffer">陈洁仪</a></li>
+<li>音乐制作：<a href="https://bgm.lat/person/16598" target="_blank" rel="noopener noreffer">黃英華</a></li>
+<li>美术设计：<a href="https://bgm.lat/person/58833" target="_blank" rel="noopener noreffer">朱老ber</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -207,7 +232,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/123281" target="_blank" rel="noopener noreffer">西游记之大圣归来</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/123281" target="_blank" rel="noopener noreffer">西游记之大圣归来</a></td>
 <td style="text-align:left">2015-07-10</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep116206" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -239,8 +264,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/prison_school/" class="prev" rel="prev" title="监狱学园"><i class="fas fa-angle-left fa-fw"></i>监狱学园</a>
-            <a href="/anime/himouto_umaru_chan/" class="next" rel="next" title="干物妹！小埋">干物妹！小埋<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/prison_school/" class="prev" rel="prev" title="监狱学园"><i class="fas fa-angle-left fa-fw"></i>监狱学园</a><a href="/anime/himouto_umaru_chan/" class="next" rel="next" title="干物妹！小埋">干物妹！小埋<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

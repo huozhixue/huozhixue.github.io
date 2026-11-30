@@ -1,7 +1,7 @@
 # 幽城幻剑录
 
 
-> <u>**[天地劫序传：幽城幻剑录](https://bgm.tv/subject/6278)**</u>，又名：天地刼序傳：幽城幻劍錄
+> <u>**[天地劫序传：幽城幻剑录](https://bgm.lat/subject/6278)**</u>，又名：天地刼序傳：幽城幻劍錄
 
 ## 简介
 
@@ -18,27 +18,27 @@
 其它方面，五行魂力与咒法相性的设计依然存在，除了大幅翻新的敌人种类和各式特技之外，咒术基本上仍继承《神魔至尊传》的系统，但为了因应实时系统的变化，也添加了许多专门影响时间和行动力的特殊策略法术。而在《神魔至尊传》中颇受好评的幻兽，这回阵容将更为坚强，不过使用方式将有异于前者。
 
 **制作人员：**
-- 人物设定：[侯松得](https://bgm.tv/person/65386)
-- 音乐：[陳冠名](https://bgm.tv/person/65384)
-- 美工：[葉明璋](https://bgm.tv/person/22645)
-- 剧本：[葉明璋](https://bgm.tv/person/22645)
-- 原画：[侯松得](https://bgm.tv/person/65386)
-- 发行：[智樂堂](https://bgm.tv/person/41411)
-- 开发：[智樂堂](https://bgm.tv/person/41411)
-- 协力：[智冠科技](https://bgm.tv/person/33926)
+- 人物设定：[侯松得](https://bgm.lat/person/65386)
+- 音乐：[陳冠名](https://bgm.lat/person/65384)
+- 美工：[葉明璋](https://bgm.lat/person/22645)
+- 剧本：[葉明璋](https://bgm.lat/person/22645)
+- 原画：[侯松得](https://bgm.lat/person/65386)
+- 发行：[智樂堂](https://bgm.lat/person/41411)
+- 开发：[智樂堂](https://bgm.lat/person/41411)
+- 协力：[智冠科技](https://bgm.lat/person/33926)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [夏侯仪](https://bgm.tv/character/28814) | 夏侯儀 | 男 |  |
-| 2 | [冰璃](https://bgm.tv/character/28815) |  | 女 |  |
-| 3 | [封铃笙](https://bgm.tv/character/28816) | 封鈴笙 | 女 |  |
-| 4 | [葛云衣](https://bgm.tv/character/28817) | 葛雲衣 | 女 |  |
-| 5 | [皇甫申](https://bgm.tv/character/28818) |  | 男 |  |
-| 6 | [古伦德](https://bgm.tv/character/28819) | 古倫德 | 男 |  |
-| 7 | [慕容璇玑](https://bgm.tv/character/28820) | 慕容璇璣 | 女 |  |
-| 8 | [霍雍](https://bgm.tv/character/28821) |  | 男 |  |
+| 1 | [夏侯仪](https://bgm.lat/character/28814) | 夏侯儀 | 男 |  |
+| 2 | [冰璃](https://bgm.lat/character/28815) |  | 女 |  |
+| 3 | [封铃笙](https://bgm.lat/character/28816) | 封鈴笙 | 女 |  |
+| 4 | [葛云衣](https://bgm.lat/character/28817) | 葛雲衣 | 女 |  |
+| 5 | [皇甫申](https://bgm.lat/character/28818) |  | 男 |  |
+| 6 | [古伦德](https://bgm.lat/character/28819) | 古倫德 | 男 |  |
+| 7 | [慕容璇玑](https://bgm.lat/character/28820) | 慕容璇璣 | 女 |  |
+| 8 | [霍雍](https://bgm.lat/character/28821) |  | 男 |  |
 
 {{< slide "e5/c1/28814_crt_rFrwQ,74/67/28815_crt_eiIBv,1f/b8/28816_crt_jz0Ht,0d/5d/28817_crt_O3a4Q,9c/5f/28818_crt_6hMx4,bf/4e/28819_crt_ASS7f,90/9e/28820_crt_55sHM,e6/1d/28821_crt_Zfeye" >}}
 
@@ -46,7 +46,7 @@
 
 |     |   系列名   |   发行时间  |
 |:---   |:------  |:----      |
-| 1 | [天地劫序传：幽城幻剑录](http://bgm.tv/subject/6278) | 2001-11-18 |
+| 1 | [天地劫序传：幽城幻剑录](https://bgm.lat/subject/6278) | 2001-11-18 |
 
 
 

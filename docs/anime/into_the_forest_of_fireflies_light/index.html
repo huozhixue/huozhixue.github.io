@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -162,31 +187,31 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/12544" target="_blank" rel="noopener noreffer">萤火之森</a></strong></u>，又名：蛍火の杜へ</p>
+<p><u><strong><a href="https://bgm.lat/subject/12544" target="_blank" rel="noopener noreffer">萤火之森</a></strong></u>，又名：蛍火の杜へ</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>某年夏天，6岁小女孩竹川萤来到爷爷家度假，她闯进了传说住满妖怪的山神森林。正当她因为迷路而焦急万分的时候，一个戴着狐狸面具的大男孩出现在她面前，并引领着萤找到回家的路。虽然萤分外感激，可是男孩却禁止她碰触自己的身体，原来这名叫银的男孩并非人类，他一旦被人类碰触就会烟消云散。在此后的日子里，萤和银成为好朋友，他们走遍了森林的每一个角落玩耍。日复一日，年复一年，每到夏天的时候萤就会如约来到森林和好朋友见面。她遵守着和银的约定，无论如何也不碰触银的身体。随着年龄的增长，萤和银对彼此的情感都悄悄发生了变化，他们共同期待相聚的日子，共同期待拥抱对方……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/3329" target="_blank" rel="noopener noreffer">Brain&rsquo;s Base</a></li>
-<li>制片人：<a href="https://bgm.tv/person/41510" target="_blank" rel="noopener noreffer">三宅将典</a>、<a href="https://bgm.tv/person/49337" target="_blank" rel="noopener noreffer">菅原弘文</a>、<a href="https://bgm.tv/person/49336" target="_blank" rel="noopener noreffer">横山朱子</a></li>
-<li>执行制片人：<a href="https://bgm.tv/person/3131" target="_blank" rel="noopener noreffer">松下洋子</a></li>
-<li>音响监督：<a href="https://bgm.tv/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
-<li>製作：<a href="https://bgm.tv/person/588" target="_blank" rel="noopener noreffer">白泉社</a>、<a href="https://bgm.tv/person/722" target="_blank" rel="noopener noreffer">NAS</a>、<a href="https://bgm.tv/person/188" target="_blank" rel="noopener noreffer">テレビ東京</a>、<a href="https://bgm.tv/person/645" target="_blank" rel="noopener noreffer">Aniplex</a></li>
-<li>企画：<a href="https://bgm.tv/person/49145" target="_blank" rel="noopener noreffer">川崎由紀夫</a>、<a href="https://bgm.tv/person/3350" target="_blank" rel="noopener noreffer">夏目公一朗</a>、<a href="https://bgm.tv/person/50" target="_blank" rel="noopener noreffer">中村誠</a></li>
-<li>主题歌演出：<a href="https://bgm.tv/person/7469" target="_blank" rel="noopener noreffer">おおたか静流</a></li>
-<li>主题歌作词：<a href="https://bgm.tv/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
-<li>主题歌作曲：<a href="https://bgm.tv/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
-<li>主题歌编曲：<a href="https://bgm.tv/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
-<li>原画：<a href="https://bgm.tv/person/11359" target="_blank" rel="noopener noreffer">柳沼和良</a>、<a href="https://bgm.tv/person/12763" target="_blank" rel="noopener noreffer">矢向宏志</a></li>
-<li>摄影监督：<a href="https://bgm.tv/person/3122" target="_blank" rel="noopener noreffer">田村仁</a></li>
-<li>音乐：<a href="https://bgm.tv/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
-<li>脚本：<a href="https://bgm.tv/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
-<li>导演：<a href="https://bgm.tv/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
-<li>原作：<a href="https://bgm.tv/person/3565" target="_blank" rel="noopener noreffer">緑川ゆき</a></li>
-<li>动画制片人：<a href="https://bgm.tv/person/49339" target="_blank" rel="noopener noreffer">佐藤由美</a></li>
-<li>协力：<a href="https://bgm.tv/person/56079" target="_blank" rel="noopener noreffer">東京テアトル</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/63929" target="_blank" rel="noopener noreffer">石垣プロダクション</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/3329" target="_blank" rel="noopener noreffer">Brain&rsquo;s Base</a></li>
+<li>制片人：<a href="https://bgm.lat/person/41510" target="_blank" rel="noopener noreffer">三宅将典</a>、<a href="https://bgm.lat/person/49337" target="_blank" rel="noopener noreffer">菅原弘文</a>、<a href="https://bgm.lat/person/49336" target="_blank" rel="noopener noreffer">横山朱子</a></li>
+<li>执行制片人：<a href="https://bgm.lat/person/3131" target="_blank" rel="noopener noreffer">松下洋子</a></li>
+<li>音响监督：<a href="https://bgm.lat/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
+<li>製作：<a href="https://bgm.lat/person/588" target="_blank" rel="noopener noreffer">白泉社</a>、<a href="https://bgm.lat/person/722" target="_blank" rel="noopener noreffer">NAS</a>、<a href="https://bgm.lat/person/188" target="_blank" rel="noopener noreffer">テレビ東京</a>、<a href="https://bgm.lat/person/645" target="_blank" rel="noopener noreffer">Aniplex</a></li>
+<li>企画：<a href="https://bgm.lat/person/49145" target="_blank" rel="noopener noreffer">川崎由紀夫</a>、<a href="https://bgm.lat/person/3350" target="_blank" rel="noopener noreffer">夏目公一朗</a>、<a href="https://bgm.lat/person/50" target="_blank" rel="noopener noreffer">中村誠</a></li>
+<li>主题歌演出：<a href="https://bgm.lat/person/7469" target="_blank" rel="noopener noreffer">おおたか静流</a></li>
+<li>主题歌作词：<a href="https://bgm.lat/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
+<li>主题歌作曲：<a href="https://bgm.lat/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
+<li>主题歌编曲：<a href="https://bgm.lat/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
+<li>原画：<a href="https://bgm.lat/person/11359" target="_blank" rel="noopener noreffer">柳沼和良</a>、<a href="https://bgm.lat/person/12763" target="_blank" rel="noopener noreffer">矢向宏志</a></li>
+<li>摄影监督：<a href="https://bgm.lat/person/3122" target="_blank" rel="noopener noreffer">田村仁</a></li>
+<li>音乐：<a href="https://bgm.lat/person/1763" target="_blank" rel="noopener noreffer">吉森信</a></li>
+<li>脚本：<a href="https://bgm.lat/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
+<li>导演：<a href="https://bgm.lat/person/654" target="_blank" rel="noopener noreffer">大森貴弘</a></li>
+<li>原作：<a href="https://bgm.lat/person/3565" target="_blank" rel="noopener noreffer">緑川ゆき</a></li>
+<li>动画制片人：<a href="https://bgm.lat/person/49339" target="_blank" rel="noopener noreffer">佐藤由美</a></li>
+<li>协力：<a href="https://bgm.lat/person/56079" target="_blank" rel="noopener noreffer">東京テアトル</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/63929" target="_blank" rel="noopener noreffer">石垣プロダクション</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -202,22 +227,22 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/15895" target="_blank" rel="noopener noreffer">银</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/15895" target="_blank" rel="noopener noreffer">银</a></td>
 <td style="text-align:left">ギン</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5768" target="_blank" rel="noopener noreffer">内山昂輝</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5768" target="_blank" rel="noopener noreffer">内山昂輝</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/15896" target="_blank" rel="noopener noreffer">竹川萤</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/15896" target="_blank" rel="noopener noreffer">竹川萤</a></td>
 <td style="text-align:left">竹川蛍、竹川 蛍、たけかわほたる</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5745" target="_blank" rel="noopener noreffer">佐倉綾音</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5745" target="_blank" rel="noopener noreffer">佐倉綾音</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b1/c9/15895_crt_4FP4s.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/78/5c/15896_crt_46UUx.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/b1/c9/15895_crt_4FP4s.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/78/5c/15896_crt_46UUx.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -233,7 +258,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/12544" target="_blank" rel="noopener noreffer">萤火之森</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/12544" target="_blank" rel="noopener noreffer">萤火之森</a></td>
 <td style="text-align:left">2011-09-17</td>
 <td style="text-align:left">45m</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ep269127" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -289,8 +314,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/fate_zero/" class="prev" rel="prev" title="Fate/Zero"><i class="fas fa-angle-left fa-fw"></i>Fate/Zero</a>
-            <a href="/anime/carnival_phantasm/" class="next" rel="next" title="幻想嘉年华">幻想嘉年华<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/fate_zero/" class="prev" rel="prev" title="Fate/Zero"><i class="fas fa-angle-left fa-fw"></i>Fate/Zero</a><a href="/anime/carnival_phantasm/" class="next" rel="next" title="幻想嘉年华">幻想嘉年华<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

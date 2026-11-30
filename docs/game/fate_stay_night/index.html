@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg, https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/11/ba/60431_OTSsa.jpg?x=1"
         title="《Fate/stay night》是TYPE-MOON开发并最早于2004年1月30日在PC平台上发售的文字冒险游戏，也是TYPE-MOON公司商业化后初次亮相的作品，是Fate的系列作品之一。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -162,18 +187,18 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/935" target="_blank" rel="noopener noreffer">Fate/stay night</a></strong></u>，又名：FSN、命运守护夜、フェイト/ステイナイト</p>
+<p><u><strong><a href="https://bgm.lat/subject/935" target="_blank" rel="noopener noreffer">Fate/stay night</a></strong></u>，又名：FSN、命运守护夜、フェイト/ステイナイト</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《Fate/stay night》是TYPE-MOON开发并最早于2004年1月30日在PC平台上发售的文字冒险游戏，也是TYPE-MOON公司商业化后初次亮相的作品，是Fate的系列作品之一。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/696" target="_blank" rel="noopener noreffer">タツノコプロ</a>、<a href="https://bgm.tv/person/3059" target="_blank" rel="noopener noreffer">ufotable</a></li>
-<li>原画：<a href="https://bgm.tv/person/1467" target="_blank" rel="noopener noreffer">武内崇</a></li>
-<li>音乐：<a href="https://bgm.tv/person/30860" target="_blank" rel="noopener noreffer">石川敏</a>、<a href="https://bgm.tv/person/30859" target="_blank" rel="noopener noreffer">永田大祐</a>、<a href="https://bgm.tv/person/30856" target="_blank" rel="noopener noreffer">芳賀敬太</a></li>
-<li>剧本：<a href="https://bgm.tv/person/1466" target="_blank" rel="noopener noreffer">奈須きのこ</a></li>
-<li>发行：<a href="https://bgm.tv/person/3348" target="_blank" rel="noopener noreffer">ノーツ</a></li>
-<li>开发：<a href="https://bgm.tv/person/1465" target="_blank" rel="noopener noreffer">TYPE-MOON</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/696" target="_blank" rel="noopener noreffer">タツノコプロ</a>、<a href="https://bgm.lat/person/3059" target="_blank" rel="noopener noreffer">ufotable</a></li>
+<li>原画：<a href="https://bgm.lat/person/1467" target="_blank" rel="noopener noreffer">武内崇</a></li>
+<li>音乐：<a href="https://bgm.lat/person/30860" target="_blank" rel="noopener noreffer">石川敏</a>、<a href="https://bgm.lat/person/30859" target="_blank" rel="noopener noreffer">永田大祐</a>、<a href="https://bgm.lat/person/30856" target="_blank" rel="noopener noreffer">芳賀敬太</a></li>
+<li>剧本：<a href="https://bgm.lat/person/1466" target="_blank" rel="noopener noreffer">奈須きのこ</a></li>
+<li>发行：<a href="https://bgm.lat/person/3348" target="_blank" rel="noopener noreffer">ノーツ</a></li>
+<li>开发：<a href="https://bgm.lat/person/1465" target="_blank" rel="noopener noreffer">TYPE-MOON</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -189,64 +214,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/273" target="_blank" rel="noopener noreffer">阿尔托莉雅·潘德拉贡</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/273" target="_blank" rel="noopener noreffer">阿尔托莉雅·潘德拉贡</a></td>
 <td style="text-align:left">アルトリア・ペンドラゴン、Saber、呆毛王、吾王、青王、骑士王、棉被王、亚瑟王、蓝Saber、元祖Saber、Altria Pendragon、セイバー</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/740" target="_blank" rel="noopener noreffer">川澄綾子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/740" target="_blank" rel="noopener noreffer">川澄綾子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3214" target="_blank" rel="noopener noreffer">卫宫士郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3214" target="_blank" rel="noopener noreffer">卫宫士郎</a></td>
 <td style="text-align:left">衛宮士郎、衛宮 士郎、えみや しろう、Emiya Shirou</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3905" target="_blank" rel="noopener noreffer">野田順子</a>、<a href="https://bgm.tv/person/4578" target="_blank" rel="noopener noreffer">杉山紀彰</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3905" target="_blank" rel="noopener noreffer">野田順子</a>、<a href="https://bgm.lat/person/4578" target="_blank" rel="noopener noreffer">杉山紀彰</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3215" target="_blank" rel="noopener noreffer">间桐樱</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3215" target="_blank" rel="noopener noreffer">间桐樱</a></td>
 <td style="text-align:left">間桐桜、まとうさくら、Matou Sakura</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4471" target="_blank" rel="noopener noreffer">下屋則子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4471" target="_blank" rel="noopener noreffer">下屋則子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/10596" target="_blank" rel="noopener noreffer">远坂凛</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/10596" target="_blank" rel="noopener noreffer">远坂凛</a></td>
 <td style="text-align:left">遠坂凛、Rin Tohsaka、遠坂 凛、とおさか りん、Tohsaka Rin</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4263" target="_blank" rel="noopener noreffer">植田佳奈</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4263" target="_blank" rel="noopener noreffer">植田佳奈</a></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/1227" target="_blank" rel="noopener noreffer">吉尔伽美什</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/1227" target="_blank" rel="noopener noreffer">吉尔伽美什</a></td>
 <td style="text-align:left">ギルガメッシュ、Gilgamesh、金皮卡、金闪闪、金A、英雄王、AUO</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3868" target="_blank" rel="noopener noreffer">関智一</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3868" target="_blank" rel="noopener noreffer">関智一</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3216" target="_blank" rel="noopener noreffer">卫宫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3216" target="_blank" rel="noopener noreffer">卫宫</a></td>
 <td style="text-align:left">エミヤ、红茶，红A，阿茶，背影侠、英灵卫宫、Emiya、英霊エミヤ、Archer、Faker</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3864" target="_blank" rel="noopener noreffer">諏訪部順一</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3864" target="_blank" rel="noopener noreffer">諏訪部順一</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3217" target="_blank" rel="noopener noreffer">美狄亚</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3217" target="_blank" rel="noopener noreffer">美狄亚</a></td>
 <td style="text-align:left">メディア、Μήδεια、Medea、C妈</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/3873" target="_blank" rel="noopener noreffer">田中敦子</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/3873" target="_blank" rel="noopener noreffer">田中敦子</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/3218" target="_blank" rel="noopener noreffer">伊莉雅斯菲尔·冯·爱因兹贝伦</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/3218" target="_blank" rel="noopener noreffer">伊莉雅斯菲尔·冯·爱因兹贝伦</a></td>
 <td style="text-align:left">イリヤスフィール・フォン・アインツベルン、伊莉雅丝菲尔·冯·爱因兹贝伦、伊莉亚丝菲尔·冯·艾因兹贝伦、依莉雅苏菲尔·冯·爱因兹贝伦、伊莉雅、Illyasviel von Einzbern、イリヤ</td>
 <td style="text-align:left">女</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4402" target="_blank" rel="noopener noreffer">門脇舞以</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4402" target="_blank" rel="noopener noreffer">門脇舞以</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7d/58/273_crt_N99A0.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5a/ca/3214_crt_8GtBn.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cf/a0/3215_crt_DODOm.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/79/f0/10596_crt_J4h2w.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/db/ca/1227_crt_Dq9kZ.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/12/a1/3216_crt_OMAL4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fa/ec/3217_crt_m14ek.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4b/c1/3218_crt_uuwa4.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7d/58/273_crt_N99A0.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/5a/ca/3214_crt_8GtBn.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/cf/a0/3215_crt_DODOm.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/79/f0/10596_crt_J4h2w.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/db/ca/1227_crt_Dq9kZ.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/12/a1/3216_crt_OMAL4.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/fa/ec/3217_crt_m14ek.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/4b/c1/3218_crt_uuwa4.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -260,7 +285,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/935" target="_blank" rel="noopener noreffer">Fate/stay night</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/935" target="_blank" rel="noopener noreffer">Fate/stay night</a></td>
 <td style="text-align:left">2004-01-30</td>
 </tr>
 </tbody>
@@ -344,8 +369,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/game/the_legend_of_heroes/" class="prev" rel="prev" title="轨迹系列"><i class="fas fa-angle-left fa-fw"></i>轨迹系列</a>
-            <a href="/game/dota/" class="next" rel="next" title="DotA">DotA<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/game/the_legend_of_heroes/" class="prev" rel="prev" title="轨迹系列"><i class="fas fa-angle-left fa-fw"></i>轨迹系列</a><a href="/game/dota/" class="next" rel="next" title="DotA">DotA<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

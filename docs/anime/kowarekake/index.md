@@ -1,7 +1,7 @@
 # 快要坏掉的八音盒
 
 
-> <u>**[快要坏掉的八音盒](https://bgm.tv/subject/3806)**</u>，又名：こわれかけのオルゴール
+> <u>**[快要坏掉的八音盒](https://bgm.lat/subject/3806)**</u>，又名：こわれかけのオルゴール
 
 ## 简介
 
@@ -11,15 +11,15 @@
 西元2039年夏，以稍微远离都市的小镇为舞台。失去记忆的人形机器人和失去家人的主人公，以受过伤害的两个人濒临毁坏的虚幻时间为主题的一篇短小的而温馨的故事。
 
 **制作人员：**
-- 人物原案：[POP](https://bgm.tv/person/5851)
-- 导演：[川口敬一郎](https://bgm.tv/person/3086)
+- 人物原案：[POP](https://bgm.lat/person/5851)
+- 导演：[川口敬一郎](https://bgm.lat/person/3086)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [小花](https://bgm.tv/character/21058) | ふらわー、フラワー | 女 | [浅野真澄](https://bgm.tv/person/3841) |
-| 2 | [九路敬一郎](https://bgm.tv/character/21059) | ケイイチロウ | 男 | [柿原徹也](https://bgm.tv/person/4782) |
+| 1 | [小花](https://bgm.lat/character/21058) | ふらわー、フラワー | 女 | [浅野真澄](https://bgm.lat/person/3841) |
+| 2 | [九路敬一郎](https://bgm.lat/character/21059) | ケイイチロウ | 男 | [柿原徹也](https://bgm.lat/person/4782) |
 
 {{< slide "08/28/21058_crt_dn5yZ,f5/b4/21059_crt_C59ht" >}}
 
@@ -27,7 +27,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[快要坏掉的八音盒](https://bgm.tv/subject/3806)| 2009-12-29 | 1 | [bilibili](https://www.bilibili.com/video/BV1ib411H7zh)  |
+| 1 |[快要坏掉的八音盒](https://bgm.lat/subject/3806)| 2009-12-29 | 1 | [bilibili](https://www.bilibili.com/video/BV1ib411H7zh)  |
 
 
 

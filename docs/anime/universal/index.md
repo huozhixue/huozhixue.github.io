@@ -3,7 +3,7 @@
 > **本合集收录环球影业早期代表性的动画短片**
 ## 简介
 
-从 1930 [Spooks](https://bgm.tv/subject/535120) 到 1954 [我好冷](https://bgm.tv/subject/280548)。
+从 1930 [Spooks](https://bgm.lat/subject/535120) 到 1954 [我好冷](https://bgm.lat/subject/280548)。
 
 ## 系列
 

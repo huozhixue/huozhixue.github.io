@@ -142,6 +142,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -156,10 +181,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg, https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/b2/e4/37411_JoV5F.jpg?x=1"
         title="这部动画片讲述了发生在猫、狗杂交动物“猫狗”发生的故事。由于情况特殊，猫狗经常受到骚扰。如暴徒团伙Greaser Dogs、蓝色小老鼠及邻居温斯洛。
 
 尼克公司全球生产高级副总裁阿尔比·赫曲特说，动画片的创造者想通过这两个角色告诉孩子们“孩子们的加时比赛会造成两败俱伤”。
@@ -176,7 +201,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/37411" target="_blank" rel="noopener noreffer">猫狗</a></strong></u>，又名：Catdog、catdog</p>
+<p><u><strong><a href="https://bgm.lat/subject/37411" target="_blank" rel="noopener noreffer">猫狗</a></strong></u>，又名：Catdog、catdog</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>这部动画片讲述了发生在猫、狗杂交动物“猫狗”发生的故事。由于情况特殊，猫狗经常受到骚扰。如暴徒团伙Greaser Dogs、蓝色小老鼠及邻居温斯洛。</p>
@@ -184,7 +209,7 @@
 <p>动画片围绕拥有同一身体，性格不同但却是最好的朋友和兄弟的猫和狗展开。猫十分有教养，而狗爱闹、追逐垃圾车、追车、做很多猫不想参与的事情。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>动画制作：<a href="https://bgm.tv/person/64113" target="_blank" rel="noopener noreffer">Nickelodeon Animation Studio</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/64113" target="_blank" rel="noopener noreffer">Nickelodeon Animation Studio</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -200,7 +225,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/37411" target="_blank" rel="noopener noreffer">猫狗</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/37411" target="_blank" rel="noopener noreffer">猫狗</a></td>
 <td style="text-align:left">1998-04-04</td>
 <td style="text-align:left">68</td>
 <td style="text-align:left"><a href="https://www.acfun.cn/v/ac3371528_1" target="_blank" rel="noopener noreffer">acfun</a></td>
@@ -232,8 +257,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/cardcaptor_sakura/" class="prev" rel="prev" title="魔卡少女樱"><i class="fas fa-angle-left fa-fw"></i>魔卡少女樱</a>
-            <a href="/anime/yu_gi_oh/" class="next" rel="next" title="游戏王">游戏王<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/cardcaptor_sakura/" class="prev" rel="prev" title="魔卡少女樱"><i class="fas fa-angle-left fa-fw"></i>魔卡少女樱</a><a href="/anime/yu_gi_oh/" class="next" rel="next" title="游戏王">游戏王<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

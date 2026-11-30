@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -144,10 +169,10 @@
         </div><div class="featured-image"><img
         class="lazyload"
         src="/svg/loading.min.svg"
-        data-src="https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg"
-        data-srcset="https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg, https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg 1.5x, https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg 2x"
+        data-src="https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg?x=1"
+        data-srcset="https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg?x=1, https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg?x=1 1.5x, https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg?x=1 2x"
         data-sizes="auto"
-        alt="https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg"
+        alt="https://bgmimg.anibt.net/pic/cover/l/22/55/39270_wLwSV.jpg?x=1"
         title="信则灵。小男孩始终坚信圣诞老人的存在，但周围的大人和玩伴都认为这只是他天真的一厢情愿。圣诞前夕，小男孩终于因为他的坚持而得到了回报，睡梦中的他忽然感到屋子颤抖起来了，一列长长的火车停在了他的家门口。当他战战兢兢打开房门时，和蔼的列车长邀请他参加北极的圣诞派对。惴惴不安的克 劳斯踏上了火车，发现很多和他一样的小伙伴们。于是，兴奋不已的小男孩开始了他的北极狂欢之旅。" /></div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
                     <span>目录</span>
@@ -160,7 +185,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/39270" target="_blank" rel="noopener noreffer">极地特快</a></strong></u>，又名：The Polar Express、两极速递、北极特快车</p>
+<p><u><strong><a href="https://bgm.lat/subject/39270" target="_blank" rel="noopener noreffer">极地特快</a></strong></u>，又名：The Polar Express、两极速递、北极特快车</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>圣诞老人是圣诞节的象征，传说中的圣诞老人会在圣诞前夜驾着由驯鹿拉的雪橇，将礼物送到千家万户。然而，随着人类社会的不断进步，已经没有什么人再相信这个流传了很久的传说，没有人再相信圣诞老人的存在了。然而，小男孩克劳斯(乔什·哈切森配音)却不这么认为，尽管他的父母和周围的朋友都告诉他圣诞老人只不过是个虚构的人物，他本身根本就不存在，但克劳斯却坚持相信圣诞老人的存在，因此，克劳斯经常会遭到同伴的嘲笑，但他始终没有动摇他的信念。</p>
@@ -169,10 +194,10 @@
 <p>最终，火车到达了终点站北极，孩子们欢快地跳下火车，北极城的圣诞庆典正式开始了，所有人都沉浸在欢乐的气氛中。这时，一个圣诞老人走到克劳斯面前，和蔼地询问他需要什么礼物，克劳斯嗫嚅地说，他只想要驯鹿身上的一个小铃铛。克劳斯如愿以偿的得到了想要的礼物，但在回家的时候，他由于衣服的口袋坏了不小心弄丢了铃铛，他伤心极了。没想到第二天醒来，他发现小铃铛就完好无损地摆在圣诞树下。母亲看到后非常惊讶，不过她认为铃铛坏掉了。因为他发不出声响。然而克劳斯心里却非常清楚，他知道只有相信圣诞老人真的存在的人才能听到小铃铛清脆的响声。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>制片人：<a href="https://bgm.tv/person/63127" target="_blank" rel="noopener noreffer">Robert Zemeckis</a></li>
-<li>脚本：<a href="https://bgm.tv/person/63127" target="_blank" rel="noopener noreffer">Robert Zemeckis</a></li>
-<li>导演：<a href="https://bgm.tv/person/63127" target="_blank" rel="noopener noreffer">Robert Zemeckis</a></li>
-<li>音乐：<a href="https://bgm.tv/person/57820" target="_blank" rel="noopener noreffer">Alan Silvestri</a></li>
+<li>制片人：<a href="https://bgm.lat/person/63127" target="_blank" rel="noopener noreffer">Robert Zemeckis</a></li>
+<li>脚本：<a href="https://bgm.lat/person/63127" target="_blank" rel="noopener noreffer">Robert Zemeckis</a></li>
+<li>导演：<a href="https://bgm.lat/person/63127" target="_blank" rel="noopener noreffer">Robert Zemeckis</a></li>
+<li>音乐：<a href="https://bgm.lat/person/57820" target="_blank" rel="noopener noreffer">Alan Silvestri</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -188,7 +213,7 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/39270" target="_blank" rel="noopener noreffer">极地特快</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/39270" target="_blank" rel="noopener noreffer">极地特快</a></td>
 <td style="text-align:left">2004-11-10</td>
 <td style="text-align:left">1</td>
 <td style="text-align:left"><a href="https://www.keke1.app/play/176643-4-5047.html" target="_blank" rel="noopener noreffer">keke1</a></td>
@@ -220,8 +245,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/the_place_promised_in_our_early_days/" class="prev" rel="prev" title="云之彼端，约定的地方"><i class="fas fa-angle-left fa-fw"></i>云之彼端，约定的地方</a>
-            <a href="/anime/genshiken/" class="next" rel="next" title="现视研">现视研<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/the_place_promised_in_our_early_days/" class="prev" rel="prev" title="云之彼端，约定的地方"><i class="fas fa-angle-left fa-fw"></i>云之彼端，约定的地方</a><a href="/anime/genshiken/" class="next" rel="next" title="现视研">现视研<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

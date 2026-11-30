@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -290,8 +315,7 @@ collection.getRandom(); // getRandom 应该返回 1 或 2，两者的可能性�
         </section>
     </div>
 
-    <div class="post-nav"><a href="/leetcode/0382/" class="prev" rel="prev" title="0382：链表随机节点（★）"><i class="fas fa-angle-left fa-fw"></i>0382：链表随机节点（★）</a>
-            <a href="/leetcode/0380/" class="next" rel="next" title="0380：O(1) 时间插入、删除和获取随机元素（★）">0380：O(1) 时间插入、删除和获取随机元素（★）<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/leetcode/0382/" class="prev" rel="prev" title="0382：链表随机节点（★）"><i class="fas fa-angle-left fa-fw"></i>0382：链表随机节点（★）</a><a href="/leetcode/0380/" class="next" rel="next" title="0380：O(1) 时间插入、删除和获取随机元素（★）">0380：O(1) 时间插入、删除和获取随机元素（★）<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

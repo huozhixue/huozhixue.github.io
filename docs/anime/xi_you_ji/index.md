@@ -1,7 +1,7 @@
 # 西游记
 
 
-> <u>**[西游记](https://bgm.tv/subject/37396)**</u>
+> <u>**[西游记](https://bgm.lat/subject/37396)**</u>
 
 ## 简介
 
@@ -10,17 +10,17 @@
 动画片对一些主要人物的造型都很有自己的特点，孙悟空不但保持了原著的优点，而且更具有儿童的天真气质。情节的略微改动，也基本上符合故事的发展与人物的思想。例如在流沙河擒拿沙和尚的一集中，加上了沙和尚抢走了猪八戒的小包裹，小包裹中写给高老庄高小姐的情书，这不但使沙和尚知道了他们正是要等待的、从东土去西天取经的和尚，使得他和猪八戒的再一次交战有了喜剧性的效果，也很好地反映了猪八戒的不能脱俗的感情，真是妙笔生花。动画片也没有把唐僧画成只会挨抓，等妖精摆布的窝囊废，在与黄风怪斗争时，唐僧还配合了孙悟空，哄骗引出了黄风怪说出能降他怪风的灵吉菩萨来。
 
 **制作人员：**
-- 脚本：[凌纾](https://bgm.tv/person/22269)
-- 美术设计：[耿少波](https://bgm.tv/person/59725)
-- 动画制作：[辉煌动画](https://bgm.tv/person/7428)、[央视动漫集团](https://bgm.tv/person/10526)
-- 制片人：[方润南](https://bgm.tv/person/22258)、[周凤英](https://bgm.tv/person/64943)
-- 主题歌作曲：[肖白](https://bgm.tv/person/63877)
-- 配音监督：[程玉珠](https://bgm.tv/person/39806)
-- 主题歌作词：[张藜](https://bgm.tv/person/63876)
-- 总导演：[方润南](https://bgm.tv/person/22258)
-- 导演：[陈家奇](https://bgm.tv/person/10527)
-- 原画：[母一辉](https://bgm.tv/person/52867)
-- 分镜：[刘左锋](https://bgm.tv/person/65134)
+- 脚本：[凌纾](https://bgm.lat/person/22269)
+- 美术设计：[耿少波](https://bgm.lat/person/59725)
+- 动画制作：[辉煌动画](https://bgm.lat/person/7428)、[央视动漫集团](https://bgm.lat/person/10526)
+- 制片人：[方润南](https://bgm.lat/person/22258)、[周凤英](https://bgm.lat/person/64943)
+- 主题歌作曲：[肖白](https://bgm.lat/person/63877)
+- 配音监督：[程玉珠](https://bgm.lat/person/39806)
+- 主题歌作词：[张藜](https://bgm.lat/person/63876)
+- 总导演：[方润南](https://bgm.lat/person/22258)
+- 导演：[陈家奇](https://bgm.lat/person/10527)
+- 原画：[母一辉](https://bgm.lat/person/52867)
+- 分镜：[刘左锋](https://bgm.lat/person/65134)
 
 
 
@@ -28,7 +28,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[西游记](https://bgm.tv/subject/37396)| 1999-07-23 | 52 | [bilibili](https://www.bilibili.com/video/BV1pg411d7Ln/) |
+| 1 |[西游记](https://bgm.lat/subject/37396)| 1999-07-23 | 52 | [bilibili](https://www.bilibili.com/video/BV1pg411d7Ln/) |
 
 
 

@@ -1,7 +1,7 @@
 # 小神仙和小仙女
 
 
-> <u>**[小神仙和小仙女](https://bgm.tv/subject/63280)**</u>
+> <u>**[小神仙和小仙女](https://bgm.lat/subject/63280)**</u>
 
 ## 简介
 
@@ -17,6 +17,6 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[小神仙和小仙女](https://bgm.tv/subject/63280)| 1998-01-01 | 104 | [bilibili](https://www.bilibili.com/video/BV12W411u7B) |
+| 1 |[小神仙和小仙女](https://bgm.lat/subject/63280)| 1998-01-01 | 104 | [bilibili](https://www.bilibili.com/video/BV12W411u7B) |
 
 

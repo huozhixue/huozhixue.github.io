@@ -1,7 +1,7 @@
 # 星之梦
 
 
-> <u>**[星之梦](https://bgm.tv/subject/176518)**</u>，又名：planetarian～ちいさなほしのゆめ～、プラネタリアン
+> <u>**[星之梦](https://bgm.lat/subject/176518)**</u>，又名：planetarian～ちいさなほしのゆめ～、プラネタリアン
 
 ## 简介
 
@@ -16,32 +16,32 @@
 奇迹就这样发生了……
 
 **制作人员：**
-- 主题歌作词：[宮沢賢治](https://bgm.tv/person/2307)、[丘野塔也](https://bgm.tv/person/7551)、[魁](https://bgm.tv/person/6969)
-- 主题歌作曲：[宮沢賢治](https://bgm.tv/person/2307)、[どんまる](https://bgm.tv/person/15411)、[竹下智博](https://bgm.tv/person/17421)
-- 音响监督：[津田尚克](https://bgm.tv/person/9095)、[山口貴之](https://bgm.tv/person/11893)
-- 音效：[小山恭正](https://bgm.tv/person/19185)
-- 主题歌演出：[Ceui](https://bgm.tv/person/6141)、[MELL](https://bgm.tv/person/6405)、[佐咲紗花](https://bgm.tv/person/6996)
-- 主题歌编曲：[森藤晶司](https://bgm.tv/person/13230)、[戸越まごめ](https://bgm.tv/person/1914)、[竹下智博](https://bgm.tv/person/17421)
-- 机械设定：[海老川兼武](https://bgm.tv/person/9236)
-- 美术监督：[竹田悠介](https://bgm.tv/person/6157)
-- 人物原案：[駒都えーじ](https://bgm.tv/person/1489)
-- 音乐：[竹下智博](https://bgm.tv/person/17421)、[折戸伸治](https://bgm.tv/person/1915)、[どんまる](https://bgm.tv/person/15411)
-- 脚本：[ヤスカワショウゴ](https://bgm.tv/person/10229)、[津田尚克](https://bgm.tv/person/9095)
-- 原作：[Key](https://bgm.tv/person/47)
-- 动画制作：[david production](https://bgm.tv/person/6331)
-- 友情協力：[VISUAL ARTS](https://bgm.tv/person/2401)
-- 3DCG：[グラフィニカ](https://bgm.tv/person/12436)
-- 分镜：[津田尚克](https://bgm.tv/person/9095)
-- 摄影：[旭プロダクション](https://bgm.tv/person/6065)
-- 特效：[旭プロダクション](https://bgm.tv/person/6065)
-- 导演：[津田尚克](https://bgm.tv/person/9095)
+- 主题歌作词：[宮沢賢治](https://bgm.lat/person/2307)、[丘野塔也](https://bgm.lat/person/7551)、[魁](https://bgm.lat/person/6969)
+- 主题歌作曲：[宮沢賢治](https://bgm.lat/person/2307)、[どんまる](https://bgm.lat/person/15411)、[竹下智博](https://bgm.lat/person/17421)
+- 音响监督：[津田尚克](https://bgm.lat/person/9095)、[山口貴之](https://bgm.lat/person/11893)
+- 音效：[小山恭正](https://bgm.lat/person/19185)
+- 主题歌演出：[Ceui](https://bgm.lat/person/6141)、[MELL](https://bgm.lat/person/6405)、[佐咲紗花](https://bgm.lat/person/6996)
+- 主题歌编曲：[森藤晶司](https://bgm.lat/person/13230)、[戸越まごめ](https://bgm.lat/person/1914)、[竹下智博](https://bgm.lat/person/17421)
+- 机械设定：[海老川兼武](https://bgm.lat/person/9236)
+- 美术监督：[竹田悠介](https://bgm.lat/person/6157)
+- 人物原案：[駒都えーじ](https://bgm.lat/person/1489)
+- 音乐：[竹下智博](https://bgm.lat/person/17421)、[折戸伸治](https://bgm.lat/person/1915)、[どんまる](https://bgm.lat/person/15411)
+- 脚本：[ヤスカワショウゴ](https://bgm.lat/person/10229)、[津田尚克](https://bgm.lat/person/9095)
+- 原作：[Key](https://bgm.lat/person/47)
+- 动画制作：[david production](https://bgm.lat/person/6331)
+- 友情協力：[VISUAL ARTS](https://bgm.lat/person/2401)
+- 3DCG：[グラフィニカ](https://bgm.lat/person/12436)
+- 分镜：[津田尚克](https://bgm.lat/person/9095)
+- 摄影：[旭プロダクション](https://bgm.lat/person/6065)
+- 特效：[旭プロダクション](https://bgm.lat/person/6065)
+- 导演：[津田尚克](https://bgm.lat/person/9095)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [星野梦美](https://bgm.tv/character/12280) | ほしのゆめみ、ほしのゆめみ、Hoshino yumemi | 女 | [すずきけいこ](https://bgm.tv/person/6275) |
-| 2 | [废墟猎人](https://bgm.tv/character/40550) | 屑屋、星の人、くずや、Kuzuya | 男 | [小野大輔](https://bgm.tv/person/4456) |
+| 1 | [星野梦美](https://bgm.lat/character/12280) | ほしのゆめみ、ほしのゆめみ、Hoshino yumemi | 女 | [すずきけいこ](https://bgm.lat/person/6275) |
+| 2 | [废墟猎人](https://bgm.lat/character/40550) | 屑屋、星の人、くずや、Kuzuya | 男 | [小野大輔](https://bgm.lat/person/4456) |
 
 {{< slide "6e/d8/12280_crt_0jj8a,8e/7f/40550_crt_7J89J" >}}
 
@@ -49,9 +49,9 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[星之梦](https://bgm.tv/subject/176518)| 2016-07-07 | 5 | [bilibili](https://www.bilibili.com/bangumi/play/ep90842)  |
-| 2 |[星之梦～星之人～](https://bgm.tv/subject/178884)| 2016-09-03 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep102180)  |
-| 3 |[星之梦～雪圏球～](https://bgm.tv/subject/295090)| 2021-08-25 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep415972)  |
+| 1 |[星之梦](https://bgm.lat/subject/176518)| 2016-07-07 | 5 | [bilibili](https://www.bilibili.com/bangumi/play/ep90842)  |
+| 2 |[星之梦～星之人～](https://bgm.lat/subject/178884)| 2016-09-03 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep102180)  |
+| 3 |[星之梦～雪圏球～](https://bgm.lat/subject/295090)| 2021-08-25 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep415972)  |
 
 ## 配乐
 

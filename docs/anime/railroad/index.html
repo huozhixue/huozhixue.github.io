@@ -142,6 +142,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -177,7 +202,7 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/19208" target="_blank" rel="noopener noreffer">银河铁道之夜</a></strong></u>，又名：銀河鉄道の夜</p>
+<p><u><strong><a href="https://bgm.lat/subject/19208" target="_blank" rel="noopener noreffer">银河铁道之夜</a></strong></u>，又名：銀河鉄道の夜</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>主人公乔万尼是一个贫困家庭的孩子，他要靠努力打工来养活被疾病困扰的妈妈。他的好朋友康佩内拉家境富裕，家中有很多书籍，他常常无私地邀请穷苦的乔万尼去他家一起阅读。有一天上自然科学课，老师拿出了银河的图片让同学们回答，当乔万尼被点到的时候，他明知答案，因为曾经在康佩内拉家一起在书上读过，但他却自卑担心答错而不敢回答，最终被一些同学耻笑。而为了保全乔万尼的面子，康佩内拉也故意对老师提出的问题沉默不答，而被老师和同学误以为连他这样的好学生也不懂。</p>
@@ -187,17 +212,17 @@
 <p>这时候，乔万尼醒过来了。他到城里头，发现众人聚集在桥头上，才发现原来之前贾奈利不小心从船上掉到河里去，而康佩内拉跳进河里救他。结果贾奈利被安全地救了上来，而康佩内拉却不幸再也没有浮出水面。原来所谓的“银河铁道”，是带领死者灵魂回归天国的哀伤列车……</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>分镜：<a href="https://bgm.tv/person/26459" target="_blank" rel="noopener noreffer">前田康成</a>、<a href="https://bgm.tv/person/1300" target="_blank" rel="noopener noreffer">杉井ギサブロー</a>、<a href="https://bgm.tv/person/66" target="_blank" rel="noopener noreffer">真下耕一</a></li>
-<li>导演：<a href="https://bgm.tv/person/1300" target="_blank" rel="noopener noreffer">杉井ギサブロー</a></li>
-<li>原作：<a href="https://bgm.tv/person/2307" target="_blank" rel="noopener noreffer">宮沢賢治</a></li>
-<li>制片人：<a href="https://bgm.tv/person/930" target="_blank" rel="noopener noreffer">田代敦巳</a>、<a href="https://bgm.tv/person/23945" target="_blank" rel="noopener noreffer">原正人</a></li>
-<li>音响：<a href="https://bgm.tv/person/930" target="_blank" rel="noopener noreffer">田代敦巳</a></li>
-<li>製作：<a href="https://bgm.tv/person/11505" target="_blank" rel="noopener noreffer">角川映画</a>、<a href="https://bgm.tv/person/627" target="_blank" rel="noopener noreffer">テレビ朝日</a>、<a href="https://bgm.tv/person/50842" target="_blank" rel="noopener noreffer">朝日新聞社</a></li>
-<li>音乐：<a href="https://bgm.tv/person/11506" target="_blank" rel="noopener noreffer">細野晴臣</a></li>
-<li>原画：<a href="https://bgm.tv/person/11680" target="_blank" rel="noopener noreffer">二木真希子</a></li>
-<li>背景美术：<a href="https://bgm.tv/person/11891" target="_blank" rel="noopener noreffer">スタジオじゃっく</a></li>
-<li>联合导演：<a href="https://bgm.tv/person/3247" target="_blank" rel="noopener noreffer">前田庸生</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/484" target="_blank" rel="noopener noreffer">グループ・タック</a></li>
+<li>分镜：<a href="https://bgm.lat/person/26459" target="_blank" rel="noopener noreffer">前田康成</a>、<a href="https://bgm.lat/person/1300" target="_blank" rel="noopener noreffer">杉井ギサブロー</a>、<a href="https://bgm.lat/person/66" target="_blank" rel="noopener noreffer">真下耕一</a></li>
+<li>导演：<a href="https://bgm.lat/person/1300" target="_blank" rel="noopener noreffer">杉井ギサブロー</a></li>
+<li>原作：<a href="https://bgm.lat/person/2307" target="_blank" rel="noopener noreffer">宮沢賢治</a></li>
+<li>制片人：<a href="https://bgm.lat/person/930" target="_blank" rel="noopener noreffer">田代敦巳</a>、<a href="https://bgm.lat/person/23945" target="_blank" rel="noopener noreffer">原正人</a></li>
+<li>音响：<a href="https://bgm.lat/person/930" target="_blank" rel="noopener noreffer">田代敦巳</a></li>
+<li>製作：<a href="https://bgm.lat/person/11505" target="_blank" rel="noopener noreffer">角川映画</a>、<a href="https://bgm.lat/person/627" target="_blank" rel="noopener noreffer">テレビ朝日</a>、<a href="https://bgm.lat/person/50842" target="_blank" rel="noopener noreffer">朝日新聞社</a></li>
+<li>音乐：<a href="https://bgm.lat/person/11506" target="_blank" rel="noopener noreffer">細野晴臣</a></li>
+<li>原画：<a href="https://bgm.lat/person/11680" target="_blank" rel="noopener noreffer">二木真希子</a></li>
+<li>背景美术：<a href="https://bgm.lat/person/11891" target="_blank" rel="noopener noreffer">スタジオじゃっく</a></li>
+<li>联合导演：<a href="https://bgm.lat/person/3247" target="_blank" rel="noopener noreffer">前田庸生</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/484" target="_blank" rel="noopener noreffer">グループ・タック</a></li>
 </ul>
 <h2 id="系列">系列</h2>
 <table>
@@ -213,14 +238,14 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/19208" target="_blank" rel="noopener noreffer">银河铁道之夜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/19208" target="_blank" rel="noopener noreffer">银河铁道之夜</a></td>
 <td style="text-align:left">1985-07-13</td>
 <td style="text-align:left">01:47:58</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss3041" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/25400" target="_blank" rel="noopener noreffer">银河铁道之夜</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/25400" target="_blank" rel="noopener noreffer">银河铁道之夜</a></td>
 <td style="text-align:left">2006-06-17</td>
 <td style="text-align:left">48:21</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss3053" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -276,8 +301,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/tenshi_no_tamago/" class="prev" rel="prev" title="天使之卵"><i class="fas fa-angle-left fa-fw"></i>天使之卵</a>
-            <a href="/anime/nausicaa_of_the_valley_of_the_wind/" class="next" rel="next" title="风之谷">风之谷<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/tenshi_no_tamago/" class="prev" rel="prev" title="天使之卵"><i class="fas fa-angle-left fa-fw"></i>天使之卵</a><a href="/anime/nausicaa_of_the_valley_of_the_wind/" class="next" rel="next" title="风之谷">风之谷<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

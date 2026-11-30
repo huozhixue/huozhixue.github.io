@@ -1,7 +1,7 @@
 # 古剑系列
 
 
-> <u>**[古剑奇谭 琴心剑魄今何在](https://bgm.tv/subject/3870)**</u>，又名：古剑奇谭、Gujian
+> <u>**[古剑奇谭 琴心剑魄今何在](https://bgm.lat/subject/3870)**</u>，又名：古剑奇谭、Gujian
 
 ## 简介
 
@@ -15,27 +15,27 @@
 天上人间，命途交错，看似遥不可及的终点，等待百里屠苏的又将是何种离奇的命运？
 
 **制作人员：**
-- 程序：[董广浩](https://bgm.tv/person/40553)
-- 人物设定：[寸身言](https://bgm.tv/person/16345)
-- 音乐：[周志華](https://bgm.tv/person/16344)、[駱集益](https://bgm.tv/person/16343)
-- 制作总指挥：[邵芸](https://bgm.tv/person/37940)
-- 剧本：[邵芸](https://bgm.tv/person/37940)
-- 发行：[网元圣唐](https://bgm.tv/person/8650)
-- 遊戲設計師：[邵芸](https://bgm.tv/person/37940)
-- 开发：[上海烛龙](https://bgm.tv/person/9301)
+- 程序：[董广浩](https://bgm.lat/person/40553)
+- 人物设定：[寸身言](https://bgm.lat/person/16345)
+- 音乐：[周志華](https://bgm.lat/person/16344)、[駱集益](https://bgm.lat/person/16343)
+- 制作总指挥：[邵芸](https://bgm.lat/person/37940)
+- 剧本：[邵芸](https://bgm.lat/person/37940)
+- 发行：[网元圣唐](https://bgm.lat/person/8650)
+- 遊戲設計師：[邵芸](https://bgm.lat/person/37940)
+- 开发：[上海烛龙](https://bgm.lat/person/9301)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [百里屠苏](https://bgm.tv/character/10549) | 韩云溪、苏苏 | 男 | [陈家恒](https://bgm.tv/person/38518) |
-| 2 | [风晴雪](https://bgm.tv/character/10551) |  | 女 | [朱雀橙](https://bgm.tv/person/18670) |
-| 3 | [襄铃](https://bgm.tv/character/10552) |  | 女 | [阎萌萌](https://bgm.tv/person/7282) |
-| 4 | [方兰生](https://bgm.tv/character/10553) |  | 男 |  |
-| 5 | [红玉](https://bgm.tv/character/10555) |  | 女 |  |
-| 6 | [尹千觞](https://bgm.tv/character/10556) | 风广陌 | 男 | [陆揆](https://bgm.tv/person/7284) |
-| 7 | [欧阳少恭](https://bgm.tv/character/26001) |  | 男 | [彭尧](https://bgm.tv/person/29647) |
-| 8 | [陵越](https://bgm.tv/character/10558) | 大师兄 | 男 | [边江](https://bgm.tv/person/7281) |
+| 1 | [百里屠苏](https://bgm.lat/character/10549) | 韩云溪、苏苏 | 男 | [陈家恒](https://bgm.lat/person/38518) |
+| 2 | [风晴雪](https://bgm.lat/character/10551) |  | 女 | [朱雀橙](https://bgm.lat/person/18670) |
+| 3 | [襄铃](https://bgm.lat/character/10552) |  | 女 | [阎萌萌](https://bgm.lat/person/7282) |
+| 4 | [方兰生](https://bgm.lat/character/10553) |  | 男 |  |
+| 5 | [红玉](https://bgm.lat/character/10555) |  | 女 |  |
+| 6 | [尹千觞](https://bgm.lat/character/10556) | 风广陌 | 男 | [陆揆](https://bgm.lat/person/7284) |
+| 7 | [欧阳少恭](https://bgm.lat/character/26001) |  | 男 | [彭尧](https://bgm.lat/person/29647) |
+| 8 | [陵越](https://bgm.lat/character/10558) | 大师兄 | 男 | [边江](https://bgm.lat/person/7281) |
 
 {{< slide "ba/9e/10549_crt_Plw3Y,96/6e/10551_crt_2j3UX,16/9f/10552_crt_oJCev,a7/4b/10553_crt_1011O,07/5d/10555_crt_rRUfl,e6/22/10556_crt_pz8h6,95/df/26001_crt_NVWWz,43/5a/10558_crt_Abc9h" >}}
 
@@ -43,9 +43,9 @@
 
 |     |   系列名   |   发行时间  |
 |:---   |:------  |:----      |
-| 1 | [古剑奇谭 琴心剑魄今何在](http://bgm.tv/subject/3870) | 2010-07-10 |
-| 2 | [古剑奇谭二 永夜初晗凝碧天](http://bgm.tv/subject/59079) | 2013-08-18 |
-| 3 | [古剑奇谭三 梦付千秋星垂野](http://bgm.tv/subject/237159) | 2018-11-23 |
+| 1 | [古剑奇谭 琴心剑魄今何在](https://bgm.lat/subject/3870) | 2010-07-10 |
+| 2 | [古剑奇谭二 永夜初晗凝碧天](https://bgm.lat/subject/59079) | 2013-08-18 |
+| 3 | [古剑奇谭三 梦付千秋星垂野](https://bgm.lat/subject/237159) | 2018-11-23 |
 
 ## 配乐
 

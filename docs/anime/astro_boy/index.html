@@ -130,6 +130,31 @@
                 
                 
                 window.meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r';
+                
+                
+                (function () {
+                    const nativeFetch = window.fetch.bind(window);
+                    window.fetch = function (input, init) {
+                        const url = typeof input === 'string' ? input : (input && input.url) || '';
+                        if (!url.includes('api.i-meto.com/meting/api') || !url.includes('type=album')) {
+                            return nativeFetch(input, init);
+                        }
+                        return nativeFetch(input, init).then(response => response.json().then(data => {
+                            if (Array.isArray(data)) {
+                                data.forEach(track => {
+                                    const m = String(track.url || '').match(/[?&]id=(\d+)/);
+                                    if (m) {
+                                        track.url = 'https://api.injahow.cn/meting/?server=netease&type=url&id=' + m[1] + '&r=' + Math.random();
+                                    }
+                                });
+                            }
+                            return new Response(JSON.stringify(data), {
+                                status: response.status,
+                                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+                            });
+                        }));
+                    };
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
@@ -161,23 +186,23 @@
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
-<p><u><strong><a href="https://bgm.tv/subject/28287" target="_blank" rel="noopener noreffer">铁臂阿童木</a></strong></u>，又名：鉄腕アトム、鉄腕アトム (1980)、小戰士、Astro Boy (1980)</p>
+<p><u><strong><a href="https://bgm.lat/subject/28287" target="_blank" rel="noopener noreffer">铁臂阿童木</a></strong></u>，又名：鉄腕アトム、鉄腕アトム (1980)、小戰士、Astro Boy (1980)</p>
 </blockquote>
 <h2 id="简介">简介</h2>
 <p>《铁臂阿童木》是日本漫画界一代宗師手塚治虫的首部長篇连载作品。故事講述少年仿生人阿童木在未來21世紀裏為了人類的福祉而活躍。日本電視網在1980年重新繪製了同劇彩色版，共52集。1980年代中臺灣、香港均有播放了此版本《小戰士》。同年12月中國中央電視台引進黑白版播放，成為最早引進中國大陸的日本動畫作品之一，播出後廣受歡迎。</p>
 <p><strong>制作人员：</strong></p>
 <ul>
-<li>音乐：<a href="https://bgm.tv/person/1253" target="_blank" rel="noopener noreffer">三枝成彰</a></li>
-<li>演出：<a href="https://bgm.tv/person/742" target="_blank" rel="noopener noreffer">安濃高志</a>、<a href="https://bgm.tv/person/1110" target="_blank" rel="noopener noreffer">森田浩光</a>、<a href="https://bgm.tv/person/1318" target="_blank" rel="noopener noreffer">手塚治虫</a>、<a href="https://bgm.tv/person/1684" target="_blank" rel="noopener noreffer">出崎哲</a>、<a href="https://bgm.tv/person/1483" target="_blank" rel="noopener noreffer">石黒昇</a>、<a href="https://bgm.tv/person/31" target="_blank" rel="noopener noreffer">秋山勝仁</a></li>
-<li>分镜：<a href="https://bgm.tv/person/639" target="_blank" rel="noopener noreffer">高橋良輔</a>、<a href="https://bgm.tv/person/742" target="_blank" rel="noopener noreffer">安濃高志</a>、<a href="https://bgm.tv/person/2047" target="_blank" rel="noopener noreffer">樋口雅一</a>、<a href="https://bgm.tv/person/1684" target="_blank" rel="noopener noreffer">出崎哲</a>、<a href="https://bgm.tv/person/1457" target="_blank" rel="noopener noreffer">神田武幸</a>、<a href="https://bgm.tv/person/1318" target="_blank" rel="noopener noreffer">手塚治虫</a>、<a href="https://bgm.tv/person/1483" target="_blank" rel="noopener noreffer">石黒昇</a>、<a href="https://bgm.tv/person/1110" target="_blank" rel="noopener noreffer">森田浩光</a></li>
-<li>製作：<a href="https://bgm.tv/person/492" target="_blank" rel="noopener noreffer">日本テレビ</a></li>
-<li>脚本：<a href="https://bgm.tv/person/639" target="_blank" rel="noopener noreffer">高橋良輔</a></li>
-<li>导演：<a href="https://bgm.tv/person/1483" target="_blank" rel="noopener noreffer">石黒昇</a></li>
-<li>原作：<a href="https://bgm.tv/person/1318" target="_blank" rel="noopener noreffer">手塚治虫</a></li>
-<li>原画：<a href="https://bgm.tv/person/1567" target="_blank" rel="noopener noreffer">湖川友謙</a>、<a href="https://bgm.tv/person/32997" target="_blank" rel="noopener noreffer">栫裕</a></li>
-<li>补间动画：<a href="https://bgm.tv/person/32997" target="_blank" rel="noopener noreffer">栫裕</a></li>
-<li>动画制作：<a href="https://bgm.tv/person/2842" target="_blank" rel="noopener noreffer">手塚プロダクション</a></li>
-<li>美术监督：<a href="https://bgm.tv/person/1404" target="_blank" rel="noopener noreffer">石津節子</a></li>
+<li>音乐：<a href="https://bgm.lat/person/1253" target="_blank" rel="noopener noreffer">三枝成彰</a></li>
+<li>演出：<a href="https://bgm.lat/person/742" target="_blank" rel="noopener noreffer">安濃高志</a>、<a href="https://bgm.lat/person/1110" target="_blank" rel="noopener noreffer">森田浩光</a>、<a href="https://bgm.lat/person/1318" target="_blank" rel="noopener noreffer">手塚治虫</a>、<a href="https://bgm.lat/person/1684" target="_blank" rel="noopener noreffer">出崎哲</a>、<a href="https://bgm.lat/person/1483" target="_blank" rel="noopener noreffer">石黒昇</a>、<a href="https://bgm.lat/person/31" target="_blank" rel="noopener noreffer">秋山勝仁</a></li>
+<li>分镜：<a href="https://bgm.lat/person/639" target="_blank" rel="noopener noreffer">高橋良輔</a>、<a href="https://bgm.lat/person/742" target="_blank" rel="noopener noreffer">安濃高志</a>、<a href="https://bgm.lat/person/2047" target="_blank" rel="noopener noreffer">樋口雅一</a>、<a href="https://bgm.lat/person/1684" target="_blank" rel="noopener noreffer">出崎哲</a>、<a href="https://bgm.lat/person/1457" target="_blank" rel="noopener noreffer">神田武幸</a>、<a href="https://bgm.lat/person/1318" target="_blank" rel="noopener noreffer">手塚治虫</a>、<a href="https://bgm.lat/person/1483" target="_blank" rel="noopener noreffer">石黒昇</a>、<a href="https://bgm.lat/person/1110" target="_blank" rel="noopener noreffer">森田浩光</a></li>
+<li>製作：<a href="https://bgm.lat/person/492" target="_blank" rel="noopener noreffer">日本テレビ</a></li>
+<li>脚本：<a href="https://bgm.lat/person/639" target="_blank" rel="noopener noreffer">高橋良輔</a></li>
+<li>导演：<a href="https://bgm.lat/person/1483" target="_blank" rel="noopener noreffer">石黒昇</a></li>
+<li>原作：<a href="https://bgm.lat/person/1318" target="_blank" rel="noopener noreffer">手塚治虫</a></li>
+<li>原画：<a href="https://bgm.lat/person/1567" target="_blank" rel="noopener noreffer">湖川友謙</a>、<a href="https://bgm.lat/person/32997" target="_blank" rel="noopener noreffer">栫裕</a></li>
+<li>补间动画：<a href="https://bgm.lat/person/32997" target="_blank" rel="noopener noreffer">栫裕</a></li>
+<li>动画制作：<a href="https://bgm.lat/person/2842" target="_blank" rel="noopener noreffer">手塚プロダクション</a></li>
+<li>美术监督：<a href="https://bgm.lat/person/1404" target="_blank" rel="noopener noreffer">石津節子</a></li>
 </ul>
 <h2 id="角色">角色</h2>
 <table>
@@ -193,64 +218,64 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/14494" target="_blank" rel="noopener noreffer">阿童木</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/14494" target="_blank" rel="noopener noreffer">阿童木</a></td>
 <td style="text-align:left">アトム、小金剛、Atom</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/34550" target="_blank" rel="noopener noreffer">清水マリ</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/34550" target="_blank" rel="noopener noreffer">清水マリ</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/26713" target="_blank" rel="noopener noreffer">胡子老爹</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/26713" target="_blank" rel="noopener noreffer">胡子老爹</a></td>
 <td style="text-align:left">ヒゲオヤジ、ばん しゅんさく、鬍子老爹、伴俊作、伴俊作</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5592" target="_blank" rel="noopener noreffer">熊倉一雄</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5592" target="_blank" rel="noopener noreffer">熊倉一雄</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/77266" target="_blank" rel="noopener noreffer">洛克</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/77266" target="_blank" rel="noopener noreffer">洛克</a></td>
 <td style="text-align:left">ロック・ホーム、ロック、トーマス・ウォータマン、ガノモス、星野マモル、バッサニオ、間久部緑郎（キャラクター）、间久部绿郎</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/5347" target="_blank" rel="noopener noreffer">水島裕</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/5347" target="_blank" rel="noopener noreffer">水島裕</a></td>
 </tr>
 <tr>
 <td style="text-align:left">4</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/132684" target="_blank" rel="noopener noreffer">乌兰</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/132684" target="_blank" rel="noopener noreffer">乌兰</a></td>
 <td style="text-align:left">ウラン、Uran</td>
 <td style="text-align:left"></td>
 <td style="text-align:left"></td>
 </tr>
 <tr>
 <td style="text-align:left">5</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/140611" target="_blank" rel="noopener noreffer">御茶水博士</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/140611" target="_blank" rel="noopener noreffer">御茶水博士</a></td>
 <td style="text-align:left">お茶の水博士</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4567" target="_blank" rel="noopener noreffer">勝田久</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4567" target="_blank" rel="noopener noreffer">勝田久</a></td>
 </tr>
 <tr>
 <td style="text-align:left">6</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/140612" target="_blank" rel="noopener noreffer">天马博士</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/140612" target="_blank" rel="noopener noreffer">天马博士</a></td>
 <td style="text-align:left">天馬博士</td>
 <td style="text-align:left"></td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4050" target="_blank" rel="noopener noreffer">大木民夫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4050" target="_blank" rel="noopener noreffer">大木民夫</a></td>
 </tr>
 <tr>
 <td style="text-align:left">7</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/140916" target="_blank" rel="noopener noreffer">田鹫</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/140916" target="_blank" rel="noopener noreffer">田鹫</a></td>
 <td style="text-align:left">田鷲、田鷲警部、たわし</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4128" target="_blank" rel="noopener noreffer">永井一郎</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4128" target="_blank" rel="noopener noreffer">永井一郎</a></td>
 </tr>
 <tr>
 <td style="text-align:left">8</td>
-<td style="text-align:left"><a href="https://bgm.tv/character/140917" target="_blank" rel="noopener noreffer">中村</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/character/140917" target="_blank" rel="noopener noreffer">中村</a></td>
 <td style="text-align:left">中村課長、中村警部、なかむら</td>
 <td style="text-align:left">男</td>
-<td style="text-align:left"><a href="https://bgm.tv/person/4370" target="_blank" rel="noopener noreffer">屋良有作</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/person/4370" target="_blank" rel="noopener noreffer">屋良有作</a></td>
 </tr>
 </tbody>
 </table>
 <div class="flexslider">
-  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ea/68/14494_crt_b7H8w.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d2/c1/26713_crt_5nA52.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/80/83/77266_crt_Es4iF.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d3/b9/132684_crt_y4BB2.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/87/87/140611_crt_X7LH3.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7b/be/140612_crt_5pPPs.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7a/2c/140916_crt_JvPxM.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/54/34/140917_crt_ifzzx.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
+  <ul class="slides"><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/ea/68/14494_crt_b7H8w.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d2/c1/26713_crt_5nA52.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/80/83/77266_crt_Es4iF.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/d3/b9/132684_crt_y4BB2.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/87/87/140611_crt_X7LH3.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7b/be/140612_crt_5pPPs.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/7a/2c/140916_crt_JvPxM.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li><li><img class="lazyload" data-src="https://bgmimg.anibt.net/pic/crt/l/54/34/140917_crt_ifzzx.jpg?x=1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" /></li></ul>
 </div>
 <h2 id="系列">系列</h2>
 <table>
@@ -266,21 +291,21 @@
 <tbody>
 <tr>
 <td style="text-align:left">1</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/28287" target="_blank" rel="noopener noreffer">铁臂阿童木</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/28287" target="_blank" rel="noopener noreffer">铁臂阿童木</a></td>
 <td style="text-align:left">1980-10-01</td>
 <td style="text-align:left">52</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss2449" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">2</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/28288" target="_blank" rel="noopener noreffer">铁臂阿童木</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/28288" target="_blank" rel="noopener noreffer">铁臂阿童木</a></td>
 <td style="text-align:left">2003-04-06</td>
 <td style="text-align:left">50</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss2450" target="_blank" rel="noopener noreffer">bilibili</a></td>
 </tr>
 <tr>
 <td style="text-align:left">3</td>
-<td style="text-align:left"><a href="https://bgm.tv/subject/184059" target="_blank" rel="noopener noreffer">阿童木起源</a></td>
+<td style="text-align:left"><a href="https://bgm.lat/subject/184059" target="_blank" rel="noopener noreffer">阿童木起源</a></td>
 <td style="text-align:left">2017-04-15</td>
 <td style="text-align:left">12</td>
 <td style="text-align:left"><a href="https://www.bilibili.com/bangumi/play/ss5979" target="_blank" rel="noopener noreffer">bilibili</a></td>
@@ -312,8 +337,7 @@
         </section>
     </div>
 
-    <div class="post-nav"><a href="/anime/tian_shu/" class="prev" rel="prev" title="天书奇谭"><i class="fas fa-angle-left fa-fw"></i>天书奇谭</a>
-            <a href="/anime/a_fan_ti/" class="next" rel="next" title="阿凡提的故事">阿凡提的故事<i class="fas fa-angle-right fa-fw"></i></a></div>
+    <div class="post-nav"><a href="/anime/tian_shu/" class="prev" rel="prev" title="天书奇谭"><i class="fas fa-angle-left fa-fw"></i>天书奇谭</a><a href="/anime/a_fan_ti/" class="next" rel="next" title="阿凡提的故事">阿凡提的故事<i class="fas fa-angle-right fa-fw"></i></a></div>
 </div>
 </article></div>
             </main><footer class="footer">

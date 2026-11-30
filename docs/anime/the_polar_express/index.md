@@ -1,7 +1,7 @@
 # 极地特快
 
 
-> <u>**[极地特快](https://bgm.tv/subject/39270)**</u>，又名：The Polar Express、两极速递、北极特快车
+> <u>**[极地特快](https://bgm.lat/subject/39270)**</u>，又名：The Polar Express、两极速递、北极特快车
 
 ## 简介
 
@@ -14,10 +14,10 @@
 最终，火车到达了终点站北极，孩子们欢快地跳下火车，北极城的圣诞庆典正式开始了，所有人都沉浸在欢乐的气氛中。这时，一个圣诞老人走到克劳斯面前，和蔼地询问他需要什么礼物，克劳斯嗫嚅地说，他只想要驯鹿身上的一个小铃铛。克劳斯如愿以偿的得到了想要的礼物，但在回家的时候，他由于衣服的口袋坏了不小心弄丢了铃铛，他伤心极了。没想到第二天醒来，他发现小铃铛就完好无损地摆在圣诞树下。母亲看到后非常惊讶，不过她认为铃铛坏掉了。因为他发不出声响。然而克劳斯心里却非常清楚，他知道只有相信圣诞老人真的存在的人才能听到小铃铛清脆的响声。
 
 **制作人员：**
-- 制片人：[Robert Zemeckis](https://bgm.tv/person/63127)
-- 脚本：[Robert Zemeckis](https://bgm.tv/person/63127)
-- 导演：[Robert Zemeckis](https://bgm.tv/person/63127)
-- 音乐：[Alan Silvestri](https://bgm.tv/person/57820)
+- 制片人：[Robert Zemeckis](https://bgm.lat/person/63127)
+- 脚本：[Robert Zemeckis](https://bgm.lat/person/63127)
+- 导演：[Robert Zemeckis](https://bgm.lat/person/63127)
+- 音乐：[Alan Silvestri](https://bgm.lat/person/57820)
 
 
 
@@ -25,7 +25,7 @@
 
 |     | 系列名  | 首播时间       | 话数/时长 | 观看地址                                                   |
 | :-- | :--- | :--------- | :---- | :----------------------------------------------------- |
-| 1   |[极地特快](https://bgm.tv/subject/39270)| 2004-11-10 | 1     | [keke1](https://www.keke1.app/play/176643-4-5047.html) |
+| 1   |[极地特快](https://bgm.lat/subject/39270)| 2004-11-10 | 1     | [keke1](https://www.keke1.app/play/176643-4-5047.html) |
 
 
 
