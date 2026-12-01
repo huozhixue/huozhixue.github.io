@@ -1209,6 +1209,65 @@ $(function(){
 })
 
  /*pjax starts*/
+// 大栏目页首次 pjax 请求要下载整个 HTML，鼠标悬停时提前预热浏览器缓存。
+// jquery-pjax 实际请求的是带 _pjax=.container 的 URL，预取地址必须一致才能命中。
+const pjaxPrefetchPaths = ['/anime/', '/posts/', '/game/', '/leetcode/', '/contest/'];
+const prefetchedPjaxUrls = new Set();
+function prefetchPjaxUrl(href) {
+    if (!href || href.charAt(0) === '#') { return; }
+    let url;
+    try { url = new URL(href, window.location.href); } catch (e) { return; }
+    if (url.origin !== window.location.origin) { return; }
+    if (!pjaxPrefetchPaths.some(path => url.pathname === path)) { return; }
+    url.searchParams.set('_pjax', '.container');
+    const key = url.href;
+    if (prefetchedPjaxUrls.has(key)) { return; }
+    prefetchedPjaxUrls.add(key);
+    const link = document.createElement('link');
+    link.rel = 'prefetch';
+    link.as = 'document';
+    link.href = key;
+    document.head.appendChild(link);
+}
+document.addEventListener('mouseenter', function(event) {
+    const target = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+    if (target) { prefetchPjaxUrl(target.getAttribute('href')); }
+}, true);
+document.addEventListener('focusin', function(event) {
+    const target = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+    if (target) { prefetchPjaxUrl(target.getAttribute('href')); }
+}, true);
+
+// pjax 等待期间给一条顶部进度条，避免页面看起来“点了没反应”。
+let pjaxProgressTimer = null;
+let pjaxProgressHideTimer = null;
+function showPjaxProgress() {
+    window.clearTimeout(pjaxProgressHideTimer);
+    let bar = document.getElementById('pjax-progress');
+    if (!bar) {
+        bar = document.createElement('div');
+        bar.id = 'pjax-progress';
+        document.body.appendChild(bar);
+    }
+    bar.classList.remove('done');
+    bar.style.transition = 'none';
+    bar.style.width = '0%';
+    void bar.offsetWidth;
+    bar.style.transition = '';
+    bar.style.width = '70%';
+    pjaxProgressTimer = window.setTimeout(completePjaxProgress, 12000);
+}
+function completePjaxProgress() {
+    window.clearTimeout(pjaxProgressTimer);
+    const bar = document.getElementById('pjax-progress');
+    if (!bar) { return; }
+    bar.style.width = '100%';
+    bar.classList.add('done');
+    pjaxProgressHideTimer = window.setTimeout(() => { bar.remove(); }, 300);
+}
+$(document).on('pjax:send', showPjaxProgress);
+$(document).on('pjax:end', completePjaxProgress);
+
 // 回到顶部/评论按钮以及所有 # 锚点都是页内跳转，不能交给 pjax 处理，
 // 否则点击「回到顶部」会被当成一次导航：URL 变成 /#top、容器被替换，
 // 标签筛选组件随之重建导致点击失效。页内滚动交给主题自带的 SmoothScroll。
