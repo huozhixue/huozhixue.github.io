@@ -411,7 +411,7 @@ class Theme {
             autosearch.on('autocomplete:selected', (_event, suggestion, _dataset, _context) => {
                 for (let event of this.clickMaskEventSet) event();
                 document.body.classList.remove('blur');
-				$.pjax({url: suggestion.uri, container: '.container', fragment: '.container', timeout: 8000});
+				$.pjax({url: suggestion.uri, container: '.container', fragment: '.container', timeout: 15000});
 				window.config.data = {}; window.config.media={};
 				this.init2();
             });
@@ -1238,6 +1238,30 @@ document.addEventListener('focusin', function(event) {
     if (target) { prefetchPjaxUrl(target.getAttribute('href')); }
 }, true);
 
+// 页面空闲时提前预热栏目页缓存，覆盖手机端没有 hover 的场景。
+// 只预取白名单里的大栏目，且跳过当前页面，避免刚进页就白下载一遍。
+let idlePrefetchScheduled = false;
+function scheduleIdlePrefetch() {
+    if (idlePrefetchScheduled) { return; }
+    idlePrefetchScheduled = true;
+    const run = () => {
+        pjaxPrefetchPaths.forEach(path => {
+            if (path !== window.location.pathname) { prefetchPjaxUrl(path); }
+        });
+    };
+    // 首屏资源优先：等加载完成再延迟一小段时间
+    const start = () => {
+        if (window.requestIdleCallback) {
+            window.requestIdleCallback(run, {timeout: 5000});
+        } else {
+            window.setTimeout(run, 800);
+        }
+    };
+    if (document.readyState === 'complete') { window.setTimeout(start, 1200); }
+    else { window.addEventListener('load', () => window.setTimeout(start, 1200), {once: true}); }
+}
+scheduleIdlePrefetch();
+
 // pjax 等待期间给一条顶部进度条，避免页面看起来“点了没反应”。
 let pjaxProgressTimer = null;
 let pjaxProgressHideTimer = null;
@@ -1271,7 +1295,7 @@ $(document).on('pjax:end', completePjaxProgress);
 // 回到顶部/评论按钮以及所有 # 锚点都是页内跳转，不能交给 pjax 处理，
 // 否则点击「回到顶部」会被当成一次导航：URL 变成 /#top、容器被替换，
 // 标签筛选组件随之重建导致点击失效。页内滚动交给主题自带的 SmoothScroll。
-$(document).pjax('a[target!=_blank]:not([href^="#"])', '.container', {fragment: '.container',timeout: 8000});
+$(document).pjax('a[target!=_blank]:not([href^="#"])', '.container', {fragment: '.container',timeout: 15000});
 // 404 时 pjax 默认整页回退；这里拦下来，改用 pjax 打开统一提示页，保留无刷新体验。
 $(document).on('pjax:error', function(event, xhr, textStatus, errorThrown, options) {
     if (!xhr || xhr.status !== 404 || textStatus === 'abort') { return; }
@@ -1285,7 +1309,7 @@ $(document).on('pjax:error', function(event, xhr, textStatus, errorThrown, optio
         container: '.container',
         fragment: '.container',
         replace: true,
-        timeout: 8000
+        timeout: 15000
     });
 });
 // 不监听 ready：首次加载已由上面的 $(function) 调用 init()，再监听会重复初始化。
