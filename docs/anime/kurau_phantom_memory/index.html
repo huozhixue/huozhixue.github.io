@@ -176,6 +176,29 @@
                         }));
                     };
                 })();
+
+                
+                
+                
+                (function () {
+                    function collapse() {
+                        var host = document.querySelector('meting-js[fixed="true"]');
+                        if (!host) { return false; }
+                        var lrcWrap = host.querySelector('.aplayer-lrc');
+                        var lrcBtn = host.querySelector('.aplayer-icon-lrc');
+                        if (!lrcWrap || !lrcBtn) { return false; }
+                        if (lrcWrap.dataset.lrcCollapsed === '1') { return true; }
+                        lrcWrap.dataset.lrcCollapsed = '1';
+                        lrcWrap.classList.add('aplayer-lrc-hide');
+                        lrcBtn.classList.add('aplayer-icon-lrc-inactivity');
+                        return true;
+                    }
+                    if (collapse()) { return; }
+                    var obs = new MutationObserver(function () {
+                        if (collapse()) { obs.disconnect(); }
+                    });
+                    obs.observe(document.body, {childList: true, subtree: true});
+                })();
             </script>
             <meting-js auto="https://music.163.com/#/playlist?id=13910351276" fixed="true" order="random" list-max-height="263px"></meting-js>
             <main class="main">
