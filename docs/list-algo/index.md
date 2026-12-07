@@ -82,6 +82,11 @@
 |     | [cf2276e](https://codeforces.com/problemset/problem/2276/E) | 区间加等差 |
 ## #2 搜索
 
+| 难度  | 题目                                                        | 关键词 |
+| :-- | :-------------------------------------------------------- | :-- |
+|     | [ac145137f](https://ac.nowcoder.com/acm/contest/145137/F) | 预处理 |
+
+
 ## #3 dp
 
 
