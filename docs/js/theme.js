@@ -1316,6 +1316,35 @@ $(document).on('pjax:error', function(event, xhr, textStatus, errorThrown, optio
 $(document).on('pjax:end', function() {
     document.body.classList.toggle('page-link-not-found', !!document.getElementById('content-404'));
     const theme = new Theme(); theme.init2();
-})
-$(document).on('pjax:click', function() {if (currentTheme && currentTheme.closeSearch) {currentTheme.closeSearch();} window.config.data = {}; window.config.media={};})
+});
+$(document).on('pjax:click', function() {if (currentTheme && currentTheme.closeSearch) {currentTheme.closeSearch();} window.config.data = {}; window.config.media={};});
 /*pjax ends*/
+
+/* bgmimg 封面加载失败重试兜底
+ * bgmimg.anibt.net 会把 403 响应缓存 30 天，固定查询参数一旦被污染就永久失败。
+ * 模板里已改用「构建日期版本号」作为初始参数；这里再兜底：任何该域名的图片
+ * 加载失败时，换一个带随机数的全新参数重试，绕过被污染的缓存键。
+ * 图片 error 事件不冒泡，必须用捕获阶段监听。*.anibt.net 之外的图不处理。
+ */
+(function () {
+    const MAX_RETRY = 2;
+    function retry(img) {
+        // 取真正发起请求的地址：lazyload 加载后 src 即为实际 URL
+        let url = img.currentSrc || img.src || img.getAttribute('data-src') || '';
+        if (!url || url.indexOf('bgmimg.anibt.net') === -1) { return; }
+        let tries = parseInt(img.getAttribute('data-bgm-retry') || '0', 10);
+        if (isNaN(tries)) { tries = 0; }
+        if (tries >= MAX_RETRY) { return; }
+        img.setAttribute('data-bgm-retry', String(tries + 1));
+        // 去掉旧查询串（含被污染的版本号），换一个全新随机键
+        const base = url.split('?')[0];
+        const fresh = base + '?r=' + Date.now() + '_' + Math.floor(Math.random() * 1e6);
+        // lazyload 场景同步更新 data-src，避免其再次用旧地址覆盖
+        if (img.hasAttribute('data-src')) { img.setAttribute('data-src', fresh); }
+        img.src = fresh;
+    }
+    document.addEventListener('error', function (e) {
+        const t = e.target;
+        if (t && t.tagName === 'IMG') { retry(t); }
+    }, true);
+})();
