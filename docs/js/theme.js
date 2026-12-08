@@ -1223,6 +1223,10 @@ function prefetchPjaxUrl(href) {
     const key = url.href;
     if (prefetchedPjaxUrls.has(key)) { return; }
     prefetchedPjaxUrls.add(key);
+    // 重新预热时先摘掉同 URL 的旧 link，避免 head 累积，也让过期缓存能被重新请求
+    document.querySelectorAll('link[rel="prefetch"]').forEach(function(old) {
+        if (old.href === key) { old.remove(); }
+    });
     const link = document.createElement('link');
     link.rel = 'prefetch';
     link.as = 'document';
@@ -1316,6 +1320,10 @@ $(document).on('pjax:error', function(event, xhr, textStatus, errorThrown, optio
 $(document).on('pjax:end', function() {
     document.body.classList.toggle('page-link-not-found', !!document.getElementById('content-404'));
     const theme = new Theme(); theme.init2();
+    // pjax 不重跑脚本，这里手动重新预热栏目页，避免缓存过期后点击退化成整段下载
+    idlePrefetchScheduled = false;
+    prefetchedPjaxUrls.clear();
+    scheduleIdlePrefetch();
 });
 $(document).on('pjax:click', function() {if (currentTheme && currentTheme.closeSearch) {currentTheme.closeSearch();} window.config.data = {}; window.config.media={};});
 /*pjax ends*/
