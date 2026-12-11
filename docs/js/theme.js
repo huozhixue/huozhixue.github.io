@@ -1336,6 +1336,23 @@ $(document).on('pjax:click', function() {if (currentTheme && currentTheme.closeS
  */
 (function () {
     const MAX_RETRY = 2;
+    // 把单个 URL 换成全新随机键；同一个 nonce 供 src 与 srcset 复用，保持一致
+    function freshUrl(url, nonce) {
+        return url.split('?')[0] + '?r=' + nonce;
+    }
+    // srcset 是「url 描述符, url 描述符」列表，逐个候选只换 bgmimg 的 URL，保留描述符
+    function freshSrcset(value, nonce) {
+        if (!value || value.indexOf('bgmimg.anibt.net') === -1) { return value; }
+        return value.split(',').map(function (part) {
+            const item = part.trim();
+            if (!item) { return part; }
+            const sp = item.indexOf(' ');
+            const u = sp === -1 ? item : item.slice(0, sp);
+            const desc = sp === -1 ? '' : item.slice(sp);
+            if (u.indexOf('bgmimg.anibt.net') === -1) { return part; }
+            return freshUrl(u, nonce) + desc;
+        }).join(', ');
+    }
     function retry(img) {
         // 取真正发起请求的地址：lazyload 加载后 src 即为实际 URL
         let url = img.currentSrc || img.src || img.getAttribute('data-src') || '';
@@ -1344,11 +1361,12 @@ $(document).on('pjax:click', function() {if (currentTheme && currentTheme.closeS
         if (isNaN(tries)) { tries = 0; }
         if (tries >= MAX_RETRY) { return; }
         img.setAttribute('data-bgm-retry', String(tries + 1));
-        // 去掉旧查询串（含被污染的版本号），换一个全新随机键
-        const base = url.split('?')[0];
-        const fresh = base + '?r=' + Date.now() + '_' + Math.floor(Math.random() * 1e6);
-        // lazyload 场景同步更新 data-src，避免其再次用旧地址覆盖
+        const nonce = Date.now() + '_' + Math.floor(Math.random() * 1e6);
+        const fresh = freshUrl(url, nonce);
+        // 同步更新 lazysizes 的候选属性：srcset 优先级高于 src，只改 src 会被忽略
         if (img.hasAttribute('data-src')) { img.setAttribute('data-src', fresh); }
+        if (img.hasAttribute('data-srcset')) { img.setAttribute('data-srcset', freshSrcset(img.getAttribute('data-srcset'), nonce)); }
+        if (img.hasAttribute('srcset')) { img.setAttribute('srcset', freshSrcset(img.getAttribute('srcset'), nonce)); }
         img.src = fresh;
     }
     document.addEventListener('error', function (e) {
