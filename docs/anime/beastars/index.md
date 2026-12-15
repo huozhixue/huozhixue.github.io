@@ -1,7 +1,7 @@
 # 动物狂想曲
 
 
-> <u>**[动物狂想曲](https://bgm.lat/subject/273843)**</u>，又名：BEASTARS、ビースターズ、野兽巨星
+> <u>**[动物狂想曲](https://agm.lat/subject/273843)**</u>，又名：BEASTARS、ビースターズ、野兽巨星
 
 ## 简介
 
@@ -15,43 +15,43 @@
 他真正遇到的事物，那是他自身的本能——
 
 **制作人员：**
-- 3DCG：[田中哲郎](https://bgm.lat/person/35052)
-- 主题歌演出：[ALI](https://bgm.lat/person/35940)、[YURiKA](https://bgm.lat/person/27329)
-- 主题歌作曲：[ALI](https://bgm.lat/person/35940)、[神前暁](https://bgm.lat/person/3287)、[高橋邦幸](https://bgm.lat/person/14464)、[広川恵一](https://bgm.lat/person/14063)
-- 主题歌编曲：[ALI](https://bgm.lat/person/35940)、[神前暁](https://bgm.lat/person/3287)、[高橋邦幸](https://bgm.lat/person/14464)、[広川恵一](https://bgm.lat/person/14063)
-- 摄影监督：[蔡伯崙](https://bgm.lat/person/35396)
-- 作画监督：[大津直](https://bgm.lat/person/35394)
-- 人物设定：[大津直](https://bgm.lat/person/35394)
-- 音乐：[神前暁](https://bgm.lat/person/3287)
-- 演出：[久野遥子](https://bgm.lat/person/29136)、[松見真一](https://bgm.lat/person/26863)、[則座誠](https://bgm.lat/person/3121)、[山本健介](https://bgm.lat/person/13678)
-- 分镜：[松見真一](https://bgm.lat/person/26863)、[武藤健司](https://bgm.lat/person/26865)、[京極尚彦](https://bgm.lat/person/13081)、[荒川眞嗣](https://bgm.lat/person/1798)、[石井俊匡](https://bgm.lat/person/21139)
-- 导演：[松見真一](https://bgm.lat/person/26863)
-- 原作：[板垣巴留](https://bgm.lat/person/27943)
-- 插入歌演出：[Chica](https://bgm.lat/person/41582)
-- 主题歌作词：[唐沢美帆](https://bgm.lat/person/11243)
-- OP・ED 分镜：[三皷梨菜](https://bgm.lat/person/37476)
-- 色彩设计：[橋本賢](https://bgm.lat/person/2073)
-- 製作：[國枝信吾](https://bgm.lat/person/42669)
-- 动画制作：[オレンジ](https://bgm.lat/person/14325)
-- CG 导演：[井野元英二](https://bgm.lat/person/3556)、[清宮慎吾](https://bgm.lat/person/37480)
-- 美术设计：[岩澤美翠](https://bgm.lat/person/37404)
-- 音乐制作：[東宝ミュージック](https://bgm.lat/person/412)
-- 原画：[朱世傑](https://bgm.lat/person/52034)
-- 分镜构图：[朱世傑](https://bgm.lat/person/52034)
-- 总制片：[高瀬透子](https://bgm.lat/person/54884)
+- 3DCG：[田中哲郎](https://agm.lat/person/35052)
+- 主题歌演出：[ALI](https://agm.lat/person/35940)、[YURiKA](https://agm.lat/person/27329)
+- 主题歌作曲：[ALI](https://agm.lat/person/35940)、[神前暁](https://agm.lat/person/3287)、[高橋邦幸](https://agm.lat/person/14464)、[広川恵一](https://agm.lat/person/14063)
+- 主题歌编曲：[ALI](https://agm.lat/person/35940)、[神前暁](https://agm.lat/person/3287)、[高橋邦幸](https://agm.lat/person/14464)、[広川恵一](https://agm.lat/person/14063)
+- 摄影监督：[蔡伯崙](https://agm.lat/person/35396)
+- 作画监督：[大津直](https://agm.lat/person/35394)
+- 人物设定：[大津直](https://agm.lat/person/35394)
+- 音乐：[神前暁](https://agm.lat/person/3287)
+- 演出：[久野遥子](https://agm.lat/person/29136)、[松見真一](https://agm.lat/person/26863)、[則座誠](https://agm.lat/person/3121)、[山本健介](https://agm.lat/person/13678)
+- 分镜：[松見真一](https://agm.lat/person/26863)、[武藤健司](https://agm.lat/person/26865)、[京極尚彦](https://agm.lat/person/13081)、[荒川眞嗣](https://agm.lat/person/1798)、[石井俊匡](https://agm.lat/person/21139)
+- 导演：[松見真一](https://agm.lat/person/26863)
+- 原作：[板垣巴留](https://agm.lat/person/27943)
+- 插入歌演出：[Chica](https://agm.lat/person/41582)
+- 主题歌作词：[唐沢美帆](https://agm.lat/person/11243)
+- OP・ED 分镜：[三皷梨菜](https://agm.lat/person/37476)
+- 色彩设计：[橋本賢](https://agm.lat/person/2073)
+- 製作：[國枝信吾](https://agm.lat/person/42669)
+- 动画制作：[オレンジ](https://agm.lat/person/14325)
+- CG 导演：[井野元英二](https://agm.lat/person/3556)、[清宮慎吾](https://agm.lat/person/37480)
+- 美术设计：[岩澤美翠](https://agm.lat/person/37404)
+- 音乐制作：[東宝ミュージック](https://agm.lat/person/412)
+- 原画：[朱世傑](https://agm.lat/person/52034)
+- 分镜构图：[朱世傑](https://agm.lat/person/52034)
+- 总制片：[高瀬透子](https://agm.lat/person/54884)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [雷格西](https://bgm.lat/character/70786) | レゴシ | ♂ | [小林親弘](https://bgm.lat/person/31823) |
-| 2 | [春](https://bgm.lat/character/70787) | ハル、哈鲁 | ♀ | [千本木彩花](https://bgm.lat/person/10838) |
-| 3 | [路易](https://bgm.lat/character/71200) | ルイ | ♂ | [小野友樹](https://bgm.lat/person/4976) |
-| 4 | [茱诺](https://bgm.lat/character/71201) | ジュノ | ♀ | [種﨑敦美](https://bgm.lat/person/7575) |
-| 5 | [杰克](https://bgm.lat/character/71202) | ジャック | ♂ | [榎木淳弥](https://bgm.lat/person/16353) |
-| 6 | [米古诺](https://bgm.lat/character/71203) | ミグノ | ♂ | [内田雄馬](https://bgm.lat/person/15390) |
-| 7 | [克洛](https://bgm.lat/character/71204) | コロ | ♂ | [大塚剛央](https://bgm.lat/person/32681) |
-| 8 | [德拉姆](https://bgm.lat/character/71205) | ダラム | ♂ | [小林直人](https://bgm.lat/person/7606) |
+| 1 | [雷格西](https://agm.lat/character/70786) | レゴシ | ♂ | [小林親弘](https://agm.lat/person/31823) |
+| 2 | [春](https://agm.lat/character/70787) | ハル、哈鲁 | ♀ | [千本木彩花](https://agm.lat/person/10838) |
+| 3 | [路易](https://agm.lat/character/71200) | ルイ | ♂ | [小野友樹](https://agm.lat/person/4976) |
+| 4 | [茱诺](https://agm.lat/character/71201) | ジュノ | ♀ | [種﨑敦美](https://agm.lat/person/7575) |
+| 5 | [杰克](https://agm.lat/character/71202) | ジャック | ♂ | [榎木淳弥](https://agm.lat/person/16353) |
+| 6 | [米古诺](https://agm.lat/character/71203) | ミグノ | ♂ | [内田雄馬](https://agm.lat/person/15390) |
+| 7 | [克洛](https://agm.lat/character/71204) | コロ | ♂ | [大塚剛央](https://agm.lat/person/32681) |
+| 8 | [德拉姆](https://agm.lat/character/71205) | ダラム | ♂ | [小林直人](https://agm.lat/person/7606) |
 
 {{< slide "7a/45/70786_crt_5u5GC,a6/31/70787_crt_MPLTu,29/69/71200_crt_2aRQg,5e/5b/71201_crt_BWjR1,20/65/71202_crt_S79q0,2d/04/71203_crt_BoCG7,0d/a6/71204_crt_7RKu1,1c/65/71205_crt_rp62V" >}}
 
@@ -59,8 +59,8 @@
 
 |     | 系列名                 | 首播时间       | 话数/时长 | 观看地址                                                       |
 |:----|:--------------------|:-----------|:------|:-----------------------------------------------------------|
-| 1   |[动物狂想曲](https://bgm.lat/subject/273843)| 2019-10-09 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ep285054) |
-| 2   |[BEASTARS 2nd Season](https://bgm.lat/subject/297224)| 2021-01-06 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss36131)  |
+| 1   |[动物狂想曲](https://agm.lat/subject/273843)| 2019-10-09 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ep285054) |
+| 2   |[BEASTARS 2nd Season](https://agm.lat/subject/297224)| 2021-01-06 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss36131)  |
 
 ## MAD
 

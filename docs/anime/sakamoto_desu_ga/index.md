@@ -1,7 +1,7 @@
 # 在下坂本，有何贵干？
 
 
-> <u>**[在下坂本，有何贵干？](https://bgm.lat/subject/165829)**</u>，又名：坂本ですが？、我叫坂本我最屌
+> <u>**[在下坂本，有何贵干？](https://agm.lat/subject/165829)**</u>，又名：坂本ですが？、我叫坂本我最屌
 
 ## 简介
 
@@ -15,39 +15,39 @@
 这样炫酷的他，一举手一投足都摄人心魄。
 
 **制作人员：**
-- 制片人：[浦崎宣光](https://bgm.lat/person/13569)、[菊島憲文](https://bgm.lat/person/35942)
-- 音响监督：[高松信司](https://bgm.lat/person/1280)
-- 製作：[日本ナレーション演技研究所](https://bgm.lat/person/43103)、[TBS](https://bgm.lat/person/27)、[KADOKAWA](https://bgm.lat/person/19306)
-- 剪辑：[松原理恵](https://bgm.lat/person/8906)
-- 背景美术：[スタジオじゃっく](https://bgm.lat/person/11891)
-- 第二原画：[松尾優希](https://bgm.lat/person/44845)、[澁川大祐](https://bgm.lat/person/35538)
-- 动画检查：[澁川大祐](https://bgm.lat/person/35538)
-- 原画：[杉田柊](https://bgm.lat/person/27816)、[石井明治](https://bgm.lat/person/241)、[高橋しんや](https://bgm.lat/person/455)
-- 作画监督：[森本浩文](https://bgm.lat/person/20171)、[石井明治](https://bgm.lat/person/241)、[安田祥子](https://bgm.lat/person/26264)
-- 总作画监督：[中嶋敦子](https://bgm.lat/person/276)
-- 分镜：[高松信司](https://bgm.lat/person/1280)、[稲垣隆行](https://bgm.lat/person/1983)、[城所聖明](https://bgm.lat/person/15283)、[川崎逸朗](https://bgm.lat/person/893)
-- 人物设定：[中嶋敦子](https://bgm.lat/person/276)
-- 音乐：[福田裕彦](https://bgm.lat/person/10672)
-- 脚本：[高松信司](https://bgm.lat/person/1280)
-- 演出：[赤城博昭](https://bgm.lat/person/20175)
-- 原作：[佐野菜見](https://bgm.lat/person/9739)
-- 动画制作：[スタジオディーン](https://bgm.lat/person/181)
-- 导演：[高松信司](https://bgm.lat/person/1280)
-- 音乐制作：[キングレコード](https://bgm.lat/person/264)
-- 补间动画：[澁川大祐](https://bgm.lat/person/35538)
+- 制片人：[浦崎宣光](https://agm.lat/person/13569)、[菊島憲文](https://agm.lat/person/35942)
+- 音响监督：[高松信司](https://agm.lat/person/1280)
+- 製作：[日本ナレーション演技研究所](https://agm.lat/person/43103)、[TBS](https://agm.lat/person/27)、[KADOKAWA](https://agm.lat/person/19306)
+- 剪辑：[松原理恵](https://agm.lat/person/8906)
+- 背景美术：[スタジオじゃっく](https://agm.lat/person/11891)
+- 第二原画：[松尾優希](https://agm.lat/person/44845)、[澁川大祐](https://agm.lat/person/35538)
+- 动画检查：[澁川大祐](https://agm.lat/person/35538)
+- 原画：[杉田柊](https://agm.lat/person/27816)、[石井明治](https://agm.lat/person/241)、[高橋しんや](https://agm.lat/person/455)
+- 作画监督：[森本浩文](https://agm.lat/person/20171)、[石井明治](https://agm.lat/person/241)、[安田祥子](https://agm.lat/person/26264)
+- 总作画监督：[中嶋敦子](https://agm.lat/person/276)
+- 分镜：[高松信司](https://agm.lat/person/1280)、[稲垣隆行](https://agm.lat/person/1983)、[城所聖明](https://agm.lat/person/15283)、[川崎逸朗](https://agm.lat/person/893)
+- 人物设定：[中嶋敦子](https://agm.lat/person/276)
+- 音乐：[福田裕彦](https://agm.lat/person/10672)
+- 脚本：[高松信司](https://agm.lat/person/1280)
+- 演出：[赤城博昭](https://agm.lat/person/20175)
+- 原作：[佐野菜見](https://agm.lat/person/9739)
+- 动画制作：[スタジオディーン](https://agm.lat/person/181)
+- 导演：[高松信司](https://agm.lat/person/1280)
+- 音乐制作：[キングレコード](https://agm.lat/person/264)
+- 补间动画：[澁川大祐](https://agm.lat/person/35538)
 
 ## 角色
 
 |     |   角色名   |   别名  | 性别 |  配音  |
 |:--- |:------  |:----      |:---  |:--   |
-| 1 | [坂本](https://bgm.lat/character/31219) | さかもと、Sakamoto、屌神 | 男 | [緑川光](https://bgm.lat/person/3967) |
-| 2 | [久保田吉伸](https://bgm.lat/character/38300) | 久保田 吉伸 | 男 | [石田彰](https://bgm.lat/person/3927) |
-| 3 | [濑良裕也](https://bgm.lat/character/38301) | 瀬良裕也、瀬良 裕也 | 男 | [森久保祥太郎](https://bgm.lat/person/4166) |
-| 4 | [黑沼爱菜](https://bgm.lat/character/38302) | 黒沼あいな、黒沼 あいな | 女 | [堀江由衣](https://bgm.lat/person/3970) |
-| 5 | [隼](https://bgm.lat/character/38303) | 8823、ハヤブサ先輩 | 男 | [遊佐浩二](https://bgm.lat/person/4614) |
-| 6 | [丸山](https://bgm.lat/character/38304) | まるやま | 男 | [稲田徹](https://bgm.lat/person/4373) |
-| 7 | [藤田惠](https://bgm.lat/character/38305) | 藤田恵、藤田 恵 | 女 | [中原麻衣](https://bgm.lat/person/4145) |
-| 8 | [久保田茂美](https://bgm.lat/character/38306) | くぼた しげみ | 女 | [くじら](https://bgm.lat/person/5009) |
+| 1 | [坂本](https://agm.lat/character/31219) | さかもと、Sakamoto、屌神 | 男 | [緑川光](https://agm.lat/person/3967) |
+| 2 | [久保田吉伸](https://agm.lat/character/38300) | 久保田 吉伸 | 男 | [石田彰](https://agm.lat/person/3927) |
+| 3 | [濑良裕也](https://agm.lat/character/38301) | 瀬良裕也、瀬良 裕也 | 男 | [森久保祥太郎](https://agm.lat/person/4166) |
+| 4 | [黑沼爱菜](https://agm.lat/character/38302) | 黒沼あいな、黒沼 あいな | 女 | [堀江由衣](https://agm.lat/person/3970) |
+| 5 | [隼](https://agm.lat/character/38303) | 8823、ハヤブサ先輩 | 男 | [遊佐浩二](https://agm.lat/person/4614) |
+| 6 | [丸山](https://agm.lat/character/38304) | まるやま | 男 | [稲田徹](https://agm.lat/person/4373) |
+| 7 | [藤田惠](https://agm.lat/character/38305) | 藤田恵、藤田 恵 | 女 | [中原麻衣](https://agm.lat/person/4145) |
+| 8 | [久保田茂美](https://agm.lat/character/38306) | くぼた しげみ | 女 | [くじら](https://agm.lat/person/5009) |
 
 {{< slide "5b/0f/31219_crt_Jar4R,39/d4/38300_crt_7YBYF,e4/bd/38301_crt_41RRF,cb/86/38302_crt_ZXR11,0f/11/38303_crt_Q9qPH,b9/23/38304_crt_OhHF8,c4/41/38305_crt_72j8M,72/8c/38306_crt_qqLLX" >}}
 
@@ -55,7 +55,7 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[在下坂本，有何贵干？](https://bgm.lat/subject/165829)| 2016-04-07 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep85829)  |
+| 1 |[在下坂本，有何贵干？](https://agm.lat/subject/165829)| 2016-04-07 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep85829)  |
 
 
 

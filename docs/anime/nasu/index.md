@@ -1,7 +1,7 @@
 # 茄子·安达卢西亚之夏
 
 
-> <u>**[茄子·安达卢西亚之夏](https://bgm.lat/subject/508)**</u>，又名：茄子 アンダルシアの夏、Nasu: Summer in Andalusia、茄子 安达鲁西亚之夏
+> <u>**[茄子·安达卢西亚之夏](https://agm.lat/subject/508)**</u>，又名：茄子 アンダルシアの夏、Nasu: Summer in Andalusia、茄子 安达鲁西亚之夏
 
 ## 简介
 
@@ -11,27 +11,27 @@
 “VENGA PePe　要到远方去。”
 
 **制作人员：**
-- 设定制作：[伊藤智彦](https://bgm.lat/person/3213)
-- 制作协力：[スタジオ・ファンタジア](https://bgm.lat/person/711)、[Telecom Animation Film](https://bgm.lat/person/2118)、[OH!プロダクション](https://bgm.lat/person/15431)、[DR MOVIE](https://bgm.lat/person/11389)
-- 协力：[講談社](https://bgm.lat/person/128)
-- OP・ED 分镜：[黒田硫黄](https://bgm.lat/person/2329)
-- 动画制作：[MADHOUSE](https://bgm.lat/person/603)
-- 助理制片协调：[三田圭志](https://bgm.lat/person/56689)
-- 制片人：[丸山正雄](https://bgm.lat/person/914)
-- 音响：[テクノサウンド](https://bgm.lat/person/23711)
-- 音响监督：[三間雅文](https://bgm.lat/person/42)
-- 製作：[徳間書店](https://bgm.lat/person/1103)、[アスミック・エース](https://bgm.lat/person/1594)、[日本テレビ](https://bgm.lat/person/492)、[バップ](https://bgm.lat/person/823)、[MADHOUSE](https://bgm.lat/person/603)
-- 作画监督：[高坂希太郎](https://bgm.lat/person/1665)
-- 原画：[賀川愛](https://bgm.lat/person/2068)、[堀元宣](https://bgm.lat/person/19612)、[中村悟](https://bgm.lat/person/1386)、[恩田尚之](https://bgm.lat/person/351)、[芦野芳晴](https://bgm.lat/person/1732)、[野田卓雄](https://bgm.lat/person/1032)、[武内宣之](https://bgm.lat/person/734)、[遠藤正明](https://bgm.lat/person/11616)、[三原三千夫](https://bgm.lat/person/805)、[竹内一義](https://bgm.lat/person/3191)、[黒田硫黄](https://bgm.lat/person/2329)
-- 人物设定：[高坂希太郎](https://bgm.lat/person/1665)
-- 音效：[倉橋静男](https://bgm.lat/person/6076)
-- 脚本：[高坂希太郎](https://bgm.lat/person/1665)
-- 摄影监督：[白井久男](https://bgm.lat/person/15)
-- 导演：[高坂希太郎](https://bgm.lat/person/1665)
-- 音乐：[本多俊之](https://bgm.lat/person/935)
-- 演出：[高橋敦史](https://bgm.lat/person/3679)
-- 原作：[黒田硫黄](https://bgm.lat/person/2329)
-- 作画监督助理：[三原三千夫](https://bgm.lat/person/805)
+- 设定制作：[伊藤智彦](https://agm.lat/person/3213)
+- 制作协力：[スタジオ・ファンタジア](https://agm.lat/person/711)、[Telecom Animation Film](https://agm.lat/person/2118)、[OH!プロダクション](https://agm.lat/person/15431)、[DR MOVIE](https://agm.lat/person/11389)
+- 协力：[講談社](https://agm.lat/person/128)
+- OP・ED 分镜：[黒田硫黄](https://agm.lat/person/2329)
+- 动画制作：[MADHOUSE](https://agm.lat/person/603)
+- 助理制片协调：[三田圭志](https://agm.lat/person/56689)
+- 制片人：[丸山正雄](https://agm.lat/person/914)
+- 音响：[テクノサウンド](https://agm.lat/person/23711)
+- 音响监督：[三間雅文](https://agm.lat/person/42)
+- 製作：[徳間書店](https://agm.lat/person/1103)、[アスミック・エース](https://agm.lat/person/1594)、[日本テレビ](https://agm.lat/person/492)、[バップ](https://agm.lat/person/823)、[MADHOUSE](https://agm.lat/person/603)
+- 作画监督：[高坂希太郎](https://agm.lat/person/1665)
+- 原画：[賀川愛](https://agm.lat/person/2068)、[堀元宣](https://agm.lat/person/19612)、[中村悟](https://agm.lat/person/1386)、[恩田尚之](https://agm.lat/person/351)、[芦野芳晴](https://agm.lat/person/1732)、[野田卓雄](https://agm.lat/person/1032)、[武内宣之](https://agm.lat/person/734)、[遠藤正明](https://agm.lat/person/11616)、[三原三千夫](https://agm.lat/person/805)、[竹内一義](https://agm.lat/person/3191)、[黒田硫黄](https://agm.lat/person/2329)
+- 人物设定：[高坂希太郎](https://agm.lat/person/1665)
+- 音效：[倉橋静男](https://agm.lat/person/6076)
+- 脚本：[高坂希太郎](https://agm.lat/person/1665)
+- 摄影监督：[白井久男](https://agm.lat/person/15)
+- 导演：[高坂希太郎](https://agm.lat/person/1665)
+- 音乐：[本多俊之](https://agm.lat/person/935)
+- 演出：[高橋敦史](https://agm.lat/person/3679)
+- 原作：[黒田硫黄](https://agm.lat/person/2329)
+- 作画监督助理：[三原三千夫](https://agm.lat/person/805)
 
 
 
@@ -39,8 +39,8 @@
 
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
-| 1 |[茄子·安达卢西亚之夏](https://bgm.lat/subject/508)| 2003-07-26 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss2622)  |
-| 2 |[茄子 带着旅行箱的候鸟](https://bgm.lat/subject/511)| 2007-10-24 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss4714)  |
+| 1 |[茄子·安达卢西亚之夏](https://agm.lat/subject/508)| 2003-07-26 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss2622)  |
+| 2 |[茄子 带着旅行箱的候鸟](https://agm.lat/subject/511)| 2007-10-24 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss4714)  |
 
 
 
