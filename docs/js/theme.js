@@ -1328,35 +1328,45 @@ $(document).on('pjax:end', function() {
 $(document).on('pjax:click', function() {if (currentTheme && currentTheme.closeSearch) {currentTheme.closeSearch();} window.config.data = {}; window.config.media={};});
 /*pjax ends*/
 
-/* bgmimg 封面加载失败重试兜底
- * bgmimg.anibt.net 会把 403 响应缓存 30 天，固定查询参数一旦被污染就永久失败。
+/* Bangumi 图片加载失败重试兜底
+ * 图片 CDN 会把 403 响应缓存 30 天，固定查询参数一旦被污染就永久失败。
  * 模板里已改用「构建日期版本号」作为初始参数；这里再兜底：任何该域名的图片
  * 加载失败时，换一个带随机数的全新参数重试，绕过被污染的缓存键。
- * 图片 error 事件不冒泡，必须用捕获阶段监听。*.anibt.net 之外的图不处理。
+ * 图片 error 事件不冒泡，必须用捕获阶段监听。图片域名从 config.bgmImgHost 读取。
  */
 (function () {
     const MAX_RETRY = 2;
+    // 从站点配置读图片域名；兼容旧锚点 bgmimg.anibt.net
+    const IMG_HOSTS = (function () {
+        const configured = window.config && window.config.bgmImgHost;
+        const hosts = ['bgmimg.anibt.net'];
+        if (configured && configured !== 'bgmimg.anibt.net') { hosts.push(configured); }
+        return hosts;
+    })();
+    function isBgmImage(url) {
+        return IMG_HOSTS.some(function (h) { return url.indexOf(h) !== -1; });
+    }
     // 把单个 URL 换成全新随机键；同一个 nonce 供 src 与 srcset 复用，保持一致
     function freshUrl(url, nonce) {
         return url.split('?')[0] + '?r=' + nonce;
     }
     // srcset 是「url 描述符, url 描述符」列表，逐个候选只换 bgmimg 的 URL，保留描述符
     function freshSrcset(value, nonce) {
-        if (!value || value.indexOf('bgmimg.anibt.net') === -1) { return value; }
+        if (!value || !isBgmImage(value)) { return value; }
         return value.split(',').map(function (part) {
             const item = part.trim();
             if (!item) { return part; }
             const sp = item.indexOf(' ');
             const u = sp === -1 ? item : item.slice(0, sp);
             const desc = sp === -1 ? '' : item.slice(sp);
-            if (u.indexOf('bgmimg.anibt.net') === -1) { return part; }
+            if (!isBgmImage(u)) { return part; }
             return freshUrl(u, nonce) + desc;
         }).join(', ');
     }
     function retry(img) {
         // 取真正发起请求的地址：lazyload 加载后 src 即为实际 URL
         let url = img.currentSrc || img.src || img.getAttribute('data-src') || '';
-        if (!url || url.indexOf('bgmimg.anibt.net') === -1) { return; }
+        if (!url || !isBgmImage(url)) { return; }
         let tries = parseInt(img.getAttribute('data-bgm-retry') || '0', 10);
         if (isNaN(tries)) { tries = 0; }
         if (tries >= MAX_RETRY) { return; }
