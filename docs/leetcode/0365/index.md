@@ -1,6 +1,4 @@
 # 0365：水壶问题（★）
-
-
 > <u>**[力扣第 365 题](https://leetcode.cn/problems/water-and-jug-problem/)**</u>
 
 ## 题目
@@ -74,4 +72,3 @@ class Solution:
         return target<=x+y and target%gcd(x,y)==0
 ```
 40 ms
-

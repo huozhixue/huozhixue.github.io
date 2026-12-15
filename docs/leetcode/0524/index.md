@@ -1,6 +1,4 @@
 # 0524：通过删除字母匹配到字典里最长单词（★）
-
-
 > <u>**[力扣第 524 题](https://leetcode.cn/problems/longest-word-in-dictionary-through-deleting/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 调酒师
-
-
 > <u>**[调酒师](https://agm.lat/subject/2281)**</u>，又名：バーテンダー、Bartender、王牌酒保、黄金酒保
 
 ## 简介
@@ -46,6 +44,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[调酒师](https://agm.lat/subject/2281)| 2006-10-14 | 11 | [bilibili](https://www.bilibili.com/bangumi/play/ss1422)  |
-
 
 

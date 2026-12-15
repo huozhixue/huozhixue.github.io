@@ -1,6 +1,4 @@
 # 博客 - 基本概念
-
-
 探索 Hugo - **LoveIt** 主题的全部内容和背后的核心概念.
 
 <!--more-->
@@ -985,4 +983,3 @@ defaultContentLanguage = "zh-cn"
 [Algolia Atomic](https://github.com/chrisdmacrae/atomic-algolia) 是一个不错的选择.
 为了兼容 Hugo 的多语言模式, 你需要上传不同语言的 `index.json` 文件到对应的 algolia index, 例如 `zh-cn/index.json` 或 `fr/index.json`...
 {{< /admonition >}}
-

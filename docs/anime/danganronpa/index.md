@@ -1,6 +1,4 @@
 # 弹丸论破 希望学园与绝望高中生
-
-
 > <u>**[弹丸论破 希望学园与绝望高中生](https://agm.lat/subject/56093)**</u>，又名：ダンガンロンパ 希望の学園と絶望の高校生 THE ANIMATION、弹丸论破：希望的学园和绝望高中生、枪弹辩驳、Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation
 
 ## 简介
@@ -81,6 +79,5 @@
 {{< media auto="mad/danganronpa" >}}
 
 -->
-
 
 

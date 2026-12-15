@@ -1,6 +1,4 @@
 # 0562：矩阵中最长的连续1线段（★）
-
-
 > <u>**[力扣第 562 题](https://leetcode.cn/problems/longest-line-of-consecutive-one-in-matrix/)**</u>
 
 ## 题目

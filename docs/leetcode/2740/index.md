@@ -1,6 +1,4 @@
 # 2740：找出分区值（1301 分）
-
-
 > <u>**[力扣第 350 场周赛第 2 题](https://leetcode.cn/problems/find-the-value-of-the-partition/)**</u>
 
 ## 题目

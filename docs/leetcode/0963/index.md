@@ -1,6 +1,4 @@
 # 0963：最小面积矩形 II（1990 分）
-
-
 > <u>**[力扣第 116 场周赛第 3 题](https://leetcode.cn/problems/minimum-area-rectangle-ii/)**</u>
 
 ## 题目

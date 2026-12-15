@@ -1,6 +1,4 @@
 # 0101：对称二叉树
-
-
 > <u>**[力扣第 101 题](https://leetcode.cn/problems/symmetric-tree/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ class Solution:
         return True
 ```
 32 ms
-

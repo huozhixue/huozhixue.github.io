@@ -1,6 +1,4 @@
 # 0540：有序数组中的单一元素（★）
-
-
 > <u>**[力扣第 540 题](https://leetcode.cn/problems/single-element-in-a-sorted-array/)**</u>
 
 ## 题目

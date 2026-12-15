@@ -1,6 +1,4 @@
 # 3279：活塞占据的最大总区域（★★）
-
-
 > <u>**[力扣第 3279 题](https://leetcode.cn/problems/maximum-total-area-occupied-by-pistons/)**</u>
 
 ## 题目

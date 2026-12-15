@@ -1,6 +1,4 @@
 # 3213：最小代价构造字符串（2170 分）
-
-
 > <u>**[力扣第 405 场周赛第 4 题](https://leetcode.cn/problems/construct-string-with-minimum-cost/)**</u>
 
 ## 题目
@@ -199,4 +197,3 @@ class Solution:
         return f[-1] if f[-1]<inf else -1
 ```
 5657 ms
-

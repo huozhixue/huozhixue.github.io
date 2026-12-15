@@ -1,6 +1,4 @@
 # 0592：分数加减运算（★）
-
-
 > <u>**[力扣第 592 题](https://leetcode.cn/problems/fraction-addition-and-subtraction/)**</u>
 
 ## 题目

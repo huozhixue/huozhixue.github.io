@@ -1,6 +1,4 @@
 # 2479：两个不重叠子树的最大异或值（★★）
-
-
 > <u>**[力扣第 2479 题](https://leetcode.cn/problems/maximum-xor-of-two-non-overlapping-subtrees/)**</u>
 
 ## 题目

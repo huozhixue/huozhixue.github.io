@@ -1,6 +1,4 @@
 # 0087：扰乱字符串（★★）
-
-
 > <u>**[力扣第 87 题](https://leetcode.cn/problems/scramble-string/)**</u>
 
 ## 题目

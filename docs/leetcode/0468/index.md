@@ -1,6 +1,4 @@
 # 0468：验证IP地址（★）
-
-
 > <u>**[力扣第 468 题](https://leetcode.cn/problems/validate-ip-address/)**</u>
 
 ## 题目

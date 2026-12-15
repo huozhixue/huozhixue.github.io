@@ -1,6 +1,4 @@
 # 3762：使数组元素相等的最小操作次数（2497 分）
-
-
 > <u>**[力扣第 478 场周赛第 4 题](https://leetcode.cn/problems/minimum-operations-to-equalize-subarrays/)**</u>
 
 ## 题目

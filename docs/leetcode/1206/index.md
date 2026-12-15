@@ -1,6 +1,4 @@
 # 1206：设计跳表（★★）
-
-
 > <u>**[力扣第 1206 题](https://leetcode.cn/problems/design-skiplist/)**</u>
 
 ## 题目
@@ -132,4 +130,3 @@ class Skiplist:
         return True
 ```
 60 ms
-

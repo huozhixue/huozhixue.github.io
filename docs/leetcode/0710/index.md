@@ -1,6 +1,4 @@
 # 0710：黑名单中的随机数（★★）
-
-
 > <u>**[力扣第 710 题](https://leetcode.cn/problems/random-pick-with-blacklist/)**</u>
 
 ## 题目
@@ -112,4 +110,3 @@ class Solution:
         return self.d.get(x,x)
 ```
 87 ms
-

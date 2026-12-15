@@ -1,6 +1,4 @@
 # 3425：最长特殊路径（2434 分）
-
-
 > <u>**[力扣第 148 场双周赛第 3 题](https://leetcode.cn/problems/longest-special-path/)**</u>
 
 ## 题目

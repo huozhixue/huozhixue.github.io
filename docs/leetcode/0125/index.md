@@ -1,6 +1,4 @@
 # 0125：验证回文串
-
-
 > <u>**[力扣第 125 题](https://leetcode.cn/problems/valid-palindrome/)**</u>
 
 ## 题目
@@ -70,6 +68,5 @@ class Solution:
         return s==s[::-1]
 ```
 47 ms
-
 
 

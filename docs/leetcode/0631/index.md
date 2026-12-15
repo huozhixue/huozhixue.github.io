@@ -1,6 +1,4 @@
 # 0631：设计 Excel 求和公式（★★）
-
-
 > <u>**[力扣第 631 题](https://leetcode.cn/problems/design-excel-sum-formula/)**</u>
 
 ## 题目

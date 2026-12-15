@@ -1,6 +1,4 @@
 # 0254：因子的组合（★）
-
-
 > <u>**[力扣第 254 题](https://leetcode.cn/problems/factor-combinations/)**</u>
 
 ## 题目

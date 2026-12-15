@@ -1,6 +1,4 @@
 # 樱花庄的宠物女孩
-
-
 > <u>**[樱花庄的宠物女孩](https://agm.lat/subject/41488)**</u>，又名：さくら荘のペットな彼女、Sakura-sou no Pet na Kanojo、The Pet Girl of Sakurasou
 
 ## 简介
@@ -67,4 +65,3 @@
 
 {{< media  "BV1Cs411X7K1"
 "【MAD】青山长在，七海永存"  >}}
-

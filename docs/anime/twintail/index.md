@@ -1,6 +1,4 @@
 # 我，要成为双马尾
-
-
 > <u>**[我，要成为双马尾](https://agm.lat/subject/92429)**</u>，又名：俺、ツインテールになります。、Gonna Be the Twin-Tail!!、Ore, Twintail ni Narimasu.
 
 ## 简介
@@ -48,6 +46,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[我，要成为双马尾](https://agm.lat/subject/92429)| 2014-10-09 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep6088)  |
-
 
 

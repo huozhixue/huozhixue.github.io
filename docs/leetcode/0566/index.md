@@ -1,6 +1,4 @@
 # 0566：重塑矩阵
-
-
 > <u>**[力扣第 566 题](https://leetcode.cn/problems/reshape-the-matrix/)**</u>
 
 ## 题目
@@ -62,4 +60,3 @@ class Solution:
         return [A[i*c:i*c+c] for i in range(r)]
 ```
 39 ms
-

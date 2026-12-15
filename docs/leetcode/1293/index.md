@@ -1,6 +1,4 @@
 # 1293：网格中的最短路径（1967 分）
-
-
 > <u>**[力扣第 167 场周赛第 4 题](https://leetcode.cn/problems/shortest-path-in-a-grid-with-obstacles-elimination/)**</u>
 
 ## 题目
@@ -107,4 +105,3 @@ class Solution:
         return -1
 ```
 7 ms
-

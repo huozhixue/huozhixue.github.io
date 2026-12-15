@@ -1,6 +1,4 @@
 # 0523：连续的子数组和（★）
-
-
 > <u>**[力扣第 523 题](https://leetcode.cn/problems/continuous-subarray-sum/)**</u>
 
 ## 题目
@@ -85,4 +83,3 @@ class Solution:
         return False
 ```
 88 ms
-

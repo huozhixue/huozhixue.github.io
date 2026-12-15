@@ -1,6 +1,4 @@
 # 废弃公主
-
-
 > <u>**[废弃公主](https://agm.lat/subject/2092)**</u>，又名：スクラップド・プリンセス、Scrapped Princess
 
 ## 简介
@@ -51,6 +49,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[废弃公主](https://agm.lat/subject/2092)| 2003-04-08 | 24 | [bilibili](https://www.bilibili.com/bangumi/play/ep84939)  |
-
 
 

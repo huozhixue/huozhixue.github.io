@@ -1,6 +1,4 @@
 # 交响诗篇
-
-
 > <u>**[交响诗篇](https://agm.lat/subject/1266)**</u>，又名：交響詩篇エウレカセブン、E7、Eureka Seven
 
 ## 简介
@@ -78,4 +76,3 @@
 
 {{< media  "BV1Sx411c7sw-BV1ts411m73A" 
 "【MAD】 交響詩篇 -way of life-,交响诗篇十周年纪念【正式版】" >}}
-

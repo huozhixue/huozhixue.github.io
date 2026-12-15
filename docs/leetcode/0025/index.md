@@ -1,6 +1,4 @@
 # 0025：K 个一组翻转链表（★★）
-
-
 > <u>**[力扣第 25 题](https://leetcode.cn/problems/reverse-nodes-in-k-group/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 成龙历险记
-
-
 > <u>**[成龙历险记 第一季](https://agm.lat/subject/39024)**</u>，又名：Jackie Chan Adventures Season 1
 
 ## 简介
@@ -35,7 +33,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[成龙历险记 全五季](https://agm.lat/subject/39024)| 2000-09-09 | 95 | [bilibili](https://www.bilibili.com/bangumi/play/ss44024)|
-
 
 
 

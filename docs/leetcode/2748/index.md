@@ -1,6 +1,4 @@
 # 2748：美丽下标对的数目（1301 分）
-
-
 > <u>**[力扣第 351 场周赛第 1 题](https://leetcode.cn/problems/number-of-beautiful-pairs/)**</u>
 
 ## 题目

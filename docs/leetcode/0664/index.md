@@ -1,6 +1,4 @@
 # 0664：奇怪的打印机（★★）
-
-
 > <u>**[力扣第 664 题](https://leetcode.cn/problems/strange-printer/)**</u>
 
 ## 题目
@@ -93,4 +91,3 @@ class Solution:
 ```
 187 ms
  
-

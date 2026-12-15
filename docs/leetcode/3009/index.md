@@ -1,6 +1,4 @@
 # 3009：折线图上的最大交点数量（★★）
-
-
 > <u>**[力扣第 3009 题](https://leetcode.cn/problems/maximum-number-of-intersections-on-the-chart/)**</u>
 
 ## 题目

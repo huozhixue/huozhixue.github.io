@@ -1,6 +1,4 @@
 # 烟花
-
-
 > <u>**[烟花](https://agm.lat/subject/200704)**</u>，又名：打ち上げ花火、下から見るか？横から見るか？、Fireworks、Uchiage Hanabi, Shita kara Miru ka? Yoko kara Miru ka?、烟花、应该和谁看、升空的焰火，从下面看还是从侧面看？
 
 ## 简介

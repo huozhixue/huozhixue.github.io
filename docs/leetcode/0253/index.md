@@ -1,6 +1,4 @@
 # 0253：会议室 II（★）
-
-
 > <u>**[力扣第 253 题](https://leetcode.cn/problems/meeting-rooms-ii/)**</u>
 
 ## 题目

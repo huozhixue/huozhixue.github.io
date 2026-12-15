@@ -1,6 +1,4 @@
 # 0903：DI 序列的有效排列（2433 分）
-
-
 > <u>**[力扣第 101 场周赛第 4 题](https://leetcode.cn/problems/valid-permutations-for-di-sequence/)**</u>
 
 ## 题目

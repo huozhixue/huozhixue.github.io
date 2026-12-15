@@ -1,6 +1,4 @@
 # 0968：监控二叉树（2124 分）
-
-
 > <u>**[力扣第 117 场周赛第 4 题](https://leetcode.cn/problems/binary-tree-cameras/)**</u>
 
 ## 题目

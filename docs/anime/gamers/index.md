@@ -1,6 +1,4 @@
 # GAMERS电玩咖
-
-
 > <u>**[GAMERS电玩咖](https://agm.lat/subject/195816)**</u>，又名：ゲーマーズ!、Gamers!、게이머즈!
 
 ## 简介

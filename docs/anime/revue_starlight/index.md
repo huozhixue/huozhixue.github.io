@@ -1,6 +1,4 @@
 # 少女☆歌剧 Revue Starlight
-
-
 > <u>**[少女☆歌剧 Revue Starlight](https://agm.lat/subject/214265)**</u>，又名：少女☆歌劇 レヴュースタァライト、Shoujo Kageki Revue Starlight、Revue Starlight
 
 ## 简介
@@ -75,5 +73,4 @@
 ## MAD
 
 {{< media  auto="mad/revue_starlight" >}}
-
 

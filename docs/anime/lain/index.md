@@ -1,6 +1,4 @@
 # 玲音
-
-
 > <u>**[玲音](https://agm.lat/subject/2582)**</u>，又名：Serial Experiments Lain、铃音、シリアルエクスペリメンツレイン
 
 ## 简介

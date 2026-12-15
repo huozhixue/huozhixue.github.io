@@ -1,6 +1,4 @@
 # 某科学的超电磁炮
-
-
 > <u>**[某科学的超电磁炮](https://agm.lat/subject/2585)**</u>，又名：とある科学の超電磁砲、科学超电磁炮、科学的超电磁炮、Toaru Kagaku no Railgun
 
 ## 简介

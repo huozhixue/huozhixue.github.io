@@ -1,6 +1,4 @@
 # 1147：段式回文（1912 分）
-
-
 > <u>**[力扣第 148 场周赛第 4 题](https://leetcode.cn/problems/longest-chunked-palindrome-decomposition/)**</u>
 
 ## 题目
@@ -206,4 +204,3 @@ class Solution:
         return res+(i<=n-1-i)
 ```
 47 ms
-

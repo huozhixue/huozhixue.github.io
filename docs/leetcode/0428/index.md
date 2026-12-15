@@ -1,6 +1,4 @@
 # 0428：序列化和反序列化 N 叉树（★★）
-
-
 > <u>**[力扣第 428 题](https://leetcode.cn/problems/serialize-and-deserialize-n-ary-tree/)**</u>
 
 ## 题目

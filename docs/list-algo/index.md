@@ -1,6 +1,4 @@
-# 清单：算法
-
- coderforces、nowcoder、atcoder 等算法网站的题目清单
+# 清单：算法 coderforces、nowcoder、atcoder 等算法网站的题目清单
 
 
 ## #1 基础算法
@@ -257,4 +255,3 @@
 |     | [cf2285e](https://codeforces.com/contest/2285/problem/E)      | 等差数列       |
 |     | [abc457_g](https://atcoder.jp/contests/abc457/tasks/abc457_g) | Dilworth定理 |
 |     | [cf2234e](https://codeforces.com/contest/2234/problem/E)      | 从外到内找分割点   |
-

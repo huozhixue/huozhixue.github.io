@@ -1,6 +1,4 @@
 # 3395：唯一中间众数子序列 I（2799 分）
-
-
 > <u>**[力扣第 146 场双周赛第 4 题](https://leetcode.cn/problems/subsequences-with-a-unique-middle-mode-i/)**</u>
 
 ## 题目

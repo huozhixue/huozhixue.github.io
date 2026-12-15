@@ -1,6 +1,4 @@
 # 1116：打印零与奇偶数（★）
-
-
 > <u>**[力扣第 1116 题](https://leetcode.cn/problems/print-zero-even-odd/)**</u>
 
 ## 题目
@@ -97,4 +95,3 @@ class ZeroEvenOdd:
             self.lock0.release()
 ```
 32 ms
-

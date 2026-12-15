@@ -1,6 +1,4 @@
 # 0160：相交链表
-
-
 > <u>**[力扣第 160 题](https://leetcode.cn/problems/intersection-of-two-linked-lists/)**</u>
 
 ## 题目
@@ -135,6 +133,5 @@ class Solution:
         return p
 ```
 96 ms
-
 
 

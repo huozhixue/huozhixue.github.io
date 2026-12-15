@@ -1,6 +1,4 @@
 # 1504：统计全 1 子矩形（1845 分）
-
-
 > <u>**[力扣第 196 场周赛第 3 题](https://leetcode.cn/problems/count-submatrices-with-all-ones/)**</u>
 
 ## 题目

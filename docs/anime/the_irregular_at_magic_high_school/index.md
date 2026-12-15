@@ -1,6 +1,4 @@
 # 魔法科高校的劣等生
-
-
 > <u>**[魔法科高校的劣等生](https://agm.lat/subject/84872)**</u>，又名：魔法科高校の劣等生、Mahouka Koukou no Rettousei、The Irregular at Magic High School、魔法科高中的劣等生、抗中奇侠
 
 ## 简介
@@ -69,6 +67,5 @@
 | 1   |[魔法科高校的劣等生](https://agm.lat/subject/84872)| 2014-04-05 | 26    | [keke1](https://www.keke1.app/play/28469-4-250452.html)  |
 | 2   |[魔法科高校的劣等生 来访者篇](https://agm.lat/subject/292233)| 2020-10-03 | 13    | [keke1](https://www.keke1.app/play/28468-4-250439.html)  |
 | 3   |[魔法科高校的劣等生 追忆篇](https://agm.lat/subject/329436)| 2021-12-31 | 1     | [keke1](https://www.keke1.app/play/208802-31-96599.html) |
-
 
 

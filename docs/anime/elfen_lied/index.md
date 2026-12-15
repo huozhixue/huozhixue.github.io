@@ -1,6 +1,4 @@
 # 妖精的旋律
-
-
 > <u>**[妖精的旋律](https://agm.lat/subject/536)**</u>，又名：エルフェンリート、Elfen Lied
 
 ## 简介

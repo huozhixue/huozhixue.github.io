@@ -1,6 +1,4 @@
 # 1998：数组的最大公因数排序（2429 分）
-
-
 > <u>**[力扣第 257 场周赛第 4 题](https://leetcode.cn/problems/gcd-sort-of-an-array/)**</u>
 
 ## 题目
@@ -88,4 +86,3 @@ def gcdSort(self, nums: List[int]) -> bool:
     return all(a==b or find(a)==find(b) for a, b in zip(nums, sorted(nums)))
 ```
 时间复杂度 $O(N * logN+M * logM)$，656 ms
-

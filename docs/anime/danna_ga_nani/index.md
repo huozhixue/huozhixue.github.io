@@ -1,6 +1,4 @@
 # 关于完全听不懂老公在说什么的事
-
-
 > <u>**[关于完全听不懂老公在说什么的事](https://agm.lat/subject/105426)**</u>，又名：旦那が何を言っているかわからない件、关公说事
 
 ## 简介
@@ -41,6 +39,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[关于完全听不懂老公在说什么的事](https://agm.lat/subject/105426)| 2014-10-02 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep28675)  |
 | 2 |[关于完全听不懂老公在说什么的事 第二季](https://agm.lat/subject/121108)| 2015-04-02 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ss1655)  |
-
 
 

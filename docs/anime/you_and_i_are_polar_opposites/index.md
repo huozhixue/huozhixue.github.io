@@ -1,6 +1,4 @@
 # 相反的你和我
-
-
 > <u>**[相反的你和我](https://agm.lat/subject/525565)**</u>，又名：正反対な君と僕、正相反的你与我、Seihantai na Kimi to Boku、You and I Are Polar Opposites
 
 ## 简介
@@ -84,6 +82,5 @@
 {{< media auto="mad/you_and_i_are_polar_opposites" >}}
 
 -->
-
 
 

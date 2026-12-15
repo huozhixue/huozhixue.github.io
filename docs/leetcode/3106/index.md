@@ -1,6 +1,4 @@
 # 3106：满足距离约束且字典序最小的字符串（1515 分）
-
-
 > <u>**[力扣第 392 场周赛第 2 题](https://leetcode.cn/problems/lexicographically-smallest-string-after-operations-with-constraint/)**</u>
 
 ## 题目

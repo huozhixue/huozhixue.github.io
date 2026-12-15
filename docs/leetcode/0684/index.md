@@ -1,6 +1,4 @@
 # 0684：冗余连接（★）
-
-
 > <u>**[力扣第 684 题](https://leetcode.cn/problems/redundant-connection/)**</u>
 
 ## 题目
@@ -111,4 +109,3 @@ class Solution:
                 return [a,b]
 ```
 33 ms
-

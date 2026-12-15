@@ -1,6 +1,4 @@
 # 0279：完全平方数（★）
-
-
 > <u>**[力扣第 279 题](https://leetcode.cn/problems/perfect-squares/)**</u>
 
 ## 题目
@@ -76,4 +74,3 @@ class Solution:
                     Q.append((v,w+1))
 ```
 时间 $O(\sqrt N)$，169 ms
-

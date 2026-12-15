@@ -1,6 +1,4 @@
 # 0221：最大正方形（★）
-
-
 > <u>**[力扣第 221 题](https://leetcode.cn/problems/maximal-square/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0802：找到最终的安全状态（1962 分）
-
-
 > <u>**[力扣第 802 题](https://leetcode.cn/problems/find-eventual-safe-states/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ def eventualSafeNodes(self, graph: List[List[int]]) -> List[int]:
     return [u for u in range(n) if indeg[u]==0]
 ```
 136 ms
-

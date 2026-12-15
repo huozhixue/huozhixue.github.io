@@ -1,6 +1,4 @@
 # 0100：相同的树
-
-
 > <u>**[力扣第 100 题](https://leetcode.cn/problems/same-tree/)**</u>
 
 ## 题目
@@ -80,4 +78,3 @@ class Solution:
         return True
 ```
 34 ms
-

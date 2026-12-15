@@ -1,6 +1,4 @@
 # 1307：口算难题（2250 分）
-
-
 > <u>**[力扣第 169 场周赛第 4 题](https://leetcode.cn/problems/verbal-arithmetic-puzzle/)**</u>
 
 ## 题目

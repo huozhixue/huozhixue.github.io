@@ -1,6 +1,4 @@
 # 1463：摘樱桃 II（1956 分）
-
-
 > <u>**[力扣第 27 场双周赛第 4 题](https://leetcode.cn/problems/cherry-pickup-ii/)**</u>
 
 ## 题目

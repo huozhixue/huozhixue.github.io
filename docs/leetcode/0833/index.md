@@ -1,6 +1,4 @@
 # 0833：字符串中的查找与替换（1460 分）
-
-
 > <u>**[力扣第 84 场周赛第 2 题](https://leetcode.cn/problems/find-and-replace-in-string/)**</u>
 
 ## 题目
@@ -83,4 +81,3 @@ def findReplaceString(self, s: str, indices: List[int], sources: List[str], targ
     return ''.join(s)
 ```
 36 ms
-

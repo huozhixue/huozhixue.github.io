@@ -1,6 +1,4 @@
 # 0040：组合总和 II（★）
-
-
 > <u>**[力扣第 40 题](https://leetcode.cn/problems/combination-sum-ii/)**</u>
 
 ## 题目

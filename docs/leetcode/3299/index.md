@@ -1,6 +1,4 @@
 # 3299：连续子序列的和（★★）
-
-
 > <u>**[力扣第 3299 题](https://leetcode.cn/problems/sum-of-consecutive-subsequences/)**</u>
 
 ## 题目

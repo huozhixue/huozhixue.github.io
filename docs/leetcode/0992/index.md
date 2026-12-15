@@ -1,6 +1,4 @@
 # 0992：K 个不同整数的子数组（2210 分）
-
-
 > <u>**[力扣第 123 场周赛第 4 题](https://leetcode.cn/problems/subarrays-with-k-different-integers/)**</u>
 
 ## 题目

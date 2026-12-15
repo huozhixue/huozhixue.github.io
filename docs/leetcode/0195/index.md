@@ -1,6 +1,4 @@
 # 0195：第十行
-
-
 > <u>**[力扣第 195 题](https://leetcode.cn/problems/tenth-line/)**</u>
 
 ## 题目
@@ -47,6 +45,5 @@ Line 10
 sed -n '10p' file.txt
 ```
 4 ms
-
 
 

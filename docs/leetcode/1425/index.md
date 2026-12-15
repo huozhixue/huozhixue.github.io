@@ -1,6 +1,4 @@
 # 1425：带限制的子序列和（2032 分）
-
-
 > <u>**[力扣第 186 场周赛第 4 题](https://leetcode.cn/problems/constrained-subsequence-sum/)**</u>
 
 ## 题目
@@ -70,5 +68,4 @@ class Solution:
         return max(f)
 ```
 307 ms
-
 

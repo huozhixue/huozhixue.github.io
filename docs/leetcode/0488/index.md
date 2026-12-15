@@ -1,6 +1,4 @@
 # 0488：祖玛游戏（★★）
-
-
 > <u>**[力扣第 488 题](https://leetcode.cn/problems/zuma-game/)**</u>
 
 ## 题目

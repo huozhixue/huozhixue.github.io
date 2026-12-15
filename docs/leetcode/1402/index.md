@@ -1,6 +1,4 @@
 # 1402：做菜顺序（1679 分）
-
-
 > <u>**[力扣第 23 场双周赛第 4 题](https://leetcode.cn/problems/reducing-dishes/)**</u>
 
 ## 题目
@@ -68,4 +66,3 @@ class Solution:
         return sum(a for a in accumulate(A) if a>0)
 ```
 0 ms
-

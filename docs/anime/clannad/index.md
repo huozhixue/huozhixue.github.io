@@ -1,6 +1,4 @@
 # CLANNAD
-
-
 > <u>**[CLANNAD](https://agm.lat/subject/51)**</u>，又名：CLANNAD -クラナド-、クラナド、小镇家族
 
 ## 简介
@@ -69,7 +67,6 @@
 ## MAD
 
 {{< media  auto="mad/clannad"  >}}
-
 
 
 

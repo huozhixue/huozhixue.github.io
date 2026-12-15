@@ -1,6 +1,4 @@
 # 0495：提莫攻击
-
-
 > <u>**[力扣第 495 题](https://leetcode.cn/problems/teemo-attacking/)**</u>
 
 ## 题目

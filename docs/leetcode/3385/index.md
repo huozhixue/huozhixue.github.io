@@ -1,6 +1,4 @@
 # 3385：破解锁的最少时间 II（★★）
-
-
 > <u>**[力扣第 3385 题](https://leetcode.cn/problems/minimum-time-to-break-locks-ii/)**</u>
 
 ## 题目

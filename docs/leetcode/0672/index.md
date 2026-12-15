@@ -1,6 +1,4 @@
 # 0672：灯泡开关 Ⅱ（★）
-
-
 > <u>**[力扣第 672 题](https://leetcode.cn/problems/bulb-switcher-ii/)**</u>
 
 ## 题目
@@ -99,5 +97,4 @@ class Solution:
         return 4 if presses==1 else 7 if presses==2 else 8
 ```
 0 ms
-
 

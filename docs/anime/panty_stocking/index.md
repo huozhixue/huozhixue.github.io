@@ -1,6 +1,4 @@
 # 吊带袜天使
-
-
 > <u>**[吊带袜天使](https://agm.lat/subject/8402)**</u>，又名：Panty & Stocking with Garterbelt、小裤裤、长筒袜、吊袜带、psg、Panty＆Stocking with Garterbelt、パンティ&amp;ストッキングwithガーターベルト
 
 ## 简介

@@ -1,6 +1,4 @@
 # 0749：隔离病毒（2277 分）
-
-
 > <u>**[力扣第 749 题](https://leetcode.cn/problems/contain-virus/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0666：路径总和 IV（★）
-
-
 > <u>**[力扣第 666 题](https://leetcode.cn/problems/path-sum-iv/)**</u>
 
 ## 题目

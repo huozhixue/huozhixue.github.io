@@ -1,6 +1,4 @@
 # 昨日之歌
-
-
 > <u>**[昨日之歌](https://agm.lat/subject/280516)**</u>，又名：イエスタデイをうたって、Yesterday wo Utatte、Yesterday o Utatte、SING &quot;YESTERDAY&quot; FOR ME
 
 ## 简介
@@ -59,5 +57,4 @@
 
 {{< media  "BV1Cp4y1U79n"
 "[TV2 AMV] 当昨日之歌遇见秒速5厘米"  >}}
-
 

@@ -1,6 +1,4 @@
 # 0510：二叉搜索树中的中序后继 II（★）
-
-
 > <u>**[力扣第 510 题](https://leetcode.cn/problems/inorder-successor-in-bst-ii/)**</u>
 
 ## 题目

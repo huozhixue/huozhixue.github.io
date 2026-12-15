@@ -1,6 +1,4 @@
 # 轨迹系列
-
-
 > <u>**[英雄传说6：空之轨迹](https://agm.lat/subject/260)**</u>，又名：英雄伝説VI 空の軌跡、The Legend of Heroes: Trails in the Sky、英雄传说：空之轨迹FC、英雄伝説 空の軌跡FC
 
 ## 简介

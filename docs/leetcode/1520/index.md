@@ -1,6 +1,4 @@
 # 1520：最多的不重叠子字符串（2362 分）
-
-
 > <u>**[力扣第 198 场周赛第 3 题](https://leetcode.cn/problems/maximum-number-of-non-overlapping-substrings/)**</u>
 
 ## 题目

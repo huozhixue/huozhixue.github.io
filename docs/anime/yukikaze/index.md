@@ -1,6 +1,4 @@
 # 战斗妖精雪风
-
-
 > <u>**[战斗妖精雪风](https://agm.lat/subject/2842)**</u>，又名：戦闘妖精雪風、Sentou Yousei Yukikaze
 
 ## 简介
@@ -49,6 +47,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[战斗妖精雪风](https://agm.lat/subject/2842)| 2002-08-25 | 5 | [bilibili](https://www.bilibili.com/bangumi/play/ss2702)  |
-
 
 

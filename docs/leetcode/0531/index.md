@@ -1,6 +1,4 @@
 # 0531：孤独像素 I（★）
-
-
 > <u>**[力扣第 531 题](https://leetcode.cn/problems/lonely-pixel-i/)**</u>
 
 ## 题目

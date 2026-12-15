@@ -1,6 +1,4 @@
 # 0364：加权嵌套序列和 II（★）
-
-
 > <u>**[力扣第 364 题](https://leetcode.cn/problems/nested-list-weight-sum-ii/)**</u>
 
 ## 题目
@@ -62,4 +60,3 @@ def depthSumInverse(self, nestedList: List[NestedInteger]) -> int:
 	self.total, self.w = 0, 0
 	return -sum(dfs(nest, 1) for nest in nestedList)+(self.w+1)*self.total
 ```
-

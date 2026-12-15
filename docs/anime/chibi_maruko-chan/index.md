@@ -1,6 +1,4 @@
 # 樱桃小丸子
-
-
 > <u>**[樱桃小丸子](https://agm.lat/subject/28165)**</u>，又名：ちびまる子ちゃん、ちびまる子ちゃん 第1期、ちびまる子ちゃん (1990)、Chibi Maruko-chan
 
 ## 简介
@@ -49,6 +47,5 @@
 {{< media auto="mad/chibi_maruko-chan" >}}
 
 -->
-
 
 

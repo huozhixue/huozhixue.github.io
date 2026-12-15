@@ -1,6 +1,4 @@
 # 0027：移除元素
-
-
 > <u>**[力扣第 27 题](https://leetcode.cn/problems/remove-element/)**</u>
 
 ## 题目

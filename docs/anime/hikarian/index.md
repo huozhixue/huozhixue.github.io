@@ -1,6 +1,4 @@
 # 铁胆火车侠
-
-
 > <u>**[铁胆火车侠](https://agm.lat/subject/8412)**</u>，又名：超特急ヒカリアン、電光快車俠、鐵膽火車俠、正義の超特急 ヒカリアン JAPAN HIKARIAN RAILROAD
 
 ## 简介
@@ -26,6 +24,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[铁胆火车侠](https://agm.lat/subject/8412)| 1997-04-02 | 156 | [bilibili](https://www.bilibili.com/bangumi/play/ss2031)  |
-
 
 

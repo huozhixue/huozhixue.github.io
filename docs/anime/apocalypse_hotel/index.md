@@ -1,6 +1,4 @@
 # 末日后酒店
-
-
 > <u>**[末日后酒店](https://agm.lat/subject/509986)**</u>，又名：アポカリプスホテル、启示录酒店、天启酒店、Apocalypse Hotel
 
 ## 简介
@@ -89,4 +87,3 @@
 {{< media auto="mad/apocalypse_hotel" >}}
 
 -->
-

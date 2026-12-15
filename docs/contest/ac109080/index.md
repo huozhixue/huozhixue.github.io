@@ -1,6 +1,4 @@
 # 牛客小白月赛116
-
-
 > <u>**[牛客小白月赛116](https://ac.nowcoder.com/acm/contest/109080)**</u>
 
 ## E. 旷课大师
@@ -87,5 +85,4 @@ f = mul(f,mpow(B,t))
 print(f[0][k])
 ```
 1580 ms
-
 

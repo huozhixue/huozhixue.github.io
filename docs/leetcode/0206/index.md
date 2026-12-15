@@ -1,6 +1,4 @@
 # 0206：反转链表
-
-
 > <u>**[力扣第 206 题](https://leetcode.cn/problems/reverse-linked-list/)**</u>
 
 ## 题目
@@ -79,5 +77,4 @@ class Solution:
         return dum.next
 ```
 43 ms
-
 

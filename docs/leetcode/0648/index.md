@@ -1,6 +1,4 @@
 # 0648：单词替换（★）
-
-
 > <u>**[力扣第 648 题](https://leetcode.cn/problems/replace-words/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ def replaceWords(self, dictionary: List[str], sentence: str) -> str:
 ```
 
 72 ms
-

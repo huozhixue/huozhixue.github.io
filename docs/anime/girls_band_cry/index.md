@@ -1,6 +1,4 @@
 # GIRLS BAND CRY
-
-
 > <u>**[GIRLS BAND CRY](https://agm.lat/subject/431767)**</u>，又名：ガールズバンドクライ、少女乐队哭泣、哭泣少女乐队、GBC、闺泣、少女五乐哭
 
 ## 简介

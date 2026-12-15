@@ -1,6 +1,4 @@
 # 2013 年终盘点
-
-
 > **2013 动画年终盘点**
 
 {{< media "BV1DLndzGETz&p=10-BV1DLndzGETz&p=26-BV1Rs411o71i"
@@ -83,4 +81,3 @@
 | 11-27 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_4d_92_93044_7s3LU.webp" referrerpolicy="no-referrer" alt=""> [冰雪奇缘](/anime/frozen)                                                  | 1      | [keke1](https://www.keke1.app/play/30570-4-278992.html)            |
 | 12-02 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_db_e4_93377_TEzAK.webp" referrerpolicy="no-referrer" alt=""> [瑞克和莫蒂](/anime/rick_and_morty) 第一季                                     | 11     | [keke1](https://www.keke1.app/play/26371-4-219002.html)            |
 | 12-28 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/80cb39dbb6fd5266d016ef4f7648802bd40735fa9815" referrerpolicy="no-referrer" alt=""> [小魔女姐妹悠悠与妮妮](/anime/magical_sisters)         | 100m   | [bilibili](https://www.bilibili.com/video/BV1Hx411T7jt)            |
-

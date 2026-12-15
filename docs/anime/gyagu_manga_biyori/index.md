@@ -1,6 +1,4 @@
 # 搞笑漫画日和
-
-
 > <u>**[搞笑漫画日和](https://agm.lat/subject/2461)**</u>，又名：ギャグマンガ日和、増田こうすけ劇場 ギャグマンガ日和、搞笑漫画日和 第1期、增田幸助剧场 搞笑漫画日和
 
 ## 简介
@@ -45,6 +43,5 @@
 | 2 |[搞笑漫画日和2](https://agm.lat/subject/2460)| 2006-08-05 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss1594)  |
 | 3 |[搞笑漫画日和3](https://agm.lat/subject/2459)| 2008-03-17 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss1595)  |
 | 4 |[搞笑漫画日和＋](https://agm.lat/subject/3482)| 2010-01-04 | 26 | [bilibili](https://www.bilibili.com/bangumi/play/ss1596)  |
-
 
 

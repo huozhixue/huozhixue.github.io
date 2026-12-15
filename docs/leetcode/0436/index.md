@@ -1,6 +1,4 @@
 # 0436：寻找右区间（★）
-
-
 > <u>**[力扣第 436 题](https://leetcode.cn/problems/find-right-interval/)**</u>
 
 ## 题目
@@ -72,4 +70,3 @@ class Solution:
         return res
 ```
 60 ms
-

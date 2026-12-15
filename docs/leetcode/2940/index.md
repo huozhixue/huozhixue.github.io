@@ -1,6 +1,4 @@
 # 2940：找到 Alice 和 Bob 可以相遇的建筑（2327 分）
-
-
 > <u>**[力扣第 372 场周赛第 4 题](https://leetcode.cn/problems/find-building-where-alice-and-bob-can-meet/)**</u>
 
 ## 题目

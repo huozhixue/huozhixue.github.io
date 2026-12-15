@@ -1,6 +1,4 @@
 # 迷宫饭
-
-
 > <u>**[迷宫饭](https://agm.lat/subject/395378)**</u>，又名：ダンジョン飯、Dungeon Meshi、Delicious in Dungeon
 
 ## 简介
@@ -85,6 +83,5 @@
 {{< media auto="mad/delicious_in_dungeon" >}}
 
 -->
-
 
 

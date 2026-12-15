@@ -1,6 +1,4 @@
 # 0529：扫雷游戏（★）
-
-
 > <u>**[力扣第 529 题](https://leetcode.cn/problems/minesweeper/)**</u>
 
 ## 题目

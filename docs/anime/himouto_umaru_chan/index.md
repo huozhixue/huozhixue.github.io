@@ -1,6 +1,4 @@
 # 干物妹！小埋
-
-
 > <u>**[干物妹！小埋](https://agm.lat/subject/120187)**</u>，又名：干物妹! うまるちゃん
 
 ## 简介
@@ -54,6 +52,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[干物妹！小埋](https://agm.lat/subject/120187)| 2015-07-08 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep63860)  |
 | 2 |[干物妹！小埋R](https://agm.lat/subject/212775)| 2017-10-08 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep115435)  |
-
 
 

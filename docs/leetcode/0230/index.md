@@ -1,6 +1,4 @@
 # 0230：二叉搜索树中第K小的元素（★）
-
-
 > <u>**[力扣第 230 题](https://leetcode.cn/problems/kth-smallest-element-in-a-bst/)**</u>
 
 ## 题目

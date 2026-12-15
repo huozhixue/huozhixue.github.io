@@ -1,6 +1,4 @@
 # 0535：TinyURL 的加密与解密（★）
-
-
 > <u>**[力扣第 535 题](https://leetcode.cn/problems/encode-and-decode-tinyurl/)**</u>
 
 ## 题目

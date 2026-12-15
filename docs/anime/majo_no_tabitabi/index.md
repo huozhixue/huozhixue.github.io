@@ -1,6 +1,4 @@
 # 魔女之旅
-
-
 > <u>**[魔女之旅](https://agm.lat/subject/292970)**</u>，又名：魔女の旅々、Wandering Witch: The Journey of Elaina、Majo no Tabitabi
 
 ## 简介

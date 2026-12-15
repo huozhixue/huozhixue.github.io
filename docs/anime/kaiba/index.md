@@ -1,6 +1,4 @@
 # 海马
-
-
 > <u>**[海马](https://agm.lat/subject/1625)**</u>，又名：カイバ、Kaiba
 
 ## 简介

@@ -1,6 +1,4 @@
 # 0750：角矩形的数量（★）
-
-
 > <u>**[力扣第 750 题](https://leetcode.cn/problems/number-of-corner-rectangles/)**</u>
 
 ## 题目

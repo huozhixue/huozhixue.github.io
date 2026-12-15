@@ -1,6 +1,4 @@
 # 3700：锯齿形数组的总数 II（2435 分）
-
-
 > <u>**[力扣第 469 场周赛第 4 题](https://leetcode.cn/problems/number-of-zigzag-arrays-ii/)**</u>
 
 ## 题目
@@ -160,4 +158,3 @@ class Solution:
         return mp.get(n-1)*2%mod
 ```
 207 ms
-

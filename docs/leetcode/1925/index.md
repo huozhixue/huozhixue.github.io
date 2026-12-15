@@ -1,6 +1,4 @@
 # 1925：统计平方和三元组的数目（1323 分）
-
-
 > <u>**[力扣第 56 场双周赛第 1 题](https://leetcode.cn/problems/count-square-sum-triples/)**</u>
 
 ## 题目

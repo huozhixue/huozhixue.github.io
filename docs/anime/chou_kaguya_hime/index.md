@@ -1,6 +1,4 @@
 # 超时空辉夜姬！
-
-
 > <u>**[超时空辉夜姬！](https://agm.lat/subject/604826)**</u>，又名：超かぐや姫！、Chou Kaguya-hime!、Chou Kaguya hime!、Cosmic Princess Kaguya!、超時空輝耀姬！
 
 ## 简介
@@ -82,5 +80,4 @@
 
 {{< media "BV1w6Fnz2E3Q-BV1Ae67BsEiK-BV18UcDz1EE9-BV1w5cvz9EX4"
 "“倘若那天紧握你伸出的手”「超时空辉夜姬/花之塔/MAD」,【超时空辉夜姬/MAD】“一场等待八千年的爱恋”,“我 想 要 占 据 你”,「神的随波逐流」" >}}
-
 

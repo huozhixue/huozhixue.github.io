@@ -1,6 +1,4 @@
 # 0469：凸多边形（★）
-
-
 > <u>**[力扣第 469 题](https://leetcode.cn/problems/convex-polygon/)**</u>
 
 ## 题目

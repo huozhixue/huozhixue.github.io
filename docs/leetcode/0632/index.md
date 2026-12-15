@@ -1,6 +1,4 @@
 # 0632：最小区间（★★）
-
-
 > <u>**[力扣第 632 题](https://leetcode.cn/problems/smallest-range-covering-elements-from-k-lists/)**</u>
 
 ## 题目

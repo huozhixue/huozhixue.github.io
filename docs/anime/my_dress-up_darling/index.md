@@ -1,6 +1,4 @@
 # 更衣人偶坠入爱河
-
-
 > <u>**[更衣人偶坠入爱河](https://agm.lat/subject/333158)**</u>，又名：その着せ替え人形は恋をする、Sono Kisekae Ningyou wa Koi wo suru、Sono Bisque Doll wa Koi wo Suru、恋上换装娃娃、My Dress-Up Darling
 
 ## 简介

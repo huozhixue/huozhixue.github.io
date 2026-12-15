@@ -1,6 +1,4 @@
 # 孤独摇滚！
-
-
 > <u>**[孤独摇滚！](https://agm.lat/subject/328609)**</u>，又名：ぼっち・ざ・ろっく！、BTR、Bocchi the Rock!、Bocchi the &quot;Guitar Hero&quot; Rock Story
 
 ## 简介

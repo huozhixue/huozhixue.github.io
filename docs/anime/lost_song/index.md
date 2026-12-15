@@ -1,6 +1,4 @@
 # 失落的歌谣
-
-
 > <u>**[失落的歌谣](https://agm.lat/subject/205310)**</u>，又名：LOST SONG、失落之歌
 
 ## 简介

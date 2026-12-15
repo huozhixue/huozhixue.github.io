@@ -1,6 +1,4 @@
 # 1231：分享巧克力（★★）
-
-
 > <u>**[力扣第 11 场双周赛第 4 题](https://leetcode.cn/problems/divide-chocolate/)**</u>
 
 ## 题目

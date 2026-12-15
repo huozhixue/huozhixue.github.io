@@ -1,6 +1,4 @@
 # 咒术回战
-
-
 > <u>**[咒术回战](https://agm.lat/subject/294993)**</u>，又名：呪術廻戦、Jujutsu Kaisen
 
 ## 简介
@@ -95,6 +93,5 @@
 
 {{< media "BV1z7zMBnEHJ"
 "“初恋和术式都是你”" >}}
-
 
 

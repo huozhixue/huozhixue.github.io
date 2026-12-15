@@ -1,6 +1,4 @@
 # 0200：岛屿数量（★）
-
-
 > <u>**[力扣第 200 题](https://leetcode.cn/problems/number-of-islands/)**</u>
 
 ## 题目

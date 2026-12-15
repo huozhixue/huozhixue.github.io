@@ -1,6 +1,4 @@
 # 1125：最小的必要团队（2250 分）
-
-
 > <u>**[力扣第 145 场周赛第 4 题](https://leetcode.cn/problems/smallest-sufficient-team/)**</u>
 
 ## 题目

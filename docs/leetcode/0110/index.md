@@ -1,6 +1,4 @@
 # 0110：平衡二叉树
-
-
 > <u>**[力扣第 110 题](https://leetcode.cn/problems/balanced-binary-tree/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ class Solution:
         return dfs(root)!=-1
 ```
 42 ms
-

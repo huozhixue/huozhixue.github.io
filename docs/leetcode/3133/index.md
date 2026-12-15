@@ -1,6 +1,4 @@
 # 3133：数组最后一个元素的最小值（1934 分）
-
-
 > <u>**[力扣第 395 场周赛第 3 题](https://leetcode.cn/problems/minimum-array-end/)**</u>
 
 ## 题目

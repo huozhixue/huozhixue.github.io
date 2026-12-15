@@ -1,6 +1,4 @@
 # 1642：可以到达的最远建筑（1962 分）
-
-
 > <u>**[力扣第 213 场周赛第 3 题](https://leetcode.cn/problems/furthest-building-you-can-reach/)**</u>
 
 ## 题目
@@ -86,5 +84,4 @@ class Solution:
         return n-1
 ```
 93 ms
-
 

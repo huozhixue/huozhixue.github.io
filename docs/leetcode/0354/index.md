@@ -1,6 +1,4 @@
 # 0354：俄罗斯套娃信封问题（★★）
-
-
 > <u>**[力扣第 354 题](https://leetcode.cn/problems/russian-doll-envelopes/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ class Solution:
         return len(A)
 ```
 243 ms
-

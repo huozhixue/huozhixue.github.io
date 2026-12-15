@@ -1,6 +1,4 @@
 # ID:INVADED
-
-
 > <u>**[异度侵入](https://agm.lat/subject/285776)**</u>，又名：ID:INVADED イド：インヴェイデッド、异度入侵 ID:INVADED、ID:INVADED
 
 ## 简介

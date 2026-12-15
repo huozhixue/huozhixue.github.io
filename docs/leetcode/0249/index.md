@@ -1,6 +1,4 @@
 # 0249：移位字符串分组（★）
-
-
 > <u>**[力扣第 249 题](https://leetcode.cn/problems/group-shifted-strings/)**</u>
 
 ## 题目

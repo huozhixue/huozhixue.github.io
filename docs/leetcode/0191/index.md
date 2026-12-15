@@ -1,6 +1,4 @@
 # 0191：位1的个数
-
-
 > <u>**[力扣第 191 题](https://leetcode.cn/problems/number-of-1-bits/)**</u>
 
 ## 题目
@@ -93,6 +91,5 @@ class Solution:
         return res
 ```
 40 ms
-
 
 

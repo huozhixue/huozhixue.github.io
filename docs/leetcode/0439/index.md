@@ -1,6 +1,4 @@
 # 0439：三元表达式解析器（★）
-
-
 > <u>**[力扣第 439 题](https://leetcode.cn/problems/ternary-expression-parser/)**</u>
 
 ## 题目

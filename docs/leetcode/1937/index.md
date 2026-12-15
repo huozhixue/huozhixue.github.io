@@ -1,6 +1,4 @@
 # 1937：扣分后的最大得分（2105 分）
-
-
 > <u>**[力扣第 250 场周赛第 3 题](https://leetcode.cn/problems/maximum-number-of-points-with-cost/)**</u>
 
 ## 题目

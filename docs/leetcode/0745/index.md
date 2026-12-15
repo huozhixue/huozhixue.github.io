@@ -1,6 +1,4 @@
 # 0745：前缀和后缀搜索（★★）
-
-
 > <u>**[力扣第 745 题](https://leetcode.cn/problems/prefix-and-suffix-search/)**</u>
 
 ## 题目

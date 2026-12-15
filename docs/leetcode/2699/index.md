@@ -1,6 +1,4 @@
 # 2699：修改图中的边权（2873 分）
-
-
 > <u>**[力扣第 346 场周赛第 4 题](https://leetcode.cn/problems/modify-graph-edge-weights/)**</u>
 
 ## 题目
@@ -120,4 +118,3 @@ class Solution:
         return E if f[e]==t else []
 ```
 283 ms
-

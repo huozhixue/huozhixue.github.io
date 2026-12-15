@@ -1,6 +1,4 @@
 # 灵能百分百
-
-
 > <u>**[灵能百分百](https://agm.lat/subject/158316)**</u>，又名：モブサイコ100、Mob Psycho 100、路人超能100
 
 ## 简介
@@ -61,4 +59,3 @@
 ## MAD
 
 {{< media  auto="mad/mob_psycho_100"  >}}
-

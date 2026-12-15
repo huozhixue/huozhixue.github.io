@@ -1,6 +1,4 @@
 # 0231：2 的幂
-
-
 > <u>**[力扣第 231 题](https://leetcode.cn/problems/power-of-two/)**</u>
 
 ## 题目
@@ -68,5 +66,4 @@ class Solution:
         return n>0 and n&(n-1)==0
 ```
 31 ms
-
 

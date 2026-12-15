@@ -1,6 +1,4 @@
 # 0028：找出字符串中第一个匹配项的下标
-
-
 > <u>**[力扣第 28 题](https://leetcode.cn/problems/find-the-index-of-the-first-occurrence-in-a-string/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ class Solution:
         return -1 if n not in nxt else nxt.index(n)-2*n-1
 ```
 48 ms
-

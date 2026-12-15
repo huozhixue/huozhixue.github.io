@@ -1,6 +1,4 @@
 # 异世界四重奏
-
-
 > <u>**[异世界四重奏](https://agm.lat/subject/262865)**</u>，又名：異世界かるてっと
 
 ## 简介
@@ -53,6 +51,5 @@
 | 1   |[异世界四重奏](https://agm.lat/subject/262865)| 2019-04-09 | 12    | [keke1](https://www.keke1.app/play/28264-4-248294.html) |
 | 2   |[异世界四重奏2](https://agm.lat/subject/285422)| 2020-01-14 | 12    | [keke1](https://www.keke1.app/play/28263-4-248282.html) |
 | 3   |[剧场版 异世界四重奏 ～Another World～](https://agm.lat/subject/303126)| 2022-06-10 | 1     | [bilibili](https://www.bilibili.com/video/BV1Xt4y1h7t6) |
-
 
 

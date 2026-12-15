@@ -1,6 +1,4 @@
 # 虫师
-
-
 > <u>**[虫师](https://agm.lat/subject/340)**</u>，又名：蟲師、mushishi
 
 ## 简介

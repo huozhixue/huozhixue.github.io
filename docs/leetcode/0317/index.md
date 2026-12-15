@@ -1,6 +1,4 @@
 # 0317：离建筑物最近的距离（★★）
-
-
 > <u>**[力扣第 317 题](https://leetcode.cn/problems/shortest-distance-from-all-buildings/)**</u>
 
 ## 题目
@@ -93,6 +91,5 @@ class Solution:
         return min([w for (x,y),w in dis.items() if grid[x][y]==-k],default=-1)
 ```
 2640  ms
-
 
 

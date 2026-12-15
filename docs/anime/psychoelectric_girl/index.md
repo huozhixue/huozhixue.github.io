@@ -1,6 +1,4 @@
 # 电波女与青春男
-
-
 > <u>**[电波女与青春男](https://agm.lat/subject/10377)**</u>，又名：電波女と青春男、Ground Control to Psychoelectric Girl
 
 ## 简介
@@ -66,6 +64,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[电波女与青春男](https://agm.lat/subject/10377)| 2011-04-14 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep247861)  |
-
 
 

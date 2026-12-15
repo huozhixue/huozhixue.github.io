@@ -1,6 +1,4 @@
 # 2007 年终盘点
-
-
 > **2007 动画年终盘点**
 
 {{< media "BV1hz42127fQ&p=15-BV1hz42127fQ&p=16"
@@ -57,4 +55,3 @@
 | 12-01 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/50da81cb39dbb6fd6f1e49a30c24ab18962b37e9" referrerpolicy="no-referrer" alt=""> [空之境界](/anime/kara_no_kyoukai) 剧场版  第一章 俯瞰风景                         | 1        | [bilibili](https://www.bilibili.com/video/BV1Ks411J7Bg)    |
 | 12-19 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/cc506c8bc5758959c8fc7a95" referrerpolicy="no-referrer" alt=""> [东京糖衣巧克力](/anime/tokyo_marble_chocolate)                                             | 2        | [bilibili](https://www.bilibili.com/bangumi/play/ss3254)   |
 | 12-29 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/50da81cb39dbb6fd6f1e49a30c24ab18962b37e9" referrerpolicy="no-referrer" alt=""> [空之境界](/anime/kara_no_kyoukai) 剧场版  第二章 杀人考察（前）                      | 1        | [bilibili](https://www.bilibili.com/video/BV1ws411J7rE)    |
-

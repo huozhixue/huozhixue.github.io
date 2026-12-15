@@ -1,6 +1,4 @@
 # 0121：买卖股票的最佳时机
-
-
 > <u>**[力扣第 121 题](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/)**</u>
 
 ## 题目
@@ -75,7 +73,6 @@ class Solution:
         return b
 ```
 198 ms
-
 
 
 

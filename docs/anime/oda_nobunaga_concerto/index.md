@@ -1,6 +1,4 @@
 # 信长协奏曲
-
-
 > <u>**[信长协奏曲](https://agm.lat/subject/103671)**</u>，又名：信長協奏曲、Nobunaga Concerto
 
 ## 简介

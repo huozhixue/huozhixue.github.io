@@ -1,6 +1,4 @@
 # 0302：包含全部黑色像素的最小矩形（★★）
-
-
 > <u>**[力扣第 302 题](https://leetcode.cn/problems/smallest-rectangle-enclosing-black-pixels/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ class Solution:
         return (x2-x1)*(y2-y1)
 ```
 48 ms
-

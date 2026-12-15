@@ -1,6 +1,4 @@
 # 0162：寻找峰值（★）
-
-
 > <u>**[力扣第 162 题](https://leetcode.cn/problems/find-peak-element/)**</u>
 
 ## 题目
@@ -75,6 +73,5 @@ class Solution:
                 return k
 ```
 39 ms
-
 
 

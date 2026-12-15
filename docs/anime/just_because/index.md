@@ -1,6 +1,4 @@
 # Just Because!
-
-
 > <u>**[Just Because!](https://agm.lat/subject/212278)**</u>，又名：仅仅因为！、只是因为！、ジャストビコーズ！
 
 ## 简介
@@ -57,6 +55,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[Just Because!](https://agm.lat/subject/212278)| 2017-10-05 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep115160)  |
-
 
 

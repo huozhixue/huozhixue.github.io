@@ -1,6 +1,4 @@
 # 1411：给 N x 3 网格图涂色的方案数（1844 分）
-
-
 > <u>**[力扣第 184 场周赛第 4 题](https://leetcode.cn/problems/number-of-ways-to-paint-n-3-grid/)**</u>
 
 ## 题目

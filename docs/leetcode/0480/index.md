@@ -1,6 +1,4 @@
 # 0480：滑动窗口中位数（★★）
-
-
 > <u>**[力扣第 480 题](https://leetcode.cn/problems/sliding-window-median/)**</u>
 
 ## 题目

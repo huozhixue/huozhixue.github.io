@@ -1,6 +1,4 @@
 # 0298：二叉树最长连续序列（★）
-
-
 > <u>**[力扣第 298 题](https://leetcode.cn/problems/binary-tree-longest-consecutive-sequence/)**</u>
 
 ## 题目

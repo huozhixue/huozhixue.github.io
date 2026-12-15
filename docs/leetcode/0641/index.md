@@ -1,6 +1,4 @@
 # 0641：设计循环双端队列（★）
-
-
 > <u>**[力扣第 641 题](https://leetcode.cn/problems/design-circular-deque/)**</u>
 
 ## 题目
@@ -118,4 +116,3 @@ class MyCircularDeque:
 ```
 
 88 ms
-

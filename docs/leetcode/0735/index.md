@@ -1,6 +1,4 @@
 # 0735：小行星碰撞（★）
-
-
 > <u>**[力扣第 735 题](https://leetcode.cn/problems/asteroid-collision/)**</u>
 
 ## 题目
@@ -76,4 +74,3 @@ def asteroidCollision(self, asteroids: List[int]) -> List[int]:
 ```
 
 60 ms
-

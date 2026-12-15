@@ -1,6 +1,4 @@
 # 0066：加一
-
-
 > <u>**[力扣第 66 题](https://leetcode.cn/problems/plus-one/)**</u>
 
 ## 题目

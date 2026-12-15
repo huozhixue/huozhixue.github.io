@@ -1,6 +1,4 @@
 # 0067：二进制求和
-
-
 > <u>**[力扣第 67 题](https://leetcode.cn/problems/add-binary/)**</u>
 
 ## 题目

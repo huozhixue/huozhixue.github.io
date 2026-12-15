@@ -1,6 +1,4 @@
 # 灰羽联盟
-
-
 > <u>**[灰羽联盟](https://agm.lat/subject/893)**</u>，又名：灰羽連盟、Haibane Renmei
 
 ## 简介
@@ -62,4 +60,3 @@
 {{< media "https://music.163.com/#/album?id=46938"
 "灰羽联盟" 
 "music" >}}
-

@@ -1,6 +1,4 @@
 # 宇宙巡警露露子
-
-
 > <u>**[宇宙巡警露露子](https://agm.lat/subject/168204)**</u>，又名：宇宙パトロールルル子、Uchuu Patrol Luluco、宇宙警备队露露子
 
 ## 简介

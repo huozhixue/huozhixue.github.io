@@ -1,6 +1,4 @@
 # 星之声
-
-
 > <u>**[星之声](https://agm.lat/subject/1936)**</u>，又名：ほしのこえ、The voices of a distant star
 
 ## 简介
@@ -44,6 +42,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[星之声](https://agm.lat/subject/1936)| 2002-02-02 | 00:24:30 | [bilibili](https://www.bilibili.com/bangumi/play/ss2544)  |
-
 
 

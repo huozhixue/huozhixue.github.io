@@ -1,6 +1,4 @@
 # 0418：屏幕可显示句子的数量（★★）
-
-
 > <u>**[力扣第 418 题](https://leetcode.cn/problems/sentence-screen-fitting/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0544：输出比赛匹配对（★）
-
-
 > <u>**[力扣第 544 题](https://leetcode.cn/problems/output-contest-matches/)**</u>
 
 ## 题目

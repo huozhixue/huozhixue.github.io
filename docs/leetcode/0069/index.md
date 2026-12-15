@@ -1,6 +1,4 @@
 # 0069：x 的平方根 
-
-
 > <u>**[力扣第 69 题](https://leetcode.cn/problems/sqrtx/)**</u>
 
 ## 题目

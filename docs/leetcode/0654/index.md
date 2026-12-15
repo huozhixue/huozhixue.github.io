@@ -1,6 +1,4 @@
 # 0654：最大二叉树（★）
-
-
 > <u>**[力扣第 654 题](https://leetcode.cn/problems/maximum-binary-tree/)**</u>
 
 ## 题目
@@ -72,4 +70,3 @@ def constructMaximumBinaryTree(self, nums: List[int]) -> TreeNode:
 
 148 ms
  
-

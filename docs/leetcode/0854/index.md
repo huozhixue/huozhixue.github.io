@@ -1,6 +1,4 @@
 # 0854：相似度为 K 的字符串（2377 分）
-
-
 > <u>**[力扣第 89 场周赛第 4 题](https://leetcode.cn/problems/k-similar-strings/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ class Solution:
         return dfs(s1,s2)
 ```
 127 ms
-

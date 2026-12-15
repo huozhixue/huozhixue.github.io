@@ -1,6 +1,4 @@
 # 1334：阈值距离内邻居最少的城市（1854 分）
-
-
 > <u>**[力扣第 173 场周赛第 3 题](https://leetcode.cn/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/)**</u>
 
 ## 题目
@@ -82,5 +80,4 @@ def findTheCity(self, n: int, edges: List[List[int]], distanceThreshold: int) ->
     return min(range(n), key=lambda i: (sum(w<=distanceThreshold for w in dis[i]), -i))
 ```
 844 ms
-
 

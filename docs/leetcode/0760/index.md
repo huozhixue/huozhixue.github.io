@@ -1,6 +1,4 @@
 # 0760：找出变位映射
-
-
 > <u>**[力扣第 760 题](https://leetcode.cn/problems/find-anagram-mappings/)**</u>
 
 ## 题目

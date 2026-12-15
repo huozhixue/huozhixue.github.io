@@ -1,6 +1,4 @@
 # 我的朋友很少
-
-
 > <u>**[我的朋友很少](https://agm.lat/subject/17883)**</u>，又名：僕は友達が少ない、Boku wa Tomodachi ga Sukunai、はがない、友少
 
 ## 简介
@@ -55,6 +53,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[我的朋友很少](https://agm.lat/subject/17883)| 2011-10-06 | 12 | [bilibili](https://www.bilibili.com/video/BV1jt411Z7Qy)  |
 | 2 |[我的朋友很少NEXT](https://agm.lat/subject/46011)| 2013-01-10 | 12 | [bilibili](https://www.bilibili.com/video/BV1es41137CZ)  |
-
 
 

@@ -1,6 +1,4 @@
 # 0501：二叉搜索树中的众数
-
-
 > <u>**[力扣第 501 题](https://leetcode.cn/problems/find-mode-in-binary-search-tree/)**</u>
 
 ## 题目

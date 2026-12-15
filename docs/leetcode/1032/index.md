@@ -1,6 +1,4 @@
 # 1032：字符流（1970 分）
-
-
 > <u>**[力扣第 133 场周赛第 4 题](https://leetcode.cn/problems/stream-of-characters/)**</u>
 
 ## 题目

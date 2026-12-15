@@ -1,6 +1,4 @@
 # 0108：将有序数组转换为二叉搜索树
-
-
 > <u>**[力扣第 108 题](https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/)**</u>
 
 ## 题目
@@ -58,4 +56,3 @@ class Solution:
         return dfs(0,len(nums)-1)
 ```
 46 ms
-

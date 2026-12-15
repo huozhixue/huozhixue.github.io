@@ -1,6 +1,4 @@
 # 0194：转置文件（★）
-
-
 > <u>**[力扣第 194 题](https://leetcode.cn/problems/transpose-file/)**</u>
 
 ## 题目
@@ -51,6 +49,5 @@ do
 done
 ```
 8 ms
-
 
 

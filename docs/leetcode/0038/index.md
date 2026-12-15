@@ -1,6 +1,4 @@
 # 0038：外观数列（★）
-
-
 > <u>**[力扣第 38 题](https://leetcode.cn/problems/count-and-say/)**</u>
 
 ## 题目

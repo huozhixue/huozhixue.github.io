@@ -1,6 +1,4 @@
 # 0303：区域和检索 - 数组不可变
-
-
 > <u>**[力扣第 303 题](https://leetcode.cn/problems/range-sum-query-immutable/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ class NumArray:
         return self.P[right+1]-self.P[left]
 ```
 51 ms
-

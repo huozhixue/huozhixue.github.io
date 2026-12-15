@@ -1,6 +1,4 @@
 # 0277：搜寻名人（★）
-
-
 > <u>**[力扣第 277 题](https://leetcode.cn/problems/find-the-celebrity/)**</u>
 
 ## 题目
@@ -91,6 +89,5 @@ def findCelebrity(self, n: int) -> int:
     return x 
 ```
 1264 ms
-
 
 

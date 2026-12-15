@@ -1,6 +1,4 @@
 # 武士弗拉明戈
-
-
 > <u>**[武士弗拉明戈](https://agm.lat/subject/77473)**</u>，又名：サムライフラメンコ、サムメンコ、Samurai Flamenco
 
 ## 简介
@@ -51,6 +49,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[武士弗拉明戈](https://agm.lat/subject/77473)| 2013-10-10 | 22 | [bilibili](https://www.bilibili.com/bangumi/play/ep76137)  |
-
 
 

@@ -1,6 +1,4 @@
 # 0739：每日温度（★）
-
-
 > <u>**[力扣第 739 题](https://leetcode.cn/problems/daily-temperatures/)**</u>
 
 ## 题目
@@ -113,4 +111,3 @@ def dailyTemperatures(self, T: List[int]) -> List[int]:
 ```
 
 476 ms
-

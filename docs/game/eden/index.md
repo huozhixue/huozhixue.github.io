@@ -1,6 +1,4 @@
 # eden*
-
-
 > <u>**[eden* They were only two, on the planet.](https://agm.lat/subject/2288)**</u>，又名：伊甸园、eden*
 
 ## 简介

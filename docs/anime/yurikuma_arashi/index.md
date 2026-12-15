@@ -1,6 +1,4 @@
 # 百合熊风暴
-
-
 > <u>**[百合熊风暴](https://agm.lat/subject/59825)**</u>，又名：ユリ熊嵐、百合熊呼啸、百合熊岚、Yurikuma Arashi
 
 ## 简介
@@ -63,4 +61,3 @@
 {{< media "https://music.163.com/#/album?id=3154182"
 "TV动画《百合熊岚》OST"
 "music" >}}
-

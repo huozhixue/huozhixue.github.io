@@ -1,6 +1,4 @@
 # 1298：你能从盒子里获得的最大糖果数（1824 分）
-
-
 > <u>**[力扣第 168 场周赛第 4 题](https://leetcode.cn/problems/maximum-candies-you-can-get-from-boxes/)**</u>
 
 ## 题目

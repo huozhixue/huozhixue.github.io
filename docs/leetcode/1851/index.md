@@ -1,6 +1,4 @@
 # 1851：包含每个查询的最小区间（2286 分）
-
-
 > <u>**[力扣第 239 场周赛第 4 题](https://leetcode.cn/problems/minimum-interval-to-include-each-query/)**</u>
 
 ## 题目
@@ -87,4 +85,3 @@ def minInterval(self, intervals: List[List[int]], queries: List[int]) -> List[in
     return res
 ```
 1440 ms
-

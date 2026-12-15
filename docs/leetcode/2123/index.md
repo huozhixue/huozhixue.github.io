@@ -1,6 +1,4 @@
 # 2123：使矩阵中的 1 互不相邻的最小操作数（★★）
-
-
 > <u>**[力扣第 2123 题](https://leetcode.cn/problems/minimum-operations-to-remove-adjacent-ones-in-matrix/)**</u>
 
 ## 题目

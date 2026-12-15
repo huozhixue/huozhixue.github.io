@@ -1,6 +1,4 @@
 # 3821：二进制中恰好K个1的第N小整数（2069 分）
-
-
 > <u>**[力扣第 486 场周赛第 4 题](https://leetcode.cn/problems/find-nth-smallest-integer-with-k-one-bits/)**</u>
 
 ## 题目

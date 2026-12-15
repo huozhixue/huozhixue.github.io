@@ -1,6 +1,4 @@
 # 3422：将子数组元素变为相等所需的最小操作数（★）
-
-
 > <u>**[力扣第 3422 题](https://leetcode.cn/problems/minimum-operations-to-make-subarray-elements-equal/)**</u>
 
 ## 题目
@@ -104,6 +102,5 @@ class Solution:
         return res
 ```
 4062 ms
-
 
 

@@ -1,6 +1,4 @@
 # 0598：区间加法 II
-
-
 > <u>**[力扣第 598 题](https://leetcode.cn/problems/range-addition-ii/)**</u>
 
 ## 题目

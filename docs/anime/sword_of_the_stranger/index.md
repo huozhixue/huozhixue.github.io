@@ -1,6 +1,4 @@
 # 异邦人 无皇刃谭
-
-
 > <u>**[异邦人 无皇刃谭](https://agm.lat/subject/4014)**</u>，又名：ストレンヂア 無皇刃譚、Stranger: Mukou Hadan、Sword of the Stranger、无皇刃谭
 
 ## 简介
@@ -45,6 +43,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[异邦人 无皇刃谭](https://agm.lat/subject/4014)| 2007-09-29 | 102m | [bilibili](https://www.bilibili.com/video/BV1Ns411o7sS)  |
-
 
 

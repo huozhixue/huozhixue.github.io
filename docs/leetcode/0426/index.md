@@ -1,6 +1,4 @@
 # 0426：将二叉搜索树转化为排序的双向链表（★）
-
-
 > <u>**[力扣第 426 题](https://leetcode.cn/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/)**</u>
 
 ## 题目

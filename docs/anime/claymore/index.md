@@ -1,6 +1,4 @@
 # 大剑
-
-
 > <u>**[大剑](https://agm.lat/subject/982)**</u>，又名：CLAYMORE、クレイモア、獵魔戰記、大劍
 
 ## 简介

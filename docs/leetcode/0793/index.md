@@ -1,6 +1,4 @@
 # 0793：阶乘函数后 K 个零（2100 分）
-
-
 > <u>**[力扣第 793 题](https://leetcode.cn/problems/preimage-size-of-factorial-zeroes-function/)**</u>
 
 ## 题目
@@ -92,4 +90,3 @@ class Solution:
         return 5
 ```
 0 ms
-

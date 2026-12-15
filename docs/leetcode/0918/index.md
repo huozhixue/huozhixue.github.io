@@ -1,6 +1,4 @@
 # 0918：环形子数组的最大和（1777 分）
-
-
 > <u>**[力扣第 105 场周赛第 2 题](https://leetcode.cn/problems/maximum-sum-circular-subarray/)**</u>
 
 ## 题目
@@ -99,4 +97,3 @@ def maxSubarraySumCircular(self, nums: List[int]) -> int:
     return res
 ```
 时间复杂度 O(N)，340 ms
-

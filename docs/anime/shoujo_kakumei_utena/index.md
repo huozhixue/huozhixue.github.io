@@ -1,6 +1,4 @@
 # 少女革命
-
-
 > <u>**[少女革命](https://agm.lat/subject/1453)**</u>，又名：少女革命ウテナ、少女革命欧蒂娜、Revolutionary Girl Utena、Shoujo Kakumei Utena
 
 ## 简介
@@ -74,4 +72,3 @@
 ## MAD
 
 {{< media auto="mad/shoujo_kakumei_utena" >}}
-

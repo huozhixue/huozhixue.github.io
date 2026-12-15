@@ -1,6 +1,4 @@
 # 0699：掉落的方块（★★）
-
-
 > <u>**[力扣第 699 题](https://leetcode.cn/problems/falling-squares/)**</u>
 
 ## 题目

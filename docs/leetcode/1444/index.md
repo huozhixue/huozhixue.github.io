@@ -1,6 +1,4 @@
 # 1444：切披萨的方案数（2126 分）
-
-
 > <u>**[力扣第 188 场周赛第 4 题](https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/)**</u>
 
 ## 题目

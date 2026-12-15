@@ -1,6 +1,4 @@
 # 0270：最接近的二叉搜索树值
-
-
 > <u>**[力扣第 270 题](https://leetcode.cn/problems/closest-binary-search-tree-value/)**</u>
 
 ## 题目
@@ -47,4 +45,3 @@ def closestValue(self, root: Optional[TreeNode], target: float) -> int:
     return res
 ```
 36 ms
-

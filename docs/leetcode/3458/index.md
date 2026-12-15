@@ -1,6 +1,4 @@
 # 3458：选择 K 个互不重叠的特殊子字符串（2220 分）
-
-
 > <u>**[力扣第 437 场周赛第 3 题](https://leetcode.cn/problems/select-k-disjoint-special-substrings/)**</u>
 
 ## 题目

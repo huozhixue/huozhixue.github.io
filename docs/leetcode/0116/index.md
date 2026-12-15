@@ -1,6 +1,4 @@
 # 0116：填充每个节点的下一个右侧节点指针（★）
-
-
 > <u>**[力扣第 116 题](https://leetcode.cn/problems/populating-next-right-pointers-in-each-node/)**</u>
 
 ## 题目
@@ -106,4 +104,3 @@ class Solution:
         return root
 ```
 38 ms
-

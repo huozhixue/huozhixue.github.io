@@ -1,6 +1,4 @@
 # 0554：砖墙（★）
-
-
 > <u>**[力扣第 554 题](https://leetcode.cn/problems/brick-wall/)**</u>
 
 ## 题目
@@ -61,4 +59,3 @@ class Solution:
         return len(wall)-max(d.values(),default=0)
 ```
 64 ms
-

@@ -1,6 +1,4 @@
 # 1359：有效的快递序列数目（1722 分）
-
-
 > <u>**[力扣第 20 场双周赛第 4 题](https://leetcode.cn/problems/count-all-valid-pickup-and-delivery-options/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 1092：最短公共超序列（1976 分）
-
-
 > <u>**[力扣第 141 场周赛第 4 题](https://leetcode.cn/problems/shortest-common-supersequence/)**</u>
 
 ## 题目

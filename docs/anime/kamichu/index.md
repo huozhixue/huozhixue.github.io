@@ -1,6 +1,4 @@
 # 神是中学生
-
-
 > <u>**[神是中学生](https://agm.lat/subject/4235)**</u>，又名：かみちゅ!、kamichu、神中!、神样中学生
 
 ## 简介
@@ -48,6 +46,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[神是中学生](https://agm.lat/subject/4235)| 2005-06-29 | 16 | [bilibili](https://www.bilibili.com/bangumi/play/ss1858)  |
-
 
 

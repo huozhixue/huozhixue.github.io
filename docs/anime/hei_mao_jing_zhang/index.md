@@ -1,6 +1,4 @@
 # 黑猫警长
-
-
 > <u>**[黑猫警长](https://agm.lat/subject/5868)**</u>，又名：Black cat Sheriff、Mr. Black
 
 ## 简介
@@ -39,6 +37,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[黑猫警长](https://agm.lat/subject/5868)| 1984-01-01| 5 | [bilibili](https://www.bilibili.com/video/BV1aP411z7HG)  |
-
 
 

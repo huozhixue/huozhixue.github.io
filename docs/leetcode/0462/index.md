@@ -1,6 +1,4 @@
 # 0462：最小操作次数使数组元素相等 II（★）
-
-
 > <u>**[力扣第 462 题](https://leetcode.cn/problems/minimum-moves-to-equal-array-elements-ii/)**</u>
 
 ## 题目

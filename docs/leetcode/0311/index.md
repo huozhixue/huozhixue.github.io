@@ -1,6 +1,4 @@
 # 0311：稀疏矩阵的乘法（★）
-
-
 > <u>**[力扣第 311 题](https://leetcode.cn/problems/sparse-matrix-multiplication/)**</u>
 
 ## 题目
@@ -49,6 +47,5 @@ def multiply(self, mat1: List[List[int]], mat2: List[List[int]]) -> List[List[in
     return [[sum(a*b for a, b in zip(row, col)) for col in zip(*mat2)] for row in mat1]
 ```
 96 ms
-
 
 

@@ -1,6 +1,4 @@
 # 0095：不同的二叉搜索树 II（★）
-
-
 > <u>**[力扣第 95 题](https://leetcode.cn/problems/unique-binary-search-trees-ii/)**</u>
 
 ## 题目
@@ -62,5 +60,4 @@ class Solution:
         return dfs(1,n)
 ```
 56 ms
-
 

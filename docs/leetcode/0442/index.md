@@ -1,6 +1,4 @@
 # 0442：数组中重复的数据（★）
-
-
 > <u>**[力扣第 442 题](https://leetcode.cn/problems/find-all-duplicates-in-an-array/)**</u>
 
 ## 题目

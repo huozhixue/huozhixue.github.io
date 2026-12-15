@@ -1,6 +1,4 @@
 # 0341：扁平化嵌套列表迭代器（★）
-
-
 > <u>**[力扣第 341 题](https://leetcode.cn/problems/flatten-nested-list-iterator/)**</u>
 
 ## 题目
@@ -83,5 +81,4 @@ class NestedIterator:
         return bool(self.Q)
 ```
 57 ms
-
 

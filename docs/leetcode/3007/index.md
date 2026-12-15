@@ -1,6 +1,4 @@
 # 3007：价值和小于等于 K 的最大数字（2258 分）
-
-
 > <u>**[力扣第 380 场周赛第 3 题](https://leetcode.cn/problems/maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0483：最小好进制（★★）
-
-
 > <u>**[力扣第 483 题](https://leetcode.cn/problems/smallest-good-base/)**</u>
 
 ## 题目
@@ -89,4 +87,3 @@ class Solution:
         return str(n-1)
 ```
 38 ms
-

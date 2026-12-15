@@ -1,6 +1,4 @@
 # 1976：到达目的地的方案数（2094 分）
-
-
 > <u>**[力扣第 59 场双周赛第 3 题](https://leetcode.cn/problems/number-of-ways-to-arrive-at-destination/)**</u>
 
 ## 题目
@@ -87,4 +85,3 @@ def countPaths(self, n: int, roads: List[List[int]]) -> int:
     return dp[0]
 ```
 120 ms
-

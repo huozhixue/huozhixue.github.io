@@ -1,6 +1,4 @@
 # 0369：给单链表加一（★）
-
-
 > <u>**[力扣第 369 题](https://leetcode.cn/problems/plus-one-linked-list/)**</u>
 
 ## 题目

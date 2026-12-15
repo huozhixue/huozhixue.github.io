@@ -1,6 +1,4 @@
 # 0287：寻找重复数（★）
-
-
 > <u>**[力扣第 287 题](https://leetcode.cn/problems/find-the-duplicate-number/)**</u>
 
 ## 题目
@@ -108,4 +106,3 @@ class Solution:
         return p
 ```
 64 ms
-

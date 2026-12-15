@@ -1,6 +1,4 @@
 # 0419：棋盘上的战舰（★）
-
-
 > <u>**[力扣第 419 题](https://leetcode.cn/problems/battleships-in-a-board/)**</u>
 
 ## 题目

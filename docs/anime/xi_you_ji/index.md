@@ -1,6 +1,4 @@
 # 西游记
-
-
 > <u>**[西游记](https://agm.lat/subject/37396)**</u>
 
 ## 简介
@@ -29,7 +27,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[西游记](https://agm.lat/subject/37396)| 1999-07-23 | 52 | [bilibili](https://www.bilibili.com/video/BV1pg411d7Ln/) |
-
 
 
 

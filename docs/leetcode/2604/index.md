@@ -1,6 +1,4 @@
 # 2604：吃掉所有谷子的最短时间（★★）
-
-
 > <u>**[力扣第 2604 题](https://leetcode.cn/problems/minimum-time-to-eat-all-grains/)**</u>
 
 ## 题目

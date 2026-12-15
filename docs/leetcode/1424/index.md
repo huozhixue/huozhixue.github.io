@@ -1,6 +1,4 @@
 # 1424：对角线遍历 II（1779 分）
-
-
 > <u>**[力扣第 186 场周赛第 3 题](https://leetcode.cn/problems/diagonal-traverse-ii/)**</u>
 
 ## 题目
@@ -87,5 +85,4 @@ def findDiagonalOrder(self, nums: List[List[int]]) -> List[int]:
 ```
 
 184 ms
-
 

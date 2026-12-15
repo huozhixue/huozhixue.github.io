@@ -1,6 +1,4 @@
 # 2524：子数组的最大频率分数（★★）
-
-
 > <u>**[力扣第 2524 题](https://leetcode.cn/problems/maximum-frequency-score-of-a-subarray/)**</u>
 
 ## 题目

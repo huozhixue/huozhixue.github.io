@@ -1,6 +1,4 @@
 # 0275：H 指数 II（★）
-
-
 > <u>**[力扣第 275 题](https://leetcode.cn/problems/h-index-ii/)**</u>
 
 ## 题目
@@ -57,4 +55,3 @@ class Solution:
         return n-bisect_left(range(n),True,key=lambda i:n-i<=citations[i])
 ```
 32 ms
-

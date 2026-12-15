@@ -1,6 +1,4 @@
 # 0326：3 的幂
-
-
 > <u>**[力扣第 326 题](https://leetcode.cn/problems/power-of-three/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ class Solution:
         return n>0 and pow(3,21)%n==0
 ```
 80 ms
-

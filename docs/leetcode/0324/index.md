@@ -1,6 +1,4 @@
 # 0324：摆动排序 II（★）
-
-
 > <u>**[力扣第 324 题](https://leetcode.cn/problems/wiggle-sort-ii/)**</u>
 
 ## 题目
@@ -81,4 +79,3 @@ class Solution:
         nums[1::2],nums[::2] = A[:m],A[m:]
 ```
 51 ms
-

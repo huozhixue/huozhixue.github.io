@@ -1,6 +1,4 @@
 # 0555：分割连接字符串（★）
-
-
 > <u>**[力扣第 555 题](https://leetcode.cn/problems/split-concatenated-strings/)**</u>
 
 ## 题目

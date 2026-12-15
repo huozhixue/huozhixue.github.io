@@ -1,6 +1,4 @@
 # 高分少女
-
-
 > <u>**[高分少女](https://agm.lat/subject/91205)**</u>，又名：ハイスコアガール、High Score Girl、Hi Score Girl
 
 ## 简介
@@ -72,5 +70,4 @@
 
 {{< media  "BV1Es411P7N5-BV1jt411f7Mb"
 "【高分少女】街机厅的相遇，少年满满的回忆~,【AMV】【高分少女】behind feat. 日高小春"  >}}
-
 

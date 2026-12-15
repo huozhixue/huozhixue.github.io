@@ -1,6 +1,4 @@
 # 0757：设置交集大小至少为2（2378 分）
-
-
 > <u>**[力扣第 757 题](https://leetcode.cn/problems/set-intersection-size-at-least-two/)**</u>
 
 ## 题目

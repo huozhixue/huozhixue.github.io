@@ -1,6 +1,4 @@
 # 女仆咖啡帕露菲
-
-
 > <u>**[女仆咖啡帕露菲](https://agm.lat/subject/846)**</u>，又名：パルフェ ～chocolat second brew～、Parfait ~Chocolat Second Brew~”Re-order”
 
 ## 简介
@@ -46,7 +44,6 @@
 {{< media "https://music.163.com/#/album?id=172826871"
 "PSV游戏《女仆咖啡帕露菲》原声带 & 重制版原声带"
 "music">}}
-
 
 
 

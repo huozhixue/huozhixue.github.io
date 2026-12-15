@@ -1,6 +1,4 @@
 # 颠倒的帕特玛
-
-
 > <u>**[颠倒的帕特玛](https://agm.lat/subject/29414)**</u>，又名：サカサマのパテマ、翻转的Patema、Patema Inverted
 
 ## 简介

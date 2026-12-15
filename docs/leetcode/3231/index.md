@@ -1,6 +1,4 @@
 # 3231：要删除的递增子序列的最小数量（★★）
-
-
 > <u>**[力扣第 3231 题](https://leetcode.cn/problems/minimum-number-of-increasing-subsequence-to-be-removed/)**</u>
 
 ## 题目

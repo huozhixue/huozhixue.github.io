@@ -1,6 +1,4 @@
 # 夏洛特
-
-
 > <u>**[夏洛特](https://agm.lat/subject/120925)**</u>，又名：Charlotte、シャーロット
 
 ## 简介

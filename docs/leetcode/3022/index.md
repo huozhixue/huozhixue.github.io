@@ -1,6 +1,4 @@
 # 3022：给定操作次数内使剩余元素的或值最小（2917 分）
-
-
 > <u>**[力扣第 382 场周赛第 4 题](https://leetcode.cn/problems/minimize-or-of-remaining-elements-using-operations/)**</u>
 
 ## 题目
@@ -97,6 +95,5 @@ class Solution:
         return (1<<L)-1-msk
 ```
 667 ms
-
 
 

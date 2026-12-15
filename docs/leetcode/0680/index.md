@@ -1,6 +1,4 @@
 # 0680：验证回文串 II
-
-
 > <u>**[力扣第 680 题](https://leetcode.cn/problems/valid-palindrome-ii/)**</u>
 
 ## 题目
@@ -70,4 +68,3 @@ def validPalindrome(self, s: str) -> bool:
 ```
 
 时间复杂度 O(N)，64 ms
-

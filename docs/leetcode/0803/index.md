@@ -1,6 +1,4 @@
 # 0803：打砖块（2765 分）
-
-
 > <u>**[力扣第 803 题](https://leetcode.cn/problems/bricks-falling-when-hit/)**</u>
 
 ## 题目
@@ -134,4 +132,3 @@ class Solution:
         return res
 ```
 307 ms
-

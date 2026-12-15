@@ -1,6 +1,4 @@
 # 0956：最高的广告牌（2381 分）
-
-
 > <u>**[力扣第 114 场周赛第 4 题](https://leetcode.cn/problems/tallest-billboard/)**</u>
 
 ## 题目

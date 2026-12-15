@@ -1,6 +1,4 @@
 # 银之匙 Silver Spoon
-
-
 > <u>**[银之匙 Silver Spoon](https://agm.lat/subject/59664)**</u>，又名：銀の匙 Silver Spoon、白银之匙、銀之匙 Silver Spoon、银勺子
 
 ## 简介
@@ -65,4 +63,3 @@
 
 {{< media  "BV1ax411T7WU-BV18x411T7dj"
 "银之匙；朝着歌声的方向,【静止系MAD】银之匙-kiss you"  >}}
-

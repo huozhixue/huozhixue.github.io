@@ -1,6 +1,4 @@
 # 0014：最长公共前缀
-
-
 > <u>**[力扣第 14 题](https://leetcode.cn/problems/longest-common-prefix/)**</u>
 
 ## 题目

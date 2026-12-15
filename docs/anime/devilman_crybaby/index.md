@@ -1,6 +1,4 @@
 # 恶魔人 crybaby
-
-
 > <u>**[恶魔人 crybaby](https://agm.lat/subject/211311)**</u>，又名：DEVILMAN crybaby、恶魔人 哭泣之子
 
 ## 简介

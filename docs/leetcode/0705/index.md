@@ -1,6 +1,4 @@
 # 0705：设计哈希集合
-
-
 > <u>**[力扣第 705 题](https://leetcode.cn/problems/design-hashset/)**</u>
 
 ## 题目
@@ -100,4 +98,3 @@ class MyHashSet:
         return key in self.A[key%self.size]
 ```
 140 ms
-

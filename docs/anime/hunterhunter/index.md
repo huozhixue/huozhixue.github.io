@@ -1,6 +1,4 @@
 # 猎人
-
-
 > <u>**[猎人](https://agm.lat/subject/1704)**</u>，又名：HUNTER×HUNTER、ハンター×ハンター、全职猎人
 
 ## 简介
@@ -66,6 +64,5 @@
 {{< media auto="mad/hunter×hunter" >}}
 
 -->
-
 
 

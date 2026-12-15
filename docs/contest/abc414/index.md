@@ -1,6 +1,4 @@
 # AtCoder Beginner Contest 414
-
-
 > <u>**[Mirrativ Programming Contest 2025 (AtCoder Beginner Contest 414)](https://atcoder.jp/contests/abc414)**</u>
 
 
@@ -85,5 +83,4 @@ for _ in range(II()):
     main()
 ```
 1587 ms
-
 

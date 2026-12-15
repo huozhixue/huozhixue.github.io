@@ -1,6 +1,4 @@
 # 1819：序列中不同最大公约数的数目（2539 分）
-
-
 > <u>**[力扣第 235 场周赛第 4 题](https://leetcode.cn/problems/number-of-different-subsequences-gcds/)**</u>
 
 ## 题目
@@ -76,6 +74,5 @@ def countDifferentSubsequenceGCDs(self, nums: List[int]) -> int:
     return res
 ```
 2656 ms
-
 
 

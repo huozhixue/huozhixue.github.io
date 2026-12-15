@@ -1,6 +1,4 @@
 # 0683：K 个关闭的灯泡（★★）
-
-
 > <u>**[力扣第 683 题](https://leetcode.cn/problems/k-empty-slots/)**</u>
 
 ## 题目

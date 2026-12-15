@@ -1,6 +1,4 @@
 # 天使之卵
-
-
 > <u>**[天使之卵](https://agm.lat/subject/4188)**</u>，又名：天使のたまご、Tenshi no tamago、Angel's Egg
 
 ## 简介
@@ -53,6 +51,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[天使之卵](https://agm.lat/subject/4188)| 1985-12-22 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss5582)  |
-
 
 

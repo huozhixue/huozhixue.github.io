@@ -1,6 +1,4 @@
 # 0691：贴纸拼词（★★）
-
-
 > <u>**[力扣第 691 题](https://leetcode.cn/problems/stickers-to-spell-word/)**</u>
 
 ## 题目

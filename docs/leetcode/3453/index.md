@@ -1,6 +1,4 @@
 # 3453：分割正方形 I（1735 分）
-
-
 > <u>**[力扣第 150 场双周赛第 2 题](https://leetcode.cn/problems/separate-squares-i/)**</u>
 
 ## 题目

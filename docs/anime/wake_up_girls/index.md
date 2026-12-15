@@ -1,6 +1,4 @@
 # Wake Up, Girls!
-
-
 > <u>**[Wake Up, Girls!](https://agm.lat/subject/48880)**</u>，又名：WUG
 
 ## 简介
@@ -57,6 +55,5 @@
 | :-- | :-------------------- | :--------- | :---- | :------------------------------------------------------ |
 | 1   |[Wake Up, Girls!](https://agm.lat/subject/48880)| 2014-01-10 | 12    | [keke1](https://www.keke1.app/play/20513-4-139169.html) |
 | 2   |[Wake Up, Girls! 七人的偶像](https://agm.lat/subject/87700)| 2014-01-10 | 1     | [keke1](https://www.keke1.app/play/30530-4-278242.html) |
-
 
 

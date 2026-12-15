@@ -1,6 +1,4 @@
 # 小林家的龙女仆
-
-
 > <u>**[小林家的龙女仆](https://agm.lat/subject/179949)**</u>，又名：小林さんちのメイドラゴン、小林家的妹抖龙、小林家的女仆龙、Miss Kobayashi's Dragon Maid
 
 ## 简介
@@ -62,4 +60,3 @@
 
 {{< media  "BV1Tx411J7iA-BV1nx41177fj-BV1pW41157QN" 
 "【小林家的龙女仆】手书 容身之所,【小埋操/第三期】龙女仆也要做操！,【AMV】Dragon Maids" >}}
-

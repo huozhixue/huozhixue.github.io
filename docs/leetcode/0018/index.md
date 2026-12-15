@@ -1,6 +1,4 @@
 # 0018：四数之和（★）
-
-
 > <u>**[力扣第 18 题](https://leetcode.cn/problems/4sum/)**</u>
 
 ## 题目

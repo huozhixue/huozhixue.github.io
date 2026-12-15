@@ -1,6 +1,4 @@
 # 1467：两个盒子中球的颜色数相同的概率（2356 分）
-
-
 > <u>**[力扣第 191 场周赛第 4 题](https://leetcode.cn/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/)**</u>
 
 ## 题目
@@ -82,4 +80,3 @@ class Solution:
         return f[(0,0)]/sum(f[p] for p in f if p[0]==0)
 ```
 3 ms
-

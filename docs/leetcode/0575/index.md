@@ -1,6 +1,4 @@
 # 0575：分糖果
-
-
 > <u>**[力扣第 575 题](https://leetcode.cn/problems/distribute-candies/)**</u>
 
 ## 题目
@@ -67,4 +65,3 @@ class Solution:
 ```
 
 80 ms
-

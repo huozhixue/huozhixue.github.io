@@ -1,6 +1,4 @@
 # 魍魉之匣
-
-
 > <u>**[魍魉之匣](https://agm.lat/subject/916)**</u>，又名：魍魎の匣
 
 ## 简介
@@ -75,6 +73,5 @@
 {{< media auto="mad/mouryou" >}}
 
 -->
-
 
 

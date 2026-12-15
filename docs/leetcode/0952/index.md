@@ -1,6 +1,4 @@
 # 0952：按公因数计算最大组件大小（2272 分）
-
-
 > <u>**[力扣第 113 场周赛第 4 题](https://leetcode.cn/problems/largest-component-size-by-common-factor/)**</u>
 
 ## 题目

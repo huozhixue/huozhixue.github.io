@@ -1,6 +1,4 @@
 # 1373：二叉搜索子树的最大键值和（1913 分）
-
-
 > <u>**[力扣第 21 场双周赛第 4 题](https://leetcode.cn/problems/maximum-sum-bst-in-binary-tree/)**</u>
 
 ## 题目

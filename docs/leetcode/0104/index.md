@@ -1,6 +1,4 @@
 # 0104：二叉树的最大深度
-
-
 > <u>**[力扣第 104 题](https://leetcode.cn/problems/maximum-depth-of-binary-tree/)**</u>
 
 ## 题目
@@ -64,5 +62,4 @@ class Solution:
         return res
 ```
 41 ms
-
 

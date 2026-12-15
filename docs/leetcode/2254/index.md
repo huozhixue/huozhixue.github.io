@@ -1,6 +1,4 @@
 # 2254：设计视频共享平台（★★）
-
-
 > <u>**[力扣第 2254 题](https://leetcode.cn/problems/design-video-sharing-platform/)**</u>
 
 ## 题目

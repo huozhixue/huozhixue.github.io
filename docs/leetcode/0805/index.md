@@ -1,6 +1,4 @@
 # 0805：数组的均值分割（1982 分）
-
-
 > <u>**[力扣第 805 题](https://leetcode.cn/problems/split-array-with-same-average/)**</u>
 
 ## 题目
@@ -127,4 +125,3 @@ class Solution:
         return False 
 ```
 31 ms
-

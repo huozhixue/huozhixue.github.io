@@ -1,6 +1,4 @@
 # 1416：恢复数组（1919 分）
-
-
 > <u>**[力扣第 24 场双周赛第 4 题](https://leetcode.cn/problems/restore-the-array/)**</u>
 
 ## 题目
@@ -123,4 +121,3 @@ class Solution:
         return f[0]
 ```
 219 ms
-

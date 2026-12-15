@@ -1,6 +1,4 @@
 # 0557：反转字符串中的单词 III
-
-
 > <u>**[力扣第 557 题](https://leetcode.cn/problems/reverse-words-in-a-string-iii/)**</u>
 
 ## 题目
@@ -53,4 +51,3 @@ class Solution:
         return ' '.join(a[::-1] for a in s.split())
 ```
 32 ms
-

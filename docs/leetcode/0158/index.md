@@ -1,6 +1,4 @@
 # 0158：用 Read4 读取 N 个字符 II（★★）
-
-
 > <u>**[力扣第 158 题](https://leetcode.cn/problems/read-n-characters-given-read4-ii-call-multiple-times/)**</u>
 
 ## 题目
@@ -128,5 +126,4 @@ class Solution:
         return i
 ```
 24 ms
-
 

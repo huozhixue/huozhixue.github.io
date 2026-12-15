@@ -1,6 +1,4 @@
 # 炒翻天
-
-
 > <u>**[炒翻天](https://agm.lat/subject/615835)**</u>，又名：鉄鍋のジャン！、铁锅料理王、Tetsunabe no Jan!、Iron Wok Jan
 
 ## 简介
@@ -88,6 +86,5 @@
 {{< media auto="mad/iron_wok_jan" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 0472：连接词（★★）
-
-
 > <u>**[力扣第 472 题](https://leetcode.cn/problems/concatenated-words/)**</u>
 ## 题目
 

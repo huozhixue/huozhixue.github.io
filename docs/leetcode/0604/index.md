@@ -1,6 +1,4 @@
 # 0604：迭代压缩字符串
-
-
 > <u>**[力扣第 604 题](https://leetcode.cn/problems/design-compressed-string-iterator/)**</u>
 
 ## 题目

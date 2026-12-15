@@ -1,6 +1,4 @@
 # 0152：乘积最大子数组（★）
-
-
 > <u>**[力扣第 152 题](https://leetcode.cn/problems/maximum-product-subarray/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ class Solution:
         return res
 ```
 50 ms
-

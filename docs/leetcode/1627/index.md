@@ -1,6 +1,4 @@
 # 1627：带阈值的图连通性（2221 分）
-
-
 > <u>**[力扣第 211 场周赛第 4 题](https://leetcode.cn/problems/graph-connectivity-with-threshold/)**</u>
 
 ## 题目
@@ -112,5 +110,4 @@ def areConnected(self, n: int, threshold: int, queries: List[List[int]]) -> List
 ```
 
 184 ms
-
 

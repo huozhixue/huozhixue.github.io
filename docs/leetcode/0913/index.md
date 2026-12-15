@@ -1,6 +1,4 @@
 # 0913：猫和老鼠（2566 分）
-
-
 > <u>**[力扣第 104 场周赛第 4 题](https://leetcode.cn/problems/cat-and-mouse/)**</u>
 
 ## 题目

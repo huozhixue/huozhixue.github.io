@@ -1,6 +1,4 @@
 # 0936：戳印序列（2583 分）
-
-
 > <u>**[力扣第 109 场周赛第 4 题](https://leetcode.cn/problems/stamping-the-sequence/)**</u>
 
 ## 题目

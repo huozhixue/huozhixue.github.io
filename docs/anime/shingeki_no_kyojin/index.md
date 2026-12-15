@@ -1,6 +1,4 @@
 # 进击的巨人
-
-
 > <u>**[进击的巨人](https://agm.lat/subject/55770)**</u>，又名：進撃の巨人、自由之翼、進擊的巨人、Attack on Titan、Shingeki no Kyojin
 
 ## 简介

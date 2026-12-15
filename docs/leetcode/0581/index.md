@@ -1,6 +1,4 @@
 # 0581：最短无序连续子数组（★）
-
-
 > <u>**[力扣第 581 题](https://leetcode.cn/problems/shortest-unsorted-continuous-subarray/)**</u>
 
 ## 题目

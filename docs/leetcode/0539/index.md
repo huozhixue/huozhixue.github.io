@@ -1,6 +1,4 @@
 # 0539：最小时间差（★）
-
-
 > <u>**[力扣第 539 题](https://leetcode.cn/problems/minimum-time-difference/)**</u>
 
 ## 题目

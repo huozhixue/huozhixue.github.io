@@ -1,6 +1,4 @@
 # 0434：字符串中的单词数
-
-
 > <u>**[力扣第 434 题](https://leetcode.cn/problems/number-of-segments-in-a-string/)**</u>
 
 ## 题目

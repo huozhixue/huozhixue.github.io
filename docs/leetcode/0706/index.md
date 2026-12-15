@@ -1,6 +1,4 @@
 # 0706：设计哈希映射
-
-
 > <u>**[力扣第 706 题](https://leetcode.cn/problems/design-hashmap/)**</u>
 
 ## 题目
@@ -89,4 +87,3 @@ class MyHashMap:
                 return
 ```
 160 ms
-

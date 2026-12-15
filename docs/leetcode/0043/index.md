@@ -1,6 +1,4 @@
 # 0043：字符串相乘（★）
-
-
 > <u>**[力扣第 43 题](https://leetcode.cn/problems/multiply-strings/)**</u>
 
 ## 题目

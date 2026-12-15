@@ -1,6 +1,4 @@
 # 0549：二叉树中最长的连续序列（★）
-
-
 > <u>**[力扣第 549 题](https://leetcode.cn/problems/binary-tree-longest-consecutive-sequence-ii/)**</u>
 
 ## 题目

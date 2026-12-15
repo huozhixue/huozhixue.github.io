@@ -1,6 +1,4 @@
 # 1168：水资源分配优化（★★）
-
-
 > <u>**[力扣第 7 场双周赛第 4 题](https://leetcode.cn/problems/optimize-water-distribution-in-a-village/)**</u>
 
 ## 题目

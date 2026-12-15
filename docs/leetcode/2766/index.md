@@ -1,6 +1,4 @@
 # 2766：重新放置石块（1613 分）
-
-
 > <u>**[力扣第 108 场双周赛第 2 题](https://leetcode.cn/problems/relocate-marbles/)**</u>
 
 ## 题目

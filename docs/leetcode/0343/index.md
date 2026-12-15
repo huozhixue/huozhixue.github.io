@@ -1,6 +1,4 @@
 # 0343：整数拆分（★）
-
-
 > <u>**[力扣第 343 题](https://leetcode.cn/problems/integer-break/)**</u>
 
 ## 题目

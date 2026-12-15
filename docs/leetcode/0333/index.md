@@ -1,6 +1,4 @@
 # 0333：最大 BST 子树（★）
-
-
 > <u>**[力扣第 333 题](https://leetcode.cn/problems/largest-bst-subtree/)**</u>
 
 ## 题目
@@ -73,6 +71,5 @@ def largestBSTSubtree(self, root: Optional[TreeNode]) -> int:
     return dfs(root)[0]
 ```
 52 ms
-
 
 

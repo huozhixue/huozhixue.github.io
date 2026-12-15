@@ -1,6 +1,4 @@
 # 0114：二叉树展开为链表（★）
-
-
 > <u>**[力扣第 114 题](https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ class Solution:
                 p = u
 ```
 34 ms
-

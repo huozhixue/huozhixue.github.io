@@ -1,6 +1,4 @@
 # 0173：二叉搜索树迭代器（★）
-
-
 > <u>**[力扣第 173 题](https://leetcode.cn/problems/binary-search-tree-iterator/)**</u>
 
 ## 题目

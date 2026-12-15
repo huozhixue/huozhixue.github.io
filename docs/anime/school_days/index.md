@@ -1,6 +1,4 @@
 # 日在校园
-
-
 > <u>**[日在校园](https://agm.lat/subject/827)**</u>，又名：School Days、School Days（Death）、スクールデイズ、SD
 
 ## 简介
@@ -65,4 +63,3 @@
 
 {{< media "BV1yrXCBZEKB-BV11s411o7Zc"
 "诚哥之死，但是插入的是AIZO,【日在校园】choose me" >}}
-

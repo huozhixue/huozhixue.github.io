@@ -1,6 +1,4 @@
 # 0412：Fizz Buzz
-
-
 > <u>**[力扣第 412 题](https://leetcode.cn/problems/fizz-buzz/)**</u>
 
 ## 题目

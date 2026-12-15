@@ -1,6 +1,4 @@
 # 幸运星
-
-
 > <u>**[幸运星](https://agm.lat/subject/276)**</u>，又名：らき☆すた、脑残星、Raki☆Suta、Lucky Star
 
 ## 简介

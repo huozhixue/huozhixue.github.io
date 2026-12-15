@@ -1,6 +1,4 @@
 # 0755：倒水（★★）
-
-
 > <u>**[力扣第 755 题](https://leetcode.cn/problems/pour-water/)**</u>
 
 ## 题目

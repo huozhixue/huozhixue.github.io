@@ -1,6 +1,4 @@
 # 0533：孤独像素 II（★）
-
-
 > <u>**[力扣第 533 题](https://leetcode.cn/problems/lonely-pixel-ii/)**</u>
 
 ## 题目

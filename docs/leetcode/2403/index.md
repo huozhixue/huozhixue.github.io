@@ -1,6 +1,4 @@
 # 2403：杀死所有怪物的最短时间（★★）
-
-
 > <u>**[力扣第 2403 题](https://leetcode.cn/problems/minimum-time-to-kill-all-monsters/)**</u>
 
 ## 题目

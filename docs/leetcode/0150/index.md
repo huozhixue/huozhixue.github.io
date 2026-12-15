@@ -1,6 +1,4 @@
 # 0150：逆波兰表达式求值（★）
-
-
 > <u>**[力扣第 150 题](https://leetcode.cn/problems/evaluate-reverse-polish-notation/)**</u>
 
 ## 题目
@@ -106,4 +104,3 @@ class Solution:
         return sk.pop()
 ```
 40 ms
-

@@ -1,6 +1,4 @@
 # 0630：课程表 III（★★）
-
-
 > <u>**[力扣第 630 题](https://leetcode.cn/problems/course-schedule-iii/)**</u>
 
 ## 题目

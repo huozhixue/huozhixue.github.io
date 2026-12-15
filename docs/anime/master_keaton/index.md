@@ -1,6 +1,4 @@
 # 危险调查员
-
-
 > <u>**[危险调查员](https://agm.lat/subject/4046)**</u>，又名：MASTERキートン、マスターキートン、Master Keaton
 
 ## 简介
@@ -44,6 +42,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[危险调查员](https://agm.lat/subject/4046)| 1998-10-05 | 39 | [bilibili](https://www.bilibili.com/bangumi/play/ss2249)  |
-
 
 

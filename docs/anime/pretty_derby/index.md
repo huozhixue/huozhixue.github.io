@@ -1,6 +1,4 @@
 # 赛马娘 Pretty Derby
-
-
 > <u>**[赛马娘 Pretty Derby](https://agm.lat/subject/212003)**</u>，又名：ウマ娘 プリティーダービー、马娘 Pretty Derby、赛马娘
 
 ## 简介

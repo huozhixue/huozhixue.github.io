@@ -1,6 +1,4 @@
 # 死后文
-
-
 > <u>**[死后文](https://agm.lat/subject/281)**</u>，又名：シゴフミ、奇迹邮递员、死亡之信、亡者之信、Shigofumi、Stories of Last Letter
 
 ## 简介
@@ -54,6 +52,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[死后文](https://agm.lat/subject/281)| 2008-01-05 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ss1262)  |
-
 
 

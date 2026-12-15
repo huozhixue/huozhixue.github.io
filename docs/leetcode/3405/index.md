@@ -1,6 +1,4 @@
 # 3405：统计恰好有 K 个相等相邻元素的数组数目（2309 分）
-
-
 > <u>**[力扣第 430 场周赛第 4 题](https://leetcode.cn/problems/count-the-number-of-arrays-with-k-matching-adjacent-elements/)**</u>
 
 ## 题目

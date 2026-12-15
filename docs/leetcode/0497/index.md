@@ -1,6 +1,4 @@
 # 0497：非重叠矩形中的随机点（★）
-
-
 > <u>**[力扣第 497 题](https://leetcode.cn/problems/random-point-in-non-overlapping-rectangles/)**</u>
 
 ## 题目

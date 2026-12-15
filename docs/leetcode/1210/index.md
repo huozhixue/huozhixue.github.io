@@ -1,6 +1,4 @@
 # 1210：穿过迷宫的最少移动次数（2022 分）
-
-
 > <u>**[力扣第 156 场周赛第 4 题](https://leetcode.cn/problems/minimum-moves-to-reach-target-with-rotations/)**</u>
 
 ## 题目

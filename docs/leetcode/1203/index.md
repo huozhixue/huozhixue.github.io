@@ -1,6 +1,4 @@
 # 1203：项目管理（2418 分）
-
-
 > <u>**[力扣第 155 场周赛第 4 题](https://leetcode.cn/problems/sort-items-by-groups-respecting-dependencies/)**</u>
 
 ## 题目
@@ -101,4 +99,3 @@ class Solution:
         return res if len(res)==n else []
 ```
 135 ms
-

@@ -1,6 +1,4 @@
 # 小魔女学园 魔法游行
-
-
 > <u>**[小魔女学园 魔法游行](https://agm.lat/subject/124646)**</u>，又名：リトルウィッチアカデミア 魔法仕掛けのパレード、Little Witch Academia The Enchanted Parade
 
 ## 简介

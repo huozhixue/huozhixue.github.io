@@ -1,6 +1,4 @@
 # 海兽之子
-
-
 > <u>**[海兽之子](https://agm.lat/subject/253997)**</u>，又名：海獣の子供、Kaijuu no Kodomo、Children of the Sea
 
 ## 简介

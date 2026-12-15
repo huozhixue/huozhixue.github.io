@@ -1,6 +1,4 @@
 # 牛客周赛 Round 108
-
-
 > <u>**[牛客周赛 Round 108](https://ac.nowcoder.com/acm/contest/116658)**</u>
 
 ## F. AND VS MEX 
@@ -44,5 +42,4 @@ for _ in range(II()):
     main()
 ```
 841 ms
-
 

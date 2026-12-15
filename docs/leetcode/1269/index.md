@@ -1,6 +1,4 @@
 # 1269：停在原地的方案数（1854 分）
-
-
 > <u>**[力扣第 164 场周赛第 4 题](https://leetcode.cn/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/)**</u>
 
 ## 题目

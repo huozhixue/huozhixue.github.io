@@ -1,6 +1,4 @@
 # 0292：Nim 游戏
-
-
 > <u>**[力扣第 292 题](https://leetcode.cn/problems/nim-game/)**</u>
 
 ## 题目
@@ -73,5 +71,4 @@ class Solution:
         return n%4>0
 ```
 30 ms
-
 

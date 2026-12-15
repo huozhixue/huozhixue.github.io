@@ -1,6 +1,4 @@
 # 天元突破 红莲螺岩
-
-
 > <u>**[天元突破 红莲螺岩](https://agm.lat/subject/770)**</u>，又名：天元突破グレンラガン、Teggen Toppa Gurren Lagann、天元突破 红莲之眼
 
 ## 简介
@@ -76,4 +74,3 @@
 ## MAD
 
 {{< media  auto="mad/tengen_toppa"  >}}
-

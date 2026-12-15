@@ -1,6 +1,4 @@
 # 妄想学生会
-
-
 > <u>**[妄想学生会](https://agm.lat/subject/5649)**</u>，又名：生徒会役員共、Seitokai Yakuindomo、黄段子学生会
 
 ## 简介

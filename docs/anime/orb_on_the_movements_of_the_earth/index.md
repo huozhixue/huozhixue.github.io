@@ -1,6 +1,4 @@
 # 地。 ―关于地球的运动―
-
-
 > <u>**[地。 ―关于地球的运动―](https://agm.lat/subject/389156)**</u>，又名：チ。 ―地球の運動について―、Chi.: Chikyuu no Undou ni Tsuite、Orb: On the Movements of the Earth
 
 ## 简介
@@ -76,6 +74,5 @@
 {{< media auto="mad/orb_on_the_movements_of_the_earth" >}}
 
 -->
-
 
 

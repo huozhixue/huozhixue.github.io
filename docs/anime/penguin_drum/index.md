@@ -1,6 +1,4 @@
 # 回转企鹅罐
-
-
 > <u>**[回转企鹅罐](https://agm.lat/subject/18624)**</u>，又名：輪るピングドラム、Mawaru Penguindrum、Penguindrum、转吧企鹅鼓、回转企鹅鼓
 
 ## 简介
@@ -78,4 +76,3 @@
 
 {{< media  "BV1EM4y1G72P" 
 "回转企鹅罐：救世主"  >}}
-

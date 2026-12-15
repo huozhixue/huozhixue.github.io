@@ -1,6 +1,4 @@
 # 0552：学生出勤记录 II（★★）
-
-
 > <u>**[力扣第 552 题](https://leetcode.cn/problems/student-attendance-record-ii/)**</u>
 
 ## 题目

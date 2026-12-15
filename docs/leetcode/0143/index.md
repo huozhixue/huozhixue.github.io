@@ -1,6 +1,4 @@
 # 0143：重排链表（★）
-
-
 > <u>**[力扣第 143 题](https://leetcode.cn/problems/reorder-list/)**</u>
 
 ## 题目
@@ -88,4 +86,3 @@ class Solution:
             p = tmp
 ```
 63 ms
-

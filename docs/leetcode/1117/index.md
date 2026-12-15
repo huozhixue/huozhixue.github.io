@@ -1,6 +1,4 @@
 # 1117：H2O 生成（★）
-
-
 > <u>**[力扣第 1117 题](https://leetcode.cn/problems/building-h2o/)**</u>
 
 ## 题目
@@ -85,4 +83,3 @@ class H2O:
         self.h.release()
 ```
 40 ms
-

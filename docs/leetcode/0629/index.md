@@ -1,6 +1,4 @@
 # 0629：K 个逆序对数组（★★）
-
-
 > <u>**[力扣第 629 题](https://leetcode.cn/problems/k-inverse-pairs-array/)**</u>
 
 ## 题目
@@ -85,4 +83,3 @@ class Solution:
         return f[-1]
 ```
 251 ms
-

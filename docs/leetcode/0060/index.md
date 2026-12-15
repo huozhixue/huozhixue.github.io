@@ -1,6 +1,4 @@
 # 0060：排列序列（★★）
-
-
 > <u>**[力扣第 60 题](https://leetcode.cn/problems/permutation-sequence/)**</u>
 
 ## 题目
@@ -82,4 +80,3 @@ class Solution:
         return res
 ```
 34 ms
-

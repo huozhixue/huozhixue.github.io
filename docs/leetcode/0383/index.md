@@ -1,6 +1,4 @@
 # 0383：赎金信
-
-
 > <u>**[力扣第 383 题](https://leetcode.cn/problems/ransom-note/)**</u>
 
 ## 题目
@@ -60,4 +58,3 @@ class Solution:
         return Counter(ransomNote)<=Counter(magazine)
 ```
 50 ms
-

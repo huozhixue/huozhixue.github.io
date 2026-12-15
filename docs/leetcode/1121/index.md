@@ -1,6 +1,4 @@
 # 1121：将数组分成几个递增序列（★）
-
-
 > <u>**[力扣第 4 场双周赛第 4 题](https://leetcode.cn/problems/divide-array-into-increasing-sequences/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0126：单词接龙 II（★★）
-
-
 > <u>**[力扣第 126 题](https://leetcode.cn/problems/word-ladder-ii/)**</u>
 
 ## 题目
@@ -102,4 +100,3 @@ class Solution:
         return dfs(endWord)
 ```
 7 ms
-

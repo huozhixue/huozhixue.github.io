@@ -1,6 +1,4 @@
 # 0559：N 叉树的最大深度
-
-
 > <u>**[力扣第 559 题](https://leetcode.cn/problems/maximum-depth-of-n-ary-tree/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ class Solution:
 ```
 
 50 ms
-

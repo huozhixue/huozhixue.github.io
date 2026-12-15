@@ -1,6 +1,4 @@
 # 斩服少女
-
-
 > <u>**[斩服少女](https://agm.lat/subject/72941)**</u>，又名：キルラキル、KLK、KILL la KILL、双斩少女
 
 ## 简介
@@ -78,4 +76,3 @@
 
 {{< media  "BV1vx411T7V4-BV1Js411Z7xX-BV14s411Z7MH"
 "【kill la kill 】超燃！最喜欢的一首op,“直到最后一滴血为止”,【MAD】Kill la Kill × 吊带袜天使Op parody (ver.PSG)"  >}}
-

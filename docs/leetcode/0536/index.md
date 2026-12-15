@@ -1,6 +1,4 @@
 # 0536：从字符串生成二叉树（★）
-
-
 > <u>**[力扣第 536 题](https://leetcode.cn/problems/construct-binary-tree-from-string/)**</u>
 
 ## 题目

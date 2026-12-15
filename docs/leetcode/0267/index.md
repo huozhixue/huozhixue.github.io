@@ -1,6 +1,4 @@
 # 0267：回文排列 II（★）
-
-
 > <u>**[力扣第 267 题](https://leetcode.cn/problems/palindrome-permutation-ii/)**</u>
 
 ## 题目
@@ -58,4 +56,3 @@ def generatePalindromes(self, s: str) -> List[str]:
     return [''.join(sub)+mid+''.join(sub)[::-1] for sub in set(permutations(half))]
 ```
 52 ms
-

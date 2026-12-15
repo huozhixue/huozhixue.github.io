@@ -1,6 +1,4 @@
 # 0218：天际线问题（★★）
-
-
 > <u>**[力扣第 218 题](https://leetcode.cn/problems/the-skyline-problem/)**</u>
 
 ## 题目
@@ -88,4 +86,3 @@ class Solution:
         return res
 ```
 63 ms
-

@@ -1,6 +1,4 @@
 # 2017 年终盘点
-
-
 > **2017 动画年终盘点**
 
 {{< media "BV1wW411g7xB-BV1yW411q7tr"
@@ -72,4 +70,3 @@
 | 11-22 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_a5_c2_209925_jg62r.webp" referrerpolicy="no-referrer" alt=""> [寻梦环游记](/anime/coco)                                                                              | 1        | [keke1](https://www.keke1.app/play/179884-4-275335.html)       |
 | 12-09 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_a3_af_40310_suEF6.webp" referrerpolicy="no-referrer" alt=""> [少女与战车](/anime/girls_und_panzer) 最终章 第1话                                                           | 1        | [bilibili](https://www.bilibili.com/video/BV1sW411g72B)        |
 | 12-31 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adffbb46b74536acaf2fdd98d6" referrerpolicy="no-referrer" alt=""> [Fate/stay night](/anime/fate_stay_night) 卫宫家今天的饭                            | 13       | [bilibili](https://www.bilibili.com/bangumi/play/ep165004)     |
-

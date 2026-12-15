@@ -1,6 +1,4 @@
 # 0391：完美矩形（★★）
-
-
 > <u>**[力扣第 391 题](https://leetcode.cn/problems/perfect-rectangle/)**</u>
 
 ## 题目
@@ -100,4 +98,3 @@ class Solution:
         return len(A)==4 and sorted(A)==[-1,-1,1,1]
 ```
 88 ms
-

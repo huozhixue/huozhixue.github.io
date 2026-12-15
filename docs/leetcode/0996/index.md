@@ -1,6 +1,4 @@
 # 0996：平方数组的数目（1932 分）
-
-
 > <u>**[力扣第 124 场周赛第 4 题](https://leetcode.cn/problems/number-of-squareful-arrays/)**</u>
 
 ## 题目

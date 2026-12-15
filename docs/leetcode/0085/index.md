@@ -1,6 +1,4 @@
 # 0085：最大矩形（★★）
-
-
 > <u>**[力扣第 85 题](https://leetcode.cn/problems/maximal-rectangle/)**</u>
 
 ## 题目

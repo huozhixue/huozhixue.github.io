@@ -1,6 +1,4 @@
 # 3836：恰好 K 个下标对的最大得分（1987 分）
-
-
 > <u>**[力扣第 488 场周赛第 4 题](https://leetcode.cn/problems/maximum-score-using-exactly-k-pairs/)**</u>
 
 ## 题目

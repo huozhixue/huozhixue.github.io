@@ -1,6 +1,4 @@
 # 0053：最大子数组和（★）
-
-
 > <u>**[力扣第 53 题](https://leetcode.cn/problems/maximum-subarray/)**</u>
 
 ## 题目
@@ -83,4 +81,3 @@ class Solution:
         return res
 ```
 142 ms
-

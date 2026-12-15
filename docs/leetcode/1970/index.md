@@ -1,6 +1,4 @@
 # 1970：你能穿过矩阵的最后一天（2123 分）
-
-
 > <u>**[力扣第 254 场周赛第 4 题](https://leetcode.cn/problems/last-day-where-you-can-still-cross/)**</u>
 
 ## 题目

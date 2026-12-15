@@ -1,6 +1,4 @@
 # 2025：分割数组的最多方案数（2217 分）
-
-
 > <u>**[力扣第 62 场双周赛第 4 题](https://leetcode.cn/problems/maximum-number-of-ways-to-partition-an-array/)**</u>
 
 ## 题目

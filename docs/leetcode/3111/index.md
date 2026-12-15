@@ -1,6 +1,4 @@
 # 3111：覆盖所有点的最少矩形数目（1401 分）
-
-
 > <u>**[力扣第 128 场双周赛第 2 题](https://leetcode.cn/problems/minimum-rectangles-to-cover-points/)**</u>
 
 ## 题目

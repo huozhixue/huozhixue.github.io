@@ -1,6 +1,4 @@
 # 0233：数字 1 的个数（★★）
-
-
 > <u>**[力扣第 233 题](https://leetcode.cn/problems/number-of-digit-one/)**</u>
 
 ## 题目
@@ -122,4 +120,3 @@ class Solution:
         return res
 ```
 0 ms
-

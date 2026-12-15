@@ -1,6 +1,4 @@
 # 0386：字典序排数（★）
-
-
 > <u>**[力扣第 386 题](https://leetcode.cn/problems/lexicographical-numbers/)**</u>
 
 ## 题目
@@ -67,6 +65,5 @@ class Solution:
         return res[1:]
 ```
 129 ms
-
 
 

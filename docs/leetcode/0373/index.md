@@ -1,6 +1,4 @@
 # 0373：查找和最小的 K 对数字（★）
-
-
 > <u>**[力扣第 373 题](https://leetcode.cn/problems/find-k-pairs-with-smallest-sums/)**</u>
 
 ## 题目
@@ -97,4 +95,3 @@ class Solution:
         return res
 ```
 113 ms
-

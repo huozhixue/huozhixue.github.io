@@ -1,6 +1,4 @@
 # Codeforces Beta Round 91 (Div. 1 Only)
-
-
 > <u>**[Codeforces Beta Round 91 (Div. 1 Only)](https://codeforces.com/contest/121)**</u>
 
 

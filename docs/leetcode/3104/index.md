@@ -1,6 +1,4 @@
 # 3104：查找最长的自包含子串（★★）
-
-
 > <u>**[力扣第 3104 题](https://leetcode.cn/problems/find-longest-self-contained-substring/)**</u>
 
 ## 题目

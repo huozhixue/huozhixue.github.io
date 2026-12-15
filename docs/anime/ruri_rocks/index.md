@@ -1,6 +1,4 @@
 # 琉璃的宝石
-
-
 > <u>**[琉璃的宝石](https://agm.lat/subject/512190)**</u>，又名：瑠璃の宝石、Ruri no Houseki、Ruri Rocks、Introduction to Mineralogy
 
 ## 简介
@@ -75,6 +73,5 @@
 |     | 系列名                                    | 首播时间       | 话数/时长 | 观看地址                                                       |
 | :-- | :------------------------------------- | :--------- | :---- | :--------------------------------------------------------- |
 | 1   | [琉璃的宝石](https://agm.lat/subject/512190) | 2025-07-06 | 13    | [bilibili](https://www.bilibili.com/bangumi/play/ss102014) |
-
 
 

@@ -1,6 +1,4 @@
 # 2371：最小化网格中的最大值（★★）
-
-
 > <u>**[力扣第 2371 题](https://leetcode.cn/problems/minimize-maximum-value-in-a-grid/)**</u>
 
 ## 题目
@@ -76,4 +74,3 @@ class Solution:
         return res
 ```
 413 ms
-

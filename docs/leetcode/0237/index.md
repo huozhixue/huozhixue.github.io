@@ -1,6 +1,4 @@
 # 0237：删除链表中的节点（★）
-
-
 > <u>**[力扣第 237 题](https://leetcode.cn/problems/delete-node-in-a-linked-list/)**</u>
 
 ## 题目

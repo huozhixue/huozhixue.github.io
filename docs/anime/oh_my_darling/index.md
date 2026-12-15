@@ -1,6 +1,4 @@
 # 哦，亲爱的
-
-
 > <u>**[哦，亲爱的](https://agm.lat/subject/243343)**</u>，又名：Oh My Darling
 
 ## 简介
@@ -18,6 +16,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[哦，亲爱的](https://agm.lat/subject/243343)| 1978-01-01 | 07:25 | [bilibili](https://www.bilibili.com/video/BV1H4411j7zC)  |
-
 
 

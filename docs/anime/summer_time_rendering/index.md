@@ -1,6 +1,4 @@
 # 夏日重现
-
-
 > <u>**[夏日重现](https://agm.lat/subject/326895)**</u>，又名：サマータイムレンダ、Summer Time Rendering、夏日时光
 
 ## 简介
@@ -67,7 +65,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[夏日重现](https://agm.lat/subject/326895)| 2022-04-14 | 25 | [bilibili](https://www.bilibili.com/bangumi/play/ss41417)  |
-
 
 
 

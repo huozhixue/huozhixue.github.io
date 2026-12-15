@@ -1,6 +1,4 @@
 # 0155：最小栈（★）
-
-
 > <u>**[力扣第 155 题](https://leetcode.cn/problems/min-stack/)**</u>
 
 ## 题目
@@ -81,5 +79,4 @@ class MinStack:
         return self.sk[-1][1]
 ```
 64 ms
-
 

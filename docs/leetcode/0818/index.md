@@ -1,6 +1,4 @@
 # 0818：赛车（2391 分）
-
-
 > <u>**[力扣第 818 题](https://leetcode.cn/problems/race-car/)**</u>
 
 ## 题目

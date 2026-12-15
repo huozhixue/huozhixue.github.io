@@ -1,6 +1,4 @@
 # 3145：大数组元素的乘积（2859 分）
-
-
 > <u>**[力扣第 130 场双周赛第 4 题](https://leetcode.cn/problems/find-products-of-elements-of-big-array/)**</u>
 
 ## 题目
@@ -123,6 +121,5 @@ class Solution:
         return [pow(2,get(b+1)-get(a),mod) for a,b,mod in queries]
 ```
 718 ms
-
 
 

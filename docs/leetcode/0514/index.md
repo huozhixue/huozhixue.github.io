@@ -1,6 +1,4 @@
 # 0514：自由之路（★★）
-
-
 > <u>**[力扣第 514 题](https://leetcode.cn/problems/freedom-trail/)**</u>
 
 ## 题目

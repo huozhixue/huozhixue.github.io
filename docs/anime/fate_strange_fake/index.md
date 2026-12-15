@@ -1,6 +1,4 @@
 # Fate/strange Fake
-
-
 > <u>**[Fate/strange Fake](https://agm.lat/subject/443831)**</u>，又名：命运-奇异赝品、FSF
 
 ## 简介
@@ -125,6 +123,5 @@
 {{< media auto="mad/fate_strange_fake" >}}
 
 -->
-
 
 

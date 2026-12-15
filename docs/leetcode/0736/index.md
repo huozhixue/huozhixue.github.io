@@ -1,6 +1,4 @@
 # 0736：Lisp 语法解析（★★）
-
-
 > <u>**[力扣第 736 题](https://leetcode.cn/problems/parse-lisp-expression/)**</u>
 
 ## 题目

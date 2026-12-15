@@ -1,6 +1,4 @@
 # 川之光
-
-
 > <u>**[川之光](https://agm.lat/subject/12436)**</u>，又名：川の光
 
 ## 简介
@@ -26,6 +24,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[川之光](https://agm.lat/subject/12436)| 2009-06-20 | 1 | [bilibili](https://www.bilibili.com/video/BV1Ns411d7Mx)  |
-
 
 

@@ -1,6 +1,4 @@
 # 2020 年终盘点
-
-
 > **2020 动画年终盘点**
 
 {{< media "BV1Xr4y1A78g&p=2" 
@@ -46,4 +44,3 @@
 | 10-10 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/c9fcc3cec3fdfc038edb7439da3f8794a5c2268b" referrerpolicy="no-referrer" alt=""> [请问您今天要来点兔子吗？](/anime/is_the_order_a_rabbit) BLOOM                          | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss34415)      |
 | 11-08 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/d058ccbf6c81800a19d867a9066724fa828ba61ee943" referrerpolicy="no-referrer" alt=""> [火球](/anime/fireball) 最终章                                               | 10    | [bilibili](https://www.bilibili.com/video/BV1d44y1479t/)       |
 | 12-06 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_78_c9_55770_HsJfh.webp" referrerpolicy="no-referrer" alt=""> [进击的巨人](/anime/shingeki_no_kyojin) 最终季                                                            | 16    | [keke1](https://www.keke1.app/play/20177-4-136335.html)        |
-

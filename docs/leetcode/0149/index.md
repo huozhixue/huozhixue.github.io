@@ -1,6 +1,4 @@
 # 0149：直线上最多的点数（★★）
-
-
 > <u>**[力扣第 149 题](https://leetcode.cn/problems/max-points-on-a-line/)**</u>
 
 ## 题目
@@ -69,4 +67,3 @@ class Solution:
         return res
 ```
 51 ms
-

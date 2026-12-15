@@ -1,6 +1,4 @@
 # 0234：回文链表
-
-
 > <u>**[力扣第 234 题](https://leetcode.cn/problems/palindrome-linked-list/)**</u>
 
 ## 题目

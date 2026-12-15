@@ -1,6 +1,4 @@
 # 0481：神奇字符串（★）
-
-
 > <u>**[力扣第 481 题](https://leetcode.cn/problems/magical-string/)**</u>
 
 ## 题目

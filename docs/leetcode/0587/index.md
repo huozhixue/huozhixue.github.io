@@ -1,6 +1,4 @@
 # 0587：安装栅栏（★★）
-
-
 > <u>**[力扣第 587 题](https://leetcode.cn/problems/erect-the-fence/)**</u>
 
 ## 题目

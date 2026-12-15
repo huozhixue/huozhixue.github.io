@@ -1,6 +1,4 @@
 # 异世界舅舅
-
-
 > <u>**[异世界舅舅](https://agm.lat/subject/339326)**</u>，又名：異世界おじさん、异世界叔叔、异世界归来的舅舅、Uncle from Another World、Isekai Ojisan、奇幻世界舅舅
 
 ## 简介
@@ -61,6 +59,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[异世界舅舅](https://agm.lat/subject/339326)| 2022-07-06 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep674238)  |
-
 
 

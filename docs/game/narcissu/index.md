@@ -1,6 +1,4 @@
 # 水仙
-
-
 > <u>**[水仙](https://agm.lat/subject/1167)**</u>，又名：narcissu、ナルキッソス
 
 ## 简介
@@ -50,6 +48,5 @@
 {{< media auto="mad/narcissu" >}}
 
 -->
-
 
 

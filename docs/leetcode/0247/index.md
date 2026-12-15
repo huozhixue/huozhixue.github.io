@@ -1,6 +1,4 @@
 # 0247：中心对称数 II（★）
-
-
 > <u>**[力扣第 247 题](https://leetcode.cn/problems/strobogrammatic-number-ii/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0130：被围绕的区域（★）
-
-
 > <u>**[力扣第 130 题](https://leetcode.cn/problems/surrounded-regions/)**</u>
 
 ## 题目
@@ -97,6 +95,5 @@ class Solution:
                 board[i][j] = 'X'
 ```
 73 ms
-
 
 

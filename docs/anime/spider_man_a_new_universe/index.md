@@ -1,6 +1,4 @@
 # 蜘蛛侠：平行宇宙
-
-
 > <u>**[蜘蛛侠：平行宇宙](https://agm.lat/subject/232067)**</u>，又名：Spider-Man: Into the Spider-Verse、Spider-Man: a New Universe、蜘蛛侠：平行世界、蜘蛛侠：新纪元、蜘蛛侠：跳入蜘蛛宇宙、蜘蛛侠：新宇宙
 
 ## 简介

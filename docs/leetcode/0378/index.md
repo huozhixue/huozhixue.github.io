@@ -1,6 +1,4 @@
 # 0378：有序矩阵中第 K 小的元素（★）
-
-
 > <u>**[力扣第 378 题](https://leetcode.cn/problems/kth-smallest-element-in-a-sorted-matrix/)**</u>
 
 ## 题目
@@ -75,4 +73,3 @@ class Solution:
         return bisect_left(range(ma*2),True,key=check)-ma
 ```
 45 ms
-

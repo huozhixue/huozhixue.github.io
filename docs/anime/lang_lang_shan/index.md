@@ -1,6 +1,4 @@
 # 浪浪山小妖怪
-
-
 > <u>**[浪浪山小妖怪](https://agm.lat/subject/440095)**</u>，又名：Nobody、小妖怪的夏天：从前有座浪浪山
 
 ## 简介
@@ -69,6 +67,5 @@
 {{< media auto="mad/lang_lang_shan" >}}
 
 -->
-
 
 

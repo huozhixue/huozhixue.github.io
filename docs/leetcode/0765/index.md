@@ -1,6 +1,4 @@
 # 0765：情侣牵手（1999 分）
-
-
 > <u>**[力扣第 765 题](https://leetcode.cn/problems/couples-holding-hands/)**</u>
 
 ## 题目

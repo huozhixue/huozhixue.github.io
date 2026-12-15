@@ -1,6 +1,4 @@
 # 0296：最佳的碰头地点（★★）
-
-
 > <u>**[力扣第 296 题](https://leetcode.cn/problems/best-meeting-point/)**</u>
 
 ## 题目

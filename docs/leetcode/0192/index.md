@@ -1,6 +1,4 @@
 # 0192：统计词频（★）
-
-
 > <u>**[力扣第 192 题](https://leetcode.cn/problems/word-frequency/)**</u>
 
 ## 题目
@@ -62,6 +60,5 @@ day 1
 cat words.txt | tr -s ' ' '\n' | sort | uniq -c | sort -r | awk '{print $2" "$1}'
 ```
 8 ms
-
 
 

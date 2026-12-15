@@ -1,6 +1,4 @@
 # 0538：把二叉搜索树转换为累加树（★）
-
-
 > <u>**[力扣第 538 题](https://leetcode.cn/problems/convert-bst-to-greater-tree/)**</u>
 
 ## 题目

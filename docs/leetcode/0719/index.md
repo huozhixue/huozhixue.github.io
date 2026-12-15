@@ -1,6 +1,4 @@
 # 0719：找出第 K 小的数对距离（★★）
-
-
 > <u>**[力扣第 719 题](https://leetcode.cn/problems/find-k-th-smallest-pair-distance/)**</u>
 
 ## 题目

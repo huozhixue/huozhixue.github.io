@@ -1,6 +1,4 @@
 # 1420：生成数组（2175 分）
-
-
 > <u>**[力扣第 185 场周赛第 4 题](https://leetcode.cn/problems/build-array-where-you-can-find-the-maximum-exactly-k-comparisons/)**</u>
 
 ## 题目

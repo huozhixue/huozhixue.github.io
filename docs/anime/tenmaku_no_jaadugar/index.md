@@ -1,6 +1,4 @@
 # 穹庐下的魔女
-
-
 > <u>**[穹庐下的魔女](https://agm.lat/subject/552533)**</u>，又名：天幕のジャードゥーガル、穹廬下的魔女、Tenmaku no Jaadugar、Jaadugar: A Witch in Mongolia
 
 ## 简介
@@ -111,6 +109,5 @@
 {{< media auto="mad/tenmaku_no_jaadugar" >}}
 
 -->
-
 
 

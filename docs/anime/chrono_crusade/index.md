@@ -1,6 +1,4 @@
 # 圣枪修女
-
-
 > <u>**[圣枪修女](https://agm.lat/subject/1926)**</u>，又名：クロノクルセイド、CHRNO CRUSADE、CHRONO CRUSADE
 
 ## 简介

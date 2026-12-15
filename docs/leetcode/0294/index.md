@@ -1,6 +1,4 @@
 # 0294：翻转游戏 II（★★★）
-
-
 > <u>**[力扣第 294 题](https://leetcode.cn/problems/flip-game-ii/)**</u>
 
 ## 题目

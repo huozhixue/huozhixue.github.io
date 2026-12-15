@@ -1,6 +1,4 @@
 # 牛客周赛 Round 173
-
-
 > <u>**[牛客周赛 Round 173](https://ac.nowcoder.com/acm/contest/145137)**</u>
 
 ## F. 小红的swap
@@ -86,5 +84,4 @@ for _ in range(II()):
     main()
 ```
 1314 ms
-
 

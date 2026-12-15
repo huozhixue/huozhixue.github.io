@@ -1,6 +1,4 @@
 # 0147：对链表进行插入排序（★）
-
-
 > <u>**[力扣第 147 题](https://leetcode.cn/problems/insertion-sort-list/)**</u>
 
 ## 题目

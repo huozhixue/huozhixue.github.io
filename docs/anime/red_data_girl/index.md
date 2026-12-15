@@ -1,6 +1,4 @@
 # RDG 濒危物种少女
-
-
 > <u>**[RDG 濒危物种少女](https://agm.lat/subject/46728)**</u>，又名：RDG レッドデータガール、RDG: RED DATA GIRL、RDG 红皮书女孩
 
 ## 简介
@@ -58,6 +56,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[RDG 濒危物种少女](https://agm.lat/subject/46728)| 2013-04-03 | 12 | [bilibili](https://www.bilibili.com/video/BV1Xs411W7yW)  |
-
 
 

@@ -1,6 +1,4 @@
 # 义妹生活
-
-
 > <u>**[义妹生活](https://agm.lat/subject/393037)**</u>，又名：義妹生活、Days with My Stepsister、Gimai Seikatsu
 
 ## 简介
@@ -82,6 +80,5 @@
 {{< media auto="mad/gimai_seikatsu" >}}
 
 -->
-
 
 

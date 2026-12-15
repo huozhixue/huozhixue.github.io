@@ -1,6 +1,4 @@
 # 0251：展开二维向量（★）
-
-
 > <u>**[力扣第 251 题](https://leetcode.cn/problems/flatten-2d-vector/)**</u>
 
 ## 题目

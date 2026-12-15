@@ -1,6 +1,4 @@
 # 1224：最大相等频率（2050 分）
-
-
 > <u>**[力扣第 158 场周赛第 4 题](https://leetcode.cn/problems/maximum-equal-frequency/)**</u>
 
 ## 题目
@@ -124,4 +122,3 @@ class Solution:
         return 0
 ```
 32 ms
-

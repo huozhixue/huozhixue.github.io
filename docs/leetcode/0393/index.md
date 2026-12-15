@@ -1,6 +1,4 @@
 # 0393：UTF-8 编码验证（★）
-
-
 > <u>**[力扣第 393 题](https://leetcode.cn/problems/utf-8-validation/)**</u>
 
 ## 题目
@@ -86,7 +84,6 @@ class Solution:
         return True
 ```
 53 ms
-
 
 
 

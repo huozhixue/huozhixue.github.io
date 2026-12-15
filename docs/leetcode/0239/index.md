@@ -1,6 +1,4 @@
 # 0239：滑动窗口最大值（★★）
-
-
 > <u>**[力扣第 239 题](https://leetcode.cn/problems/sliding-window-maximum/)**</u>
 
 ## 题目

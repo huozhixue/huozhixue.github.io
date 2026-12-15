@@ -1,6 +1,4 @@
 # Technocup 2019 - Elimination Round 1
-
-
 > <u>**[Technocup 2019 - Elimination Round 1](https://codeforces.com/contest/1030)**</u>
 
 

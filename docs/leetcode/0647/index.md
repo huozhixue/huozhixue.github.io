@@ -1,6 +1,4 @@
 # 0647：回文子串（★）
-
-
 > <u>**[力扣第 647 题](https://leetcode.cn/problems/palindromic-substrings/)**</u>
 
 ## 题目
@@ -94,4 +92,3 @@ def countSubstrings(self, s: str) -> int:
     return res
 ```
 时间复杂度 O(N)，48 ms
-

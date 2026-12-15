@@ -1,6 +1,4 @@
 # 蜡笔小新
-
-
 > <u>**[蜡笔小新](https://agm.lat/subject/24823)**</u>，又名：クレヨンしんちゃん、Crayon Shin-chan
 
 ## 简介
@@ -60,6 +58,5 @@
 {{< media auto="mad/crayon_shin_chan" >}}
 
 -->
-
 
 

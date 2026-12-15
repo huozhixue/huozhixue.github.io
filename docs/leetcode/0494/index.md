@@ -1,6 +1,4 @@
 # 0494：目标和（★）
-
-
 > <u>**[力扣第 494 题](https://leetcode.cn/problems/target-sum/)**</u>
 
 ## 题目

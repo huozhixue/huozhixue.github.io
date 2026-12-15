@@ -1,6 +1,4 @@
 # 0122：买卖股票的最佳时机 II（★）
-
-
 > <u>**[力扣第 122 题](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/)**</u>
 
 ## 题目
@@ -71,6 +69,5 @@ class Solution:
         return b
 ```
 42 ms
-
 
 

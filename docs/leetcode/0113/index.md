@@ -1,6 +1,4 @@
 # 0113：路径总和 II（★）
-
-
 > <u>**[力扣第 113 题](https://leetcode.cn/problems/path-sum-ii/)**</u>
 
 ## 题目
@@ -74,4 +72,3 @@ class Solution:
         return dfs(root, targetSum)
 ```
 45 ms
-

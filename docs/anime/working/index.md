@@ -1,6 +1,4 @@
 # 迷糊餐厅
-
-
 > <u>**[迷糊餐厅](https://agm.lat/subject/4255)**</u>，又名：WORKING!!、WORKING!!无聊西餐厅
 
 ## 简介

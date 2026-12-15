@@ -1,6 +1,4 @@
 # 0370：区间加法（★）
-
-
 > <u>**[力扣第 370 题](https://leetcode.cn/problems/range-addition/)**</u>
 
 ## 题目

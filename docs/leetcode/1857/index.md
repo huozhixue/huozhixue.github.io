@@ -1,6 +1,4 @@
 # 1857：有向图中最大颜色值（2312 分）
-
-
 > <u>**[力扣第 240 场周赛第 4 题](https://leetcode.cn/problems/largest-color-value-in-a-directed-graph/)**</u>
 
 ## 题目
@@ -84,4 +82,3 @@ def largestPathValue(self, colors: str, edges: List[List[int]]) -> int:
     return res if all(indeg[u]==0 for u in range(n)) else -1
 ```
 1812 ms
-

@@ -1,6 +1,4 @@
 # 0622：设计循环队列（★）
-
-
 > <u>**[力扣第 622 题](https://leetcode.cn/problems/design-circular-queue/)**</u>
 
 ## 题目
@@ -97,4 +95,3 @@ class MyCircularQueue:
 ```
 
 72 ms
-

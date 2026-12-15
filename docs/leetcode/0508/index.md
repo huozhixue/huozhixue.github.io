@@ -1,6 +1,4 @@
 # 0508：出现次数最多的子树元素和（★）
-
-
 > <u>**[力扣第 508 题](https://leetcode.cn/problems/most-frequent-subtree-sum/)**</u>
 
 ## 题目

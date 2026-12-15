@@ -1,6 +1,4 @@
 # 3027：人员站位的方案数 II（2020 分）
-
-
 > <u>**[力扣第 123 场双周赛第 4 题](https://leetcode.cn/problems/find-the-number-of-ways-to-place-people-ii/)**</u>
 
 ## 题目
@@ -157,4 +155,3 @@ class Solution:
         return cdq(A,0,n-1)
 ```
 520 ms
-

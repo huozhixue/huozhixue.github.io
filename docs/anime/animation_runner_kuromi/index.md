@@ -1,6 +1,4 @@
 # 动画制作进行 黑美
-
-
 > <u>**[动画制作进行 黑美](https://agm.lat/subject/25665)**</u>，又名：アニメーション制作進行くろみちゃん、黑美 动画制作进行、动画进行时、Animation Seisaku Shinkou Kuromi-chan
 
 ## 简介
@@ -34,7 +32,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[动画制作进行 黑美](https://agm.lat/subject/25665)| 2001-03-30 | 2| [bilibili](https://www.bilibili.com/video/BV1as411S72U)|
-
 
 
 

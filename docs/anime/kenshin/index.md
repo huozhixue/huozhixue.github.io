@@ -1,6 +1,4 @@
 # 浪客剑心 追忆篇
-
-
 > <u>**[浪客剑心 追忆篇](https://agm.lat/subject/1728)**</u>，又名：るろうに剣心 -明治剣客浪漫譚- 追憶編、Rurouni Kenshin: Tsuioku-Hen
 
 ## 简介
@@ -55,4 +53,3 @@
 {{< media "https://music.163.com/#/album?id=41002"
 "OVA动画《浪客剑心 -明治剑客浪漫谭- 追忆篇》原声带"
 "music" >}}
-

@@ -1,6 +1,4 @@
 # 0285：二叉搜索树中的中序后继（★）
-
-
 > <u>**[力扣第 285 题](https://leetcode.cn/problems/inorder-successor-in-bst/)**</u>
 
 ## 题目

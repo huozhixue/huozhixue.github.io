@@ -1,6 +1,4 @@
 # 1063：有效子数组的数目（★★）
-
-
 > <u>**[力扣第 1063 题](https://leetcode.cn/problems/number-of-valid-subarrays/)**</u>
 
 ## 题目

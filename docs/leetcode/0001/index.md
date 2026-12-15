@@ -1,6 +1,4 @@
 # 0001：两数之和
-
-
 > <u>**[力扣第 1 题](https://leetcode.cn/problems/two-sum/)**</u>
 
 ## 题目

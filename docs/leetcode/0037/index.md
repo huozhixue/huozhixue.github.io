@@ -1,6 +1,4 @@
 # 0037：解数独（★★）
-
-
 > <u>**[力扣第 37 题](https://leetcode.cn/problems/sudoku-solver/)**</u>
 
 ## 题目

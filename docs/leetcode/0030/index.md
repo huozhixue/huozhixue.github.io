@@ -1,6 +1,4 @@
 # 0030：串联所有单词的子串（★★）
-
-
 > <u>**[力扣第 30 题](https://leetcode.cn/problems/substring-with-concatenation-of-all-words/)**</u>
 
 ## 题目

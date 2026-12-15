@@ -1,6 +1,4 @@
 # 0179：最大数（★）
-
-
 > <u>**[力扣第 179 题](https://leetcode.cn/problems/largest-number/)**</u>
 
 ## 题目
@@ -77,6 +75,5 @@ class Solution:
         return res.lstrip('0') or '0'
 ```
 40 ms
-
 
 

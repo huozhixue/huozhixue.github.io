@@ -1,6 +1,4 @@
 # 乐园追放 -Expelled From Paradise-
-
-
 > <u>**[乐园追放 -Expelled From Paradise-](https://agm.lat/subject/37395)**</u>，又名：楽園追放 -Expelled From Paradise-、乐园放逐、Rakuen Tsuiho -Expelled from Paradise-、らくえんついほう -エクスペルド フロム パラダイス-
 
 ## 简介
@@ -55,6 +53,5 @@
 |     | 系列名                           | 首播时间       | 话数/时长    | 观看地址                                                     |
 | :-- | :---------------------------- | :--------- | :------- | :------------------------------------------------------- |
 | 1   |[乐园追放 -Expelled From Paradise-](https://agm.lat/subject/37395)| 2014-11-15 | 01:43:38 | [keke1](https://www.keke1.app/play/179740-4-261675.html) |
-
 
 

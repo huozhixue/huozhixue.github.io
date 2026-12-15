@@ -1,6 +1,4 @@
 # 星游记
-
-
 > <u>**[星游记](https://agm.lat/subject/4884)**</u>，又名：太空漫游记、太空大冒险、Rainbow Sea
 
 ## 简介

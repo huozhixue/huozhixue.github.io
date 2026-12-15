@@ -1,6 +1,4 @@
 # 来自深渊
-
-
 > <u>**[来自深渊](https://agm.lat/subject/203526)**</u>，又名：メイドインアビス、Made in Abyss
 
 ## 简介

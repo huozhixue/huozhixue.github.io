@@ -1,6 +1,4 @@
 # 0005：最长回文子串（★）
-
-
 > <u>**[力扣第 5 题](https://leetcode.cn/problems/longest-palindromic-substring/)**</u>
 
 ## 题目
@@ -127,5 +125,4 @@ class Solution:
         return s[(i-B[i]+1)//2:i//2]
 ```
 时间 O(N)，73 ms
-
 

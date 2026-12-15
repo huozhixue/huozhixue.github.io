@@ -1,6 +1,4 @@
 # 0340：至多包含 K 个不同字符的最长子串（★）
-
-
 > <u>**[力扣第 340 题](https://leetcode.cn/problems/longest-substring-with-at-most-k-distinct-characters/)**</u>
 
 ## 题目
@@ -54,6 +52,5 @@ def lengthOfLongestSubstringKDistinct(self, s: str, k: int) -> int:
     return res
 ```
 88 ms
-
 
 

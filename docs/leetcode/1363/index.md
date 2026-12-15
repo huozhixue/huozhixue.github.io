@@ -1,6 +1,4 @@
 # 1363：形成三的最大倍数（1822 分）
-
-
 > <u>**[力扣第 177 场周赛第 4 题](https://leetcode.cn/problems/largest-multiple-of-three/)**</u>
 
 ## 题目

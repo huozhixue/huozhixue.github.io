@@ -1,6 +1,4 @@
 # 大力水手
-
-
 > <u>**[大力水手](https://agm.lat/subject/136905)**</u>，又名：Popeye the Sailor with Betty Boop、Popeye the Sailor
 
 ## 简介
@@ -25,5 +23,4 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[大力水手](https://agm.lat/subject/136905)| 1933-07-14 | 231 | [bilibili](https://www.bilibili.com/video/BV1sx411B7PZ)  |
-
 

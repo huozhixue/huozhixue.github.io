@@ -1,6 +1,4 @@
 # 教室☆危机
-
-
 > <u>**[教室☆危机](https://agm.lat/subject/129087)**</u>，又名：Classroom☆Crisis、クラスルーム☆クライシス
 
 ## 简介
@@ -70,6 +68,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[教室☆危机](https://agm.lat/subject/129087)| 2015-07-03 | 14 | [bilibili](https://www.bilibili.com/bangumi/play/ep63834)  |
-
 
 

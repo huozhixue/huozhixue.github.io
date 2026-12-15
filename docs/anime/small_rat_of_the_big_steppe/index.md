@@ -1,6 +1,4 @@
 # 大草原上的小老鼠
-
-
 > <u>**[大草原上的小老鼠](https://agm.lat/subject/25711)**</u>，又名：Small rat of the big steppe
 
 ## 简介
@@ -23,7 +21,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[大草原上的小老鼠](https://agm.lat/subject/25711)| 1996-01-01 | 52 | [bilibili](https://www.bilibili.com/bangumi/play/ep335774) |
-
 
 
 

@@ -1,6 +1,4 @@
 # 0460：LFU 缓存（★★）
-
-
 > <u>**[力扣第 460 题](https://leetcode.cn/problems/lfu-cache/)**</u>
 
 ## 题目

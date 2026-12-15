@@ -1,6 +1,4 @@
 # 1745：分割回文串 IV（1924 分）
-
-
 > <u>**[力扣第 226 场周赛第 4 题](https://leetcode.cn/problems/palindrome-partitioning-iv/)**</u>
 
 ## 题目

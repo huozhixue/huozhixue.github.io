@@ -1,6 +1,4 @@
 # 茄子·安达卢西亚之夏
-
-
 > <u>**[茄子·安达卢西亚之夏](https://agm.lat/subject/508)**</u>，又名：茄子 アンダルシアの夏、Nasu: Summer in Andalusia、茄子 安达鲁西亚之夏
 
 ## 简介
@@ -41,6 +39,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[茄子·安达卢西亚之夏](https://agm.lat/subject/508)| 2003-07-26 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss2622)  |
 | 2 |[茄子 带着旅行箱的候鸟](https://agm.lat/subject/511)| 2007-10-24 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss4714)  |
-
 
 

@@ -1,6 +1,4 @@
 # 0780：到达终点（1897 分）
-
-
 > <u>**[力扣第 780 题](https://leetcode.cn/problems/reaching-points/)**</u>
 
 ## 题目

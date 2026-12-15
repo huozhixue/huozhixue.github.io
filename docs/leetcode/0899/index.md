@@ -1,6 +1,4 @@
 # 0899：有序队列（2096 分）
-
-
 > <u>**[力扣第 100 场周赛第 4 题](https://leetcode.cn/problems/orderly-queue/)**</u>
 
 ## 题目

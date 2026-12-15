@@ -1,6 +1,4 @@
 # 0161：相隔为 1 的编辑距离（★）
-
-
 > <u>**[力扣第 161 题](https://leetcode.cn/problems/one-edit-distance/)**</u>
 
 ## 题目
@@ -65,5 +63,4 @@ def isOneEditDistance(self, s: str, t: str) -> bool:
     return False
 ```
 36 ms
-
 

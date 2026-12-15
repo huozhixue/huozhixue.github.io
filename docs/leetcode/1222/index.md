@@ -1,6 +1,4 @@
 # 1222：可以攻击国王的皇后（1391 分）
-
-
 > <u>**[力扣第 158 场周赛第 2 题](https://leetcode.cn/problems/queens-that-can-attack-the-king/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # Codeforces Round 1049 (Div. 2)
-
-
 > <u>**[Codeforces Round 1049 (Div. 2)](https://codeforces.com/contest/2140)**</u>
 
 

@@ -1,6 +1,4 @@
 # 0413：等差数列划分（★）
-
-
 > <u>**[力扣第 413 题](https://leetcode.cn/problems/arithmetic-slices/)**</u>
 
 ## 题目
@@ -72,4 +70,3 @@ class Solution:
         return res
 ```
 40 ms
-

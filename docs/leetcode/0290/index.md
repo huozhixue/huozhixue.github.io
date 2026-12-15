@@ -1,6 +1,4 @@
 # 0290：单词规律
-
-
 > <u>**[力扣第 290 题](https://leetcode.cn/problems/word-pattern/)**</u>
 
 ## 题目
@@ -61,4 +59,3 @@ class Solution:
         return len(A)==len(B) and len(set(A))==len(set(B))==len(set(zip(A,B)))
 ```
 31 ms
-

@@ -1,6 +1,4 @@
 # 0994：腐烂的橘子（1432 分）
-
-
 > <u>**[力扣第 124 场周赛第 2 题](https://leetcode.cn/problems/rotting-oranges/)**</u>
 
 ## 题目

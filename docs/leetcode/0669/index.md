@@ -1,6 +1,4 @@
 # 0669：修剪二叉搜索树（★）
-
-
 > <u>**[力扣第 669 题](https://leetcode.cn/problems/trim-a-binary-search-tree/)**</u>
 
 ## 题目
@@ -59,4 +57,3 @@ def trimBST(self, root: TreeNode, low: int, high: int) -> TreeNode:
     return root
 ```
 68 ms
-

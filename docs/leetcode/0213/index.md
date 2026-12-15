@@ -1,6 +1,4 @@
 # 0213：打家劫舍 II（★）
-
-
 > <u>**[力扣第 213 题](https://leetcode.cn/problems/house-robber-ii/)**</u>
 
 ## 题目
@@ -70,6 +68,5 @@ class Solution:
         return max(nums[0]+cal(nums[2:-1]),cal(nums[1:]))
 ```
 34 ms
-
 
 

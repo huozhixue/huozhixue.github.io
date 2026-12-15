@@ -1,6 +1,4 @@
 # 0269：火星词典（★★）
-
-
 > <u>**[力扣第 269 题](https://leetcode.cn/problems/alien-dictionary/)**</u>
 
 ## 题目
@@ -87,4 +85,3 @@ class Solution:
         return res if len(res) == len(A) else ''
 ```
 0 ms
-

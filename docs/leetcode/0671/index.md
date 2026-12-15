@@ -1,6 +1,4 @@
 # 0671：二叉树中第二小的节点
-
-
 > <u>**[力扣第 671 题](https://leetcode.cn/problems/second-minimum-node-in-a-binary-tree/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ def findSecondMinimumValue(self, root: TreeNode) -> int:
     return res if res < float('inf') else -1
 ```
 40 ms
-

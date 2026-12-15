@@ -1,6 +1,4 @@
 # FLAG
-
-
 > <u>**[FLAG](https://agm.lat/subject/1788)**</u>，又名：フラッグ
 
 ## 简介
@@ -44,7 +42,6 @@
 | :-- | :---------------------------------------------- | :--------- | :---- | :------------------------------------------------------ |
 | 1   | [FLAG](https://agm.lat/subject/1788)             | 2006-06-16 | 13    | [aniwave](https://aniwave.to/watch/flag.zxow)           |
 | 2   | [FLAG 一千万库夫拉的记录](https://agm.lat/subject/132467) | 2007-08-08 | 1     | [bilibili](https://www.bilibili.com/video/BV1Sb411S7Pc) |
-
 
 
 

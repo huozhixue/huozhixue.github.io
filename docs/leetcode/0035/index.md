@@ -1,6 +1,4 @@
 # 0035：搜索插入位置
-
-
 > <u>**[力扣第 35 题](https://leetcode.cn/problems/search-insert-position/)**</u>
 
 ## 题目
@@ -61,4 +59,3 @@ class Solution:
         return bisect_left(nums,target)
 ```
 34 ms
-

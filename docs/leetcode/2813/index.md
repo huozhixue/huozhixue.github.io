@@ -1,6 +1,4 @@
 # 2813：子序列最大优雅度（2582 分）
-
-
 > <u>**[力扣第 357 场周赛第 4 题](https://leetcode.cn/problems/maximum-elegance-of-a-k-length-subsequence/)**</u>
 
 ## 题目

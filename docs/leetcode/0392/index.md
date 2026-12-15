@@ -1,6 +1,4 @@
 # 0392：判断子序列
-
-
 > <u>**[力扣第 392 题](https://leetcode.cn/problems/is-subsequence/)**</u>
 
 ## 题目
@@ -84,7 +82,6 @@ class Solution:
         return all(c in it for c in s)
 ```
 40 ms
-
 
 
 

@@ -1,6 +1,4 @@
 # 我心里危险的东西
-
-
 > <u>**[我心里危险的东西](https://agm.lat/subject/394260)**</u>，又名：僕の心のヤバイやつ、我内心的糟糕念头、我心中的野兽、我心危、The Dangers in My Heart、Boku no Kokoro no Yabai Yatsu
 
 ## 简介
@@ -74,4 +72,3 @@
 
 {{< media "BV1Fm4y1h7S7-BV1XW421F7Hp" 
 "【中日字幕】ヨルシカ 新曲「斜陽」完整版【我心里危险的东西 OP片头曲】,Kohana Lam《恋してる自分すら愛せるんだ（甚至能喜欢上恋爱中的自己）》动画特别版" >}}
-

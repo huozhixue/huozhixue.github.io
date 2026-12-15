@@ -1,6 +1,4 @@
 # 0002：两数相加（★）
-
-
 > <u>**[力扣第 2 题](https://leetcode.cn/problems/add-two-numbers/)**</u>
 
 ## 题目
@@ -80,7 +78,6 @@ class Solution:
         return dummy.next
 ```
 48 ms
-
 
 
 

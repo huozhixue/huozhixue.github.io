@@ -1,6 +1,4 @@
 # 0940：不同的子序列 II（1985 分）
-
-
 > <u>**[力扣第 110 场周赛第 4 题](https://leetcode.cn/problems/distinct-subsequences-ii/)**</u>
 
 ## 题目

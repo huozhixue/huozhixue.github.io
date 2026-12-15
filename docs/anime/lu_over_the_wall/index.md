@@ -1,6 +1,4 @@
 # 宣告黎明的露之歌
-
-
 > <u>**[宣告黎明的露之歌](https://agm.lat/subject/206737)**</u>，又名：夜明け告げるルーのうた、Lu over the wall、Yoake Tsugeru Lu no Uta
 
 ## 简介
@@ -50,6 +48,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[宣告黎明的露之歌](https://agm.lat/subject/206737)| 2017-05-19 | 01:52:13 | [bilibili](https://www.bilibili.com/bangumi/play/ss6514)  |
-
 
 

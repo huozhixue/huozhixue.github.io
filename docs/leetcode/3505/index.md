@@ -1,6 +1,4 @@
 # 3505：使 K 个子数组内元素相等的最少操作数（2538 分）
-
-
 > <u>**[力扣第 443 场周赛第 4 题](https://leetcode.cn/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/)**</u>
 
 ## 题目

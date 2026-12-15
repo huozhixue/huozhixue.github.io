@@ -1,6 +1,4 @@
 # 空中秋千
-
-
 > <u>**[空中秋千](https://agm.lat/subject/2531)**</u>，又名：空中ブランコ、Kuuchuu Buranko
 
 ## 简介

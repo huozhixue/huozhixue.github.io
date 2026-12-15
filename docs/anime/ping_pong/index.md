@@ -1,6 +1,4 @@
 # 乒乓
-
-
 > <u>**[乒乓](https://agm.lat/subject/93739)**</u>，又名：ピンポン THE ANIMATION、ピンポン、Ping Pong The Animation
 
 ## 简介

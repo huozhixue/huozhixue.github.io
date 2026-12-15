@@ -1,6 +1,4 @@
 # 1489：找到最小生成树里的关键边和伪关键边（2571 分）
-
-
 > <u>**[力扣第 194 场周赛第 4 题](https://leetcode.cn/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/)**</u>
 
 ## 题目
@@ -152,4 +150,3 @@ class Solution:
 ```
 时间复杂度 O(M*logM)，11 ms
     
-

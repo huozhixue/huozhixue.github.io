@@ -1,6 +1,4 @@
 # 1111：有效括号的嵌套深度（1749 分）
-
-
 > <u>**[力扣第 144 场周赛第 4 题](https://leetcode.cn/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/)**</u>
 
 ## 题目
@@ -115,4 +113,3 @@ def maxDepthAfterSplit(self, seq: str) -> List[int]:
     return [i&1 if char=='(' else i&1^1 for i, char in enumerate(seq)]
 ```
 44 ms
-

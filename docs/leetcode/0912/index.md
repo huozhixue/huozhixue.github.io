@@ -1,6 +1,4 @@
 # 0912：排序数组（★）
-
-
 > <u>**[力扣第 912 题](https://leetcode.cn/problems/sort-an-array/)**</u>
 
 ## 题目
@@ -140,4 +138,3 @@ def sortArray(self, nums: List[int]) -> List[int]:
 ```
 
 100 ms
-

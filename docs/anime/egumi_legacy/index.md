@@ -1,6 +1,4 @@
 # 哎咕岛消失的舔甜歌姬
-
-
 > <u>**[哎咕岛消失的舔甜歌姬](https://agm.lat/subject/490824)**</u>，又名：エグミレガシー、Egumi Legacy
 
 ## 简介
@@ -60,6 +58,5 @@
 {{< media auto="mad/egumi_legacy" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 0800：相似 RGB 颜色（★）
-
-
 > <u>**[力扣第 800 题](https://leetcode.cn/problems/similar-rgb-color/)**</u>
 
 ## 题目

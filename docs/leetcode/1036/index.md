@@ -1,6 +1,4 @@
 # 1036：逃离大迷宫（2164 分）
-
-
 > <u>**[力扣第 134 场周赛第 4 题](https://leetcode.cn/problems/escape-a-large-maze/)**</u>
 
 ## 题目

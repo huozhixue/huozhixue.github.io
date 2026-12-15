@@ -1,6 +1,4 @@
-# 动画短片五十佳
-
-> **1994年imdb评选的50部短篇动画作品**
+# 动画短片五十佳> **1994年imdb评选的50部短篇动画作品**
 ## 简介
 
 从 1914   [恐龙葛蒂](https://agm.lat/subject/80197) 到 1988  [The Cat Came Back](https://agm.lat/subject/318263)

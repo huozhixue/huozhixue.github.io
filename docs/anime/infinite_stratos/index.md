@@ -1,6 +1,4 @@
 # IS〈无限斯特拉托斯〉
-
-
 > <u>**[IS〈无限斯特拉托斯〉](https://agm.lat/subject/9800)**</u>，又名：IS〈インフィニット・ストラトス〉、IS ＜インフィニット・ストラトス＞、IS &lt;インフィニット・ストラトス&gt;、IS〈Infinite Stratos〉、IS &lt;Infinite Stratos&gt;、名作之壁
 
 ## 简介
@@ -65,6 +63,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[IS〈无限斯特拉托斯〉](https://agm.lat/subject/9800)| 2011-01-06 | 12 | [bilibili](https://www.bilibili.com/video/BV1SW411C7YW)  |
-
 
 

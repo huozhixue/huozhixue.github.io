@@ -1,6 +1,4 @@
 # 黑客帝国动画版
-
-
 > <u>**[黑客帝国动画版](https://agm.lat/subject/496)**</u>，又名：The Animatrix
 
 ## 简介
@@ -48,6 +46,5 @@
 {{< media auto="mad/the_animatrix" >}}
 
 -->
-
 
 

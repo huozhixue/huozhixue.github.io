@@ -1,6 +1,4 @@
 # 3143：正方形中的最多点数（1696 分）
-
-
 > <u>**[力扣第 130 场双周赛第 2 题](https://leetcode.cn/problems/maximum-points-inside-the-square/)**</u>
 
 ## 题目

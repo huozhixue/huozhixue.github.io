@@ -1,6 +1,4 @@
 # 0447：回旋镖的数量（★）
-
-
 > <u>**[力扣第 447 题](https://leetcode.cn/problems/number-of-boomerangs/)**</u>
 
 ## 题目
@@ -65,5 +63,4 @@ class Solution:
         return res
 ```
 408 ms
-
 

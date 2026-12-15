@@ -1,6 +1,4 @@
 # 1240：铺瓷砖（2241 分）
-
-
 > <u>**[力扣第 160 场周赛第 4 题](https://leetcode.cn/problems/tiling-a-rectangle-with-the-fewest-squares/)**</u>
 
 ## 题目

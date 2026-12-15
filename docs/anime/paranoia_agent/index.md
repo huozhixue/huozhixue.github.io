@@ -1,6 +1,4 @@
 # 妄想代理人
-
-
 > <u>**[妄想代理人](https://agm.lat/subject/843)**</u>，又名：Paranoia Agent
 
 ## 简介

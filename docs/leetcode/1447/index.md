@@ -1,6 +1,4 @@
 # 1447：最简分数（1268 分）
-
-
 > <u>**[力扣第 26 场双周赛第 2 题](https://leetcode.cn/problems/simplified-fractions/)**</u>
 
 ## 题目
@@ -56,5 +54,4 @@ def simplifiedFractions(self, n: int) -> List[str]:
     return ['%d/%d'%(x,y) for y in range(2, n+1) for x in range(1, y) if gcd(x, y)==1]
 ```
 72 ms
-
 

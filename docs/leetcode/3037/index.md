@@ -1,6 +1,4 @@
 # 3037：在无限流中寻找模式 II（★★）
-
-
 > <u>**[力扣第 3037 题](https://leetcode.cn/problems/find-pattern-in-infinite-stream-ii/)**</u>
 
 ## 题目

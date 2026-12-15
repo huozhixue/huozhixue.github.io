@@ -1,6 +1,4 @@
 # 1289：下降路径最小和  II（1697 分）
-
-
 > <u>**[力扣第 15 场双周赛第 4 题](https://leetcode.cn/problems/minimum-falling-path-sum-ii/)**</u>
 
 ## 题目

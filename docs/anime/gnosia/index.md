@@ -1,6 +1,4 @@
 # 古诺希亚
-
-
 > <u>**[古诺希亚](https://agm.lat/subject/526448)**</u>，又名：グノーシア、宇宙人狼、GNOSIA
 
 ## 简介
@@ -71,6 +69,5 @@
 {{< media auto="mad/gnosia" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 来自新世界
-
-
 > <u>**[来自新世界](https://agm.lat/subject/37785)**</u>，又名：新世界より、自新世界、From the New World
 
 ## 简介

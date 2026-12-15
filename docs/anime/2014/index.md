@@ -1,6 +1,4 @@
 # 2014 年终盘点
-
-
 > **2014 动画年终盘点**
 
 {{< media "BV1H9BpBFEnM&p=10-BV1H9BpBFEnM&p=14-BV1Ex411A7up"
@@ -91,4 +89,3 @@
 | 11-07 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_38_f8_116370_mOhOD.webp" referrerpolicy="no-referrer" alt=""> [日本动画（人）博览会](/anime/japan_animator_expo)                                        | 35       | [kkys01](https://www.kkys01.com/play/20539-4-139392.html)     |
 | 11-15 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_7b_92_37395_lY65E.webp" referrerpolicy="no-referrer" alt=""> [乐园追放 -Expelled From Paradise-](/anime/expelled_from_paradise)                   | 01:43:38 | [keke1](https://www.keke1.app/play/179740-4-261675.html)      |
 | 12-31 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_64_7c_1671_vQ2W9.webp" referrerpolicy="no-referrer" alt=""> [化物语](/anime/bakemonogatari) 凭物语                                                  | 4        | [acfun](https://www.acfun.cn/bangumi/aa6003168_36188_1739762) |
-

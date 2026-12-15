@@ -1,6 +1,4 @@
 # 0281：锯齿迭代器（★）
-
-
 > <u>**[力扣第 281 题](https://leetcode.cn/problems/zigzag-iterator/)**</u>
 
 ## 题目
@@ -59,6 +57,5 @@ class ZigzagIterator:
         return bool(self.cache)
 ```
 52 ms
-
 
 

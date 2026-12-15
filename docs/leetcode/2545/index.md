@@ -1,6 +1,4 @@
 # 2545：根据第 K 场考试的分数排序（1294 分）
-
-
 > <u>**[力扣第 329 场周赛第 2 题](https://leetcode.cn/problems/sort-the-students-by-their-kth-score/)**</u>
 
 ## 题目

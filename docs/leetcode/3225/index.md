@@ -1,6 +1,4 @@
 # 3225：网格图操作后的最大分数（3027 分）
-
-
 > <u>**[力扣第 135 场双周赛第 4 题](https://leetcode.cn/problems/maximum-score-from-grid-operations/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 3605：数组的最小稳定性因子（2409 分）
-
-
 > <u>**[力扣第 160 场双周赛第 4 题](https://leetcode.cn/problems/minimum-stability-factor-of-array/)**</u>
 
 ## 题目

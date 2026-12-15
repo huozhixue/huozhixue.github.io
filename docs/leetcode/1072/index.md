@@ -1,6 +1,4 @@
 # 1072：按列翻转得到最大值等行数（1797 分）
-
-
 > <u>**[力扣第 139 场周赛第 2 题](https://leetcode.cn/problems/flip-columns-for-maximum-number-of-equal-rows/)**</u>
 
 ## 题目

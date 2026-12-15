@@ -1,6 +1,4 @@
 # 0395：至少有 K 个重复字符的最长子串（★）
-
-
 > <u>**[力扣第 395 题](https://leetcode.cn/problems/longest-substring-with-at-least-k-repeating-characters/)**</u>
 
 ## 题目
@@ -65,5 +63,4 @@ class Solution:
         return dfs(s)
 ```
 55 ms
-
 

@@ -1,6 +1,4 @@
 # 男子高中生的日常
-
-
 > <u>**[男子高中生的日常](https://agm.lat/subject/24790)**</u>，又名：男子高校生の日常、Danshi Koukousei no Nichijou
 
 ## 简介
@@ -47,6 +45,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[男子高中生的日常](https://agm.lat/subject/24790)| 2012-01-09 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep65702)  |
-
 
 

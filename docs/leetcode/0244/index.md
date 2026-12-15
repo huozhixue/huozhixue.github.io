@@ -1,6 +1,4 @@
 # 0244：最短单词距离 II（★）
-
-
 > <u>**[力扣第 244 题](https://leetcode.cn/problems/shortest-word-distance-ii/)**</u>
 
 ## 题目

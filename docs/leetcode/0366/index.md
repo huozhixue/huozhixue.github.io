@@ -1,6 +1,4 @@
 # 0366：寻找二叉树的叶子节点（★）
-
-
 > <u>**[力扣第 366 题](https://leetcode.cn/problems/find-leaves-of-binary-tree/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0096：不同的二叉搜索树（★）
-
-
 > <u>**[力扣第 96 题](https://leetcode.cn/problems/unique-binary-search-trees/)**</u>
 
 ## 题目
@@ -65,4 +63,3 @@ class Solution:
         return comb(2*n,n)//(n+1)
 ```
 37 ms
-

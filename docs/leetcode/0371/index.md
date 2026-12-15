@@ -1,6 +1,4 @@
 # 0371：两整数之和（★）
-
-
 > <u>**[力扣第 371 题](https://leetcode.cn/problems/sum-of-two-integers/)**</u>
 
 ## 题目
@@ -47,4 +45,3 @@ class Solution:
         return int.__add__(a,b)
 ```
 37 ms
-

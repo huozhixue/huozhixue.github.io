@@ -1,6 +1,4 @@
 # 仙剑系列
-
-
 > <u>**[仙剑奇侠传](https://agm.lat/subject/40)**</u>，又名：仙劍奇俠傳、仙剑奇侠传 98柔情篇 (陆、Win)、Chinese Paladin、The Legend of Sword and Fairy、Senken Kigyouden
 
 ## 简介
@@ -62,5 +60,4 @@
 ## 同人
 
 {{< media auto="mad/xian_jian_doujin" >}}
-
 

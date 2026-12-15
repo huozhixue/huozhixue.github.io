@@ -1,6 +1,4 @@
 # 宇宙战舰提拉米斯
-
-
 > <u>**[宇宙战舰提拉米斯](https://agm.lat/subject/225022)**</u>，又名：宇宙戦艦ティラミス、宇宙战舰提拉米苏
 
 ## 简介
@@ -48,6 +46,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[宇宙战舰提拉米斯](https://agm.lat/subject/225022)| 2018-04-02 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep199745)  |
 | 2 |[宇宙战舰提拉米斯 2](https://agm.lat/subject/251666)| 2018-10-01 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ss25806)  |
-
 
 

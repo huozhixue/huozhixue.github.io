@@ -1,6 +1,4 @@
 # 东方同人
-
-
 > <u>**[东方梦想夏乡](https://agm.lat/subject/1171)**</u>，又名：東方夢想夏郷、Musou Kakyou -A Summer Day's Dream-
 
 ## 简介
@@ -56,6 +54,5 @@
 ## MAD
 
 {{< media  auto="mad/touhou_project"  >}}
-
 
 

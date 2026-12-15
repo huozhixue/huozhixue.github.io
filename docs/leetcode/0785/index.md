@@ -1,6 +1,4 @@
 # 0785：判断二分图（1624 分）
-
-
 > <u>**[力扣第 785 题](https://leetcode.cn/problems/is-graph-bipartite/)**</u>
 
 ## 题目
@@ -78,5 +76,4 @@ def isBipartite(self, graph: List[List[int]]) -> bool:
     return True
 ```
 60 ms
-
 

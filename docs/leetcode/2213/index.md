@@ -1,6 +1,4 @@
 # 2213：由单个字符重复的最长子字符串（2628 分）
-
-
 > <u>**[力扣第 285 场周赛第 4 题](https://leetcode.cn/problems/longest-substring-of-one-repeating-character/)**</u>
 
 ## 题目

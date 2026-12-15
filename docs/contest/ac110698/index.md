@@ -1,6 +1,4 @@
 # 牛客练习赛139
-
-
 > <u>**[牛客练习赛139](https://ac.nowcoder.com/acm/contest/110698)**</u>
 
 ## E. 火之歌
@@ -35,5 +33,4 @@ for _ in range(int(input())):
     print(s)
 ```
 1470 ms
-
 

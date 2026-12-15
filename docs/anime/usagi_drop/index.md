@@ -1,6 +1,4 @@
 # 白兔糖
-
-
 > <u>**[白兔糖](https://agm.lat/subject/10843)**</u>，又名：うさぎドロップ、兔子软糖、兔兔水果糖、usagi drop
 
 ## 简介
@@ -65,4 +63,3 @@
 
 {{< media  "BV1cx411w7S2-BV1Ex411F7SZ" 
 "【白兔糖MAD】生命中的太阳【完结纪念】,Ivy Bridge"  >}}
-

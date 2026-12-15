@@ -1,6 +1,4 @@
 # 冰菓
-
-
 > <u>**[冰菓](https://agm.lat/subject/27364)**</u>，又名：氷菓、冰果、Hyouka
 
 ## 简介

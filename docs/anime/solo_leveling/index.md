@@ -1,6 +1,4 @@
 # 我独自升级
-
-
 > <u>**[我独自升级](https://agm.lat/subject/390353)**</u>，又名：俺だけレベルアップな件、나 혼자만 레벨업、Solo Leveling、Ore dake Level Up na Ken、Na Honjaman Level Up
 
 ## 简介
@@ -67,7 +65,6 @@
 | :-- | :------------------------------------------------ | :--------- | :---- | :-------------------------------------------------------- |
 | 1   | [我独自升级](https://agm.lat/subject/390353)            | 2024-01-06 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss47211) |
 | 2   | [我独自升级 第二季 -起于暗影-](https://agm.lat/subject/487630) | 2025-01-04 | 13    | [bilibili](https://www.bilibili.com/bangumi/play/ss80763) |
-
 
 
 

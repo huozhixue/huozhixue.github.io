@@ -1,6 +1,4 @@
 # 米奇与达利
-
-
 > <u>**[米奇与达利](https://agm.lat/subject/362255)**</u>，又名：ミギとダリ、米奇与达利 恶童物语、基米与达利、Migi to Dali、Migi &amp; Dali
 
 ## 简介
@@ -51,7 +49,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[米奇与达利](https://agm.lat/subject/362255)| 2023-10-02 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ss46114)  |
-
 
 
 

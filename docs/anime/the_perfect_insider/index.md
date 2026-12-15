@@ -1,6 +1,4 @@
 # 全部成为F THE PERFECT INSIDER
-
-
 > <u>**[全部成为F THE PERFECT INSIDER](https://agm.lat/subject/118783)**</u>，又名：すべてがFになる THE PERFECT INSIDER、全部成为F -THE PERFECT INSIDER-
 
 ## 简介
@@ -49,6 +47,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[全部成为F THE PERFECT INSIDER](https://agm.lat/subject/118783)| 2015-10-08 | 11 | [bilibili](https://www.bilibili.com/bangumi/play/ep71026)  |
-
 
 

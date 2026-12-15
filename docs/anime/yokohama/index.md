@@ -1,6 +1,4 @@
 # 横滨购物纪行
-
-
 > <u>**[横滨购物纪行](https://agm.lat/subject/9713)**</u>，又名：ヨコハマ買い出し紀行、横滨出行购物记、横滨办货纪行、恋恋横滨
 
 ## 简介
@@ -46,6 +44,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[横滨购物纪行](https://agm.lat/subject/9713)| 1998-05-21 | 2 | [bilibili](https://www.bilibili.com/video/BV1dx411U7xg)  |
 | 2 |[横滨购物纪行 -Quiet Country Cafe-](https://agm.lat/subject/14684)| 2002-12-18 | 2 | [bilibili](https://www.bilibili.com/video/BV1dx411U7x3/)  |
-
 
 

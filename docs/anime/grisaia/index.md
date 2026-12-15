@@ -1,6 +1,4 @@
 # 灰色三部曲
-
-
 > <u>**[灰色的果实](https://agm.lat/subject/67376)**</u>，又名：グリザイアの果実、Grisaia no Kajitsu、Le Fruit de la Grisaia
 
 ## 简介

@@ -1,6 +1,4 @@
 # 0576：出界的路径数（★）
-
-
 > <u>**[力扣第 576 题](https://leetcode.cn/problems/out-of-boundary-paths/)**</u>
 
 ## 题目
@@ -62,4 +60,3 @@ class Solution:
         return dfs(startRow,startColumn,maxMove)
 ```
 113 ms
-

@@ -1,6 +1,4 @@
 # 人参王国
-
-
 > <u>**[人参王国](https://agm.lat/subject/42388)**</u>
 
 ## 简介
@@ -17,7 +15,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[人参王国](https://agm.lat/subject/42388)| 1997-01-01 | 52 | [bilibili](https://www.bilibili.com/video/BV1tx411j7YX)  |
-
 
 
 

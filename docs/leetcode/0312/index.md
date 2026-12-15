@@ -1,6 +1,4 @@
 # 0312：戳气球（★★）
-
-
 > <u>**[力扣第 312 题](https://leetcode.cn/problems/burst-balloons/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ class Solution:
         return f[0][-1]
 ```
 2541 ms
-

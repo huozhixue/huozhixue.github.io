@@ -1,6 +1,4 @@
 # 0767：重构字符串（1681 分）
-
-
 > <u>**[力扣第 767 题](https://leetcode.cn/problems/reorganize-string/)**</u>
 
 ## 题目
@@ -90,5 +88,4 @@ def reorganizeString(self, S: str) -> str:
 ```
 
 36 ms
-
 

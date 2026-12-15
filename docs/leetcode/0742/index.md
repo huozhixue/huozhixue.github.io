@@ -1,6 +1,4 @@
 # 0742：二叉树最近的叶节点（★）
-
-
 > <u>**[力扣第 742 题](https://leetcode.cn/problems/closest-leaf-in-a-binary-tree/)**</u>
 
 ## 题目

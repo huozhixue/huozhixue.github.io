@@ -1,6 +1,4 @@
 # 0470：用 Rand7() 实现 Rand10()（★）
-
-
 > <u>**[力扣第 470 题](https://leetcode.cn/problems/implement-rand10-using-rand7/)**</u>
 
 ## 题目
@@ -80,5 +78,4 @@ class Solution:
 ```
 
 169 ms
-
 

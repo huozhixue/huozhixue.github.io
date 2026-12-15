@@ -1,6 +1,4 @@
 # 0435：无重叠区间（★）
-
-
 > <u>**[力扣第 435 题](https://leetcode.cn/problems/non-overlapping-intervals/)**</u>
 
 ## 题目

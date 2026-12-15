@@ -1,6 +1,4 @@
 # 哥布林杀手
-
-
 > <u>**[哥布林杀手](https://agm.lat/subject/238006)**</u>，又名：ゴブリンスレイヤー、哥布林猎人、哥布林殺手、Goblin Slayer、哥布林猎手
 
 ## 简介
@@ -59,6 +57,5 @@
 | 1   |[哥布林杀手](https://agm.lat/subject/238006)| 2018-10-06 | 12    | [keke1](https://www.keke1.app/play/28916-4-254620.html)  |
 | 2   |[哥布林杀手：哥布林的王冠](https://agm.lat/subject/278661)| 2020-02-01 | 1     | [keke1](https://www.keke1.app/play/178807-4-167356.html) |
 | 3   |[哥布林杀手 第二季](https://agm.lat/subject/326867)| 2023-10-06 | 12    | [keke1](https://www.keke1.app/play/196009-4-514573.html) |
-
 
 

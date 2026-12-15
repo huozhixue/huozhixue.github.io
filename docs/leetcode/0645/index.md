@@ -1,6 +1,4 @@
 # 0645：错误的集合
-
-
 > <u>**[力扣第 645 题](https://leetcode.cn/problems/set-mismatch/)**</u>
 
 ## 题目
@@ -54,4 +52,3 @@ def findErrorNums(self, nums: List[int]) -> List[int]:
 ```
 
 48 ms
-

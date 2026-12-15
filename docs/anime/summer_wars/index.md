@@ -1,6 +1,4 @@
 # 夏日大作战
-
-
 > <u>**[夏日大作战](https://agm.lat/subject/1905)**</u>，又名：サマーウォーズ、夏日战争、Summer Wars
 
 ## 简介
@@ -54,6 +52,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[夏日大作战](https://agm.lat/subject/1905)| 2009-08-01 | 01:54:00 | [bilibili](https://www.bilibili.com/bangumi/play/ss4694)  |
-
 
 

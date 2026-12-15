@@ -1,6 +1,4 @@
 # 白色相簿
-
-
 > <u>**[白色相簿](https://agm.lat/subject/993)**</u>，又名：WHITE ALBUM、白色相册、純白相薄
 
 ## 简介

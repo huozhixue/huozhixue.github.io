@@ -1,6 +1,4 @@
 # 葫芦兄弟
-
-
 > <u>**[葫芦兄弟](https://agm.lat/subject/751)**</u>，又名：葫芦娃
 
 ## 简介
@@ -44,7 +42,6 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[葫芦兄弟](https://agm.lat/subject/751)| 1986-01-01 | 13 | [bilibili](https://www.bilibili.com/video/BV1Fk4y1V7Lf/)  |
 | 2 |[葫芦小金刚](https://agm.lat/subject/36268)| 1989-01-01 | 6 | [bilibili](https://www.bilibili.com/video/BV1YX4y1n7Rz)  |
-
 
 
 

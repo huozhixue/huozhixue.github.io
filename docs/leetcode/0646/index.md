@@ -1,6 +1,4 @@
 # 0646：最长数对链（★）
-
-
 > <u>**[力扣第 646 题](https://leetcode.cn/problems/maximum-length-of-pair-chain/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ def findLongestChain(self, pairs: List[List[int]]) -> int:
     return res
 ```
 56 ms
-

@@ -1,6 +1,4 @@
 # 追逐繁星的孩子
-
-
 > <u>**[追逐繁星的孩子](https://agm.lat/subject/9911)**</u>，又名：星を追う子ども、追星星的孩子、追星童、Hoshi wo Ou Kodomo、Children Who Chase Lost Voices from Deep Below
 
 ## 简介
@@ -51,6 +49,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[追逐繁星的孩子](https://agm.lat/subject/9911)| 2011-05-07 | 1 | [bilibili](https://www.bilibili.com/video/BV1M84y1G7xL)  |
-
 
 

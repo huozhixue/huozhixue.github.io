@@ -1,6 +1,4 @@
 # Codeforces Round 380 Div.1+Div.2 (and Technocup 2017 — Elimination Round 2
-
-
 > <u>**[
 
 Codeforces Round 380 Div.1+Div.2 (and Technocup 2017 — Elimination Round 2)

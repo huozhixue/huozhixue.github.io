@@ -1,6 +1,4 @@
 # 0943：最短超级串（2185 分）
-
-
 > <u>**[力扣第 111 场周赛第 4 题](https://leetcode.cn/problems/find-the-shortest-superstring/)**</u>
 
 ## 题目

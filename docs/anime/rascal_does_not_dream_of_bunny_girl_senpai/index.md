@@ -1,6 +1,4 @@
 # 青春笨蛋少年不做兔女郎学姐的梦
-
-
 > <u>**[青春笨蛋少年不做兔女郎学姐的梦](https://agm.lat/subject/240038)**</u>，又名：青春ブタ野郎はバニーガール先輩の夢を見ない、Seishun Buta Yarou wa Bunny Girl Senpai no Yume o Minai、Rascal Does Not Dream of Bunny Girl Senpai、青春豬頭少年不會夢到兔女郎學姊、青春期笨蛋不做兔女郎学姐的梦、青春野郎不做兔女郎学姐的梦、青春豬頭少年不會夢到兔女郎學姐、青春猪头少年不会梦到兔女郎学姐
 
 ## 简介
@@ -66,6 +64,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[青春笨蛋少年不做兔女郎学姐的梦](https://agm.lat/subject/240038)| 2018-10-03 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep251076)  |
 | 2 |[青春笨蛋少年不做怀梦美少女的梦](https://agm.lat/subject/260680)| 2019-06-15 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss28965)  |
-
 
 

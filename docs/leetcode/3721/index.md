@@ -1,6 +1,4 @@
 # 3721：最长平衡子数组 II（2723 分）
-
-
 > <u>**[力扣第 472 场周赛第 4 题](https://leetcode.cn/problems/longest-balanced-subarray-ii/)**</u>
 
 ## 题目

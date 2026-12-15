@@ -1,6 +1,4 @@
 # 0129：求根节点到叶节点数字之和（★）
-
-
 > <u>**[力扣第 129 题](https://leetcode.cn/problems/sum-root-to-leaf-numbers/)**</u>
 
 ## 题目
@@ -82,6 +80,5 @@ class Solution:
         return res
 ```
 32 ms
-
 
 

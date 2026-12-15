@@ -1,6 +1,4 @@
 # 2532：过桥的时间（2588 分）
-
-
 > <u>**[力扣第 327 场周赛第 4 题](https://leetcode.cn/problems/time-to-cross-a-bridge/)**</u>
 
 ## 题目
@@ -123,4 +121,3 @@ class Solution:
                 t = min(t1,t2)
 ```
 228 ms
-

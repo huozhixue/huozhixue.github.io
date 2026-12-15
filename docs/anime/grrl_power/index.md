@@ -1,6 +1,4 @@
 # 海豚便利店
-
-
 > <u>**[海豚便利店](https://agm.lat/subject/13823)**</u>，又名：まかせてイルか!、海豚便利屋、Grrl POWER!
 
 ## 简介
@@ -44,6 +42,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[海豚便利店](https://agm.lat/subject/13823)| 2004-06-10 | 1 | [bilibili](https://www.bilibili.com/video/BV1xx411u7Vc/)  |
-
 
 

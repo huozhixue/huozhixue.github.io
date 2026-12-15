@@ -1,6 +1,4 @@
 # 花与爱丽丝杀人事件
-
-
 > <u>**[花与爱丽丝杀人事件](https://agm.lat/subject/115732)**</u>，又名：花とアリス 殺人事件、Hana to Alice: Satsujin Jiken、The Case of Hana &amp; Alice
 
 ## 简介

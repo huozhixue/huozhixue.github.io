@@ -1,6 +1,4 @@
 # 0551：学生出勤记录 I
-
-
 > <u>**[力扣第 551 题](https://leetcode.cn/problems/student-attendance-record-i/)**</u>
 
 ## 题目

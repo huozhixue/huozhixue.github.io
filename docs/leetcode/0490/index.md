@@ -1,6 +1,4 @@
 # 0490：迷宫（★）
-
-
 > <u>**[力扣第 490 题](https://leetcode.cn/problems/the-maze/)**</u>
 
 ## 题目

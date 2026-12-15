@@ -1,6 +1,4 @@
 # 0476：数字的补数
-
-
 > <u>**[力扣第 476 题](https://leetcode.cn/problems/number-complement/)**</u>
 
 ## 题目

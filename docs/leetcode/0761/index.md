@@ -1,6 +1,4 @@
 # 0761：特殊的二进制序列（2292 分）
-
-
 > <u>**[力扣第 761 题](https://leetcode.cn/problems/special-binary-string/)**</u>
 
 ## 题目

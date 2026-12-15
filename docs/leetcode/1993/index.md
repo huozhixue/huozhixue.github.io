@@ -1,6 +1,4 @@
 # 1993：树上的操作（1861 分）
-
-
 > <u>**[力扣第 60 场双周赛第 3 题](https://leetcode.cn/problems/operations-on-tree/)**</u>
 
 ## 题目
@@ -130,4 +128,3 @@ class LockingTree:
         return True
 ```
 1676 ms
-

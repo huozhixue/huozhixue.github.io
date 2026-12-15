@@ -1,6 +1,4 @@
 # 龙之谷：破晓奇兵
-
-
 > <u>**[龙之谷：破晓奇兵](https://agm.lat/subject/95810)**</u>，又名：龙之谷大电影、龙之谷之黑龙崛起、Dragon Nest: Warriors' Dawn、드래곤네스트
 
 ## 简介

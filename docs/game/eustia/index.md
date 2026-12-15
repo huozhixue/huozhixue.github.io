@@ -1,6 +1,4 @@
 # 秽翼的尤斯蒂娅
-
-
 > <u>**[秽翼的尤斯蒂娅](https://agm.lat/subject/12280)**</u>，又名：穢翼のユースティア、Aiyoku no Eustia、Eustia of the Tarnished Wings、脏翅膀
 
 ## 简介
@@ -78,5 +76,4 @@
 {{< media "https://music.163.com/#/album?id=67126"
 "PC游戏《秽翼的尤斯蒂娅》OST"
 "music">}}
-
 

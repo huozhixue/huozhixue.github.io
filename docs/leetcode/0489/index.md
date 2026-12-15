@@ -1,6 +1,4 @@
 # 0489：扫地机器人（★★）
-
-
 > <u>**[力扣第 489 题](https://leetcode.cn/problems/robot-room-cleaner/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 间谍过家家
-
-
 > <u>**[间谍过家家](https://agm.lat/subject/329906)**</u>，又名：SPY×FAMILY、Spy x Family、スパイファミリー、SPY×FAMILY间谍家家酒(港/台)
 
 ## 简介

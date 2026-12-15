@@ -1,6 +1,4 @@
 # 3148：矩阵中的最大得分（1819 分）
-
-
 > <u>**[力扣第 397 场周赛第 3 题](https://leetcode.cn/problems/maximum-difference-score-in-a-grid/)**</u>
 
 ## 题目

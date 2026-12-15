@@ -1,6 +1,4 @@
 # 0351：安卓系统手势解锁（★）
-
-
 > <u>**[力扣第 351 题](https://leetcode.cn/problems/android-unlock-patterns/)**</u>
 
 ## 题目
@@ -108,6 +106,5 @@ def numberOfPatterns(self, m: int, n: int) -> int:
     return sum(sum(dp[st]) for st in range(1<<9) if m<=bin(st).count('1')<=n)
 ```
 时间复杂度 O(9 * 9 * 2^9)，352 ms
-
 
 

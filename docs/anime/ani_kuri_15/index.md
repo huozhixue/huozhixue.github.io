@@ -1,6 +1,4 @@
 # NHK15个动画短片
-
-
 > <u>**[NHK15个动画短片](https://agm.lat/subject/4193)**</u>，又名：アニ＊クリ15、15名动画人、AniKuri15、NHK anikuri15
 
 ## 简介
@@ -35,6 +33,5 @@ NHK在这之前也挑战过1分钟电视剧《EL POPO TOWN》等各种各样新�
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[NHK15个动画短片](https://agm.lat/subject/4193)| 2007-05-07 | 15 | [bilibili](https://www.bilibili.com/video/BV1ps411o7EV/)  |
-
 
 

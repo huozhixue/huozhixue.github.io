@@ -1,6 +1,4 @@
 # 鬼灭之刃
-
-
 > <u>**[鬼灭之刃](https://agm.lat/subject/245665)**</u>，又名：鬼滅の刃、Demon Slayer: Kimetsu no Yaiba、鬼滅の刃 竈門炭治郎 立志編、鬼灭之刃 灶门炭治郎 立志篇
 
 ## 简介

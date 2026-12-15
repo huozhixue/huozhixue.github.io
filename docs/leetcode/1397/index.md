@@ -1,6 +1,4 @@
 # 1397：找到所有好字符串（2666 分）
-
-
 > <u>**[力扣第 182 场周赛第 4 题](https://leetcode.cn/problems/find-all-good-strings/)**</u>
 
 ## 题目

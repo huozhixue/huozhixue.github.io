@@ -1,6 +1,4 @@
 # 3141：最大汉明距离（★★）
-
-
 > <u>**[力扣第 3141 题](https://leetcode.cn/problems/maximum-hamming-distances/)**</u>
 
 ## 题目

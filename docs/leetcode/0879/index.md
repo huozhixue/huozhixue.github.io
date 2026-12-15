@@ -1,6 +1,4 @@
 # 0879：盈利计划（2204 分）
-
-
 > <u>**[力扣第 95 场周赛第 4 题](https://leetcode.cn/problems/profitable-schemes/)**</u>
 
 ## 题目
@@ -105,4 +103,3 @@ class Solution:
         return (g[-1]-f[-1][-1])%mod
 ```
 439 ms
-

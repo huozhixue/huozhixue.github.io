@@ -1,6 +1,4 @@
 # 0362：敲击计数器（★）
-
-
 > <u>**[力扣第 362 题](https://leetcode.cn/problems/design-hit-counter/)**</u>
 
 ## 题目
@@ -76,4 +74,3 @@ class HitCounter:
         return sum(self.d.get(t, 0) for t in range(timestamp-299, timestamp+1))
 ```
 44 ms
-

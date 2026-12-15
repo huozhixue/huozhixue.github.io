@@ -1,6 +1,4 @@
 # 0263：丑数
-
-
 > <u>**[力扣第 263 题](https://leetcode.cn/problems/ugly-number/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 夏日口袋
-
-
 > <u>**[夏日口袋](https://agm.lat/subject/363957)**</u>，又名：Summer Pockets、サマーポケッツ、サマポケ
 
 ## 简介
@@ -115,6 +113,5 @@
 {{< media auto="mad/summer_pockets" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 辉夜大小姐想让我告白～天才们的恋爱头脑战～
-
-
 > <u>**[辉夜大小姐想让我告白～天才们的恋爱头脑战～](https://agm.lat/subject/248175)**</u>，又名：かぐや様は告らせたい～天才たちの恋愛頭脳戦～、Kaguya-sama wa Kokurasetai: Tensai-tachi no Ren`ai Zunousen、Kaguya-sama: Love Is War、辉夜姬想让人告白～天才们的恋爱头脑战～
 
 ## 简介
@@ -68,5 +66,4 @@
 ## MAD
 
 {{< media  auto="mad/kaguya_love"  >}}
-
 

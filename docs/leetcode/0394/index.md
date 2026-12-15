@@ -1,6 +1,4 @@
 # 0394：字符串解码（★）
-
-
 > <u>**[力扣第 394 题](https://leetcode.cn/problems/decode-string/)**</u>
 
 ## 题目
@@ -82,5 +80,4 @@ class Solution:
         return ''.join(sk[0])
 ```
 32 ms
-
 

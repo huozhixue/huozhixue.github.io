@@ -1,6 +1,4 @@
 # 2941：子数组的最大 GCD-Sum（★★）
-
-
 > <u>**[力扣第 2941 题](https://leetcode.cn/problems/maximum-gcd-sum-of-a-subarray/)**</u>
 
 ## 题目

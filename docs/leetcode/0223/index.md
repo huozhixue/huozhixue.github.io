@@ -1,6 +1,4 @@
 # 0223：矩形面积（★）
-
-
 > <u>**[力扣第 223 题](https://leetcode.cn/problems/rectangle-area/)**</u>
 
 ## 题目

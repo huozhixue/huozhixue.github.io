@@ -1,6 +1,4 @@
 # 1478：安排邮筒（2190 分）
-
-
 > <u>**[力扣第 28 场双周赛第 4 题](https://leetcode.cn/problems/allocate-mailboxes/)**</u>
 
 ## 题目

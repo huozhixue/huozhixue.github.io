@@ -1,7 +1,5 @@
 # 数据结构（二）：字符串
 
-
-
 ## 最小表示法
 
 - [最小表示法](https://oi.wiki/string/minimal-string)
@@ -80,5 +78,4 @@ for w in words:
 ## AC自动机
 
 - [AC自动机](https://oi.wiki/string/ac-automaton/)
-
 

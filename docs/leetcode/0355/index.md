@@ -1,6 +1,4 @@
 # 0355：设计推特（★）
-
-
 > <u>**[力扣第 355 题](https://leetcode.cn/problems/design-twitter/)**</u>
 
 ## 题目
@@ -86,4 +84,3 @@ class Twitter:
         self.f[followerId].discard(followeeId)
 ```
 33 ms
-

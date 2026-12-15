@@ -1,6 +1,4 @@
 # 0022：括号生成（★）
-
-
 > <u>**[力扣第 22 题](https://leetcode.cn/problems/generate-parentheses/)**</u>
 
 ## 题目

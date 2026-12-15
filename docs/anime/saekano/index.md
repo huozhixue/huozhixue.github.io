@@ -1,6 +1,4 @@
 # 路人女主的养成方法
-
-
 > <u>**[路人女主的养成方法](https://agm.lat/subject/100403)**</u>，又名：冴えない彼女の育てかた、Saenai Heroine no Sodatekata、Saekano: How to Raise a Boring Girlfriend、冴えないヒロインの育てかた、不起眼女主角培育法
 
 ## 简介

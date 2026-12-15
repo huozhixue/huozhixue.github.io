@@ -1,6 +1,4 @@
 # 2277：树中最接近路径的节点（★★）
-
-
 > <u>**[力扣第 2277 题](https://leetcode.cn/problems/closest-node-to-path-in-tree/)**</u>
 
 ## 题目

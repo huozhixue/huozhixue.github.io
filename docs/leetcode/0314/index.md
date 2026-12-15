@@ -1,6 +1,4 @@
 # 0314：二叉树的垂直遍历（★）
-
-
 > <u>**[力扣第 314 题](https://leetcode.cn/problems/binary-tree-vertical-order-traversal/)**</u>
 
 ## 题目
@@ -60,6 +58,5 @@ def verticalOrder(self, root: TreeNode) -> List[List[int]]:
     return [[val for y in sorted(d[x]) for val in d[x][y]] for x in sorted(d)]
 ```
 32 ms
-
 
 

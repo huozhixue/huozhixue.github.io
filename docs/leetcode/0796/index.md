@@ -1,6 +1,4 @@
 # 0796：旋转字符串（1167 分）
-
-
 > <u>**[力扣第 796 题](https://leetcode.cn/problems/rotate-string/)**</u>
 
 ## 题目
@@ -52,4 +50,3 @@ def rotateString(self, s: str, goal: str) -> bool:
     return len(s)==len(goal) and goal in s*2
 ```
 48 ms
-

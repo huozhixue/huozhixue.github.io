@@ -1,6 +1,4 @@
 # 请问您今天要来点兔子吗？
-
-
 > <u>**[请问您今天要来点兔子吗？](https://agm.lat/subject/88287)**</u>，又名：ご注文はうさぎですか？、请问您点的是兔子吗？、ごちうさ
 
 ## 简介
@@ -68,6 +66,5 @@
 | 3 |[请问您今天要来点兔子吗？？～Dear My Sister～](https://agm.lat/subject/181995)| 2017-11-11 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss24702)  |
 | 4 |[请问您今天要来点兔子吗？？～Sing for You～](https://agm.lat/subject/260772)| 2019-09-26 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss30288)  |
 | 5 |[请问您今天要来点兔子吗？BLOOM](https://agm.lat/subject/260770)| 2020-10-10 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss34415)  |
-
 
 

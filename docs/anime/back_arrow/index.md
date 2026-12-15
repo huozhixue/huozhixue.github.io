@@ -1,6 +1,4 @@
 # BACK ARROW
-
-
 > <u>**[巴克·亚罗](https://agm.lat/subject/297396)**</u>，又名：バック・アロウ、BACK ARROW、逆回之矢
 
 ## 简介
@@ -67,7 +65,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[BACK ARROW](https://agm.lat/subject/297396)| 2021-01-08 | 24 | [bilibili](https://www.bilibili.com/bangumi/play/ss36282) |
-
 
 
 

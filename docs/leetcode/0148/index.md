@@ -1,6 +1,4 @@
 # 0148：排序链表（★）
-
-
 > <u>**[力扣第 148 题](https://leetcode.cn/problems/sort-list/)**</u>
 
 ## 题目
@@ -87,4 +85,3 @@ class Solution:
         return merge(self.sortList(a), self.sortList(b))
 ```
 283 ms
-

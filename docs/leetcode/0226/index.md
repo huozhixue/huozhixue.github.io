@@ -1,6 +1,4 @@
 # 0226：翻转二叉树
-
-
 > <u>**[力扣第 226 题](https://leetcode.cn/problems/invert-binary-tree/)**</u>
 
 ## 题目

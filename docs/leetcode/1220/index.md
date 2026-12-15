@@ -1,6 +1,4 @@
 # 1220：统计元音字母序列的数目（1729 分）
-
-
 > <u>**[力扣第 157 场周赛第 4 题](https://leetcode.cn/problems/count-vowels-permutation/)**</u>
 
 ## 题目

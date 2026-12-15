@@ -1,6 +1,4 @@
 # 0382：链表随机节点（★）
-
-
 > <u>**[力扣第 382 题](https://leetcode.cn/problems/linked-list-random-node/)**</u>
 
 ## 题目
@@ -102,4 +100,3 @@ class Solution:
         return res
 ```
 180 ms
-

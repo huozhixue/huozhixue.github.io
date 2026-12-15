@@ -1,6 +1,4 @@
 # 0431：将 N 叉树编码为二叉树（★★）
-
-
 > <u>**[力扣第 431 题](https://leetcode.cn/problems/encode-n-ary-tree-to-binary-tree/)**</u>
 
 ## 题目

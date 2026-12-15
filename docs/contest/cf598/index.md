@@ -1,6 +1,4 @@
 # Educational Codeforces Round 1
-
-
 > <u>**[Educational Codeforces Round 1](https://codeforces.com/contest/598)**</u>
 
 ## C. Nearest vectors

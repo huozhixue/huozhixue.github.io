@@ -1,6 +1,4 @@
 # 2809：使数组和小于等于 x 的最少时间（2978 分）
-
-
 > <u>**[力扣第 110 场双周赛第 4 题](https://leetcode.cn/problems/minimum-time-to-make-array-sum-at-most-x/)**</u>
 
 ## 题目
@@ -79,5 +77,4 @@ class Solution:
         return -1
 ```
 1094 ms
-
 

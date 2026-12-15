@@ -1,6 +1,4 @@
 # 2927：给小朋友们分糖果 III（★★）
-
-
 > <u>**[力扣第 2927 题](https://leetcode.cn/problems/distribute-candies-among-children-iii/)**</u>
 
 ## 题目

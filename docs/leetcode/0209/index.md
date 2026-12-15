@@ -1,6 +1,4 @@
 # 0209：长度最小的子数组（★）
-
-
 > <u>**[力扣第 209 题](https://leetcode.cn/problems/minimum-size-subarray-sum/)**</u>
 
 ## 题目
@@ -82,5 +80,4 @@ class Solution:
         return res if res<inf else 0
 ```
 49 ms
-
 

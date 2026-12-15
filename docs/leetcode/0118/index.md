@@ -1,6 +1,4 @@
 # 0118：杨辉三角
-
-
 > <u>**[力扣第 118 题](https://leetcode.cn/problems/pascals-triangle/)**</u>
 
 ## 题目
@@ -55,4 +53,3 @@ class Solution:
         return res
 ```
 37 ms
-

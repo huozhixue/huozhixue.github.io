@@ -1,6 +1,4 @@
 # 0164：最大间距（★）
-
-
 > <u>**[力扣第 164 题](https://leetcode.cn/problems/maximum-gap/)**</u>
 
 ## 题目
@@ -68,6 +66,5 @@ class Solution:
         return res
 ```
 455 ms
-
 
 

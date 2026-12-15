@@ -1,6 +1,4 @@
 # 女高中生的无所事事
-
-
 > <u>**[女高中生的无所事事](https://agm.lat/subject/265708)**</u>，又名：女子高生の無駄づかい、女高中生的虚度日常、Wasteful Days of High School Girls、Joshikousei no Mudazukai
 
 ## 简介
@@ -55,4 +53,3 @@
 
 {{< media  "BV1G7411q7y2"
 "【2020MAD贺年祭单投】死宅的高中生活"  >}}
-

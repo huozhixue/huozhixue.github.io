@@ -1,6 +1,4 @@
 # 1055：形成字符串的最短路径（★）
-
-
 > <u>**[力扣第 1055 题](https://leetcode.cn/problems/shortest-way-to-form-string/)**</u>
 
 ## 题目

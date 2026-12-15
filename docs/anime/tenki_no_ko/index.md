@@ -1,6 +1,4 @@
 # 天气之子
-
-
 > <u>**[天气之子](https://agm.lat/subject/269235)**</u>，又名：天気の子、Tenki no Ko、Weathering With You
 
 ## 简介

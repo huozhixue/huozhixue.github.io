@@ -1,6 +1,4 @@
-# LCP 40：心算挑战
-
-ttps://lee
+# LCP 40：心算挑战ttps://lee
 > <u>**[力扣第 LCP 40 题](https://leetcode.cn/problems/uOAnQW/)**</u>
 
 ## 题目

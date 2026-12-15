@@ -1,6 +1,4 @@
 # 3562：折扣价交易股票的最大利润（2458 分）
-
-
 > <u>**[力扣第 451 场周赛第 3 题](https://leetcode.cn/problems/maximum-profit-from-trading-stocks-with-discounts/)**</u>
 
 ## 题目

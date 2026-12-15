@@ -1,6 +1,4 @@
 # 2361：乘坐火车路线的最少费用（★★）
-
-
 > <u>**[力扣第 2361 题](https://leetcode.cn/problems/minimum-costs-using-the-train-line/)**</u>
 
 ## 题目

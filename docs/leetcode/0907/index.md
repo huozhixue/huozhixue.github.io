@@ -1,6 +1,4 @@
 # 0907：子数组的最小值之和（1975 分）
-
-
 > <u>**[力扣第 102 场周赛第 3 题](https://leetcode.cn/problems/sum-of-subarray-minimums/)**</u>
 
 ## 题目
@@ -106,4 +104,3 @@ def sumSubarrayMins(self, arr: List[int]) -> int:
 ```
 
 172 ms
-

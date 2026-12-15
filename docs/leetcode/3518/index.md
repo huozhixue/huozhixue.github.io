@@ -1,6 +1,4 @@
 # 3518：最小回文排列 II（2375 分）
-
-
 > <u>**[力扣第 445 场周赛第 3 题](https://leetcode.cn/problems/smallest-palindromic-rearrangement-ii/)**</u>
 
 ## 题目

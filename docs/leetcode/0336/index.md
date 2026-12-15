@@ -1,6 +1,4 @@
 # 0336：回文对（★★）
-
-
 > <u>**[力扣第 336 题](https://leetcode.cn/problems/palindrome-pairs/)**</u>
 
 ## 题目

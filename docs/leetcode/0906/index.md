@@ -1,6 +1,4 @@
-# 0906：超级回文数（2140 分）
-
- 
+# 0906：超级回文数（2140 分） 
 > <u>**[力扣第 102 场周赛第 4 题](https://leetcode.cn/problems/super-palindromes/)**</u>
 
 ## 题目

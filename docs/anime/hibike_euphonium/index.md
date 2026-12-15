@@ -1,6 +1,4 @@
 # 吹响！悠风号
-
-
 > <u>**[吹响！悠风号](https://agm.lat/subject/115908)**</u>，又名：響け！ユーフォニアム、吹响吧！上低音号、Hibike! Euphonium、Sound! Euphonium、吹响！上低音号、京吹部
 
 ## 简介

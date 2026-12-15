@@ -1,6 +1,4 @@
 # 1312：让字符串成为回文串的最少插入次数（1786 分）
-
-
 > <u>**[力扣第 170 场周赛第 4 题](https://leetcode.cn/problems/minimum-insertion-steps-to-make-a-string-palindrome/)**</u>
 
 ## 题目

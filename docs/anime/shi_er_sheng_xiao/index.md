@@ -1,6 +1,4 @@
 # 十二生肖
-
-
 > <u>**[十二生肖](https://agm.lat/subject/12943)**</u>
 
 ## 简介
@@ -22,6 +20,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[十二生肖](https://agm.lat/subject/12943)| 1993-01-01 | 13 | [bilibili](https://www.bilibili.com/video/BV1SB4y1L7d8)  |
-
 
 

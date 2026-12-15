@@ -1,6 +1,4 @@
 # 昭和元禄落语心中
-
-
 > <u>**[昭和元禄落语心中](https://agm.lat/subject/119394)**</u>，又名：昭和元禄落語心中、Shouwa Genroku Rakugo Shinjuu
 
 ## 简介

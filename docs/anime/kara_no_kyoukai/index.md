@@ -1,6 +1,4 @@
 # 空之境界
-
-
 > <u>**[剧场版 空之境界 第一章 俯瞰风景](https://agm.lat/subject/233)**</u>，又名：劇場版 空の境界 第一章 俯瞰風景、공의 경계、Gekijouban Kara no Kyoukai: The Garden of Sinners、the Garden of sinners: Thanatos
 
 ## 简介

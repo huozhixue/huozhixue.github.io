@@ -1,6 +1,4 @@
 # 2018 年终盘点
-
-
 > **2018 动画年终盘点**
 
 {{< media BV1ht411r7vr-BV1jt411W7sb-BV1Ct411W7jP-BV1Nt411H71g
@@ -76,4 +74,3 @@
 | 12-14 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/8601a18b87d6277f9e2f4abe98710830e924b99956a9" referrerpolicy="no-referrer" alt=""> [龙珠](/anime/dragonball) 超 布罗利                                 | 1     | [keke1](https://www.keke1.app/play/176611-4-2588.html)           |
 | 12-21 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dde7115ecfd790b0efce1b9d16c4de" referrerpolicy="no-referrer" alt=""> [境界线上的地平线](/anime/kyoukai_senjou_no_horizon) Blu-ray BOX 特典动画 | 1     | [bilibili](https://www.bilibili.com/video/BV1ut411r7LE)          |
 | 12-28 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_b3_28_181354_smUU3.webp" referrerpolicy="no-referrer" alt=""> [齐木楠雄的灾难](/anime/saiki_kusuo) 完结篇                                                      | 2     | [bilibili](https://www.bilibili.com/bangumi/play/ep258942)       |
-

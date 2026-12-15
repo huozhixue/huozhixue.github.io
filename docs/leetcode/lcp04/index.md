@@ -1,6 +1,4 @@
 # LCP 04：覆盖（★★）
-
-
 > <u>**[力扣第 LCP 04 题](https://leetcode.cn/problems/broken-board-dominoes/)**</u>
 
 ## 题目

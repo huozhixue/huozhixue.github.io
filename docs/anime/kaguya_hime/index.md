@@ -1,6 +1,4 @@
 # 辉夜姬物语
-
-
 > <u>**[辉夜姬物语](https://agm.lat/subject/56847)**</u>，又名：かぐや姫の物語、The Tale of the Princess Kaguya、Kaguya-hime no Monogatari、辉耀姬物语、竹取物语
 
 ## 简介
@@ -56,4 +54,3 @@
 {{< media "https://music.163.com/#/album?id=2709194"
 "辉夜姬物语 原声带" 
 "music" >}}
-

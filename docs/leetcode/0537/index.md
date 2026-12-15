@@ -1,6 +1,4 @@
 # 0537：复数乘法（★）
-
-
 > <u>**[力扣第 537 题](https://leetcode.cn/problems/complex-number-multiplication/)**</u>
 
 ## 题目
@@ -58,4 +56,3 @@ class Solution:
         return '%d+%di'%(a*c-b*d,a*d+b*c)
 ```
 50 ms
-

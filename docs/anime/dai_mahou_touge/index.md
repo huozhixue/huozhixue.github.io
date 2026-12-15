@@ -1,6 +1,4 @@
 # 大魔法峠
-
-
 > <u>**[大魔法峠](https://agm.lat/subject/3054)**</u>，又名：大魔法岭、だいまほうとうげ、Dai Mahou Touge
 
 ## 简介
@@ -40,6 +38,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[大魔法峠](https://agm.lat/subject/3054)| 2006-04-05 | 8 | [bilibili](https://www.bilibili.com/bangumi/play/ss4926)  |
-
 
 

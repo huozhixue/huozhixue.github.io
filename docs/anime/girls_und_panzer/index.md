@@ -1,6 +1,4 @@
 # 少女与战车
-
-
 > <u>**[少女与战车](https://agm.lat/subject/40310)**</u>，又名：ガールズ&パンツァー、ガルパン、少女和坦克、GIRLS und PANZER
 
 ## 简介
@@ -63,6 +61,5 @@
 | 5   |[少女与战车 最终章 第2话](https://agm.lat/subject/208825)| 2019-06-15 | 1     | [keke1](https://www.keke1.app/play/21138-4-147234.html)   |
 | 6   |[少女与战车 最终章 第3话](https://agm.lat/subject/208826)| 2021-03-26 | 1     | [keke1](https://www.keke1.app/play/179138-4-202685.html)  |
 | 7   |[少女与战车 最终章 第4话](https://agm.lat/subject/208827)| 2023-10-06 | 1     | [keke1](https://www.keke1.app/play/228583-36-359737.html) |
-
 
 

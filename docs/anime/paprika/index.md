@@ -1,6 +1,4 @@
 # 红辣椒
-
-
 > <u>**[红辣椒](https://agm.lat/subject/841)**</u>，又名：パプリカ、Paprika、梦侦探、盗梦侦探
 
 ## 简介
@@ -62,6 +60,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[红辣椒](https://agm.lat/subject/841)| 2006-11-25 | 01:30:32 | [bilibili](https://www.bilibili.com/video/BV1Ts411q75z/)  |
-
 
 

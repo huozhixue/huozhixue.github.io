@@ -1,6 +1,4 @@
 # 狮子王
-
-
 > <u>**[狮子王](https://agm.lat/subject/22985)**</u>，又名：The Lion King、獅子王、The Lion King 3D、狮子王3D
 
 ## 简介
@@ -35,6 +33,5 @@
 | :-- | :-- | :--------- | :---- | :-------------------------------------------------------- |
 | 1   |[狮子王](https://agm.lat/subject/22985)| 1994-06-15 | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss46258) |
 | 2   |[狮子王](https://agm.lat/subject/209567)| 2019-07-12 | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss46289) |
-
 
 

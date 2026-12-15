@@ -1,6 +1,4 @@
 # 贤治之春
-
-
 > <u>**[贤治之春](https://agm.lat/subject/3697)**</u>，又名：イーハトーブ幻想〜KENjIの春、イーハトーブげんそう ケンジのはる、春与修罗、Spring and Chaos
 
 ## 简介

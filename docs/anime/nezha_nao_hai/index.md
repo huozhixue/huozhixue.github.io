@@ -1,6 +1,4 @@
 # 哪吒闹海
-
-
 > <u>**[哪吒闹海](https://agm.lat/subject/13012)**</u>，又名：哪吒鬧海、Prince Nezha's Triumph Against Dragon King、Nezha Nao Hai、Nezha Conquers the Dragon King、ナーザの大暴れ、ナーザが海を騒がす
 
 ## 简介
@@ -38,6 +36,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[哪吒闹海](https://agm.lat/subject/13012)| 1979-05-19 | 58:29 | [bilibili](https://www.bilibili.com/video/BV148411d7EK)  |
-
 
 

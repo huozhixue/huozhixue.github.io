@@ -1,6 +1,4 @@
 # 坂道上的阿波罗
-
-
 > <u>**[坂道上的阿波罗](https://agm.lat/subject/29426)**</u>，又名：坂道のアポロン、Kids on the Slope、Sakamichi no Apollon
 
 ## 简介

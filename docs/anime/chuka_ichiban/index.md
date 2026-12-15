@@ -1,6 +1,4 @@
 # 中华小当家
-
-
 > <u>**[中华小当家](https://agm.lat/subject/1934)**</u>，又名：中華一番!、中华一番！、中华小厨师、Cooking Master Boy、ちゅうかいちばん！、Chuka Ichiban！、中华一番之满汉传奇
 
 ## 简介
@@ -49,6 +47,5 @@
 {{< media "https://music.163.com/#/album?id=47045"
 "中华小当家" 
 "music" >}}
-
 
 

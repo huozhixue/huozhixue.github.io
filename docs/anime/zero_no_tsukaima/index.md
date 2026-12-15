@@ -1,6 +1,4 @@
 # 零之使魔
-
-
 > <u>**[零之使魔](https://agm.lat/subject/1880)**</u>，又名：ゼロの使い魔、零之使魔 第一季、The Familiar of Zero、Zero no Tsukaima
 
 ## 简介

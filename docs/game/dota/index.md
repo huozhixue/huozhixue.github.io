@@ -1,6 +1,4 @@
 # DotA
-
-
 > <u>**[DotA](https://agm.lat/subject/2739)**</u>，又名：Defense of the Ancients、遗迹保卫战、DotA Allstars
 
 ## 简介

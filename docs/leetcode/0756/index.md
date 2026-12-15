@@ -1,6 +1,4 @@
 # 0756：金字塔转换矩阵（1990 分）
-
-
 > <u>**[力扣第 756 题](https://leetcode.cn/problems/pyramid-transition-matrix/)**</u>
 
 ## 题目

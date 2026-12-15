@@ -1,6 +1,4 @@
 # 电影少女
-
-
 > <u>**[电影少女](https://agm.lat/subject/1583)**</u>，又名：電影少女 -VIDEO GIRL AI-
 
 ## 简介

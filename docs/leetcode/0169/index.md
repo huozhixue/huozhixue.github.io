@@ -1,6 +1,4 @@
 # 0169：多数元素
-
-
 > <u>**[力扣第 169 题](https://leetcode.cn/problems/majority-element/)**</u>
 
 ## 题目
@@ -67,5 +65,4 @@ class Solution:
         return res
 ```
 39 ms
-
 

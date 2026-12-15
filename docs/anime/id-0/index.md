@@ -1,6 +1,4 @@
 # ID-0
-
-
 > <u>**[ID-0](https://agm.lat/subject/189446)**</u>，又名：アイディー・ゼロ
 
 ## 简介
@@ -51,6 +49,5 @@ I-MACHINE——这是在极限环境之中进行作业的大型机器人的总�
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[ID-0](https://agm.lat/subject/189446)| 2017-04-09 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep103432)  |
-
 
 

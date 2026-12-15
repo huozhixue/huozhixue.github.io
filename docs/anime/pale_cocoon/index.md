@@ -1,6 +1,4 @@
 # 苍之茧
-
-
 > <u>**[苍之茧](https://agm.lat/subject/1898)**</u>，又名：ペイル・コクーン、记忆裂痕、PALE COCOON
 
 ## 简介
@@ -49,6 +47,5 @@
 {{< media auto="mad/pale_cocoon" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 0171：Excel 表列序号
-
-
 > <u>**[力扣第 171 题](https://leetcode.cn/problems/excel-sheet-column-number/)**</u>
 
 ## 题目
@@ -72,4 +70,3 @@ class Solution:
         return res
 ```
 40 ms
-

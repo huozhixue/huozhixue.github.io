@@ -1,6 +1,4 @@
 # 0112：路径总和
-
-
 > <u>**[力扣第 112 题](https://leetcode.cn/problems/path-sum/)**</u>
 
 ## 题目
@@ -95,4 +93,3 @@ class Solution:
         return False
 ```
 43 ms
-

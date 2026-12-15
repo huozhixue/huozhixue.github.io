@@ -1,6 +1,4 @@
 # 小糊涂神
-
-
 > <u>**[小糊涂神](https://agm.lat/subject/25715)**</u>
 
 ## 简介
@@ -16,7 +14,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[小糊涂神](https://agm.lat/subject/25715)| 1998-01-01 | 81 | [bilibili](https://www.bilibili.com/video/BV1TW411r7Lh/) |
-
 
 
 

@@ -1,6 +1,4 @@
 # 信长的忍者
-
-
 > <u>**[信长的忍者](https://agm.lat/subject/170242)**</u>，又名：信長の忍び、忍者少女千鸟
 
 ## 简介
@@ -46,6 +44,5 @@
 | 1 |[信长的忍者](https://agm.lat/subject/170242)| 2016-10-04 | 26 | [bilibili](https://www.bilibili.com/bangumi/play/ep96285)  |
 | 2 |[信长的忍者 伊势·金崎篇](https://agm.lat/subject/209839)| 2017-04-07 | 26 | [bilibili](https://www.bilibili.com/bangumi/play/ep103383)  |
 | 3 |[信长的忍者 姊川·石山篇](https://agm.lat/subject/235421)| 2018-04-06 | 26 | [bilibili](https://www.bilibili.com/bangumi/play/ss23857)  |
-
 
 

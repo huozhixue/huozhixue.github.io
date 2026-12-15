@@ -1,6 +1,4 @@
 # 0456：132 模式（★）
-
-
 > <u>**[力扣第 456 题](https://leetcode.cn/problems/132-pattern/)**</u>
 
 ## 题目

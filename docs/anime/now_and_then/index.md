@@ -1,6 +1,4 @@
 # 此时此刻的我
-
-
 > <u>**[此时此刻的我](https://agm.lat/subject/4075)**</u>，又名：今、そこにいる僕、Now and Then, Here and There、此时此地的我、超时空幻境
 
 ## 简介

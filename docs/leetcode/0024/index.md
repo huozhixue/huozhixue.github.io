@@ -1,6 +1,4 @@
 # 0024：两两交换链表中的节点（★）
-
-
 > <u>**[力扣第 24 题](https://leetcode.cn/problems/swap-nodes-in-pairs/)**</u>
 
 ## 题目

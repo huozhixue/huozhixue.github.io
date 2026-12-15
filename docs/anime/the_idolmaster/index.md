@@ -1,6 +1,4 @@
 # 偶像大师
-
-
 > <u>**[偶像大师](https://agm.lat/subject/11577)**</u>，又名：THE IDOLM@STER、爱马仕、アイドルマスター
 
 ## 简介
@@ -83,5 +81,4 @@
 ## MAD
 
 {{< media  auto="mad/the_idolmaster"  >}}
-
 

@@ -1,6 +1,4 @@
 # Another
-
-
 > <u>**[Another](https://agm.lat/subject/20851)**</u>，又名：アナザー
 
 ## 简介

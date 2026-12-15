@@ -1,6 +1,4 @@
 # Kanon
-
-
 > <u>**[Kanon](https://agm.lat/subject/274)**</u>，又名：Kanon（京都版）、Kanon（第二部 BS-i版）、雪之少女、雪色奇迹、雪季之恋、华音
 
 ## 简介
@@ -75,7 +73,6 @@
 
 {{< media  "BV1Ux411c7Rt-BV17x411N7WU-BV1Gx411w7yp" 
 "为了忘却的纪念,【MAD】名雪，我会给予你温暖的梦,【Kanon】那年的雪"  >}}
-
 
 
 

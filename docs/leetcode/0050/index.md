@@ -1,6 +1,4 @@
 # 0050：Pow(x, n)（★）
-
-
 > <u>**[力扣第 50 题](https://leetcode.cn/problems/powx-n/)**</u>
 
 ## 题目

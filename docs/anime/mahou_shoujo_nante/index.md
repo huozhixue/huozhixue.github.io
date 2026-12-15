@@ -1,6 +1,4 @@
 # 魔法少女什么的已经够了啦。
-
-
 > <u>**[魔法少女什么的已经够了啦。](https://agm.lat/subject/148241)**</u>，又名：魔法少女なんてもういいですから。
 
 ## 简介
@@ -44,6 +42,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[魔法少女什么的已经够了啦。](https://agm.lat/subject/148241)| 2016-01-11 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep82818)  |
 | 2 |[魔法少女什么的已经够了啦。第二季](https://agm.lat/subject/189415)| 2016-10-05 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss5560)  |
-
 
 

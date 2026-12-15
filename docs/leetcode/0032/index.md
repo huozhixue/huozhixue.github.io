@@ -1,6 +1,4 @@
 # 0032：最长有效括号（★★）
-
-
 > <u>**[力扣第 32 题](https://leetcode.cn/problems/longest-valid-parentheses/)**</u>
 
 ## 题目

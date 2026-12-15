@@ -1,6 +1,4 @@
 # 0187：重复的DNA序列（★）
-
-
 > <u>**[力扣第 187 题](https://leetcode.cn/problems/repeated-dna-sequences/)**</u>
 
 ## 题目
@@ -83,5 +81,4 @@ class Solution:
         return res
 ```
 72 ms
-
 

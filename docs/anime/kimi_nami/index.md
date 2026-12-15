@@ -1,6 +1,4 @@
 # 若能与你共乘海浪之上
-
-
 > <u>**[若能与你共乘海浪之上](https://agm.lat/subject/265372)**</u>，又名：きみと、波にのれたら、Kimi to, Nami ni Noretara、Ride Your Wave、若与你共乘波浪之上、若与你共乘海浪之上、乘浪之约
 
 ## 简介

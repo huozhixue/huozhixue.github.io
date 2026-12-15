@@ -1,6 +1,4 @@
 # 2001：可互换矩形的组数（1435 分）
-
-
 > <u>**[力扣第 258 场周赛第 2 题](https://leetcode.cn/problems/number-of-pairs-of-interchangeable-rectangles/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ def interchangeableRectangles(self, rectangles: List[List[int]]) -> int:
     return sum(v*(v-1)//2 for v in ct.values())
 ```
 460 ms
-

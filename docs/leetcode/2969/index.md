@@ -1,6 +1,4 @@
 # 2969：购买水果需要的最少金币数 II（★★）
-
-
 > <u>**[力扣第 2969 题](https://leetcode.cn/problems/minimum-number-of-coins-for-fruits-ii/)**</u>
 
 ## 题目

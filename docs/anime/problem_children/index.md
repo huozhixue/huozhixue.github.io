@@ -1,6 +1,4 @@
 # 问题儿童都来自异世界？
-
-
 > <u>**[问题儿童都来自异世界？](https://agm.lat/subject/52170)**</u>，又名：問題児たちが異世界から来るそうですよ?
 
 ## 简介
@@ -54,6 +52,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[问题儿童都来自异世界？](https://agm.lat/subject/52170)| 2013-01-11 | 10 | [bilibili](https://www.bilibili.com/bangumi/play/ep8156)  |
 | 2 |[问题儿童都来自异世界？ OAD](https://agm.lat/subject/61276)| 2013-07-21 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss3490)  |
-
 
 

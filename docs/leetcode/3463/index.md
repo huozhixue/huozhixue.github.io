@@ -1,6 +1,4 @@
 # 3463：判断操作后字符串中的数字是否相等 II（2286 分）
-
-
 > <u>**[力扣第 438 场周赛第 3 题](https://leetcode.cn/problems/check-if-digits-are-equal-in-string-after-operations-ii/)**</u>
 
 ## 题目

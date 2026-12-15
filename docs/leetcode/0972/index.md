@@ -1,6 +1,4 @@
 # 0972：相等的有理数（2121 分）
-
-
 > <u>**[力扣第 118 场周赛第 4 题](https://leetcode.cn/problems/equal-rational-numbers/)**</u>
 
 ## 题目

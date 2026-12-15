@@ -1,6 +1,4 @@
 # 0410：分割数组的最大值（★★）
-
-
 > <u>**[力扣第 410 题](https://leetcode.cn/problems/split-array-largest-sum/)**</u>
 
 ## 题目

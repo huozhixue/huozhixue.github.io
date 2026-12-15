@@ -1,6 +1,4 @@
 # 0588：设计内存文件系统（★★）
-
-
 > <u>**[力扣第 588 题](https://leetcode.cn/problems/design-in-memory-file-system/)**</u>
 
 ## 题目

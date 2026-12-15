@@ -1,6 +1,4 @@
 # 飞跃巅峰！
-
-
 > <u>**[飞跃巅峰！](https://agm.lat/subject/769)**</u>，又名：トップをねらえ!、Top o Nerae!、扎古王、Aim for the Top GunBuster、钢巴斯塔、飞跃巅峰、GunBuster
 
 ## 简介

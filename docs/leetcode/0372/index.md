@@ -1,6 +1,4 @@
 # 0372：超级次方（★）
-
-
 > <u>**[力扣第 372 题](https://leetcode.cn/problems/super-pow/)**</u>
 
 ## 题目
@@ -68,4 +66,3 @@ class Solution:
         return res
 ```
 43 ms
-

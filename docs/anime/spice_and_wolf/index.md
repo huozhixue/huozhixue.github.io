@@ -1,6 +1,4 @@
 # 狼与香辛料
-
-
 > <u>**[狼与香辛料](https://agm.lat/subject/282)**</u>，又名：狼と香辛料、Ookami to Koushinryou、Spice and Wolf
 
 ## 简介

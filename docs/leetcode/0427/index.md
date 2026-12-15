@@ -1,6 +1,4 @@
 # 0427：建立四叉树（★）
-
-
 > <u>**[力扣第 427 题](https://leetcode.cn/problems/construct-quad-tree/)**</u>
 
 ## 题目

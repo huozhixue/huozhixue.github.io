@@ -1,6 +1,4 @@
 # 0242：有效的字母异位词
-
-
 > <u>**[力扣第 242 题](https://leetcode.cn/problems/valid-anagram/)**</u>
 
 ## 题目

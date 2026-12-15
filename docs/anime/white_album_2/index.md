@@ -1,6 +1,4 @@
 # 白色相簿2
-
-
 > <u>**[白色相簿2](https://agm.lat/subject/69496)**</u>，又名：WHITE ALBUM2
 
 ## 简介

@@ -1,6 +1,4 @@
 # 大神与七位伙伴
-
-
 > <u>**[大神与七位伙伴](https://agm.lat/subject/5652)**</u>，又名：オオカミさんと七人の仲間たち、Okami-san
 
 ## 简介
@@ -52,6 +50,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[大神与七位伙伴](https://agm.lat/subject/5652)| 2010-07-01 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss981)  |
-
 
 

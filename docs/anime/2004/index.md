@@ -1,6 +1,4 @@
 # 2004 年终盘点
-
-
 > **2004 动画年终盘点**
 
 {{< media "BV17y4y1U71Y&p=13-BV17y4y1U71Y&p=12-BV17y4y1U71Y&p=4"
@@ -35,4 +33,3 @@
 | 11-20 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d16da2ae209e4deb48f8d54cf81" referrerpolicy="no-referrer" alt=""> [哈尔的移动城堡](/anime/howls_moving_castle)          | 1        | [keke1](https://www.keke1.app/play/179823-4-271797.html)  |
 | 11-26 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_b9_b5_57105_b467o.webp" referrerpolicy="no-referrer" alt=""> [飞跃巅峰！](/anime/gunbuster) 2                                              | 6        | [bilibili](https://www.bilibili.com/video/BV1kW411p7Xh)   |
 | 12-23 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/b64543a98226cffcf8b981e2b6014a90f703eacb" referrerpolicy="no-referrer" alt=""> [犬夜叉](/anime/inuyasha) 红莲之蓬莱岛                      | 1        | [keke1](https://www.keke1.app/play/179389-4-223382.html)  |
-

@@ -1,6 +1,4 @@
 # 0299：猜数字游戏（★）
-
-
 > <u>**[力扣第 299 题](https://leetcode.cn/problems/bulls-and-cows/)**</u>
 
 ## 题目
@@ -73,4 +71,3 @@ class Solution:
         return '%dA%dB'%(x,y-x)
 ```
 36 ms
-

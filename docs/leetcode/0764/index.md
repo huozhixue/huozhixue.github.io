@@ -1,6 +1,4 @@
 # 0764：最大加号标志（1753 分）
-
-
 > <u>**[力扣第 764 题](https://leetcode.cn/problems/largest-plus-sign/)**</u>
 
 ## 题目
@@ -68,5 +66,4 @@ def orderOfLargestPlusSign(self, n: int, mines: List[List[int]]) -> int:
     return max(min(L[i][j],R[i][j],U[i][j],D[i][j]) for i in range(n) for j in range(n))
 ```
 2608 ms
-
 

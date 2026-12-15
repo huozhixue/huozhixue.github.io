@@ -1,6 +1,4 @@
 # 笨蛋，测验，召唤兽
-
-
 > <u>**[笨蛋，测验，召唤兽](https://agm.lat/subject/3326)**</u>，又名：バカとテストと召喚獣、Baka to Test to Shoukanjuu、笨蛋测验召唤兽、笨蛋测试召唤兽、笨蛋，测试，召唤兽
 
 ## 简介
@@ -55,6 +53,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[笨蛋，测验，召唤兽](https://agm.lat/subject/3326)| 2010-01-06 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ss842)  |
 | 2 |[笨蛋，测验，召唤兽2](https://agm.lat/subject/11145)| 2011-07-07 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ss843)  |
-
 
 

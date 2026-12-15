@@ -1,6 +1,4 @@
 # 全金属狂潮
-
-
 > <u>**[全金属狂潮](https://agm.lat/subject/334)**</u>，又名：フルメタル・パニック!、惊爆危机、Full Metal Panic!
 
 ## 简介

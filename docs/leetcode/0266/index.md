@@ -1,6 +1,4 @@
 # 0266：回文排列
-
-
 > <u>**[力扣第 266 题](https://leetcode.cn/problems/palindrome-permutation/)**</u>
 
 ## 题目
@@ -38,4 +36,3 @@ def canPermutePalindrome(self, s: str) -> bool:
     return sum(v%2 for v in Counter(s).values())<=1
 ```
 36 ms
-

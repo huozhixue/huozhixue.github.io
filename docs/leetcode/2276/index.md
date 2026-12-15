@@ -1,6 +1,4 @@
 # 2276：统计区间中的整数数目（2222 分）
-
-
 > <u>**[力扣第 293 场周赛第 4 题](https://leetcode.cn/problems/count-integers-in-intervals/)**</u>
 
 ## 题目

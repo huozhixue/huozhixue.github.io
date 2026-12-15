@@ -1,6 +1,4 @@
 # 0773：滑动谜题（1815 分）
-
-
 > <u>**[力扣第 773 题](https://leetcode.cn/problems/sliding-puzzle/)**</u>
 
 ## 题目

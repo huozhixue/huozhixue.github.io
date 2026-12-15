@@ -1,6 +1,4 @@
 # 0159：至多包含两个不同字符的最长子串（★）
-
-
 > <u>**[力扣第 159 题](https://leetcode.cn/problems/longest-substring-with-at-most-two-distinct-characters/)**</u>
 
 ## 题目
@@ -54,5 +52,4 @@ def lengthOfLongestSubstringTwoDistinct(self, s: str) -> int:
     return res
 ```
 352 ms
-
 

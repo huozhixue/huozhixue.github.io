@@ -1,6 +1,4 @@
 # 中二病也要谈恋爱！
-
-
 > <u>**[中二病也要谈恋爱！](https://agm.lat/subject/29648)**</u>，又名：中二病でも恋がしたい！、中二病也想谈恋爱！、Regardless of My Adolescent Delusions of Grandeur, I Want a Date!
 
 ## 简介

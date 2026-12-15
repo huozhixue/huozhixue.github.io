@@ -1,6 +1,4 @@
 # 0347：前 K 个高频元素（★）
-
-
 > <u>**[力扣第 347 题](https://leetcode.cn/problems/top-k-frequent-elements/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ class Solution:
         return nlargest(k,ct,key=ct.get)
 ```
 43 ms
-

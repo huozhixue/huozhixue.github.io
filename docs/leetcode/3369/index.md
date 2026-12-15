@@ -1,6 +1,4 @@
 # 3369：设计数组统计跟踪器（★★）
-
-
 > <u>**[力扣第 3369 题](https://leetcode.cn/problems/design-an-array-statistics-tracker/)**</u>
 
 ## 题目

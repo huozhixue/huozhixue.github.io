@@ -1,6 +1,4 @@
 # 刻刻
-
-
 > <u>**[刻刻](https://agm.lat/subject/228026)**</u>，又名：Kokkoku
 
 ## 简介
@@ -61,6 +59,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[刻刻](https://agm.lat/subject/228026)| 2018-01-07 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep173167)  |
-
 
 

@@ -1,6 +1,4 @@
 # Educational Codeforces Round 151 (Rated for Div. 2)
-
-
 > <u>**[Educational Codeforces Round 151 (Rated for Div. 2)](https://codeforces.com/contest/1845)**</u>
 
 

@@ -1,6 +1,4 @@
 # 0721：账户合并（★）
-
-
 > <u>**[力扣第 721 题](https://leetcode.cn/problems/accounts-merge/)**</u>
 
 ## 题目
@@ -90,4 +88,3 @@ def accountsMerge(self, accounts: List[List[str]]) -> List[List[str]]:
 	return [[accounts[i][0]]+sorted(set(emails)) for i, emails in res.items()]
 ```
 92 ms
-

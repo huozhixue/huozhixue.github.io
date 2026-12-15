@@ -1,6 +1,4 @@
 # 1568：使陆地分离的最少天数（2208 分）
-
-
 > <u>**[力扣第 204 场周赛第 3 题](https://leetcode.cn/problems/minimum-number-of-days-to-disconnect-island/)**</u>
 
 ## 题目
@@ -139,5 +137,4 @@ def minDays(self, grid: List[List[int]]) -> int:
     return 1 if cut else 2
 ```
 时间复杂度 O(m*n)，108 ms
-
 

@@ -1,6 +1,4 @@
 # 1441：用栈操作构建数组（1180 分）
-
-
 > <u>**[力扣第 188 场周赛第 1 题](https://leetcode.cn/problems/build-an-array-with-stack-operations/)**</u>
 
 ## 题目
@@ -83,5 +81,4 @@ def buildArray(self, target: List[int], n: int) -> List[str]:
 ```
 
 28 ms
-
 

@@ -1,6 +1,4 @@
 # 0041：缺失的第一个正数（★★）
-
-
 > <u>**[力扣第 41 题](https://leetcode.cn/problems/first-missing-positive/)**</u>
 
 ## 题目

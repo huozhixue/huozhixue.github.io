@@ -1,6 +1,4 @@
 # 1451：重新排列句子中的单词（1309 分）
-
-
 > <u>**[力扣第 189 场周赛第 2 题](https://leetcode.cn/problems/rearrange-words-in-a-sentence/)**</u>
 
 ## 题目
@@ -67,4 +65,3 @@ def arrangeWords(self, text: str) -> str:
 	return ' '.join(sorted(text.lower().split(), key=len)).capitalize()
 ```
 48 ms
-

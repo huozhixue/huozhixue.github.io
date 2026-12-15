@@ -1,6 +1,4 @@
 # Fate/stay night
-
-
 > <u>**[Fate/stay night](https://agm.lat/subject/290)**</u>，又名：フェイト/ステイナイト、圣杯之战、命运之夜、命运守护夜、命运之漫漫长夜
 
 ## 简介
@@ -70,4 +68,3 @@
 ## MAD
 
 {{< media auto="mad/fate_stay_night" >}}
-

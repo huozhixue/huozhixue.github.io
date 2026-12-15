@@ -1,6 +1,4 @@
 # 哪吒传奇
-
-
 > <u>**[哪吒传奇](https://agm.lat/subject/37418)**</u>
 
 ## 简介
@@ -32,6 +30,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[哪吒传奇](https://agm.lat/subject/37418)| 2003-06-01 | 52 | [bilibili](https://www.bilibili.com/video/BV14c411w7xX)  |
-
 
 

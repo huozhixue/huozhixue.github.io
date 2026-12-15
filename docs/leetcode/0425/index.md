@@ -1,6 +1,4 @@
 # 0425：单词方块（★★）
-
-
 > <u>**[力扣第 425 题](https://leetcode.cn/problems/word-squares/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 1994：好子集的数目（2464 分）
-
-
 > <u>**[力扣第 60 场双周赛第 4 题](https://leetcode.cn/problems/the-number-of-good-subsets/)**</u>
 
 ## 题目
@@ -98,4 +96,3 @@ def numberOfGoodSubsets(self, nums: List[int]) -> int:
     return (sum(d.values())-d[1]) % mod
 ```
 188 ms
-

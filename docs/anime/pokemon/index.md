@@ -1,6 +1,4 @@
 # 精灵宝可梦
-
-
 > <u>**[精灵宝可梦](https://agm.lat/subject/3019)**</u>，又名：ポケットモンスター、神奇宝贝 无印篇、口袋妖怪、宠物小精灵、神奇宝贝、Pocket Monsters、Pokemon、Pokémon
 
 ## 简介
@@ -72,4 +70,3 @@
 
 {{< media  "BV1cx411c7AX-BV1Ns411e7za-BV1ex411w7QC" 
 "【2014】精灵宝可梦：效果拔群,【宠物小精灵xy】武藏——20年的坚强少女的心,【UTAU】皮卡皮卡皮卡皮卡丘！(NYANYANYA)"  >}}
-

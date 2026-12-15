@@ -1,6 +1,4 @@
 # 0414：第三大的数
-
-
 > <u>**[力扣第 414 题](https://leetcode.cn/problems/third-maximum-number/)**</u>
 
 ## 题目

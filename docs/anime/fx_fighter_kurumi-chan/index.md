@@ -1,6 +1,4 @@
 # FX战士久留美
-
-
 > <u>**[FX战士久留美](https://agm.lat/subject/622288)**</u>，又名：FX戦士くるみちゃん、FX Fighter Kurumi-chan、FX Senshi Kurumi-chan、FX Senshi Kurumi chan
 
 ## 简介
@@ -77,6 +75,5 @@
 {{< media auto="mad/fx_fighter_kurumi-chan" >}}
 
 -->
-
 
 

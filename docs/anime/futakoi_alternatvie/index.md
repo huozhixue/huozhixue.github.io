@@ -1,6 +1,4 @@
 # 双恋 Alternative
-
-
 > <u>**[双恋 Alternative](https://agm.lat/subject/2643)**</u>，又名：フタコイ オルタナティブ、Futakoi Alternative、Twin Love 2、双恋2、双恋A
 
 ## 简介

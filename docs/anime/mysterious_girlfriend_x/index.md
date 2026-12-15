@@ -1,6 +1,4 @@
 # 谜样女友X
-
-
 > <u>**[谜样女友X](https://agm.lat/subject/29323)**</u>，又名：謎の彼女X、迷之彼女x、谜之彼女X
 
 ## 简介
@@ -58,4 +56,3 @@
 {{< media "https://music.163.com/#/album?id=171939480"
 "TV动画《谜样女友X》原声带2"
 "music" >}}
-

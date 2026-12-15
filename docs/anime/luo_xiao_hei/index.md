@@ -1,6 +1,4 @@
 # 罗小黑战记
-
-
 > <u>**[罗小黑战记](https://agm.lat/subject/13603)**</u>，又名：THE LEGEND OF LUOXIAOHEI
 
 ## 简介

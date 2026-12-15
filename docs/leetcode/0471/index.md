@@ -1,6 +1,4 @@
 # 0471：编码最短长度的字符串（★★）
-
-
 > <u>**[力扣第 471 题](https://leetcode.cn/problems/encode-string-with-shortest-length/)**</u>
 
 ## 题目

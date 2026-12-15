@@ -1,6 +1,4 @@
 # 0692：前K个高频单词（★）
-
-
 > <u>**[力扣第 692 题](https://leetcode.cn/problems/top-k-frequent-words/)**</u>
 
 ## 题目
@@ -66,4 +64,3 @@ def topKFrequent(self, words: List[str], k: int) -> List[str]:
 ```
 
 72 ms
-

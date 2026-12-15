@@ -1,6 +1,4 @@
 # 3383：施法所需最低符文数量（★★）
-
-
 > <u>**[力扣第 3383 题](https://leetcode.cn/problems/minimum-runes-to-add-to-cast-spell/)**</u>
 
 ## 题目

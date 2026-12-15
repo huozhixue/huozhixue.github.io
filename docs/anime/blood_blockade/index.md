@@ -1,6 +1,4 @@
 # 血界战线
-
-
 > <u>**[血界战线](https://agm.lat/subject/105075)**</u>，又名：血界戦線、幻界战线、KEKKAI SENSEN
 
 ## 简介
@@ -61,6 +59,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[血界战线](https://agm.lat/subject/105075)| 2015-04-04 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss1553)  |
 | 2 |[血界战线 &amp; BEYOND](https://agm.lat/subject/199392)| 2017-10-07 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss6439)  |
-
 
 

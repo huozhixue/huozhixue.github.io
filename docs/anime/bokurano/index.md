@@ -1,6 +1,4 @@
 # 地球防卫少年
-
-
 > <u>**[地球防卫少年](https://agm.lat/subject/467)**</u>，又名：ぼくらの、地球便当少年、Bokurano、我们的
 
 ## 简介
@@ -47,6 +45,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[地球防卫少年](https://agm.lat/subject/467)| 2007-04-08 | 24 | [bilibili](https://www.bilibili.com/bangumi/play/ss1295)  |
-
 
 

@@ -1,6 +1,4 @@
 # 0525：连续数组（★）
-
-
 > <u>**[力扣第 525 题](https://leetcode.cn/problems/contiguous-array/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ class Solution:
 ```
 
 145 ms
-

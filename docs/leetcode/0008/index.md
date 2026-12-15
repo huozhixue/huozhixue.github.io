@@ -1,6 +1,4 @@
 # 0008：字符串转换整数 (atoi)（★）
-
-
 > <u>**[力扣第 8 题](https://leetcode.cn/problems/string-to-integer-atoi/)**</u>
 
 ## 题目
@@ -140,6 +138,5 @@ class Solution:
         return max(min(int(tmp.group()), 2**31-1), -2**31) if tmp else 0
 ```
 45 ms
-
 
 

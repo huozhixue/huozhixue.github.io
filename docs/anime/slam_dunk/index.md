@@ -1,6 +1,4 @@
 # 灌篮高手
-
-
 > <u>**[灌篮高手](https://agm.lat/subject/1608)**</u>，又名：スラムダンク、SLAM DUNK、男儿当入樽
 
 ## 简介
@@ -54,6 +52,5 @@
 {{< media auto="mad/slam_dunk" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 2702：使数字变为非正数的最小操作次数（★★）
-
-
 > <u>**[力扣第 2702 题](https://leetcode.cn/problems/minimum-operations-to-make-numbers-non-positive/)**</u>
 
 ## 题目
@@ -68,4 +66,3 @@ class Solution:
         return bisect_left(range(ma),True,key=check)
 ```
 615 ms
-

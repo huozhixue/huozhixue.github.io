@@ -1,6 +1,4 @@
 # 0293：翻转游戏
-
-
 > <u>**[力扣第 293 题](https://leetcode.cn/problems/flip-game/)**</u>
 
 ## 题目

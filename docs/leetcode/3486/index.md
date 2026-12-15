@@ -1,6 +1,4 @@
 # 3486：最长特殊路径 II（2924 分）
-
-
 > <u>**[力扣第 152 场双周赛第 4 题](https://leetcode.cn/problems/longest-special-path-ii/)**</u>
 
 ## 题目
@@ -97,6 +95,5 @@ class Solution:
         return [res[0],-res[1]]
 ```
 987 ms
-
 
 

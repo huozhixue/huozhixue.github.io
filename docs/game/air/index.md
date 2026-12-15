@@ -1,6 +1,4 @@
 # air
-
-
 > <u>**[AIR](https://agm.lat/subject/232)**</u>，又名：エアー
 
 ## 简介
@@ -47,5 +45,4 @@
 {{< media "https://music.163.com/#/album?id=2735762"
 "游戏《AIR》OST"
 "music">}}
-
 

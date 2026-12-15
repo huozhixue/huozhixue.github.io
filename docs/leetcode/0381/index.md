@@ -1,6 +1,4 @@
 # 0381：O(1) 时间插入、删除和获取随机元素 - 允许重复（★★）
-
-
 > <u>**[力扣第 381 题](https://leetcode.cn/problems/insert-delete-getrandom-o1-duplicates-allowed/)**</u>
 
 ## 题目
@@ -98,4 +96,3 @@ class RandomizedCollection:
         return random.choice(self.A)
 ```
 325 ms
-

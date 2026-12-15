@@ -1,6 +1,4 @@
 # 0246：中心对称数
-
-
 > <u>**[力扣第 246 题](https://leetcode.cn/problems/strobogrammatic-number/)**</u>
 
 ## 题目

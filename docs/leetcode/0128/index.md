@@ -1,6 +1,4 @@
 # 0128：最长连续序列（★）
-
-
 > <u>**[力扣第 128 题](https://leetcode.cn/problems/longest-consecutive-sequence/)**</u>
 
 ## 题目
@@ -66,6 +64,5 @@ class Solution:
         return res
 ```
 91 ms
-
 
 

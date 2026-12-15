@@ -1,6 +1,4 @@
 # BanG Dream! It's MyGO!!!!!
-
-
 > <u>**[BanG Dream! It's MyGO!!!!!](https://agm.lat/subject/428735)**</u>
 
 ## 简介

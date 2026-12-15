@@ -1,6 +1,4 @@
 # I''s Pure
-
-
 > <u>**[I"s Pure](https://agm.lat/subject/3393)**</u>，又名：アイズピュア、I``s Pure
 
 ## 简介
@@ -43,4 +41,3 @@
 
 {{< media  "BV15x411c7uJ-BV1Rs411U7Wd"
 "【漫画MAD】I''s ~i will follow~,【I's Pure】 致我们那个渐行渐远的女孩"  >}}
-

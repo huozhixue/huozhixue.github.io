@@ -1,6 +1,4 @@
 # 2753：计算一个环形街道上的房屋数量 II（★★）
-
-
 > <u>**[力扣第 2753 题](https://leetcode.cn/problems/count-houses-in-a-circular-street-ii/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ class Solution:
         return res
 ```
 1230 ms
-

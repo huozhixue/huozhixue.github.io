@@ -1,6 +1,4 @@
 # 0323：无向图中连通分量的数目（★）
-
-
 > <u>**[力扣第 323 题](https://leetcode.cn/problems/number-of-connected-components-in-an-undirected-graph/)**</u>
 
 ## 题目
@@ -64,6 +62,5 @@ def countComponents(self, n: int, edges: List[List[int]]) -> int:
     return len({find(x) for x in range(n)})
 ```
 56 ms
-
 
 

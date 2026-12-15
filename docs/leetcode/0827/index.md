@@ -1,6 +1,4 @@
 # 0827：最大人工岛（1933 分）
-
-
 > <u>**[力扣第 827 题](https://leetcode.cn/problems/making-a-large-island/)**</u>
 
 ## 题目

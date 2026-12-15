@@ -1,6 +1,4 @@
 # 0681：最近时刻（★）
-
-
 > <u>**[力扣第 681 题](https://leetcode.cn/problems/next-closest-time/)**</u>
 
 ## 题目

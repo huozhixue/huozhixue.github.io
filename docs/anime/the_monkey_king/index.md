@@ -1,6 +1,4 @@
 # 大闹天宫
-
-
 > <u>**[大闹天宫](https://agm.lat/subject/1962)**</u>，又名：Sun Ukun: Uproar in Heaven、Da nao tien gong、Havoc in Heaven、The Monkey King、大暴れ孫悟空、大鬧天宮
 
 ## 简介
@@ -40,6 +38,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[大闹天宫](https://agm.lat/subject/1962)| 1961-12-01 | 01:52:34 | [bilibili](https://www.bilibili.com/video/BV1UX4y1j7nb/)  |
-
 
 

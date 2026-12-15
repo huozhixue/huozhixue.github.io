@@ -1,6 +1,4 @@
 # 0097：交错字符串（★）
-
-
 > <u>**[力扣第 97 题](https://leetcode.cn/problems/interleaving-string/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ class Solution:
         return bool(dp[-1][-1])
 ```
 55 ms
-

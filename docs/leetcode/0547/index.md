@@ -1,6 +1,4 @@
 # 0547：省份数量（★）
-
-
 > <u>**[力扣第 547 题](https://leetcode.cn/problems/number-of-provinces/)**</u>
 
 ## 题目

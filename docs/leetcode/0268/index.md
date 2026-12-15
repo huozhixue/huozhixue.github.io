@@ -1,6 +1,4 @@
 # 0268：丢失的数字
-
-
 > <u>**[力扣第 268 题](https://leetcode.cn/problems/missing-number/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ class Solution:
         return n*(n+1)//2-sum(nums)
 ```
 23 ms
-

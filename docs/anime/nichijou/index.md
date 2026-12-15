@@ -1,6 +1,4 @@
 # 日常
-
-
 > <u>**[日常](https://agm.lat/subject/9912)**</u>，又名：Nichijou、にちじょう
 
 ## 简介

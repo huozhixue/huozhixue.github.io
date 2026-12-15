@@ -1,6 +1,4 @@
 # 0778：水位上升的泳池中游泳（2096 分）
-
-
 > <u>**[力扣第 778 题](https://leetcode.cn/problems/swim-in-rising-water/)**</u>
 
 ## 题目

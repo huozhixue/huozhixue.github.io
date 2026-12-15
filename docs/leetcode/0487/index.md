@@ -1,6 +1,4 @@
 # 0487：最大连续1的个数 II（★）
-
-
 > <u>**[力扣第 487 题](https://leetcode.cn/problems/max-consecutive-ones-ii/)**</u>
 
 ## 题目
@@ -59,4 +57,3 @@ def findMaxConsecutiveOnes(self, nums: List[int]) -> int:
 	return res
 ```
 80 ms
-

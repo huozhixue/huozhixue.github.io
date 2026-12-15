@@ -1,6 +1,4 @@
 # 0433：最小基因变化（★）
-
-
 > <u>**[力扣第 433 题](https://leetcode.cn/problems/minimum-genetic-mutation/)**</u>
 
 ## 题目

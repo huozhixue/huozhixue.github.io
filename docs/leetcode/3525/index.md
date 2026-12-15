@@ -1,6 +1,4 @@
 # 3525：求出数组的 X 值 II（2644 分）
-
-
 > <u>**[力扣第 446 场周赛第 4 题](https://leetcode.cn/problems/find-x-value-of-array-ii/)**</u>
 
 ## 题目

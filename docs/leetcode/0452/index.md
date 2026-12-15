@@ -1,6 +1,4 @@
 # 0452：用最少数量的箭引爆气球（★）
-
-
 > <u>**[力扣第 452 题](https://leetcode.cn/problems/minimum-number-of-arrows-to-burst-balloons/)**</u>
 
 ## 题目
@@ -77,5 +75,4 @@ class Solution:
         return res
 ```
 165 ms
-
 

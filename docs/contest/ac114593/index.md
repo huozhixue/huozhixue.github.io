@@ -1,6 +1,4 @@
 # 牛客周赛 Round 103
-
-
 > <u>**[牛客周赛 Round 103](https://ac.nowcoder.com/acm/contest/114593)**</u>
 
 ## F. 快乐
@@ -103,5 +101,4 @@ for _ in range(II()):
     print(main())
 ```
 721 ms
-
 

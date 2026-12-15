@@ -1,6 +1,4 @@
 # 0718：最长重复子数组（★）
-
-
 > <u>**[力扣第 718 题](https://leetcode.cn/problems/maximum-length-of-repeated-subarray/)**</u>
 
 ## 题目
@@ -91,4 +89,3 @@ def findLength(self, nums1: List[int], nums2: List[int]) -> int:
     return bisect_left(self, True, 1, len(nums1)+1)-1
 ```
 时间复杂度 O((N+M)*logN)，108 ms
-

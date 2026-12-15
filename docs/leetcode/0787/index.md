@@ -1,6 +1,4 @@
 # 0787：K 站中转内最便宜的航班（1786 分）
-
-
 > <u>**[力扣第 787 题](https://leetcode.cn/problems/cheapest-flights-within-k-stops/)**</u>
 
 ## 题目
@@ -137,5 +135,4 @@ def findCheapestPrice(self, n: int, flights: List[List[int]], src: int, dst: int
     return -1
 ```
 160 ms
-
 

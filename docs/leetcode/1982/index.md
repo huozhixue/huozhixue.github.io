@@ -1,6 +1,4 @@
 # 1982：从子集的和还原数组（2872 分）
-
-
 > <u>**[力扣第 255 场周赛第 4 题](https://leetcode.cn/problems/find-array-given-subset-sums/)**</u>
 
 ## 题目

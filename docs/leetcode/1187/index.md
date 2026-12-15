@@ -1,6 +1,4 @@
 # 1187：使数组严格递增（2315 分）
-
-
 > <u>**[力扣第 153 场周赛第 4 题](https://leetcode.cn/problems/make-array-strictly-increasing/)**</u>
 
 ## 题目

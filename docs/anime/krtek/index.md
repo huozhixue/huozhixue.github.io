@@ -1,6 +1,4 @@
 # 鼹鼠的故事
-
-
 > <u>**[鼹鼠的故事](https://agm.lat/subject/47665)**</u>，又名：Krtek
 
 ## 简介
@@ -16,7 +14,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[鼹鼠的故事](https://agm.lat/subject/47665)| 1957-01-01 | 56 | [bilibili](https://www.bilibili.com/video/BV1C3411n7py) |
-
 
 
 

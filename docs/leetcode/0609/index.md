@@ -1,6 +1,4 @@
 # 0609：在系统中查找重复文件（★）
-
-
 > <u>**[力扣第 609 题](https://leetcode.cn/problems/find-duplicate-file-in-system/)**</u>
 
 ## 题目
@@ -88,4 +86,3 @@ class Solution:
 ```
 
 60 ms
-

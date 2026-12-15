@@ -1,6 +1,4 @@
 # 0220：存在重复元素 III（★★）
-
-
 > <u>**[力扣第 220 题](https://leetcode.cn/problems/contains-duplicate-iii/)**</u>
 
 ## 题目
@@ -106,5 +104,4 @@ class Solution:
         return False
 ```
 363 ms
-
 

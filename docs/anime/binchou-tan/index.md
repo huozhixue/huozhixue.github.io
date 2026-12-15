@@ -1,6 +1,4 @@
 # 备长炭
-
-
 > <u>**[备长炭](https://agm.lat/subject/3152)**</u>，又名：びんちょうタン
 
 ## 简介
@@ -39,6 +37,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[备长炭](https://agm.lat/subject/3152)| 2006-02-02 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep25976)  |
-
 
 

@@ -1,6 +1,4 @@
 # 3107：使数组中位数等于 K 的最少操作数（1604 分）
-
-
 > <u>**[力扣第 392 场周赛第 3 题](https://leetcode.cn/problems/minimum-operations-to-make-median-of-array-equal-to-k/)**</u>
 
 ## 题目
@@ -73,4 +71,3 @@ class Solution:
         return sum(max(0,a-k) for a in A[:m+1])+sum(max(0,k-a) for a in A[m:])
 ```
 193 ms
-

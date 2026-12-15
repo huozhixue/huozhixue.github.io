@@ -1,6 +1,4 @@
 # 0228：汇总区间
-
-
 > <u>**[力扣第 228 题](https://leetcode.cn/problems/summary-ranges/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0153：寻找旋转排序数组中的最小值（★）
-
-
 > <u>**[力扣第 153 题](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/)**</u>
 
 ## 题目
@@ -73,4 +71,3 @@ class Solution:
         return nums[bisect_left(nums,True,key=lambda x:x<=nums[-1])]
 ```
 32 ms
-

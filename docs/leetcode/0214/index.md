@@ -1,6 +1,4 @@
 # 0214：最短回文串（★★）
-
-
 > <u>**[力扣第 214 题](https://leetcode.cn/problems/shortest-palindrome/)**</u>
 
 ## 题目
@@ -67,6 +65,5 @@ class Solution:
         return s[i:][::-1]+s
 ```
 171 ms
-
 
 

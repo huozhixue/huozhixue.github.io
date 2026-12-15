@@ -1,6 +1,4 @@
 # 铁扇公主
-
-
 > <u>**[铁扇公主](https://agm.lat/subject/23573)**</u>，又名：鐵扇公主、Tie Shan Gongzhu、西遊記 鉄扇公主の巻、The Princess Of Iron Fan
 
 ## 简介
@@ -24,6 +22,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[铁扇公主](https://agm.lat/subject/23573)| 1941-11-19 | 72m | [bilibili](https://www.bilibili.com/bangumi/play/ep313127) |
-
 
 

@@ -1,6 +1,4 @@
 # 3494：酿造药水需要的最少总时间（2042 分）
-
-
 > <u>**[力扣第 442 场周赛第 3 题](https://leetcode.cn/problems/find-the-minimum-amount-of-time-to-brew-potions/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0686：重复叠加字符串匹配（★）
-
-
 > <u>**[力扣第 686 题](https://leetcode.cn/problems/repeated-string-match/)**</u>
 
 ## 题目
@@ -69,6 +67,5 @@ def repeatedStringMatch(self, a: str, b: str) -> int:
     return -1
 ```
 36 ms
-
 
 

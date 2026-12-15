@@ -1,6 +1,4 @@
 # 牛客周赛 Round 94
-
-
 > <u>**[牛客周赛 Round 94](https://ac.nowcoder.com/acm/contest/110696)**</u>
 
 ## F. 小苯的小球分组
@@ -45,5 +43,4 @@ for _ in range(int(input())):
     print(main())
 ```
 141 ms
-
 

@@ -1,6 +1,4 @@
 # 2021 年终盘点
-
-
 > **2021 动画年终盘点**
 
 {{< media BV173411E7Nr 
@@ -59,4 +57,3 @@
 | 12-05 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://s2.loli.net/2025/11/10/XD2lnQLFV4pPu91.webp" referrerpolicy="no-referrer" alt=""> [鬼灭之刃](/anime/kimetsu_no_yaiba) 游郭篇                                                  | 11    | [bilibili](https://www.bilibili.com/bangumi/play/ss39433)     |
 | 12-24 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_60_fe_294993_JrrzK.webp" referrerpolicy="no-referrer" alt=""> [咒术回战](/anime/jujutsu_kaisen) 剧场版 咒术回战 0                                            | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss48001)     |
 | 12-31 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e9647a4475634970a304eec45" referrerpolicy="no-referrer" alt=""> [魔法科高校的劣等生](/anime/the_irregular_at_magic_high_school) 追忆篇 | 1     | [keke1](https://www.keke1.app/play/208802-31-96599.html)      |
-

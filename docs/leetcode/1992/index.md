@@ -1,6 +1,4 @@
 # 1992：找到所有的农场组（1539 分）
-
-
 > <u>**[力扣第 60 场双周赛第 2 题](https://leetcode.cn/problems/find-all-groups-of-farmland/)**</u>
 
 ## 题目
@@ -85,4 +83,3 @@ def findFarmland(self, land: List[List[int]]) -> List[List[int]]:
     return res
 ```
 时间复杂度 O(M*N)，184 ms
-

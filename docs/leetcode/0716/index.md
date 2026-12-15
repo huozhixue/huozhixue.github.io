@@ -1,6 +1,4 @@
 # 0716：最大栈（★★）
-
-
 > <u>**[力扣第 716 题](https://leetcode.cn/problems/max-stack/)**</u>
 
 ## 题目

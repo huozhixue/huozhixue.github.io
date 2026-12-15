@@ -1,6 +1,4 @@
 # 0617：合并二叉树
-
-
 > <u>**[力扣第 617 题](https://leetcode.cn/problems/merge-two-binary-trees/)**</u>
 
 ## 题目
@@ -57,4 +55,3 @@ class Solution:
         return dfs(root1,root2)
 ```
 65 ms
-

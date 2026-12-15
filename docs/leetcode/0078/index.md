@@ -1,6 +1,4 @@
 # 0078：子集（★）
-
-
 > <u>**[力扣第 78 题](https://leetcode.cn/problems/subsets/)**</u>
 
 ## 题目

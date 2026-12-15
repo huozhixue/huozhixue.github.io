@@ -1,6 +1,4 @@
 # 0927：三等分（1994 分）
-
-
 > <u>**[力扣第 107 场周赛第 3 题](https://leetcode.cn/problems/three-equal-parts/)**</u>
 
 ## 题目

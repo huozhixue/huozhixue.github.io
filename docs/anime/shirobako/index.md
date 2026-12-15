@@ -1,6 +1,4 @@
 # 白箱
-
-
 > <u>**[白箱](https://agm.lat/subject/110467)**</u>，又名：SHIROBAKO、Shirobako
 
 ## 简介

@@ -1,6 +1,4 @@
 # 爱、死亡 & 机器人
-
-
 > <u>**[爱、死亡 & 机器人](https://agm.lat/subject/274613)**</u>，又名：Love, Death & Robots、爱死机、Love Death and Robots、愛 x 死 x 機器人、爱、死亡和机器人
 
 ## 简介
@@ -22,6 +20,5 @@
 | 1   | [爱、死亡 &amp; 机器人](https://agm.lat/subject/274613)     | 2019-03-15 | 18    | [kkys01](https://www.kkys01.com/play/26204-4-216587.html) |
 | 2   | [爱、死亡 &amp; 机器人 第二季](https://agm.lat/subject/284428) | 2021-05-14 | 8     | [kkys01](https://www.kkys01.com/play/26201-4-216577.html) |
 | 3   | [爱、死亡 &amp; 机器人 第三季](https://agm.lat/subject/333707) | 2022-05-20 | 9     | [kkys01](https://www.kkys01.com/play/26206-4-216613.html) |
-
 
 

@@ -1,6 +1,4 @@
 # 0271：字符串的编码与解码（★）
-
-
 > <u>**[力扣第 271 题](https://leetcode.cn/problems/encode-and-decode-strings/)**</u>
 
 ## 题目
@@ -61,4 +59,3 @@ class Codec:
         return s.split(chr(257))
 ```
 72 ms
-

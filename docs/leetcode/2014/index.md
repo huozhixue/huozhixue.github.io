@@ -1,6 +1,4 @@
 # 2014：重复 K 次的最长子序列（2558 分）
-
-
 > <u>**[力扣第 259 场周赛第 4 题](https://leetcode.cn/problems/longest-subsequence-repeated-k-times/)**</u>
 
 ## 题目

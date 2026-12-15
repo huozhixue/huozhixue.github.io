@@ -1,6 +1,4 @@
 # 0273：整数转换英文表示（★★）
-
-
 > <u>**[力扣第 273 题](https://leetcode.cn/problems/integer-to-english-words/)**</u>
 
 ## 题目
@@ -67,4 +65,3 @@ class Solution:
         return ' '.join(dfs(num)) or 'Zero'
 ```
 30 ms
-

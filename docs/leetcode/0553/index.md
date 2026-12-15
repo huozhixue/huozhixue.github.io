@@ -1,6 +1,4 @@
 # 0553：最优除法（★）
-
-
 > <u>**[力扣第 553 题](https://leetcode.cn/problems/optimal-division/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0532：数组中的 k-diff 数对（★）
-
-
 > <u>**[力扣第 532 题](https://leetcode.cn/problems/k-diff-pairs-in-an-array/)**</u>
 
 ## 题目

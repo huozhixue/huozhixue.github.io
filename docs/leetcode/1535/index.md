@@ -1,6 +1,4 @@
 # 1535：找出数组游戏的赢家（1433 分）
-
-
 > <u>**[力扣第 200 场周赛第 2 题](https://leetcode.cn/problems/find-the-winner-of-an-array-game/)**</u>
 
 ## 题目
@@ -79,5 +77,4 @@ def getWinner(self, arr: List[int], k: int) -> int:
 ```
 
 92 ms
-
 

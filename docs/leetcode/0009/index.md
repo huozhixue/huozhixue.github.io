@@ -1,6 +1,4 @@
 # 0009：回文数
-
-
 > <u>**[力扣第 9 题](https://leetcode.cn/problems/palindrome-number/)**</u>
 
 ## 题目
@@ -89,4 +87,3 @@ class Solution:
         return res==x
 ```
 63 ms
-

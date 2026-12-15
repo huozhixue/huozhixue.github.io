@@ -1,6 +1,4 @@
 # 人狼
-
-
 > <u>**[人狼](https://agm.lat/subject/844)**</u>，又名：人狼 JIN-ROH、Jin-Roh: The Wolf Brigade
 
 ## 简介
@@ -66,6 +64,5 @@
 {{< media auto="mad/jin-roh" >}}
 
 -->
-
 
 

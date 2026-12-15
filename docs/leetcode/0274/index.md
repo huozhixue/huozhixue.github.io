@@ -1,6 +1,4 @@
 # 0274：H 指数（★）
-
-
 > <u>**[力扣第 274 题](https://leetcode.cn/problems/h-index/)**</u>
 
 ## 题目
@@ -60,4 +58,3 @@ class Solution:
         return 0
 ```
 34 ms
-

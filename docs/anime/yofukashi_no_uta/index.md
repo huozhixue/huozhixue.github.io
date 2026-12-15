@@ -1,6 +1,4 @@
 # 彻夜之歌
-
-
 > <u>**[彻夜之歌](https://agm.lat/subject/356774)**</u>，又名：よふかしのうた、夜曲、那徜徉在夜晚的歌声、Yofukashi no Uta、CALL OF THE NIGHT
 
 ## 简介
@@ -78,5 +76,4 @@
 
 {{< media "BV15sznYREdN-BV1mU4y1e7gB" 
 "⚡星と僕らと × 彻夜之歌⚡,【Aegisub特效字幕】よふかしのうた 彻夜之歌 ED" >}}
-
 

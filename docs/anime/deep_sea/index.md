@@ -1,6 +1,4 @@
 # 深海
-
-
 > <u>**[深海](https://agm.lat/subject/151101)**</u>，又名：Deep Sea、深海之驭海人
 
 ## 简介

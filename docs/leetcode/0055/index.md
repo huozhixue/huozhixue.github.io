@@ -1,6 +1,4 @@
 # 0055：跳跃游戏（★）
-
-
 > <u>**[力扣第 55 题](https://leetcode.cn/problems/jump-game/)**</u>
 
 ## 题目

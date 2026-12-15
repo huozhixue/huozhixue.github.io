@@ -1,6 +1,4 @@
 # 3544：子树反转和（2544 分）
-
-
 > <u>**[力扣第 156 场双周赛第 4 题](https://leetcode.cn/problems/subtree-inversion-sum/)**</u>
 
 ## 题目
@@ -194,4 +192,3 @@ class Solution:
         return res+f[0][0]
 ```
 452 ms
-

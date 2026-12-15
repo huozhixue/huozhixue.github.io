@@ -1,6 +1,4 @@
 # 0479：最大回文数乘积（★★）
-
-
 > <u>**[力扣第 479 题](https://leetcode.cn/problems/largest-palindrome-product/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 侵略！乌贼娘
-
-
 > <u>**[侵略！乌贼娘](https://agm.lat/subject/7842)**</u>，又名：侵略!イカ娘、Invasion! Squid Girl、Shinryaku! Ika Musume
 
 ## 简介

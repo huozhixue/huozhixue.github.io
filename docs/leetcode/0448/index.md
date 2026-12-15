@@ -1,6 +1,4 @@
 # 0448：找到所有数组中消失的数字
-
-
 > <u>**[力扣第 448 题](https://leetcode.cn/problems/find-all-numbers-disappeared-in-an-array/)**</u>
 
 ## 题目
@@ -62,5 +60,4 @@ class Solution:
         return [i+1 for i,x in enumerate(nums) if x!=i+1]
 ```
 89 ms
-
 

@@ -1,6 +1,4 @@
 # 死亡笔记
-
-
 > <u>**[死亡笔记](https://agm.lat/subject/1773)**</u>，又名：DEATH NOTE、デスノート
 
 ## 简介

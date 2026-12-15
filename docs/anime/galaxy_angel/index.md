@@ -1,6 +1,4 @@
 # 银河天使
-
-
 > <u>**[银河天使](https://agm.lat/subject/4634)**</u>，又名：ギャラクシーエンジェル、Galaxy Angel、GA
 
 ## 简介
@@ -59,6 +57,5 @@
 | 2 |[银河天使Z](https://agm.lat/subject/4635)| 2002-02-03 | 19 | [bilibili](https://www.bilibili.com/bangumi/play/ss1943)  |
 | 3 |[银河天使A](https://agm.lat/subject/18082)| 2002-10-06 | 55 | [acfun](https://www.acfun.cn/v/ac3819724)、[acfun](https://www.acfun.cn/v/ac3819747)  |
 | 4 |[银河天使X](https://agm.lat/subject/18083)| 2004-07-07 | 26 | [acfun](https://www.acfun.cn/v/ac3819764)  |
-
 
 

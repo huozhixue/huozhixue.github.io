@@ -1,6 +1,4 @@
 # 3791：给定范围内平衡整数的数目（2132 分）
-
-
 > <u>**[力扣第 482 场周赛第 4 题](https://leetcode.cn/problems/number-of-balanced-integers-in-a-range/)**</u>
 
 ## 题目
@@ -122,6 +120,5 @@ class Solution:
         
 ```
 40 ms
-
 
 

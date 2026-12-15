@@ -1,6 +1,4 @@
 # 0325：和等于 k 的最长子数组长度（★）
-
-
 > <u>**[力扣第 325 题](https://leetcode.cn/problems/maximum-size-subarray-sum-equals-k/)**</u>
 
 ## 题目
@@ -54,6 +52,5 @@ def maxSubArrayLen(self, nums: List[int], k: int) -> int:
     return res
 ```
 224 ms
-
 
 

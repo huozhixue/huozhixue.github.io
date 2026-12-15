@@ -1,6 +1,4 @@
 # 1696：跳跃游戏 VI（1954 分）
-
-
 > <u>**[力扣第 220 场周赛第 3 题](https://leetcode.cn/problems/jump-game-vi/)**</u>
 
 ## 题目
@@ -99,6 +97,5 @@ def maxResult(self, nums: List[int], k: int) -> int:
     return dp[-1]
 ```
 340 ms
-
 
 

@@ -1,6 +1,4 @@
 # 心灵想要大声呼喊。
-
-
 > <u>**[心灵想要大声呼喊。](https://agm.lat/subject/119344)**</u>，又名：心が叫びたがってるんだ。、Kokoro ga Sakebitagatterunda.、The Anthem of the Heart、好想大声说出心底话、心欲呼喊、心在呐喊、Beautiful Word Beautiful World
 
 ## 简介

@@ -1,6 +1,4 @@
 # 0036：有效的数独（★）
-
-
 > <u>**[力扣第 36 题](https://leetcode.cn/problems/valid-sudoku/)**</u>
 
 ## 题目

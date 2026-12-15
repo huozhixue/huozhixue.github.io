@@ -1,6 +1,4 @@
 # 0715：Range 模块（★★）
-
-
 > <u>**[力扣第 715 题](https://leetcode.cn/problems/range-module/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0106：从中序与后序遍历序列构造二叉树（★）
-
-
 > <u>**[力扣第 106 题](https://leetcode.cn/problems/construct-binary-tree-from-inorder-and-postorder-traversal/)**</u>
 
 ## 题目

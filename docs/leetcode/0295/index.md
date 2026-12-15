@@ -1,6 +1,4 @@
 # 0295：数据流的中位数（★★）
-
-
 > <u>**[力扣第 295 题](https://leetcode.cn/problems/find-median-from-data-stream/)**</u>
 
 ## 题目
@@ -116,4 +114,3 @@ class MedianFinder:
         return (self.B[0]-self.A[0])/2
 ```
 330 ms
-

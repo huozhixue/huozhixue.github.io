@@ -1,6 +1,4 @@
 # 悠久之翼
-
-
 > <u>**[悠久之翼](https://agm.lat/subject/799)**</u>，又名：ef - a tale of memories.、悠久之翼1、ef1
 
 ## 简介
@@ -69,4 +67,3 @@
 
 {{< media  "BV1Cx411F7mk-BV1As411Z7WT-BV1tx411c7Zf" 
 "【EF*天使的童话】「 与你约定的未来――」,【EF/悠久之翼mad】天使的心愿,【ef2-OP全改造】CLANNAD至神手绘[修复完毕]"  >}}
-

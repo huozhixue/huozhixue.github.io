@@ -1,6 +1,4 @@
 # 0388：文件的最长绝对路径（★）
-
-
 > <u>**[力扣第 388 题](https://leetcode.cn/problems/longest-absolute-file-path/)**</u>
 
 ## 题目
@@ -100,5 +98,4 @@ class Solution:
         return res
 ```
 31 ms
-
 

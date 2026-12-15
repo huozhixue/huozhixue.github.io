@@ -1,6 +1,4 @@
 # 赛博浪客
-
-
 > <u>**[赛博浪客](https://agm.lat/subject/309311)**</u>，又名：Cyberpunk: Edgerunners、赛博朋克：浪客、赛博朋克 Edgerunners、赛博朋克：边缘行者、電馭叛客：邊緣行者、サイバーパンク エッジランナーズ
 
 ## 简介

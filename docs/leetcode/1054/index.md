@@ -1,6 +1,4 @@
 # 1054：距离相等的条形码（1701 分）
-
-
 > <u>**[力扣第 138 场周赛第 4 题](https://leetcode.cn/problems/distant-barcodes/)**</u>
 
 ## 题目
@@ -58,4 +56,3 @@ def rearrangeBarcodes(self, barcodes: List[int]) -> List[int]:
 ```
 
 96 ms
-

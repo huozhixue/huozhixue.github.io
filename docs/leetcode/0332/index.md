@@ -1,6 +1,4 @@
 # 0332：重新安排行程（★★）
-
-
 > <u>**[力扣第 332 题](https://leetcode.cn/problems/reconstruct-itinerary/)**</u>
 
 ## 题目
@@ -73,4 +71,3 @@ class Solution:
         return res[::-1]
 ```
 43 ms
-

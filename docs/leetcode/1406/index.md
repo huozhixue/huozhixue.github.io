@@ -1,6 +1,4 @@
 # 1406：石子游戏 III（2026 分）
-
-
 > <u>**[力扣第 183 场周赛第 4 题](https://leetcode.cn/problems/stone-game-iii/)**</u>
 
 ## 题目
@@ -108,5 +106,4 @@ class Solution:
         return 'Alice' if f[-1]>0 else 'Bob' if f[-1]<0 else 'Tie'
 ```
 344 ms
-
 

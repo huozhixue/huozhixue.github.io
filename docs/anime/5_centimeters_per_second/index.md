@@ -1,6 +1,4 @@
 # 秒速5厘米
-
-
 > <u>**[秒速5厘米](https://agm.lat/subject/927)**</u>，又名：秒速5センチメートル、秒速五厘米、5 Centimeters Per Second、a chain of short stories about their distance、秒速5公分
 
 ## 简介

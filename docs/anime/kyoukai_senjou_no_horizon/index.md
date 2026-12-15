@@ -1,6 +1,4 @@
 # 境界线上的地平线
-
-
 > <u>**[境界线上的地平线](https://agm.lat/subject/12703)**</u>，又名：境界線上のホライゾン、Kyoukaisen-jou no Horizon、Kyoukai Senjou no Horizon、Horizon on the Middle of Nowhere
 
 ## 简介
@@ -66,5 +64,4 @@
 
 {{< media  "BV17x411K7WA-BV1ax411F7e1"
 "【境界线MAD】Horizon Ⅰ- 境界线上的地平线,境界线上的地平线～Save you from anything～【完成】"  >}}
-
 

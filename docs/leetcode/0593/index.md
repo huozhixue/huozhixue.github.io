@@ -1,6 +1,4 @@
 # 0593：有效的正方形（★）
-
-
 > <u>**[力扣第 593 题](https://leetcode.cn/problems/valid-square/)**</u>
 
 ## 题目

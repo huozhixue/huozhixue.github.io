@@ -1,6 +1,4 @@
 # 萝球社！
-
-
 > <u>**[萝球社！](https://agm.lat/subject/13485)**</u>，又名：ロウきゅーぶ！、萝球部！、Ro-Kyu-Bu!
 
 ## 简介
@@ -58,6 +56,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[萝球社！](https://agm.lat/subject/13485)| 2011-07-01 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep65742)  |
 | 2 |[萝球社！SS](https://agm.lat/subject/51935)| 2013-07-05 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep79223)  |
-
 
 

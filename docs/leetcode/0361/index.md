@@ -1,6 +1,4 @@
 # 0361：轰炸敌人（★）
-
-
 > <u>**[力扣第 361 题](https://leetcode.cn/problems/bomb-enemy/)**</u>
 
 ## 题目
@@ -68,4 +66,3 @@ def maxKilledEnemies(self, grid: List[List[str]]) -> int:
     return max(L[i][j]+R[i][j]+U[i][j]+D[i][j] if grid[i][j]=='0' else 0 for i in range(m) for j in range(n))
 ```
 300 ms
-

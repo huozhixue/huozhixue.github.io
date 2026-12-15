@@ -1,6 +1,4 @@
 # 新世纪福音战士
-
-
 > <u>**[新世纪福音战士](https://agm.lat/subject/265)**</u>，又名：新世紀エヴァンゲリオン、New Century Evangelion、新世纪天鹰战士、2000天鹰战士、EVA、天鹰战士、Neon Genesis Evangelion、Shin Seiki Evangerion
 
 ## 简介

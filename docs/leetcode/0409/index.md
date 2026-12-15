@@ -1,6 +1,4 @@
 # 0409：最长回文串
-
-
 > <u>**[力扣第 409 题](https://leetcode.cn/problems/longest-palindrome/)**</u>
 
 ## 题目

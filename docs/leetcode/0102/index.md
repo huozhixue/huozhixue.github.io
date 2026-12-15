@@ -1,6 +1,4 @@
 # 0102：二叉树的层序遍历（★）
-
-
 > <u>**[力扣第 102 题](https://leetcode.cn/problems/binary-tree-level-order-traversal/)**</u>
 
 ## 题目
@@ -68,4 +66,3 @@ class Solution:
         return res
 ```
 45 ms
-

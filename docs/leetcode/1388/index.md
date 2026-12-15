@@ -1,6 +1,4 @@
 # 1388：3n 块披萨（2409 分）
-
-
 > <u>**[力扣第 22 场双周赛第 4 题](https://leetcode.cn/problems/pizza-with-3n-slices/)**</u>
 
 ## 题目

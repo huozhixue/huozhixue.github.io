@@ -1,6 +1,4 @@
 # 0300：最长递增子序列（★）
-
-
 > <u>**[力扣第 300 题](https://leetcode.cn/problems/longest-increasing-subsequence/)**</u>
 
 ## 题目
@@ -171,4 +169,3 @@ class Solution:
         return len(A)
 ```
 37 ms
-

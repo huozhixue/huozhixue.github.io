@@ -1,6 +1,4 @@
 # 0170：两数之和 III - 数据结构设计
-
-
 > <u>**[力扣第 170 题](https://leetcode.cn/problems/two-sum-iii-data-structure-design/)**</u>
 
 ## 题目
@@ -94,5 +92,4 @@ class TwoSum:
         return 0<=x<=10**5*4 and self.st2&(1<<x)>0
 ```
 280 ms
-
 

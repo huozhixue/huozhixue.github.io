@@ -1,6 +1,4 @@
 # 0441：排列硬币
-
-
 > <u>**[力扣第 441 题](https://leetcode.cn/problems/arranging-coins/)**</u>
 
 ## 题目

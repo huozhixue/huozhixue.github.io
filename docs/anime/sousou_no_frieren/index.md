@@ -1,6 +1,4 @@
 # 葬送的芙莉莲
-
-
 > <u>**[葬送的芙莉莲](https://agm.lat/subject/400602)**</u>，又名：葬送のフリーレン、Frieren: Beyond Journey's End、Sousou no Frieren、葬送的芙莉蓮
 
 ## 简介
@@ -82,5 +80,4 @@
 
 {{< media "BV1c3411K7Mt-BV14r421b7Q5" 
 "【芙莉莲/静止系MAD】想不想看花海盛开,【葬送的芙莉莲】旅途的终点亦是起点——山河万里曾有幸 与你并肩闯！！！" >}}
-
 

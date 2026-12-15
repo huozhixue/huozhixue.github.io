@@ -1,6 +1,4 @@
 # 0482：密钥格式化
-
-
 > <u>**[力扣第 482 题](https://leetcode.cn/problems/license-key-formatting/)**</u>
 
 ## 题目

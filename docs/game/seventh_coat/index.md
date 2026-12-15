@@ -1,6 +1,4 @@
 # 第七境
-
-
 > <u>**[第七境](https://agm.lat/subject/91173)**</u>，又名：セブンスコート、Seventh Lair、Seventh Coat
 
 ## 简介

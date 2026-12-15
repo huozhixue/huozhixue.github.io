@@ -1,6 +1,4 @@
 # 3594：所有人渡河所需的最短时间（2604 分）
-
-
 > <u>**[力扣第 455 场周赛第 4 题](https://leetcode.cn/problems/minimum-time-to-transport-all-individuals/)**</u>
 
 ## 题目

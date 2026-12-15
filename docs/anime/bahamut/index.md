@@ -1,6 +1,4 @@
 # 巴哈姆特之怒 GENESIS
-
-
 > <u>**[巴哈姆特之怒 GENESIS](https://agm.lat/subject/91986)**</u>，又名：神撃のバハムート GENESIS、神击的巴哈姆特 GENESIS
 
 ## 简介
@@ -55,6 +53,5 @@
 | :-- | :----------------- | :--------- | :---- | :--------------------------------------------------------- |
 | 1   |[巴哈姆特之怒 GENESIS](https://agm.lat/subject/91986)| 2014-10-06 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ep102752) |
 | 2   |[巴哈姆特之怒 VIRGIN SOUL](https://agm.lat/subject/132981)| 2017-04-07 | 24    | [bilibili](https://www.bilibili.com/bangumi/play/ss5968)   |
-
 
 

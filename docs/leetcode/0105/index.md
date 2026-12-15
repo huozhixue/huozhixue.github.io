@@ -1,6 +1,4 @@
 # 0105：从前序与中序遍历序列构造二叉树（★）
-
-
 > <u>**[力扣第 105 题](https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ class Solution:
         return dfs(preorder,inorder)
 ```
 140 ms
-

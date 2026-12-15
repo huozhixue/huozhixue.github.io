@@ -1,6 +1,4 @@
 # 2967：使数组成为等数数组的最小代价（2116 分）
-
-
 > <u>**[力扣第 376 场周赛第 3 题](https://leetcode.cn/problems/minimum-cost-to-make-array-equalindromic/)**</u>
 
 ## 题目

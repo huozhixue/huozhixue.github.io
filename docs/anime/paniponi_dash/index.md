@@ -1,6 +1,4 @@
 # 不可思议的教室
-
-
 > <u>**[不可思议的教室](https://agm.lat/subject/1617)**</u>，又名：ぱにぽにだっしゅ!、Paniponi Dash!、Pani Poni Dash!、嬉皮笑园
 
 ## 简介

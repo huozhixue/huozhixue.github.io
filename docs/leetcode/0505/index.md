@@ -1,6 +1,4 @@
 # 0505：迷宫 II（★）
-
-
 > <u>**[力扣第 505 题](https://leetcode.cn/problems/the-maze-ii/)**</u>
 
 ## 题目

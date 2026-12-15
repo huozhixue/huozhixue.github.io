@@ -1,6 +1,4 @@
 # 0599：两个列表的最小索引总和
-
-
 > <u>**[力扣第 599 题](https://leetcode.cn/problems/minimum-index-sum-of-two-lists/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ class Solution:
         return res
 ```
 57 ms
-

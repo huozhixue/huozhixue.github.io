@@ -1,6 +1,4 @@
 # 0017：电话号码的字母组合（★）
-
-
 > <u>**[力扣第 17 题](https://leetcode.cn/problems/letter-combinations-of-a-phone-number/)**</u>
 
 ## 题目

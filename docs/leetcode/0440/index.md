@@ -1,6 +1,4 @@
 # 0440：字典序的第K小数字（★★）
-
-
 > <u>**[力扣第 440 题](https://leetcode.cn/problems/k-th-smallest-in-lexicographical-order/)**</u>
 
 ## 题目

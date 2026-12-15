@@ -1,6 +1,4 @@
 # 1199：建造街区的最短时间（★★★）
-
-
 > <u>**[力扣第 9 场双周赛第 4 题](https://leetcode.cn/problems/minimum-time-to-build-blocks/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0236：二叉树的最近公共祖先（★）
-
-
 > <u>**[力扣第 236 题](https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/)**</u>
 
 ## 题目

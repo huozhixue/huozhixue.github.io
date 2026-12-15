@@ -1,6 +1,4 @@
 # 0685：冗余连接 II（★★）
-
-
 > <u>**[力扣第 685 题](https://leetcode.cn/problems/redundant-connection-ii/)**</u>
 
 ## 题目
@@ -86,6 +84,5 @@ class Solution:
             union(u-1,v-1)
 ```
 7 ms
-
 
 

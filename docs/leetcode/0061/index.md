@@ -1,6 +1,4 @@
 # 0061：旋转链表（★）
-
-
 > <u>**[力扣第 61 题](https://leetcode.cn/problems/rotate-list/)**</u>
 
 ## 题目
@@ -66,4 +64,3 @@ class Solution:
 ```
 
 33 ms
-

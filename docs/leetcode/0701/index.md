@@ -1,6 +1,4 @@
 # 0701：二叉搜索树中的插入操作（★）
-
-
 > <u>**[力扣第 701 题](https://leetcode.cn/problems/insert-into-a-binary-search-tree/)**</u>
 
 ## 题目
@@ -69,4 +67,3 @@ def insertIntoBST(self, root: TreeNode, val: int) -> TreeNode:
 ```
 
 156 ms
-

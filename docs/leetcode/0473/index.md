@@ -1,6 +1,4 @@
 # 0473：火柴拼正方形（★）
-
-
 > <u>**[力扣第 473 题](https://leetcode.cn/problems/matchsticks-to-square/)**</u>
 ## 题目
 

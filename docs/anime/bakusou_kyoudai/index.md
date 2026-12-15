@@ -1,6 +1,4 @@
 # 四驱兄弟
-
-
 > <u>**[四驱兄弟](https://agm.lat/subject/9567)**</u>，又名：爆走兄弟レッツ&ゴー!!、Bakusou Kyoudai、爆走兄弟let's&amp;go！！、爆走兄弟烈与豪！！
 
 ## 简介
@@ -51,6 +49,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[四驱兄弟](https://agm.lat/subject/9567)| 1996-01-08 | 51 | [bilibili](https://www.bilibili.com/bangumi/play/ss2271)  |
 | 2 |[四驱兄弟WGP](https://agm.lat/subject/47759)| 1997-01-06 | 51 | [bilibili](https://www.bilibili.com/bangumi/play/ss2272)  |
-
 
 

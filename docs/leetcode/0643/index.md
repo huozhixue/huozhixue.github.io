@@ -1,6 +1,4 @@
 # 0643：子数组最大平均数 I
-
-
 > <u>**[力扣第 643 题](https://leetcode.cn/problems/maximum-average-subarray-i/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ def findMaxAverage(self, nums: List[int], k: int) -> float:
 ```
 
 312 ms
-

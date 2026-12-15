@@ -1,6 +1,4 @@
 # 0987：二叉树的垂序遍历（1675 分）
-
-
 > <u>**[力扣第 122 场周赛第 4 题](https://leetcode.cn/problems/vertical-order-traversal-of-a-binary-tree/)**</u>
 
 ## 题目

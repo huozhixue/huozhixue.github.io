@@ -1,6 +1,4 @@
 # 1761：一个图中连通三元组的最小度数（2005 分）
-
-
 > <u>**[力扣第 228 场周赛第 4 题](https://leetcode.cn/problems/minimum-degree-of-a-connected-trio-in-a-graph/)**</u>
 
 ## 题目
@@ -107,5 +105,4 @@ class Solution:
         return res if res<inf else -1
 ```
 126 ms
-
 

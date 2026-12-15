@@ -1,6 +1,4 @@
 # 3337：字符串转换后的长度 II（2411 分）
-
-
 > <u>**[力扣第 421 场周赛第 4 题](https://leetcode.cn/problems/total-characters-in-string-after-transformations-ii/)**</u>
 
 ## 题目

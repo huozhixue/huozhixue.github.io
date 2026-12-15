@@ -1,6 +1,4 @@
 # 0124：二叉树中的最大路径和（★★）
-
-
 > <u>**[力扣第 124 题](https://leetcode.cn/problems/binary-tree-maximum-path-sum/)**</u>
 
 ## 题目
@@ -69,7 +67,6 @@ class Solution:
         return res
 ```
 15 ms
-
 
 
 

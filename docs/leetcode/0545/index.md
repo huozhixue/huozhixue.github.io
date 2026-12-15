@@ -1,6 +1,4 @@
 # 0545：二叉树的边界（★）
-
-
 > <u>**[力扣第 545 题](https://leetcode.cn/problems/boundary-of-binary-tree/)**</u>
 
 ## 题目

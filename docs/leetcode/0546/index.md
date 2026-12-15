@@ -1,6 +1,4 @@
 # 0546：移除盒子（★★）
-
-
 > <u>**[力扣第 546 题](https://leetcode.cn/problems/remove-boxes/)**</u>
 
 ## 题目
@@ -110,4 +108,3 @@ class Solution:
         return dfs(0,n-1,0)
 ```
 576 ms
-

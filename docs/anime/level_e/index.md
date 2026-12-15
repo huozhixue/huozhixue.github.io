@@ -1,6 +1,4 @@
 # 灵异E接触
-
-
 > <u>**[灵异E接触](https://agm.lat/subject/9853)**</u>，又名：レベルE、E级水平、灵异E计划、LEVEL E
 
 ## 简介
@@ -48,6 +46,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[灵异E接触](https://agm.lat/subject/9853)| 2011-01-10 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep17082)  |
-
 
 

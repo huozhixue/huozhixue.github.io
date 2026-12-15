@@ -1,6 +1,4 @@
 # 0243：最短单词距离
-
-
 > <u>**[力扣第 243 题](https://leetcode.cn/problems/shortest-word-distance/)**</u>
 
 ## 题目

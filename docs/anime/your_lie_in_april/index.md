@@ -1,6 +1,4 @@
 # 四月是你的谎言
-
-
 > <u>**[四月是你的谎言](https://agm.lat/subject/100444)**</u>，又名：四月は君の嘘、Your lie in April
 
 ## 简介

@@ -1,6 +1,4 @@
-# 1508：子数组和排序后的区间和（1402 分）
-
- 
+# 1508：子数组和排序后的区间和（1402 分） 
 > <u>**[力扣第 30 场双周赛第 2 题](https://leetcode.cn/problems/range-sum-of-sorted-subarray-sums/)**</u>
 
 ## 题目

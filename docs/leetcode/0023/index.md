@@ -1,6 +1,4 @@
 # 0023：合并 K 个升序链表（★★）
-
-
 > <u>**[力扣第 23 题](https://leetcode.cn/problems/merge-k-sorted-lists/)**</u>
 
 ## 题目
@@ -105,4 +103,3 @@ class Solution:
         return dum.next
 ```
 55 ms，时间 O(S*logN)
-

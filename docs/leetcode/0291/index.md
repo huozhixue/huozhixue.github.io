@@ -1,6 +1,4 @@
 # 0291：单词规律 II（★）
-
-
 > <u>**[力扣第 291 题](https://leetcode.cn/problems/word-pattern-ii/)**</u>
 
 ## 题目

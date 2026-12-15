@@ -1,6 +1,4 @@
 # 0461：汉明距离
-
-
 > <u>**[力扣第 461 题](https://leetcode.cn/problems/hamming-distance/)**</u>
 
 ## 题目

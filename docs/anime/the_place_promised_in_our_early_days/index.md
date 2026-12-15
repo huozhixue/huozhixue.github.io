@@ -1,6 +1,4 @@
 # 云之彼端，约定的地方
-
-
 > <u>**[云之彼端，约定的地方](https://agm.lat/subject/1707)**</u>，又名：雲のむこう、約束の場所、云之彼端，约定之地、云之彼端，约定的场所、-The place promised in our early days-
 
 ## 简介

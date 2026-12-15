@@ -1,6 +1,4 @@
 # 0070：爬楼梯
-
-
 > <u>**[力扣第 70 题](https://leetcode.cn/problems/climbing-stairs/)**</u>
 
 ## 题目

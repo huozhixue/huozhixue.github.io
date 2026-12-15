@@ -1,6 +1,4 @@
 # Love Live!
-
-
 > <u>**[Love Live!](https://agm.lat/subject/49294)**</u>，又名：ラブライブ!、ラブライブ! School idol project、爱与演唱会、明星学生妹、虚拟偶像组合
 
 ## 简介

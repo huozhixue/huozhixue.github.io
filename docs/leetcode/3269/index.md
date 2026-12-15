@@ -1,6 +1,4 @@
 # 3269：构建两个递增数组（★★）
-
-
 > <u>**[力扣第 3269 题](https://leetcode.cn/problems/constructing-two-increasing-arrays/)**</u>
 
 ## 题目

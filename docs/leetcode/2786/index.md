@@ -1,6 +1,4 @@
 # 2786：访问数组中的位置使分数最大（1732 分）
-
-
 > <u>**[力扣第 109 场双周赛第 3 题](https://leetcode.cn/problems/visit-array-positions-to-maximize-score/)**</u>
 
 ## 题目

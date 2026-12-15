@@ -1,6 +1,4 @@
 # 0443：压缩字符串（★）
-
-
 > <u>**[力扣第 443 题](https://leetcode.cn/problems/string-compression/)**</u>
 
 ## 题目
@@ -87,5 +85,4 @@ class Solution:
 ```
 
 45 ms
-
 

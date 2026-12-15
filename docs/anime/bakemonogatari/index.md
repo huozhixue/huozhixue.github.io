@@ -1,6 +1,4 @@
 # 化物语
-
-
 > <u>**[化物语](https://agm.lat/subject/1671)**</u>，又名：化物語、Bakemonogatari、バケモノガタリ、鬼怪轶闻 Bakemonogatari Monstory
 
 ## 简介

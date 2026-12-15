@@ -1,6 +1,4 @@
 # 1201：丑数 III（2039 分）
-
-
 > <u>**[力扣第 155 场周赛第 2 题](https://leetcode.cn/problems/ugly-number-iii/)**</u>
 
 ## 题目
@@ -68,4 +66,3 @@ def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:
     return bisect_left(self, True, 0, a*n)
 ```
 40 ms
-

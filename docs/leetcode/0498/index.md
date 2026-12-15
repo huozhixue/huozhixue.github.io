@@ -1,6 +1,4 @@
 # 0498：对角线遍历（★）
-
-
 > <u>**[力扣第 498 题](https://leetcode.cn/problems/diagonal-traverse/)**</u>
 
 ## 题目
@@ -62,7 +60,6 @@ class Solution:
 ```
 
 49 ms
-
 
 
 

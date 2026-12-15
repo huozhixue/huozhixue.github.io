@@ -1,6 +1,4 @@
 # 0315：计算右侧小于当前元素的个数（★★）
-
-
 > <u>**[力扣第 315 题](https://leetcode.cn/problems/count-of-smaller-numbers-after-self/)**</u>
 
 ## 题目

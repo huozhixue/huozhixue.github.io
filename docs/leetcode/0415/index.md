@@ -1,6 +1,4 @@
 # 0415：字符串相加
-
-
 > <u>**[力扣第 415 题](https://leetcode.cn/problems/add-strings/)**</u>
 
 ## 题目
@@ -70,4 +68,3 @@ class Solution:
         return ''.join(res[::-1])
 ```
 49 ms
-

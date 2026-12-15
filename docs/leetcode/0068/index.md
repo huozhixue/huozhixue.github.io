@@ -1,6 +1,4 @@
 # 0068：文本左右对齐（★★）
-
-
 > <u>**[力扣第 68 题](https://leetcode.cn/problems/text-justification/)**</u>
 
 ## 题目

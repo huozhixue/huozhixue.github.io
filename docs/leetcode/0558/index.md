@@ -1,6 +1,4 @@
 # 0558：四叉树交集（★）
-
-
 > <u>**[力扣第 558 题](https://leetcode.cn/problems/logical-or-of-two-binary-grids-represented-as-quad-trees/)**</u>
 
 ## 题目

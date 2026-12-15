@@ -1,6 +1,4 @@
 # 0786：第 K 个最小的质数分数（2168 分）
-
-
 > <u>**[力扣第 786 题](https://leetcode.cn/problems/k-th-smallest-prime-fraction/)**</u>
 
 ## 题目
@@ -105,7 +103,6 @@ class Solution:
                 r = mid
 ```
 11 ms
-
 
 
 

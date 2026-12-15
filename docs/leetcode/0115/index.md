@@ -1,6 +1,4 @@
 # 0115：不同的子序列（★★）
-
-
 > <u>**[力扣第 115 题](https://leetcode.cn/problems/distinct-subsequences/)**</u>
 
 ## 题目

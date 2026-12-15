@@ -1,6 +1,4 @@
 # 0502：IPO（★★）
-
-
 > <u>**[力扣第 502 题](https://leetcode.cn/problems/ipo/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ class Solution:
         return w
 ```
 256 ms
-

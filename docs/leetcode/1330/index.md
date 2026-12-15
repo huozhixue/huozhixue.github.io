@@ -1,6 +1,4 @@
 # 1330：翻转子数组得到最大的数组值（2481 分）
-
-
 > <u>**[力扣第 18 场双周赛第 4 题](https://leetcode.cn/problems/reverse-subarray-to-maximize-array-value/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0507：完美数
-
-
 > <u>**[力扣第 507 题](https://leetcode.cn/problems/perfect-number/)**</u>
 
 ## 题目

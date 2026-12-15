@@ -1,6 +1,4 @@
 # SHUFFLE!
-
-
 > <u>**[SHUFFLE!](https://agm.lat/subject/2937)**</u>
 
 ## 简介

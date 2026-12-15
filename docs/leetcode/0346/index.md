@@ -1,6 +1,4 @@
 # 0346：数据流中的移动平均值
-
-
 > <u>**[力扣第 346 题](https://leetcode.cn/problems/moving-average-from-data-stream/)**</u>
 
 ## 题目
@@ -66,6 +64,5 @@ class MovingAverage:
         return self.s / len(self.A)
 ```
 52 ms
-
 
 

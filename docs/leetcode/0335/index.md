@@ -1,6 +1,4 @@
 # 0335：路径交叉（★★）
-
-
 > <u>**[力扣第 335 题](https://leetcode.cn/problems/self-crossing/)**</u>
 
 ## 题目

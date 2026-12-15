@@ -1,6 +1,4 @@
 # 归宅部活动记录
-
-
 > <u>**[归宅部活动记录](https://agm.lat/subject/75702)**</u>，又名：帰宅部活動記録、Chronicles of the Going Home Club
 
 ## 简介
@@ -43,6 +41,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[归宅部活动记录](https://agm.lat/subject/75702)| 2013-07-04 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep80880)  |
-
 
 

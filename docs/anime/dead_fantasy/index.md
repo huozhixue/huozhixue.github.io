@@ -1,6 +1,4 @@
 # 死或生VS最终幻想
-
-
 > <u>**[死或生VS最终幻想](https://agm.lat/subject/75898)**</u>，又名：DEAD FANTASY、DOA VS FF 同人
 
 ## 简介

@@ -1,6 +1,4 @@
 # 刺客伍六七
-
-
 > <u>**[刺客伍六七](https://agm.lat/subject/244008)**</u>，又名：刺客五六七、KILLER SEVEN
 
 ## 简介
@@ -50,6 +48,5 @@
 | 1 |[刺客伍六七](https://agm.lat/subject/244008)| 2018-04-25 | 14 | [bilibili](https://www.bilibili.com/bangumi/play/ss6360)  |
 | 2 |[伍六七之最强发型师](https://agm.lat/subject/277436)| 2019-10-23 | 10 | [bilibili](https://www.bilibili.com/bangumi/play/ss28510)  |
 | 3 |[伍六七之玄武国篇](https://agm.lat/subject/312700)| 2021-01-27 | 10 | [bilibili](https://www.bilibili.com/bangumi/play/ss36594)  |
-
 
 

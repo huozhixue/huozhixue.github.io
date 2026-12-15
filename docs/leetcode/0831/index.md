@@ -1,6 +1,4 @@
 # 0831：隐藏个人信息（1450 分）
-
-
 > <u>**[力扣第 83 场周赛第 2 题](https://leetcode.cn/problems/masking-personal-information/)**</u>
 
 ## 题目
@@ -125,4 +123,3 @@ def maskPII(self, s: str) -> str:
     return ('+'+'*'*(n-10)+'-')*int(n>10)+'***-***-'+s[-4:]
 ```
 28 ms
-

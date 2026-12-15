@@ -1,6 +1,4 @@
 # 1124：表现良好的最长时间段（1908 分）
-
-
 > <u>**[力扣第 145 场周赛第 3 题](https://leetcode.cn/problems/longest-well-performing-interval/)**</u>
 
 ## 题目
@@ -67,4 +65,3 @@ def longestWPI(self, hours: List[int]) -> int:
 ```
 
 220 ms
-

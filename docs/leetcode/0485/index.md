@@ -1,6 +1,4 @@
 # 0485：最大连续 1 的个数
-
-
 > <u>**[力扣第 485 题](https://leetcode.cn/problems/max-consecutive-ones/)**</u>
 
 ## 题目

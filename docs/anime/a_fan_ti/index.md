@@ -1,6 +1,4 @@
 # 阿凡提的故事
-
-
 > <u>**[阿凡提的故事](https://agm.lat/subject/3819)**</u>，又名：The Tales of Effendi、A Fan Ti de gu shi、نەسىرىدىن ئەپەندى هىكاىيلىرى、阿凡提
 
 ## 简介
@@ -45,7 +43,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[阿凡提的故事](https://agm.lat/subject/3819)| 1979-09-17 | 14 | [bilibili](https://www.bilibili.com/bangumi/play/ss2516)  |
-
 
 
 

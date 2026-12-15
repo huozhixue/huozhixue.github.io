@@ -1,6 +1,4 @@
 # 怪兽8号
-
-
 > <u>**[怪兽8号](https://agm.lat/subject/394623)**</u>，又名：怪獣8号、Kaijuu 8-gou、Kaiju No.8
 
 ## 简介
@@ -67,4 +65,3 @@
 
 {{< media "BV1eE421K7FM-BV1Yt421P7m5" 
 "“不变成怪物，我又怎么打败怪物”,【4月/主题曲/附歌词】怪兽8号 NCOP&NCED【4K画质】">}}
-

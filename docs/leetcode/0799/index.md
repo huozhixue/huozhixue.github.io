@@ -1,6 +1,4 @@
 # 0799：香槟塔（1855 分）
-
-
 > <u>**[力扣第 799 题](https://leetcode.cn/problems/champagne-tower/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ def champagneTower(self, poured: int, query_row: int, query_glass: int) -> float
     return min(1, dp[-1][query_glass])
 ```
 108 ms
-

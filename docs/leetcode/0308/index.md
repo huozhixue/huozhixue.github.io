@@ -1,6 +1,4 @@
 # 0308：二维区域和检索 - 可变（★★）
-
-
 > <u>**[力扣第 308 题](https://leetcode.cn/problems/range-sum-query-2d-mutable/)**</u>
 
 ## 题目
@@ -123,4 +121,3 @@ class NumMatrix:
         return self.query(row2+1, col2+1)-self.query(row1, col2+1)-self.query(row2+1, col1)+self.query(row1, col1)
 ```
 320 ms
-

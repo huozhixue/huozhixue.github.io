@@ -1,6 +1,4 @@
 # 3416：唯一中间众数子序列 II（★★）
-
-
 > <u>**[力扣第 3416 题](https://leetcode.cn/problems/subsequences-with-a-unique-middle-mode-ii/)**</u>
 
 ## 题目

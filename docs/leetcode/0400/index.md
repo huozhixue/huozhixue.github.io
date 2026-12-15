@@ -1,6 +1,4 @@
 # 0400：第 N 位数字（★）
-
-
 > <u>**[力扣第 400 题](https://leetcode.cn/problems/nth-digit/)**</u>
 
 ## 题目
@@ -81,5 +79,4 @@ class Solution:
         return int(str(res)[r])
 ```
 36 ms
-
 

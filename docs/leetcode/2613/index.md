@@ -1,6 +1,4 @@
 # 2613：美数对（★★）
-
-
 > <u>**[力扣第 2613 题](https://leetcode.cn/problems/beautiful-pairs/)**</u>
 
 ## 题目

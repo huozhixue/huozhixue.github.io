@@ -1,6 +1,4 @@
 # 3130：找出所有稳定的二进制数组 II（2824 分）
-
-
 > <u>**[力扣第 129 场双周赛第 4 题](https://leetcode.cn/problems/find-all-possible-stable-binary-arrays-ii/)**</u>
 
 ## 题目

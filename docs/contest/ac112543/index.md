@@ -1,6 +1,4 @@
 # 牛客小白月赛119
-
-
 > <u>**[牛客小白月赛119](https://ac.nowcoder.com/acm/contest/112543)**</u>
 
 ## E. 森友会里打音游

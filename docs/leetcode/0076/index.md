@@ -1,6 +1,4 @@
 # 0076：最小覆盖子串（★★）
-
-
 > <u>**[力扣第 76 题](https://leetcode.cn/problems/minimum-window-substring/)**</u>
 
 ## 题目

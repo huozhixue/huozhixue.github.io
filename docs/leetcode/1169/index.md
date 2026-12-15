@@ -1,6 +1,4 @@
 # 1169：查询无效交易（1658 分）
-
-
 > <u>**[力扣第 151 场周赛第 1 题](https://leetcode.cn/problems/invalid-transactions/)**</u>
 
 ## 题目
@@ -75,4 +73,3 @@ def invalidTransactions(self, transactions: List[str]) -> List[str]:
     return [tr for tr in transactions if check(tr)]
 ```
 92 ms
-

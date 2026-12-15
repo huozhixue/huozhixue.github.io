@@ -1,6 +1,4 @@
 # 0049：字母异位词分组（★）
-
-
 > <u>**[力扣第 49 题](https://leetcode.cn/problems/group-anagrams/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ class Solution:
         return list(d.values())
 ```
 43 ms
-

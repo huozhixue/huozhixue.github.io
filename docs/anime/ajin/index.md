@@ -1,6 +1,4 @@
 # 亚人
-
-
 > <u>**[亚人](https://agm.lat/subject/146093)**</u>，又名：亜人、Ajin、Demi-Human、亞人
 
 ## 简介
@@ -51,4 +49,3 @@
 | 1   | [亚人](https://agm.lat/subject/146093)     | 2016-01-15 | 13    | [keke1](https://www.keke1.app/play/22488-4-169959.html) |
 | 2   | [亚人 OAD](https://agm.lat/subject/153114) | 2016-05-06 | 3     | [keke1](https://www.keke1.app/play/21665-4-154465.html) |
 | 3   | [亚人 第二季](https://agm.lat/subject/181640) | 2016-10-07 | 13    | [keke1](https://www.keke1.app/play/22487-4-169946.html) |
-

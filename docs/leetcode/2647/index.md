@@ -1,6 +1,4 @@
 # 2647：把三角形染成红色（★★）
-
-
 > <u>**[力扣第 2647 题](https://leetcode.cn/problems/color-the-triangle-red/)**</u>
 
 ## 题目

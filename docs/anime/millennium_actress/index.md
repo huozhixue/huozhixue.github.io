@@ -1,6 +1,4 @@
 # 千年女优
-
-
 > <u>**[千年女优](https://agm.lat/subject/840)**</u>，又名：千年女優、Sennen Joyuu、Millennium Actress、千年女優、천년여우
 
 ## 简介

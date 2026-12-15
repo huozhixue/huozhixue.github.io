@@ -1,6 +1,4 @@
 # 0774：最小化去加油站的最大距离（★★）
-
-
 > <u>**[力扣第 774 题](https://leetcode.cn/problems/minimize-max-distance-to-gas-station/)**</u>
 
 ## 题目

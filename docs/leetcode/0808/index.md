@@ -1,6 +1,4 @@
 # 0808：分汤（2396 分）
-
-
 > <u>**[力扣第 808 题](https://leetcode.cn/problems/soup-servings/)**</u>
 
 ## 题目
@@ -72,6 +70,5 @@ def soupServings(self, n: int) -> float:
     return dfs(n, n) if n<5000 else 1.0
 ```
 52 ms
-
 
 

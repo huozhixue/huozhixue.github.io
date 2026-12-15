@@ -1,6 +1,4 @@
 # 1472：设计浏览器历史记录（1453 分）
-
-
 > <u>**[力扣第 192 场周赛第 3 题](https://leetcode.cn/problems/design-browser-history/)**</u>
 
 ## 题目

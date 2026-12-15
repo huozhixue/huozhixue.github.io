@@ -1,6 +1,4 @@
 # 0248：中心对称数 III（★★）
-
-
 > <u>**[力扣第 248 题](https://leetcode.cn/problems/strobogrammatic-number-iii/)**</u>
 
 ## 题目

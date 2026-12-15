@@ -1,6 +1,4 @@
 # HAL
-
-
 > <u>**[HAL](https://agm.lat/subject/56849)**</u>，又名：ハル、Haru、春、京都爱情故事
 
 ## 简介
@@ -53,6 +51,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[HAL](https://agm.lat/subject/56849)| 2013-06-08 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep425720)  |
-
 
 

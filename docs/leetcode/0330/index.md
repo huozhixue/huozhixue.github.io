@@ -1,6 +1,4 @@
 # 0330：按要求补齐数组（★★）
-
-
 > <u>**[力扣第 330 题](https://leetcode.cn/problems/patching-array/)**</u>
 
 ## 题目
@@ -77,4 +75,3 @@ class Solution:
         return res
 ```
 42 ms
-

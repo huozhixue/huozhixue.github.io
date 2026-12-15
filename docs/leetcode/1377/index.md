@@ -1,6 +1,4 @@
 # 1377：T 秒后青蛙的位置（1823 分）
-
-
 > <u>**[力扣第 179 场周赛第 4 题](https://leetcode.cn/problems/frog-position-after-t-seconds/)**</u>
 
 ## 题目

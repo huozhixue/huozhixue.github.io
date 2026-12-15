@@ -1,6 +1,4 @@
 # 钢之炼金术师
-
-
 > <u>**[钢之炼金术师](https://agm.lat/subject/315)**</u>，又名：鋼の錬金術師、Fullmetal Alchemist、Hagane no Renkinjutsushi、弹珠小金刚
 
 ## 简介

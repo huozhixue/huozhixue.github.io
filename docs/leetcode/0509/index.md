@@ -1,6 +1,4 @@
 # 0509：斐波那契数
-
-
 > <u>**[力扣第 509 题](https://leetcode.cn/problems/fibonacci-number/)**</u>
 
 ## 题目

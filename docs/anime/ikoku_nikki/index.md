@@ -1,6 +1,4 @@
 # 异国日记
-
-
 > <u>**[异国日记](https://agm.lat/subject/493016)**</u>，又名：違国日記、他国日记、異國日記、Ikoku Nikki、Journal with Witch
 
 ## 简介
@@ -92,6 +90,5 @@
 {{< media auto="mad/ikoku_nikki" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 0543：二叉树的直径
-
-
 > <u>**[力扣第 543 题](https://leetcode.cn/problems/diameter-of-binary-tree/)**</u>
 
 ## 题目

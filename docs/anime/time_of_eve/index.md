@@ -1,6 +1,4 @@
 # 夏娃的时间
-
-
 > <u>**[夏娃的时间](https://agm.lat/subject/1760)**</u>，又名：イヴの時間、Time of Eve
 
 ## 简介

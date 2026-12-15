@@ -1,6 +1,4 @@
 # 0011：盛最多水的容器（★）
-
-
 > <u>**[力扣第 11 题](https://leetcode.cn/problems/container-with-most-water/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0422：有效的单词方块
-
-
 > <u>**[力扣第 422 题](https://leetcode.cn/problems/valid-word-square/)**</u>
 
 ## 题目

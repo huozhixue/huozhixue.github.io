@@ -1,6 +1,4 @@
 # 1458：两个子序列的最大点积（1823 分）
-
-
 > <u>**[力扣第 190 场周赛第 4 题](https://leetcode.cn/problems/max-dot-product-of-two-subsequences/)**</u>
 
 ## 题目

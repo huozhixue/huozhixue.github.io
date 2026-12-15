@@ -1,6 +1,4 @@
 # 0367：有效的完全平方数
-
-
 > <u>**[力扣第 367 题](https://leetcode.cn/problems/valid-perfect-square/)**</u>
 
 ## 题目
@@ -59,4 +57,3 @@ class Solution:
         return i * i == num
 ```
 28 ms
-

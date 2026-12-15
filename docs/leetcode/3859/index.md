@@ -1,6 +1,4 @@
 # 3859：统计包含 K 个不同整数的子数组（2302 分）
-
-
 > <u>**[力扣第 491 场周赛第 4 题](https://leetcode.cn/problems/count-subarrays-with-k-distinct-integers/)**</u>
 
 ## 题目

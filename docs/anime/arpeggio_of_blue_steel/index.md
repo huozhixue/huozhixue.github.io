@@ -1,6 +1,4 @@
 # 苍蓝钢铁的琶音
-
-
 > <u>**[苍蓝钢铁的琶音](https://agm.lat/subject/74663)**</u>，又名：蒼き鋼のアルペジオ -アルス・ノヴァ-、苍钢、蒼藍鋼鐵戰艦、苍蓝钢铁战舰、蒼き鋼のアルペジオ、Arpeggio of Blue Steel
 
 ## 简介
@@ -50,6 +48,5 @@
 | 1   |[苍蓝钢铁的琶音](https://agm.lat/subject/74663)| 2013-10-07 | 12    | [keke1](https://www.keke1.app/play/20454-4-138667.html)  |
 | 2   |[苍蓝钢铁的琶音 DC](https://agm.lat/subject/107099)| 2015-01-31 | 1     | [bilibili](https://www.bilibili.com/video/BV1Ps41197Qr/) |
 | 3   |[苍蓝钢铁的琶音 Cadenza](https://agm.lat/subject/107100)| 2015-10-03 | 1     | [keke1](https://www.keke1.app/play/118248-4-265878.html) |
-
 
 

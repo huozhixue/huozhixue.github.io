@@ -1,6 +1,4 @@
 # 0156：上下翻转二叉树（★）
-
-
 > <u>**[力扣第 156 题](https://leetcode.cn/problems/binary-tree-upside-down/)**</u>
 
 ## 题目
@@ -69,5 +67,4 @@ def upsideDownBinaryTree(self, root: Optional[TreeNode]) -> Optional[TreeNode]:
     return new
 ```
 20 ms
-
 

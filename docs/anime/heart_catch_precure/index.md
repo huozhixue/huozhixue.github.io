@@ -1,6 +1,4 @@
 # Heart Catch 光之美少女!
-
-
 > <u>**[Heart Catch 光之美少女！](https://agm.lat/subject/4124)**</u>，又名：ハートキャッチプリキュア!、光之美少女heartcatch、光之美少女：甜蜜天使、抓心Q娃、揪心霹雳Q娃！、Heart Catch Precure!
 
 ## 简介

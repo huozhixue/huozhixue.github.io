@@ -1,6 +1,4 @@
 # 0350：两个数组的交集 II
-
-
 > <u>**[力扣第 350 题](https://leetcode.cn/problems/intersection-of-two-arrays-ii/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ class Solution:
         return list((Counter(nums1)&Counter(nums2)).elements())
 ```
 46 ms
-

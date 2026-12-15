@@ -1,6 +1,4 @@
 # 0265：粉刷房子 II（★★）
-
-
 > <u>**[力扣第 265 题](https://leetcode.cn/problems/paint-house-ii/)**</u>
 
 ## 题目
@@ -70,4 +68,3 @@ class Solution:
         return min(f)
 ```
 11 ms
-

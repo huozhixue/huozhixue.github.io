@@ -1,6 +1,4 @@
 # 正气大侠
-
-
 > <u>**[正气大侠](https://agm.lat/subject/18618)**</u>，又名：ジャンケンマン、包剪槌小飞侠、Jankenman
 
 ## 简介
@@ -25,5 +23,4 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[正气大侠](https://agm.lat/subject/18618)| 1991-04-04 | 51 | [bilibili](https://www.bilibili.com/video/BV1Ms411v7Hb) |
-
 

@@ -1,6 +1,4 @@
 # 大鱼·海棠
-
-
 > <u>**[大鱼·海棠](https://agm.lat/subject/14830)**</u>，又名：Big Fish &amp; Begonia、大·海、DA HAI、大海、Big Fish &amp; Chinese Flowering Crabapple
 
 ## 简介
@@ -43,6 +41,5 @@ B&T首部动画电影巨作《大鱼 海棠》，导演用了三年形成《大�
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[大鱼·海棠](https://agm.lat/subject/14830)| 2016-07-08 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep118109)  |
-
 
 

@@ -1,6 +1,4 @@
 # 0411：最短独占单词缩写（★★★）
-
-
 > <u>**[力扣第 411 题](https://leetcode.cn/problems/minimum-unique-word-abbreviation/)**</u>
 
 ## 题目

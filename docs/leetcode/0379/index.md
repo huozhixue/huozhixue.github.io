@@ -1,6 +1,4 @@
 # 0379：电话目录管理系统
-
-
 > <u>**[力扣第 379 题](https://leetcode.cn/problems/design-phone-directory/)**</u>
 
 ## 题目

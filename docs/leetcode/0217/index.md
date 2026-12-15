@@ -1,6 +1,4 @@
 # 0217：存在重复元素
-
-
 > <u>**[力扣第 217 题](https://leetcode.cn/problems/contains-duplicate/)**</u>
 
 ## 题目
@@ -54,6 +52,5 @@ class Solution:
         return len(set(nums))<len(nums)
 ```
 69 ms
-
 
 

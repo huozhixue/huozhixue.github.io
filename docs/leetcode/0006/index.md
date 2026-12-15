@@ -1,6 +1,4 @@
 # 0006：Z 字形变换（★）
-
-
 > <u>**[力扣第 6 题](https://leetcode.cn/problems/zigzag-conversion/)**</u>
 
 ## 题目
@@ -101,5 +99,4 @@ def convert(self, s: str, numRows: int) -> str:
     return ''.join(A)
 ```
 55 ms
-
 

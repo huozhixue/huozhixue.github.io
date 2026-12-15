@@ -1,6 +1,4 @@
 # 军火女王
-
-
 > <u>**[军火女王](https://agm.lat/subject/29073)**</u>，又名：ヨルムンガンド、军贩、jormungand
 
 ## 简介
@@ -50,6 +48,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[军火女王](https://agm.lat/subject/29073)| 2012-04-10 | 12 | [bilibili](https://www.bilibili.com/video/BV1Lx411F7Ut/)  |
 | 2 |[军火女王 PERFECT ORDER](https://agm.lat/subject/42339)| 2012-10-09 | 12 | [bilibili](https://www.bilibili.com/video/BV1Hb411r7AC)  |
-
 
 

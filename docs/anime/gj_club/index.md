@@ -1,6 +1,4 @@
 # GJ部
-
-
 > <u>**[GJ部](https://agm.lat/subject/48031)**</u>
 
 ## 简介
@@ -49,6 +47,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[GJ部](https://agm.lat/subject/48031)| 2013-01-09 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep66451)  |
 | 2 |[GJ部@](https://agm.lat/subject/90772)| 2014-05-05 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss3075)  |
-
 
 

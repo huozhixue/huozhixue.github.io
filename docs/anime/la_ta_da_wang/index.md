@@ -1,6 +1,4 @@
 # 邋遢大王奇遇记
-
-
 > <u>**[邋遢大王奇遇记](https://agm.lat/subject/4242)**</u>
 
 ## 简介
@@ -21,7 +19,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[邋遢大王奇遇记](https://agm.lat/subject/4242)| 1987-01-01 | 13 | [bilibili](https://www.bilibili.com/video/BV1ih4y1C7Yd) |
-
 
 
 

@@ -1,6 +1,4 @@
 # 0083：删除排序链表中的重复元素
-
-
 > <u>**[力扣第 83 题](https://leetcode.cn/problems/remove-duplicates-from-sorted-list/)**</u>
 
 ## 题目

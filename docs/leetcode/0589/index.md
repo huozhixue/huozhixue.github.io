@@ -1,6 +1,4 @@
 # 0589：N 叉树的前序遍历
-
-
 > <u>**[力扣第 589 题](https://leetcode.cn/problems/n-ary-tree-preorder-traversal/)**</u>
 
 ## 题目
@@ -66,4 +64,3 @@ class Solution:
         return res
 ```
 49 ms
-

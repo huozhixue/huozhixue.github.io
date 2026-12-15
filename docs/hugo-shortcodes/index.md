@@ -1,6 +1,4 @@
 # 博客 - Shortcodes
-
-
 **LoveIt** 主题在 Hugo 内置的 shortcode 的基础上提供多个扩展的 shortcode.
 
 <!--more-->
@@ -412,5 +410,4 @@ https://www.bilibili.com/video/BV1Zt411f7ga?p=9
 呈现的输出效果如下:
 
 {{< bilibili id=BV17W411y74a p=55 >}}
-
 

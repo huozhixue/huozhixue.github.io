@@ -1,6 +1,4 @@
 # 少女终末旅行
-
-
 > <u>**[少女终末旅行](https://agm.lat/subject/218707)**</u>，又名：少女終末旅行、Shoujo Shuumatsu Ryokou、Girls' Last Tour
 
 ## 简介
@@ -58,6 +56,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[少女终末旅行](https://agm.lat/subject/218707)| 2017-10-06 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep115184)  |
-
 
 

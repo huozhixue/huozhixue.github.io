@@ -1,6 +1,4 @@
 # 0111：二叉树的最小深度
-
-
 > <u>**[力扣第 111 题](https://leetcode.cn/problems/minimum-depth-of-binary-tree/)**</u>
 
 ## 题目
@@ -60,4 +58,3 @@ class Solution:
         return res
 ```
 233 ms
-

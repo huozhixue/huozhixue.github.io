@@ -1,6 +1,4 @@
 # 真实之泪
-
-
 > <u>**[真实之泪](https://agm.lat/subject/309)**</u>，又名：true tears
 
 ## 简介

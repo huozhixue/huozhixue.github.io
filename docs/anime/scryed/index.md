@@ -1,6 +1,4 @@
 # 分身战士
-
-
 > <u>**[分身战士](https://agm.lat/subject/10276)**</u>，又名：スクライド、超能奇兵、Scryed、s-CRY-ed、سكرايد、s.CRY.ed
 
 ## 简介
@@ -51,6 +49,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[分身战士](https://agm.lat/subject/10276)| 2001-07-04 | 26 | [bilibili](https://www.bilibili.com/bangumi/play/ss2105)  |
-
 
 

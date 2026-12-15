@@ -1,6 +1,4 @@
 # 0020：有效的括号
-
-
 > <u>**[力扣第 20 题](https://leetcode.cn/problems/valid-parentheses/)**</u>
 
 ## 题目

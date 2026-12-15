@@ -1,6 +1,4 @@
 # 0556：下一个更大元素 III（★）
-
-
 > <u>**[力扣第 556 题](https://leetcode.cn/problems/next-greater-element-iii/)**</u>
 
 ## 题目

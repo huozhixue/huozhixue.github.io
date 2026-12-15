@@ -1,6 +1,4 @@
 # 0089：格雷编码（★）
-
-
 > <u>**[力扣第 89 题](https://leetcode.cn/problems/gray-code/)**</u>
 
 ## 题目

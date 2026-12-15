@@ -1,6 +1,4 @@
 # 0530：二叉搜索树的最小绝对差
-
-
 > <u>**[力扣第 530 题](https://leetcode.cn/problems/minimum-absolute-difference-in-bst/)**</u>
 
 ## 题目

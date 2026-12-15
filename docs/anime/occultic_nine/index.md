@@ -1,6 +1,4 @@
 # 超自然9人组
-
-
 > <u>**[超自然9人组](https://agm.lat/subject/203861)**</u>，又名：Occultic;Nine -オカルティック・ナイン-、超自然九人组
 
 ## 简介
@@ -73,6 +71,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[超自然9人组](https://agm.lat/subject/203861)| 2016-10-08 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep97002)  |
-
 
 

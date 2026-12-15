@@ -1,6 +1,4 @@
 # 1383：最大的团队表现值（2091 分）
-
-
 > <u>**[力扣第 180 场周赛第 4 题](https://leetcode.cn/problems/maximum-performance-of-a-team/)**</u>
 
 ## 题目
@@ -81,4 +79,3 @@ class Solution:
         return res%mod
 ```
 87 ms
-

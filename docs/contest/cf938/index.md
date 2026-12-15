@@ -1,6 +1,4 @@
 # Educational Codeforces Round 38 (Rated for Div. 2)
-
-
 > <u>**[Educational Codeforces Round 38 (Rated for Div. 2)](https://codeforces.com/contest/938)**</u>
 
 ## F. Erasing Substrings
@@ -40,4 +38,3 @@ for i in range(n-N+1):
 print(''.join(chr(a+ord('a')) for a in res))
 ```
 750 ms
-

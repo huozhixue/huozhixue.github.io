@@ -1,6 +1,4 @@
 # 高智能方程式
-
-
 > <u>**[高智能方程式](https://agm.lat/subject/1954)**</u>，又名：新世紀GPXサイバーフォーミュラ、閃電霹靂車、新世纪GPX
 
 ## 简介
@@ -49,5 +47,4 @@
 | 3 |[高智能方程式：ZERO](https://agm.lat/subject/1956)| 1994-04-01 | 8 | [bilibili](https://www.bilibili.com/bangumi/play/ss3809) |
 | 4 |[高智能方程式：SAGA](https://agm.lat/subject/1957)| 1996-08-01 | 8 | [bilibili](https://www.bilibili.com/bangumi/play/ss3810) |
 | 5 |[高智能方程式：SIN](https://agm.lat/subject/1958)| 1998-12-21 | 5 | [bilibili](https://www.bilibili.com/bangumi/play/ss3811) |
-
 

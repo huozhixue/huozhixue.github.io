@@ -1,6 +1,4 @@
 # 0238：除自身以外数组的乘积（★）
-
-
 > <u>**[力扣第 238 题](https://leetcode.cn/problems/product-of-array-except-self/)**</u>
 
 ## 题目

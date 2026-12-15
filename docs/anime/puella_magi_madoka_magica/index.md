@@ -1,6 +1,4 @@
 # 魔法少女小圆
-
-
 > <u>**[魔法少女小圆](https://agm.lat/subject/9717)**</u>，又名：魔法少女まどか☆マギカ、Mahou Shoujo Madoka Magica、Puella Magi Madoka Magica、魔法少女MADOKA☆MAGICA、魔法少女圆香、魔法少女小圆☆魔力、Puella Magi Madoka Magica
 
 ## 简介

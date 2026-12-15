@@ -1,6 +1,4 @@
 # 3632：子数组异或至少为 K 的数目（★★）
-
-
 > <u>**[力扣第 3632 题](https://leetcode.cn/problems/subarrays-with-xor-at-least-k/)**</u>
 
 ## 题目
@@ -123,4 +121,3 @@ class Solution:
         return res
 ```
 5253 ms
-

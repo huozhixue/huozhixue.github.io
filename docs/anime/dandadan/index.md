@@ -1,6 +1,4 @@
 # 胆大党
-
-
 > <u>**[胆大党](https://agm.lat/subject/467461)**</u>，又名：ダンダダン、当哒当、超自然武装当哒当、DAN DA DAN、dandadan
 
 ## 简介
@@ -93,6 +91,5 @@
 {{< media auto="mad/dandadan" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 1130：叶值的最小代价生成树（1919 分）
-
-
 > <u>**[力扣第 146 场周赛第 3 题](https://leetcode.cn/problems/minimum-cost-tree-from-leaf-values/)**</u>
 
 ## 题目
@@ -99,4 +97,3 @@ def mctFromLeafValues(self, arr: List[int]) -> int:
 ```
 
 48 ms
-

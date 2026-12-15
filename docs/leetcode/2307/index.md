@@ -1,6 +1,4 @@
 # 2307：检查方程中的矛盾之处（★★）
-
-
 > <u>**[力扣第 2307 题](https://leetcode.cn/problems/check-for-contradictions-in-equations/)**</u>
 
 ## 题目

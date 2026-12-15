@@ -1,6 +1,4 @@
 # 0039：组合总和（★）
-
-
 > <u>**[力扣第 39 题](https://leetcode.cn/problems/combination-sum/)**</u>
 
 ## 题目

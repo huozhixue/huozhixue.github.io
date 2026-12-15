@@ -1,6 +1,4 @@
 # 0339：嵌套列表权重和（★）
-
-
 > <u>**[力扣第 339 题](https://leetcode.cn/problems/nested-list-weight-sum/)**</u>
 
 ## 题目
@@ -62,6 +60,5 @@ def depthSum(self, nestedList: List[NestedInteger]) -> int:
     return sum(dfs(nest, 1) for nest in nestedList)
 ```
 48 ms
-
 
 

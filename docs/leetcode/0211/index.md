@@ -1,6 +1,4 @@
 # 0211：添加与搜索单词 - 数据结构设计（★）
-
-
 > <u>**[力扣第 211 题](https://leetcode.cn/problems/design-add-and-search-words-data-structure/)**</u>
 
 ## 题目
@@ -89,4 +87,3 @@ class WordDictionary:
         return dfs(self.trie,0)
 ```
 1207 ms
-

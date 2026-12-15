@@ -1,6 +1,4 @@
 # 0730：统计不同回文子序列（★★）
-
-
 > <u>**[力扣第 730 题](https://leetcode.cn/problems/count-different-palindromic-subsequences/)**</u>
 
 ## 题目
@@ -131,4 +129,3 @@ class Solution:
         return g[0][-1]
 ```
 570 ms
-

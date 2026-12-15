@@ -1,6 +1,4 @@
 # 0255：验证前序遍历序列二叉搜索树（★）
-
-
 > <u>**[力扣第 255 题](https://leetcode.cn/problems/verify-preorder-sequence-in-binary-search-tree/)**</u>
 
 ## 题目

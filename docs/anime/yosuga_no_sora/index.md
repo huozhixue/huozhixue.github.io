@@ -1,6 +1,4 @@
 # 缘之空
-
-
 > <u>**[缘之空](https://agm.lat/subject/7157)**</u>，又名：ヨスガノソラ、Yosuga no Sora、In Solitude Where We Are Least Alone、緣之空
 
 ## 简介
@@ -71,4 +69,3 @@
 {{< media "https://music.163.com/#/album?id=45858"
 "动画《缘之空》原声带"
 "music" >}}
-

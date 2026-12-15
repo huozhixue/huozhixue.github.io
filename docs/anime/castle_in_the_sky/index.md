@@ -1,6 +1,4 @@
 # 天空之城
-
-
 > <u>**[天空之城](https://agm.lat/subject/298)**</u>，又名：天空の城ラピュタ、天空之城拉普他、空中城堡“拉普他”、Tenkû no shiro Rapyuta、Laputa: Castle in the Sky、空中城堡拉普他
 
 ## 简介

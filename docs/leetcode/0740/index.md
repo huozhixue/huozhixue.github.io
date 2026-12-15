@@ -1,6 +1,4 @@
 # 0740：删除并获得点数（★）
-
-
 > <u>**[力扣第 740 题](https://leetcode.cn/problems/delete-and-earn/)**</u>
 
 ## 题目
@@ -81,4 +79,3 @@ class Solution:
         return b
 ```
 46 ms
-

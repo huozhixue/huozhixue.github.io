@@ -1,6 +1,4 @@
 # 2732：找到矩阵中的好子集（2239 分）
-
-
 > <u>**[力扣第 106 场双周赛第 4 题](https://leetcode.cn/problems/find-a-good-subset-of-the-matrix/)**</u>
 
 ## 题目
@@ -90,4 +88,3 @@ class Solution:
         return []
 ```
 109 ms
-

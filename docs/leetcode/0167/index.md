@@ -1,6 +1,4 @@
 # 0167：两数之和 II - 输入有序数组（★）
-
-
 > <u>**[力扣第 167 题](https://leetcode.cn/problems/two-sum-ii-input-array-is-sorted/)**</u>
 
 ## 题目
@@ -80,4 +78,3 @@ class Solution:
                 j -= 1
 ```
 43 ms
-

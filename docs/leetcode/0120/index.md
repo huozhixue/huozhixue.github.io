@@ -1,6 +1,4 @@
 # 0120：三角形最小路径和（★）
-
-
 > <u>**[力扣第 120 题](https://leetcode.cn/problems/triangle/)**</u>
 
 ## 题目
@@ -69,4 +67,3 @@ class Solution:
         return triangle[0][0]
 ```
 40 ms
-

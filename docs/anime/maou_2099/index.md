@@ -1,6 +1,4 @@
 # 魔王2099
-
-
 > <u>**[魔王2099](https://agm.lat/subject/425991)**</u>，又名：Maou 2099、Demon Lord 2099
 
 ## 简介
@@ -77,6 +75,5 @@
 {{< media auto="mad/maou_2099" >}}
 
 -->
-
 
 

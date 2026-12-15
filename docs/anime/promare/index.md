@@ -1,6 +1,4 @@
 # Promare
-
-
 > <u>**[普罗米亚](https://agm.lat/subject/218713)**</u>，又名：プロメア、普羅米亞、烈焰救火隊、Promare
 
 ## 简介

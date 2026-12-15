@@ -1,6 +1,4 @@
 # GOSICK
-
-
 > <u>**[GOSICK](https://agm.lat/subject/9781)**</u>，又名：GOSICK -ゴシック-、GOSICK -ゴシック-、哥特萝莉侦探事件薄、哥特萝莉霍去病
 
 ## 简介

@@ -1,6 +1,4 @@
 # 天才麻将少女
-
-
 > <u>**[天才麻将少女](https://agm.lat/subject/1444)**</u>，又名：咲-Saki-、天麻
 
 ## 简介
@@ -70,4 +68,3 @@
 ## MAD
 
 {{< media  auto="mad/saki" >}}
-

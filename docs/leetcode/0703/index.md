@@ -1,6 +1,4 @@
 # 0703：数据流中的第 K 大元素
-
-
 > <u>**[力扣第 703 题](https://leetcode.cn/problems/kth-largest-element-in-a-stream/)**</u>
 
 ## 题目
@@ -76,4 +74,3 @@ class KthLargest:
 ```
 
 72 ms
-

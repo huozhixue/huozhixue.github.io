@@ -1,6 +1,4 @@
 # 无职转生 ～在异世界认真地活下去～
-
-
 > <u>**[无职转生～到了异世界就拿出真本事～](https://agm.lat/subject/277554)**</u>，又名：無職転生 ～異世界行ったら本気だす～、无职转生 ～在异世界认真地活下去～、Jobless Reincarnation ~I Will Seriously Try If I Go to Another World~、Mushoku Tensei ~Isekai Ittara Honki Dasu~
 
 ## 简介
@@ -69,4 +67,3 @@
 | :-- | :------------------------------------------------------ | :--------- | :---- | :---------------------------------------------------------- |
 | 1   | [无职转生～到了异世界就拿出真本事～](https://agm.lat/subject/277554)      | 2021-01-10 | 24    | [kkys01](https://www.kkys01.com/play/28275-32-401642.html)  |
 | 2   | [无职转生 第二季 ～到了异世界就拿出真本事～](https://agm.lat/subject/373247) | 2023-07-02 | 24    | [kkys01](https://www.kkys01.com/play/173876-32-336476.html) |
-

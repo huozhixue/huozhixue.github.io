@@ -1,6 +1,4 @@
 # 0033：搜索旋转排序数组（★）
-
-
 > <u>**[力扣第 33 题](https://leetcode.cn/problems/search-in-rotated-sorted-array/)**</u>
 
 ## 题目

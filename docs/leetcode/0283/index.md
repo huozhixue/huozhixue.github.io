@@ -1,6 +1,4 @@
 # 0283：移动零
-
-
 > <u>**[力扣第 283 题](https://leetcode.cn/problems/move-zeroes/)**</u>
 
 ## 题目

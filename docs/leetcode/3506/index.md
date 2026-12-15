@@ -1,6 +1,4 @@
 # 3506：查找消除细菌菌株所需时间（★★）
-
-
 > <u>**[力扣第 3506 题](https://leetcode.cn/problems/find-time-required-to-eliminate-bacterial-strains/)**</u>
 
 ## 题目
@@ -92,4 +90,3 @@ class Solution:
         return pq[0]
 ```
 111 ms
-

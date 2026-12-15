@@ -1,6 +1,4 @@
 # 心灵链环
-
-
 > <u>**[心灵链环](https://agm.lat/subject/37154)**</u>，又名：ココロコネクト、Kokoro Connect、恋爱随意链接、心与心的连结、心连‧情结
 
 ## 简介
@@ -58,6 +56,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[心灵链环](https://agm.lat/subject/37154)| 2012-07-07 | 17 | [bilibili](https://www.bilibili.com/bangumi/play/ep12905)  |
-
 
 

@@ -1,6 +1,4 @@
 # 0318：最大单词长度乘积（★）
-
-
 > <u>**[力扣第 318 题](https://leetcode.cn/problems/maximum-product-of-word-lengths/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0349：两个数组的交集
-
-
 > <u>**[力扣第 349 题](https://leetcode.cn/problems/intersection-of-two-arrays/)**</u>
 
 ## 题目
@@ -57,4 +55,3 @@ class Solution:
         return list(set(nums1)&set(nums2))
 ```
 46 ms
-

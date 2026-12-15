@@ -1,6 +1,4 @@
 # 我家也有外星人
-
-
 > <u>**[我家也有外星人](https://agm.lat/subject/3795)**</u>，又名：NieA_7、NieA7、ニア アンダーセブン、NieA Under 7
 
 ## 简介
@@ -42,6 +40,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[我家也有外星人](https://agm.lat/subject/3795)| 2000-04-26 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep46919)  |
-
 
 

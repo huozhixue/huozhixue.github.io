@@ -1,6 +1,4 @@
 # 牛客周赛 Round 102
-
-
 > <u>**[牛客周赛 Round 102](https://ac.nowcoder.com/acm/contest/114111)**</u>
 
 ## G. 小红的双排列查询
@@ -69,5 +67,4 @@ for a in res:
 
 ```
 1269 ms
-
 

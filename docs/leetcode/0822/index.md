@@ -1,6 +1,4 @@
 # 0822：翻转卡片游戏（1594 分）
-
-
 > <u>**[力扣第 822 题](https://leetcode.cn/problems/card-flipping-game/)**</u>
 
 ## 题目
@@ -69,4 +67,3 @@ def flipgame(self, fronts: List[int], backs: List[int]) -> int:
 ```
 
 时间复杂度 O(N)，120 ms
-

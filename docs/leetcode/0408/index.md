@@ -1,6 +1,4 @@
 # 0408：有效单词缩写
-
-
 > <u>**[力扣第 408 题](https://leetcode.cn/problems/valid-word-abbreviation/)**</u>
 
 ## 题目

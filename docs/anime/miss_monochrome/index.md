@@ -1,6 +1,4 @@
 # 黑白小姐
-
-
 > <u>**[黑白小姐](https://agm.lat/subject/80778)**</u>，又名：ミス・モノクローム -The Animation-、单色小姐、Miss Monochrome、ミス・モノクローム
 
 ## 简介

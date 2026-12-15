@@ -1,6 +1,4 @@
 # 只有神知道的世界
-
-
 > <u>**[只有神知道的世界](https://agm.lat/subject/5976)**</u>，又名：神のみぞ知るセカイ、機神追女攻略、神之境界
 
 ## 简介
@@ -56,5 +54,4 @@
 ## MAD
 
 {{< media  auto="mad/kami_no_mizu_shiru_sekai" >}}
-
 

@@ -1,6 +1,4 @@
 # 0451：根据字符出现频率排序（★）
-
-
 > <u>**[力扣第 451 题](https://leetcode.cn/problems/sort-characters-by-frequency/)**</u>
 
 ## 题目
@@ -71,5 +69,4 @@ class Solution:
         return ''.join(c*w for c, w in Counter(s).most_common())
 ```
 48 ms
-
 

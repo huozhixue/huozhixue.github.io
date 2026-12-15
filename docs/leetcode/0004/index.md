@@ -1,6 +1,4 @@
 # 0004：寻找两个正序数组的中位数（★★）
-
-
 > <u>**[力扣第 4 题](https://leetcode.cn/problems/median-of-two-sorted-arrays/)**</u>
 
 ## 题目
@@ -82,4 +80,3 @@ class Solution:
         return b if (m+n)%2 else (a+b)/2
 ```
 时间 $O(log \ min(M,N))$，0 ms
-

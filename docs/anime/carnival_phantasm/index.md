@@ -1,6 +1,4 @@
 # 幻想嘉年华
-
-
 > <u>**[幻想嘉年华](https://agm.lat/subject/18882)**</u>，又名：カーニバル・ファンタズム、TAKE MOON、Carnival Phantasm
 
 ## 简介
@@ -49,6 +47,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[幻想嘉年华](https://agm.lat/subject/18882)| 2011-08-14 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep32336)  |
-
 
 

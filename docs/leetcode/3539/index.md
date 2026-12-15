@@ -1,6 +1,4 @@
 # 3539：魔法序列的数组乘积之和（2693 分）
-
-
 > <u>**[力扣第 448 场周赛第 4 题](https://leetcode.cn/problems/find-sum-of-array-product-of-magical-sequences/)**</u>
 
 ## 题目

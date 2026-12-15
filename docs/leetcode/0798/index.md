@@ -1,6 +1,4 @@
 # 0798：得分最高的最小轮调（2129 分）
-
-
 > <u>**[力扣第 798 题](https://leetcode.cn/problems/smallest-rotation-with-highest-score/)**</u>
 
 ## 题目

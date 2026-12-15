@@ -1,6 +1,4 @@
 # 0465：最优账单平衡（★★）
-
-
 > <u>**[力扣第 465 题](https://leetcode.cn/problems/optimal-account-balancing/)**</u>
 
 ## 题目

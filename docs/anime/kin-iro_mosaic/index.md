@@ -1,6 +1,4 @@
 # 黄金拼图
-
-
 > <u>**[黄金拼图](https://agm.lat/subject/57978)**</u>，又名：きんいろモザイク、Kin`iro Mosaic、Kiniro Mosaic、きんモザ、黄金嵌片、金色的马赛克、Kin-iro Mosaic
 
 ## 简介
@@ -56,6 +54,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[黄金拼图](https://agm.lat/subject/57978)| 2013-07-06 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep247657)  |
-
 
 

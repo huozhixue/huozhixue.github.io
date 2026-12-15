@@ -1,6 +1,4 @@
 # 1340：跳跃游戏 V（1866 分）
-
-
 > <u>**[力扣第 174 场周赛第 4 题](https://leetcode.cn/problems/jump-game-v/)**</u>
 
 ## 题目

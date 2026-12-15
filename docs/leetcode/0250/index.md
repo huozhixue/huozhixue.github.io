@@ -1,6 +1,4 @@
 # 0250：统计同值子树（★）
-
-
 > <u>**[力扣第 250 题](https://leetcode.cn/problems/count-univalue-subtrees/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0186：反转字符串中的单词 II（★）
-
-
 > <u>**[力扣第 186 题](https://leetcode.cn/problems/reverse-words-in-a-string-ii/)**</u>
 
 ## 题目
@@ -55,6 +53,5 @@ def reverseWords(self, s: List[str]) -> None:
     s[:] = list(' '.join(''.join(s).split()[::-1]))
 ```
 44 ms
-
 
 

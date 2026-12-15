@@ -1,6 +1,4 @@
 # 梦日记
-
-
 > <u>**[梦日记](https://agm.lat/subject/3623)**</u>，又名：ゆめにっき、Yume Nikki、夢日記
 
 ## 简介

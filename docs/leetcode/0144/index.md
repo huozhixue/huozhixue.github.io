@@ -1,6 +1,4 @@
 # 0144：二叉树的前序遍历
-
-
 > <u>**[力扣第 144 题](https://leetcode.cn/problems/binary-tree-preorder-traversal/)**</u>
 
 ## 题目
@@ -83,4 +81,3 @@ class Solution:
         return res
 ```
 45 ms
-

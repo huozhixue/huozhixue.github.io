@@ -1,6 +1,4 @@
 # 异国迷宫的十字路口
-
-
 > <u>**[异国迷宫的十字路口](https://agm.lat/subject/10261)**</u>，又名：異国迷路のクロワーゼ The Animation、异国迷宫的十字街口、异国迷路的十字街口、Ikoku Meiro no Kurowāze、La croisée dans un labyrinthe étranger
 
 ## 简介

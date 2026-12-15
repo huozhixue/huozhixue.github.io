@@ -1,6 +1,4 @@
 # 0342：4的幂
-
-
 > <u>**[力扣第 342 题](https://leetcode.cn/problems/power-of-four/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ class Solution:
         return n>0 and n&(n-1)==0 and (n.bit_length()-1)%2==0
 ```
 45 ms
-

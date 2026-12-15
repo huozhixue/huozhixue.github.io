@@ -1,6 +1,4 @@
 # 封神榜传奇
-
-
 > <u>**[封神榜传奇](https://agm.lat/subject/28956)**</u>
 
 ## 简介
@@ -29,6 +27,5 @@
 {{< media auto="mad/feng_shen_bang" >}}
 
 -->
-
 
 

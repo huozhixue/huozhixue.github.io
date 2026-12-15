@@ -1,6 +1,4 @@
 # 1705：吃苹果的最大数目（1929 分）
-
-
 > <u>**[力扣第 221 场周赛第 2 题](https://leetcode.cn/problems/maximum-number-of-eaten-apples/)**</u>
 
 ## 题目
@@ -77,5 +75,4 @@ def eatenApples(self, apples: List[int], days: List[int]) -> int:
 ```
 
 340 ms
-
 

@@ -1,6 +1,4 @@
 # 0776：拆分二叉搜索树（★★）
-
-
 > <u>**[力扣第 776 题](https://leetcode.cn/problems/split-bst/)**</u>
 
 ## 题目

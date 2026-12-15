@@ -1,6 +1,4 @@
 # 1996：游戏中弱角色的数量（1860 分）
-
-
 > <u>**[力扣第 257 场周赛第 2 题](https://leetcode.cn/problems/the-number-of-weak-characters-in-the-game/)**</u>
 
 ## 题目
@@ -73,4 +71,3 @@ def numberOfWeakCharacters(self, properties: List[List[int]]) -> int:
     return res
 ```
 时间复杂度 O(N*logN)，600 ms
-

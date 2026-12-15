@@ -1,6 +1,4 @@
 # 0520：检测大写字母
-
-
 > <u>**[力扣第 520 题](https://leetcode.cn/problems/detect-capital/)**</u>
 
 ## 题目
@@ -59,4 +57,3 @@ class Solution:
         return word.isupper() or word.islower() or word.istitle()
 ```
 26 ms
-

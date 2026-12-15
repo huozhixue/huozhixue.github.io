@@ -1,6 +1,4 @@
 # 3533：判断连接可整除性（2257 分）
-
-
 > <u>**[力扣第 447 场周赛第 3 题](https://leetcode.cn/problems/concatenated-divisibility/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0352：将数据流变为多个不相交区间（★★）
-
-
 > <u>**[力扣第 352 题](https://leetcode.cn/problems/data-stream-as-disjoint-intervals/)**</u>
 
 ## 题目
@@ -93,4 +91,3 @@ class SummaryRanges:
         return list(self.sl)
 ```
 43 ms
-

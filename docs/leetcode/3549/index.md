@@ -1,6 +1,4 @@
 # 3549：两个多项式相乘（★★）
-
-
 > <u>**[力扣第 3549 题](https://leetcode.cn/problems/multiply-two-polynomials/)**</u>
 
 ## 题目

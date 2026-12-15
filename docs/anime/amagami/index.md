@@ -1,6 +1,4 @@
 # 圣诞之吻SS
-
-
 > <u>**[圣诞之吻SS](https://agm.lat/subject/5656)**</u>，又名：アマガミSS、Amagami SS、甜蜜吻痕SS
 
 ## 简介

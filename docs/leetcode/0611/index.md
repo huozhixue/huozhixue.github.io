@@ -1,6 +1,4 @@
 # 0611：有效三角形的个数（★）
-
-
 > <u>**[力扣第 611 题](https://leetcode.cn/problems/valid-triangle-number/)**</u>
 
 ## 题目

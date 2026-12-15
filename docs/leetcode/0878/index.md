@@ -1,6 +1,4 @@
 # 0878：第 N 个神奇数字（1896 分）
-
-
 > <u>**[力扣第 95 场周赛第 3 题](https://leetcode.cn/problems/nth-magical-number/)**</u>
 
 ## 题目

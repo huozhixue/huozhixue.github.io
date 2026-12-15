@@ -1,6 +1,4 @@
 # 0513：找树左下角的值（★）
-
-
 > <u>**[力扣第 513 题](https://leetcode.cn/problems/find-bottom-left-tree-value/)**</u>
 
 ## 题目
@@ -57,4 +55,3 @@ class Solution:
         return res
 ```
 42 ms
-

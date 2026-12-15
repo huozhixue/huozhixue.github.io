@@ -1,6 +1,4 @@
 # 0399：除法求值（★）
-
-
 > <u>**[力扣第 399 题](https://leetcode.cn/problems/evaluate-division/)**</u>
 
 ## 题目
@@ -132,5 +130,4 @@ class Solution:
                 res.append(g[c]/g[d])
         return res
 ```
-
 

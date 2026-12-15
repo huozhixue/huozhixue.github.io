@@ -1,6 +1,4 @@
 # 1216：验证回文字符串 III（★）
-
-
 > <u>**[力扣第 10 场双周赛第 4 题](https://leetcode.cn/problems/valid-palindrome-iii/)**</u>
 
 ## 题目

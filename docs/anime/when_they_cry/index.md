@@ -1,6 +1,4 @@
 # 寒蝉鸣泣之时
-
-
 > <u>**[寒蝉鸣泣之时](https://agm.lat/subject/289)**</u>，又名：ひぐらしのなく頃に、秋蝉鸣泣之时、higurashi no naku koro ni、When They Cry
 
 ## 简介
@@ -75,4 +73,3 @@
 
 {{< media  "BV1vs411D7YR" 
 "寒蝉鸣泣之时 寒蝉之声奏响诗篇 with you 绊" >}}
-

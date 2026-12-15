@@ -1,6 +1,4 @@
 # 红线
-
-
 > <u>**[红线](https://agm.lat/subject/8726)**</u>，又名：REDLINE、超时空甩尾(台)
 
 ## 简介

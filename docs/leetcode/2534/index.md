@@ -1,6 +1,4 @@
 # 2534：通过门的时间（★★）
-
-
 > <u>**[力扣第 2534 题](https://leetcode.cn/problems/time-taken-to-cross-the-door/)**</u>
 
 ## 题目

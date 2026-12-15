@@ -1,6 +1,4 @@
 # 忍者神龟
-
-
 > <u>**[忍者神龟](https://agm.lat/subject/9570)**</u>，又名：Teenage Mutant Ninja Turtles、Teenage Mutant Hero Turtles、TMNT
 
 ## 简介
@@ -30,7 +28,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[忍者神龟](https://agm.lat/subject/9570)| 1987-12-14 | 193 | [bilibili](https://www.bilibili.com/video/BV1Ts411273Q)  |
-
 
 
 

@@ -1,6 +1,4 @@
 # 0280：摆动排序（★）
-
-
 > <u>**[力扣第 280 题](https://leetcode.cn/problems/wiggle-sort/)**</u>
 
 ## 题目
@@ -57,6 +55,5 @@ def wiggleSort(self, nums: List[int]) -> None:
     nums[::2], nums[1::2] = nums[:(n+1)//2], nums[(n+1)//2:]
 ```
 36 ms
-
 
 

@@ -1,6 +1,4 @@
 # 0208：实现 Trie (前缀树)（★）
-
-
 > <u>**[力扣第 208 题](https://leetcode.cn/problems/implement-trie-prefix-tree/)**</u>
 
 ## 题目

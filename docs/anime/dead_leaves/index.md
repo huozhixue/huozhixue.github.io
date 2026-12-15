@@ -1,6 +1,4 @@
 # 落叶
-
-
 > <u>**[落叶](https://agm.lat/subject/8461)**</u>，又名：DEAD LEAVES、デッド・リーブス
 
 ## 简介
@@ -33,6 +31,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[落叶](https://agm.lat/subject/8461)| 2004-01-16 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss1927)  |
-
 
 

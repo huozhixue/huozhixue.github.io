@@ -1,6 +1,4 @@
 # 0741：摘樱桃（★★）
-
-
 > <u>**[力扣第 741 题](https://leetcode.cn/problems/cherry-pickup/)**</u>
 
 ## 题目
@@ -86,4 +84,3 @@ class Solution:
         return max(f.values(),default=0)
 ```
 605 ms
-

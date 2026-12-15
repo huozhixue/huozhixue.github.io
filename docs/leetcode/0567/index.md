@@ -1,6 +1,4 @@
 # 0567：字符串的排列（★）
-
-
 > <u>**[力扣第 567 题](https://leetcode.cn/problems/permutation-in-string/)**</u>
 
 ## 题目
@@ -69,4 +67,3 @@ class Solution:
 ```
 
 55 ms
-

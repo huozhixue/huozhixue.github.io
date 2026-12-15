@@ -1,6 +1,4 @@
 # 金牌得主
-
-
 > <u>**[金牌得主](https://agm.lat/subject/430699)**</u>，又名：メダリスト、舞冰的祈愿、Medalist
 
 ## 简介
@@ -64,6 +62,5 @@
 {{< media auto="mad/medalist" >}}
 
 -->
-
 
 

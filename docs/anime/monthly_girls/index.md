@@ -1,6 +1,4 @@
 # 月刊少女野崎君
-
-
 > <u>**[月刊少女野崎君](https://agm.lat/subject/100449)**</u>，又名：月刊少女野崎くん、Gekkan Shoujo Nozaki-kun、Monthly Girls` Nozaki-kun
 
 ## 简介

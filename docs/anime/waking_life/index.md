@@ -1,6 +1,4 @@
 # 半梦半醒的人生
-
-
 > <u>**[半梦半醒的人生](https://agm.lat/subject/53963)**</u>，又名：Waking Life、梦醒人生、浪族色彩
 
 ## 简介
@@ -18,6 +16,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[半梦半醒的人生](https://agm.lat/subject/53963)| 2001-01-01 | 1 | [bilibili](https://www.bilibili.com/video/BV13W4y1v7Jm)  |
-
 
 

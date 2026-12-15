@@ -1,6 +1,4 @@
 # 0145：二叉树的后序遍历
-
-
 > <u>**[力扣第 145 题](https://leetcode.cn/problems/binary-tree-postorder-traversal/)**</u>
 
 ## 题目
@@ -70,4 +68,3 @@ class Solution:
         return res
 ```
 37 ms
-

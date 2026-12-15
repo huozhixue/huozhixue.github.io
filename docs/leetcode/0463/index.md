@@ -1,6 +1,4 @@
 # 0463：岛屿的周长
-
-
 > <u>**[力扣第 463 题](https://leetcode.cn/problems/island-perimeter/)**</u>
 
 ## 题目
@@ -75,5 +73,4 @@ class Solution:
         return res
 ```
 77 ms
-
 

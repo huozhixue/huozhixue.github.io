@@ -1,6 +1,4 @@
 # 0526：优美的排列（★）
-
-
 > <u>**[力扣第 526 题](https://leetcode.cn/problems/beautiful-arrangement/)**</u>
 
 ## 题目
@@ -70,4 +68,3 @@ class Solution:
         return f[-1]
 ```
 109 ms
-

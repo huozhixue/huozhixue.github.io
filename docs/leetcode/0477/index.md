@@ -1,6 +1,4 @@
 # 0477：汉明距离总和（★）
-
-
 > <u>**[力扣第 477 题](https://leetcode.cn/problems/total-hamming-distance/)**</u>
 
 ## 题目

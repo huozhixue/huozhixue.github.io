@@ -1,6 +1,4 @@
 # FLCL
-
-
 > <u>**[FLCL](https://agm.lat/subject/822)**</u>，又名：フリクリ、フリクリ、特别的她、求恋期、Fooly Cooly、First Love Cyber Love
 
 ## 简介

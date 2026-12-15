@@ -1,6 +1,4 @@
 # AtCoder Beginner Contest 415
-
-
 > <u>**[Japan Registry Services (JPRS) Programming Contest 2025#2 (AtCoder Beginner Contest 415)](https://atcoder.jp/contests/abc415)**</u>
 
 
@@ -45,5 +43,4 @@ for i in range(1,n+1):
 print(res+f[-1])
 ```
 132 ms
-
 

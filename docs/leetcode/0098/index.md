@@ -1,6 +1,4 @@
 # 0098：验证二叉搜索树（★）
-
-
 > <u>**[力扣第 98 题](https://leetcode.cn/problems/validate-binary-search-tree/)**</u>
 
 ## 题目
@@ -63,5 +61,4 @@ class Solution:
         return dfs(root,-inf,inf)
 ```
 49 ms
-
 

@@ -1,6 +1,4 @@
 # 0327：区间和的个数（★★）
-
-
 > <u>**[力扣第 327 题](https://leetcode.cn/problems/count-of-range-sum/)**</u>
 
 ## 题目

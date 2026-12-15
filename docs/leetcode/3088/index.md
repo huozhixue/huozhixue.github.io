@@ -1,6 +1,4 @@
 # 3088：使字符串反回文（★★）
-
-
 > <u>**[力扣第 3088 题](https://leetcode.cn/problems/make-string-anti-palindrome/)**</u>
 
 ## 题目

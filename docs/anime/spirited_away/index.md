@@ -1,6 +1,4 @@
 # 千与千寻
-
-
 > <u>**[千与千寻](https://agm.lat/subject/311)**</u>，又名：千と千尋の神隠し、千与千寻的神隐、神隱少女、Spirited Away、Sen to Chihiro no Kamikakushi
 
 ## 简介
@@ -64,4 +62,3 @@
 {{< media "https://music.163.com/#/album?id=43049"
 "动画电影《千与千寻》原声带"
 "music" >}}
-

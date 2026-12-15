@@ -1,6 +1,4 @@
 # 0219：存在重复元素 II
-
-
 > <u>**[力扣第 219 题](https://leetcode.cn/problems/contains-duplicate-ii/)**</u>
 
 ## 题目
@@ -62,5 +60,4 @@ class Solution:
         return False
 ```
 76 ms
-
 

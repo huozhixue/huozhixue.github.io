@@ -1,6 +1,4 @@
 # 1195：交替打印字符串（★）
-
-
 > <u>**[力扣第 1195 题](https://leetcode.cn/problems/fizz-buzz-multithreaded/)**</u>
 
 ## 题目
@@ -108,4 +106,3 @@ class FizzBuzz:
                 self.lock_b.release()
 ```
 32 ms
-

@@ -1,6 +1,4 @@
 # 失忆投捕
-
-
 > <u>**[失忆投捕](https://agm.lat/subject/448478)**</u>，又名：忘却バッテリー、忘却Battery、Boukyaku Battery (2024)、忘却バッテリー (2024)
 
 ## 简介
@@ -85,6 +83,5 @@
 {{< media auto="mad/boukyaku_battery" >}}
 
 -->
-
 
 

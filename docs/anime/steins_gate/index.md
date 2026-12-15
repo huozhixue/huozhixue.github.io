@@ -1,6 +1,4 @@
 # 命运石之门
-
-
 > <u>**[命运石之门](https://agm.lat/subject/10380)**</u>，又名：STEINS;GATE、シュタゲ、石头门、斯坦因之门、シュタインズ・ゲート
 
 ## 简介
@@ -70,6 +68,5 @@
 ## MAD
 
 {{< media  auto="mad/steins_gate"  >}}
-
 
 

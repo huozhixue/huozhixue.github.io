@@ -1,6 +1,4 @@
 # 0866：回文质数（1938 分）
-
-
 > <u>**[力扣第 92 场周赛第 3 题](https://leetcode.cn/problems/prime-palindrome/)**</u>
 
 ## 题目
@@ -117,4 +115,3 @@ def primePalindrome(self, N):
 			return n
 ```
 56 ms
-

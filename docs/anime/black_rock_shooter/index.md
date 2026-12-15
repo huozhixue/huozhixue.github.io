@@ -1,6 +1,4 @@
 # 黑岩射手
-
-
 > <u>**[黑岩射手](https://agm.lat/subject/22179)**</u>，又名：ブラック★ロックシューター、ブラック★ロックシューター TV、BLACK★ROCK SHOOTER
 
 ## 简介
@@ -74,4 +72,3 @@
 
 {{< media  "BV1Yx411w7Tw-BV1XW411i74H" 
 "【B★RS MAD】Evolution,BLACK★ROCK SHOOTER，黑岩射手，一人之下，众女皆萌，唯岩独帅！" >}}
-

@@ -1,6 +1,4 @@
 # 0127：单词接龙（★★）
-
-
 > <u>**[力扣第 127 题](https://leetcode.cn/problems/word-ladder/)**</u>
 
 ## 题目
@@ -85,6 +83,5 @@ class Solution:
         return 0
 ```
 83 ms
-
 
 

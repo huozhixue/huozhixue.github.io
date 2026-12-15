@@ -1,6 +1,4 @@
 # 0328：奇偶链表（★）
-
-
 > <u>**[力扣第 328 题](https://leetcode.cn/problems/odd-even-linked-list/)**</u>
 
 ## 题目
@@ -66,4 +64,3 @@ class Solution:
         return dum2.next
 ```
 36 ms
-

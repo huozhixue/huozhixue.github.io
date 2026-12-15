@@ -1,6 +1,4 @@
 # 0034：在排序数组中查找元素的第一个和最后一个位置（★）
-
-
 > <u>**[力扣第 34 题](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/)**</u>
 
 ## 题目

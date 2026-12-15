@@ -1,6 +1,4 @@
 # 2016 年终盘点
-
-
 > **2016 动画年终盘点**
 
 {{< media "BV1es411b7TR-BV1ux411S7Wf-BV1LW411h7Je-BV1EW411a7X5"
@@ -72,4 +70,3 @@
 | 10-27 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_1e_f1_54433_JZ99l.webp" referrerpolicy="no-referrer" alt=""> [我的青春恋爱物语果然有问题](/anime/yahari_ore_no_seishun_love) 续 OVA                   | 1     | [bilibili](https://www.bilibili.com/bangumi/play/ss5622)   |
 | 11-17 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_a7_4c_3019_FfZq3.webp" referrerpolicy="no-referrer" alt=""> [精灵宝可梦](/anime/pokemon) 太阳&amp;月亮                                           | 146   | [bilibili](https://www.bilibili.com/bangumi/play/ss23795)  |
 | 12-21 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_37_62_183590_0WfGd.webp" referrerpolicy="no-referrer" alt=""> [欢乐好声音](/anime/sing)                                                      | 1     | [keke1](https://www.keke1.app/play/178283-4-116122.html)   |
-

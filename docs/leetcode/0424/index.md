@@ -1,6 +1,4 @@
 # 0424：替换后的最长重复字符（★）
-
-
 > <u>**[力扣第 424 题](https://leetcode.cn/problems/longest-repeating-character-replacement/)**</u>
 
 ## 题目
@@ -117,5 +115,4 @@ class Solution:
         return j-i+1
 ```
 70 ms
-
 

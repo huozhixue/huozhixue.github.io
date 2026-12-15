@@ -1,6 +1,4 @@
-# 算法（二）：二分与倍增
-
-[二分](https://leetcode.cn/discuss/post/3579164/ti-dan-er-fen-suan-fa-er-fen-da-an-zui-x-3rqn/)
+# 算法（二）：二分与倍增[二分](https://leetcode.cn/discuss/post/3579164/ti-dan-er-fen-suan-fa-er-fen-da-an-zui-x-3rqn/)
 - {{< lc "0004" >}} 寻找两个正序数组的中位数
 - {{< lc "0302" >}} 包含全部黑色像素的最小矩形
 
@@ -15,5 +13,4 @@
 
 
 倍增
-
 

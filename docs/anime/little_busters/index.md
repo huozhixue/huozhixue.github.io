@@ -1,6 +1,4 @@
 # Little Busters!
-
-
 > <u>**[Little Busters!](https://agm.lat/subject/38040)**</u>，又名：リトルバスターズ！、小小克星
 
 ## 简介

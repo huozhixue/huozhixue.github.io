@@ -1,6 +1,4 @@
 # 0086：分隔链表（★）
-
-
 > <u>**[力扣第 86 题](https://leetcode.cn/problems/partition-list/)**</u>
 
 ## 题目

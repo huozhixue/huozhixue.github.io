@@ -1,6 +1,4 @@
 # 2851：字符串转换（2857 分）
-
-
 > <u>**[力扣第 362 场周赛第 4 题](https://leetcode.cn/problems/string-transformation/)**</u>
 
 ## 题目

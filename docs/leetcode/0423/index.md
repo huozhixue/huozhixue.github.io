@@ -1,6 +1,4 @@
 # 0423：从英文中重建数字（★）
-
-
 > <u>**[力扣第 423 题](https://leetcode.cn/problems/reconstruct-original-digits-from-english/)**</u>
 
 ## 题目

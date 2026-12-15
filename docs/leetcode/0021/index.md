@@ -1,6 +1,4 @@
 # 0021：合并两个有序链表
-
-
 > <u>**[力扣第 21 题](https://leetcode.cn/problems/merge-two-sorted-lists/)**</u>
 
 ## 题目

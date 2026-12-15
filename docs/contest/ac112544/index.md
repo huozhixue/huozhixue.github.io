@@ -1,6 +1,4 @@
 # 牛客周赛 Round 99
-
-
 > <u>**[牛客周赛 Round 99](https://ac.nowcoder.com/acm/contest/112544)**</u>
 
 ## F. 汉堡猪猪分糖果
@@ -39,5 +37,4 @@ for _ in range(II()):
     print(main())
 ```
 427 ms
-
 

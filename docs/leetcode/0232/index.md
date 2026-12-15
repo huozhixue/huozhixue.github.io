@@ -1,6 +1,4 @@
 # 0232：用栈实现队列
-
-
 > <u>**[力扣第 232 题](https://leetcode.cn/problems/implement-queue-using-stacks/)**</u>
 
 ## 题目

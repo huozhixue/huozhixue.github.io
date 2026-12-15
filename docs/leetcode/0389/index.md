@@ -1,6 +1,4 @@
 # 0389：找不同
-
-
 > <u>**[力扣第 389 题](https://leetcode.cn/problems/find-the-difference/)**</u>
 
 ## 题目
@@ -56,5 +54,4 @@ class Solution:
         return (Counter(t)-Counter(s)).popitem()[0]
 ```
 29 ms
-
 

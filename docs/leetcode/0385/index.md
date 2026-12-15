@@ -1,6 +1,4 @@
 # 0385：迷你语法分析器（★）
-
-
 > <u>**[力扣第 385 题](https://leetcode.cn/problems/mini-parser/)**</u>
 
 ## 题目
@@ -71,6 +69,5 @@ class Solution:
         return NestedInteger(sk[0][0])
 ```
 41 ms
-
 
 

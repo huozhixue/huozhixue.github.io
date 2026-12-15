@@ -1,6 +1,4 @@
 # 超智游戏
-
-
 > <u>**[超智游戏](https://agm.lat/subject/1038)**</u>，又名：ONE OUTS -ワンナウツ-、ONE OUTS Nobody wins, but I!、鬼影投手
 
 ## 简介
@@ -52,6 +50,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[超智游戏](https://agm.lat/subject/1038)| 2008-10-07 | 25 | [bilibili](https://www.bilibili.com/bangumi/play/ss1205)  |
-
 
 

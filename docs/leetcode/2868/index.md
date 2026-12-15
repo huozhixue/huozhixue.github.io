@@ -1,6 +1,4 @@
 # 2868：单词游戏（★★）
-
-
 > <u>**[力扣第 2868 题](https://leetcode.cn/problems/the-wording-game/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0851：喧闹和富有（1783 分）
-
-
 > <u>**[力扣第 88 场周赛第 3 题](https://leetcode.cn/problems/loud-and-rich/)**</u>
 
 ## 题目
@@ -74,4 +72,3 @@ def loudAndRich(self, richer: List[List[int]], quiet: List[int]) -> List[int]:
     return [dfs(i) for i in range(len(quiet))]
 ```
 72 ms
-

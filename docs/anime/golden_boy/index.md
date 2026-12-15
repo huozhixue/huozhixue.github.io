@@ -1,6 +1,4 @@
 # 黄金宝贝
-
-
 > <u>**[黄金宝贝](https://agm.lat/subject/7206)**</u>，又名：GOLDEN BOY さすらいのお勉強野郎、GOLDEN BOY、ゴールデンボーイ、黄金男孩、黄金小子、黄金流浪汉、好学流浪汉
 
 ## 简介
@@ -42,6 +40,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[黄金宝贝](https://agm.lat/subject/7206)| 1995-10-27 | 6 | [bilibili](https://www.bilibili.com/video/BV1gb411v7Sq)  |
-
 
 

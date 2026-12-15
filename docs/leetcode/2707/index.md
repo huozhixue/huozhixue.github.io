@@ -1,6 +1,4 @@
 # 2707：字符串中的额外字符（1735 分）
-
-
 > <u>**[力扣第 105 场双周赛第 2 题](https://leetcode.cn/problems/extra-characters-in-a-string/)**</u>
 
 ## 题目

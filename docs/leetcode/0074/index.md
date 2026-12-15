@@ -1,6 +1,4 @@
 # 0074：搜索二维矩阵（★）
-
-
 > <u>**[力扣第 74 题](https://leetcode.cn/problems/search-a-2d-matrix/)**</u>
 
 ## 题目
@@ -63,4 +61,3 @@ class Solution:
         return matrix[max(0,i)][max(0,j)]==target
 ```
 时间复杂度 O(log(M*N))，40 ms
-

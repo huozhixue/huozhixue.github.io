@@ -1,6 +1,4 @@
 # 0628：三个数的最大乘积
-
-
 > <u>**[力扣第 628 题](https://leetcode.cn/problems/maximum-product-of-three-numbers/)**</u>
 
 ## 题目
@@ -89,4 +87,3 @@ def maximumProduct(self, nums: List[int]) -> int:
 ```
 
 时间复杂度 O(N)，68 ms
-

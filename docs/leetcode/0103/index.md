@@ -1,6 +1,4 @@
 # 0103：二叉树的锯齿形层序遍历（★）
-
-
 > <u>**[力扣第 103 题](https://leetcode.cn/problems/binary-tree-zigzag-level-order-traversal/)**</u>
 
 ## 题目
@@ -60,4 +58,3 @@ class Solution:
         return res
 ```
 26 ms
-

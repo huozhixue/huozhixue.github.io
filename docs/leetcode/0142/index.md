@@ -1,6 +1,4 @@
 # 0142：环形链表 II（★）
-
-
 > <u>**[力扣第 142 题](https://leetcode.cn/problems/linked-list-cycle-ii/)**</u>
 
 ## 题目
@@ -97,4 +95,3 @@ class Solution:
         return None
 ```
 47 ms
-

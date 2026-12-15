@@ -1,6 +1,4 @@
 # 海尔兄弟
-
-
 > <u>**[海尔兄弟](https://agm.lat/subject/12012)**</u>
 
 ## 简介
@@ -20,7 +18,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[海尔兄弟](https://agm.lat/subject/12012)| 1995-01-01 | 212 | [bilibili](https://www.bilibili.com/bangumi/play/ss2307) |
-
 
 
 

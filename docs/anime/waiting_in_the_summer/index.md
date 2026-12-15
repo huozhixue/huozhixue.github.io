@@ -1,6 +1,4 @@
 # 在盛夏等待
-
-
 > <u>**[在盛夏等待](https://agm.lat/subject/22657)**</u>，又名：あの夏で待ってる、在那个夏天等待、あの夏で待ってる、Waiting in the Summer、Ano Natsu de Matteru、拜托了 学姐
 
 ## 简介
@@ -82,4 +80,3 @@
 
 {{< media  "BV1yx411F7VR" 
 "【MAD】我们在那个夏天等待" >}}
-

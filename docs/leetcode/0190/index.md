@@ -1,6 +1,4 @@
 # 0190：颠倒二进制位
-
-
 > <u>**[力扣第 190 题](https://leetcode.cn/problems/reverse-bits/)**</u>
 
 ## 题目
@@ -63,7 +61,6 @@ class Solution:
         return int(bin(n)[2:].rjust(32,'0')[::-1], 2)
 ```
 32 ms
-
 
 
 

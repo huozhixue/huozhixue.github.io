@@ -1,6 +1,4 @@
 # NO GAME NO LIFE 游戏人生
-
-
 > <u>**[游戏人生](https://agm.lat/subject/79227)**</u>，又名：ノーゲーム・ノーライフ、不游戏无人生、NO GAME NO LIFE 游戏人生、NO GAME NO LIFE、NGNL
 
 ## 简介
@@ -68,4 +66,3 @@
 
 {{< media  "BV1Dx411F7D1&p=479-BV1dW411p7uh-BV1KW41147kC" 
 "134期  This game ——TV动画「NO GAME NO LIFE 游戏人生」片头曲,【AMV/游戏人生ZERO】我们是人类「sTone」,【游戏人生ZERO/剧场版/AMV】 唯一的祈愿——与你一同活下去！！！" >}}
-

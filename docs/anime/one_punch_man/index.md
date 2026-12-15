@@ -1,6 +1,4 @@
 # 一拳超人
-
-
 > <u>**[一拳超人](https://agm.lat/subject/127563)**</u>，又名：ワンパンマン、One Punch Man、One-Punch Man、一击男
 
 ## 简介

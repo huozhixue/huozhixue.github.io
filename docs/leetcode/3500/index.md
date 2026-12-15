@@ -1,6 +1,4 @@
 # 3500：将数组分割为子数组的最小代价（2569 分）
-
-
 > <u>**[力扣第 153 场双周赛第 3 题](https://leetcode.cn/problems/minimum-cost-to-divide-array-into-subarrays/)**</u>
 
 ## 题目
@@ -132,6 +130,5 @@ class Solution:
         return f[-1]
 ```
 131 ms
-
 
 

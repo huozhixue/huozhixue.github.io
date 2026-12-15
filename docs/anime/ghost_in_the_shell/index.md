@@ -1,6 +1,4 @@
 # 攻壳机动队
-
-
 > <u>**[攻壳机动队](https://agm.lat/subject/237)**</u>，又名：GHOST IN THE SHELL / 攻殻機動隊、攻殻機動隊、GHOST IN THE SHELL
 
 ## 简介
@@ -60,4 +58,3 @@
 
 {{< media  "BV19J411K74n"
 "【耗时近千小时！每月电费上千！】新人自制攻壳机动队Title开场设计"  >}}
-

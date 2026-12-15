@@ -1,6 +1,4 @@
 # 魔法少女☆伊莉雅
-
-
 > <u>**[Fate/kaleid liner 魔法少女☆伊莉雅](https://agm.lat/subject/43951)**</u>，又名：Fate/kaleid liner プリズマ☆イリヤ
 
 ## 简介

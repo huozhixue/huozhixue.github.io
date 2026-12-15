@@ -1,6 +1,4 @@
 # 恶童
-
-
 > <u>**[恶童](https://agm.lat/subject/6437)**</u>，又名：鉄コン筋クリート、Tekkonkinkreet、Tekkon kinkurîto、钢筋混凝土、恶童当街、てっコンきんクリート
 
 ## 简介
@@ -39,6 +37,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[恶童](https://agm.lat/subject/6437)| 2006-12-23 | 1 | [bilibili](https://www.bilibili.com/video/BV1ZW411y7M8)  |
-
 
 

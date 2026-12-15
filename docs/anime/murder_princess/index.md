@@ -1,6 +1,4 @@
 # 杀戮公主
-
-
 > <u>**[杀戮公主](https://agm.lat/subject/1265)**</u>，又名：MURDER PRINCESS、逆转公主、虐杀姬
 
 ## 简介
@@ -40,6 +38,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[杀戮公主](https://agm.lat/subject/1265)| 2007-03-28 | 6 | [bilibili](https://www.bilibili.com/bangumi/play/ss1787)  |
-
 
 

@@ -1,6 +1,4 @@
 # 0146：LRU 缓存（★）
-
-
 > <u>**[力扣第 146 题](https://leetcode.cn/problems/lru-cache/)**</u>
 
 ## 题目

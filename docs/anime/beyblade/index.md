@@ -1,6 +1,4 @@
 # 爆旋陀螺
-
-
 > <u>**[爆旋陀螺](https://agm.lat/subject/9348)**</u>，又名：爆転シュート ベイブレード、战斗陀螺、陀螺战士、Beyblade
 
 ## 简介
@@ -44,6 +42,5 @@
 | 1 |[爆旋陀螺](https://agm.lat/subject/9348)| 2001-01-08 | 51 | [bilibili](https://www.bilibili.com/bangumi/play/ss2088)  |
 | 2 |[爆旋陀螺2](https://agm.lat/subject/9349)| 2002-01-07 | 51 | [bilibili](https://www.bilibili.com/video/BV1os41117pS)  |
 | 3 |[爆旋陀螺G世代](https://agm.lat/subject/9352)| 2003-01-06 | 52 | [bilibili](https://www.bilibili.com/video/BV19x411S77o)  |
-
 
 

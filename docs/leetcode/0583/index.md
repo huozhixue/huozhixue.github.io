@@ -1,6 +1,4 @@
 # 0583：两个字符串的删除操作（★）
-
-
 > <u>**[力扣第 583 题](https://leetcode.cn/problems/delete-operation-for-two-strings/)**</u>
 
 ## 题目
@@ -87,4 +85,3 @@ class Solution:
         return f[-1]
 ```
 143 ms
-

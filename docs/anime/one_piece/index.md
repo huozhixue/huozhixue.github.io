@@ -1,6 +1,4 @@
 # 海贼王
-
-
 > <u>**[航海王](https://agm.lat/subject/975)**</u>，又名：ONE PIECE、ワンピース、海贼王
 
 ## 简介

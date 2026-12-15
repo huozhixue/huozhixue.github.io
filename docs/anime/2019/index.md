@@ -1,6 +1,4 @@
 # 2019 年终盘点
-
-
 > **2019 动画年终盘点**
 
 {{< media BV1EJ411b71H-BV1D541147iF 
@@ -63,4 +61,3 @@
 | 11-13 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/908fa0ec08fa513d2697dd98a93142fbb2fb4316737a" referrerpolicy="no-referrer" alt=""> [摇曳百合](/anime/yuruyuri) 、                                                 | 1        | [keke1](https://www.keke1.app/play/29056-4-256591.html)    |
 | 11-22 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_4d_92_93044_7s3LU.webp" referrerpolicy="no-referrer" alt=""> [冰雪奇缘](/anime/frozen) 2                                                                             | 1        | [keke1](https://www.keke1.app/play/30569-4-278991.html)    |
 | 12-30 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_b3_28_181354_smUU3.webp" referrerpolicy="no-referrer" alt=""> [齐木楠雄的灾难](/anime/saiki_kusuo) 再始动篇                                                                 | 6        | [bilibili](https://www.bilibili.com/bangumi/play/ss29052)  |
-

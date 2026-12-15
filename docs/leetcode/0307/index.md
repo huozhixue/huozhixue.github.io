@@ -1,6 +1,4 @@
 # 0307：区域和检索 - 数组可修改（★）
-
-
 > <u>**[力扣第 307 题](https://leetcode.cn/problems/range-sum-query-mutable/)**</u>
 
 ## 题目
@@ -132,5 +130,4 @@ class NumArray:
         return sum(A[left:(i+1)*w])+sum(A[j*w:right+1])+sum(self.B[i+1:j])
 ```
 742 ms
-
 

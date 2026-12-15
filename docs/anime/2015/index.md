@@ -1,6 +1,4 @@
 # 2015 年终盘点
-
-
 > **2015 动画年终盘点**
 
 {{< media "BV16s41197zd"
@@ -81,4 +79,3 @@
 | 10-09 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://s2.loli.net/2025/11/10/QvpBSHGu24eFXh8.webp" referrerpolicy="no-referrer" alt=""> [小魔女学园 魔法游行](/anime/little_witch_academia)                                     | 00:53:00 | [bilibili](https://www.bilibili.com/video/BV15s411278w)     |
 | 10-10 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/c9fcc3cec3fdfc038edb7439da3f8794a5c2268b" referrerpolicy="no-referrer" alt=""> [请问您今天要来点兔子吗？](/anime/is_the_order_a_rabbit) ？           | 12       | [bilibili](https://www.bilibili.com/bangumi/play/ss2762)    |
 | 11-21 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_a3_af_40310_suEF6.webp" referrerpolicy="no-referrer" alt=""> [少女与战车](/anime/girls_und_panzer) 剧场版                                           | 1        | [bilibili](https://www.bilibili.com/video/BV1MT4y1p7G9)     |
-

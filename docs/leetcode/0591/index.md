@@ -1,6 +1,4 @@
 # 0591：标签验证器（★★）
-
-
 > <u>**[力扣第 591 题](https://leetcode.cn/problems/tag-validator/)**</u>
 
 ## 题目
@@ -125,4 +123,3 @@ class Solution:
         return not sk
 ```
 37 ms
-

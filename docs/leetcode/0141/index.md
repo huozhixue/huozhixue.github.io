@@ -1,6 +1,4 @@
 # 0141：环形链表
-
-
 > <u>**[力扣第 141 题](https://leetcode.cn/problems/linked-list-cycle/)**</u>
 
 ## 题目
@@ -84,4 +82,3 @@ class Solution:
         return False
 ```
 49 ms
-

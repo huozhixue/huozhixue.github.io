@@ -1,6 +1,4 @@
 # 校园乌托邦 学美向前冲！
-
-
 > <u>**[校园乌托邦 学美向前冲！](https://agm.lat/subject/2470)**</u>，又名：がくえんゆーとぴあ まなびストレート!、Gakuen Utopia Manabi Straight!
 
 ## 简介
@@ -55,6 +53,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[校园乌托邦 学美向前冲！](https://agm.lat/subject/2470)| 2007-01-07 | 13 | [bilibili](https://www.bilibili.com/video/BV1bs411o7eu/)  |
-
 
 

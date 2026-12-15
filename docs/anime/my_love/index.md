@@ -1,6 +1,4 @@
 # 春之觉醒
-
-
 > <u>**[春之觉醒](https://agm.lat/subject/36338)**</u>，又名：Моя любовь、初恋、Moya lyubov、My Love
 
 ## 简介
@@ -19,6 +17,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[春之觉醒](https://agm.lat/subject/36338)| 2006-08-27 | 1 | [bilibili](https://www.bilibili.com/video/BV1Zs411U7Xr/)  |
-
 
 

@@ -1,6 +1,4 @@
 # 猫和老鼠
-
-
 > <u>**[猫和老鼠](https://agm.lat/subject/25961)**</u>，又名：Tom and Jerry、Tom and Jerry (1960s packaged show)、猫和老鼠 电视播放版、湯姆貓與傑利鼠
 
 ## 简介

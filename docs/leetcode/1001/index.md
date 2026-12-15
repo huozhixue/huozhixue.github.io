@@ -1,6 +1,4 @@
 # 1001：网格照明（1873 分）
-
-
 > <u>**[力扣第 125 场周赛第 4 题](https://leetcode.cn/problems/grid-illumination/)**</u>
 
 ## 题目

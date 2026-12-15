@@ -1,6 +1,4 @@
 # 0368：最大整除子集（★）
-
-
 > <u>**[力扣第 368 题](https://leetcode.cn/problems/largest-divisible-subset/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ class Solution:
         return res
 ```
 203 ms
-

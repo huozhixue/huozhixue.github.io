@@ -1,6 +1,4 @@
 # 0397：整数替换（★）
-
-
 > <u>**[力扣第 397 题](https://leetcode.cn/problems/integer-replacement/)**</u>
 
 ## 题目
@@ -108,5 +106,4 @@ class Solution:
         return res
 ```
 37 ms
-
 

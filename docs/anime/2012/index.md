@@ -1,6 +1,4 @@
 # 2012 年终盘点
-
-
 > **2012 动画年终盘点**
 
 {{< media "BV1KJu4zoEA3&p=11-BV1KJu4zoEA3&p=22"
@@ -70,4 +68,3 @@
 | 11-10 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/6a63f6246b600c3383e3d3c0174c510fd9f9a11b" referrerpolicy="no-referrer" alt=""> [被狙击的学园](/anime/psychic_school_wars)                       | 1:46:31 | [bilibili](https://www.bilibili.com/bangumi/play/ss2804)      |
 | 11-17 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/241f95cad1c8a786d5b8ea806e09c93d71cf50a9" referrerpolicy="no-referrer" alt=""> [新世纪福音战士](/anime/evangelion) 新剧场版：Q                        | 1       | [bilibili](https://www.bilibili.com/bangumi/play/ss1640)      |
 | 12-31 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_64_7c_1671_vQ2W9.webp" referrerpolicy="no-referrer" alt=""> [化物语](/anime/bakemonogatari) 猫物语（黑）                                               | 4       | [acfun](https://www.acfun.cn/bangumi/aa6004319_36188_1754217) |
-

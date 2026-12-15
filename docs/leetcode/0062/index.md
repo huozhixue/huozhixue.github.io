@@ -1,6 +1,4 @@
 # 0062：不同路径（★）
-
-
 > <u>**[力扣第 62 题](https://leetcode.cn/problems/unique-paths/)**</u>
 
 ## 题目

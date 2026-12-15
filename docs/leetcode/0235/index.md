@@ -1,6 +1,4 @@
 # 0235：二叉搜索树的最近公共祖先（★）
-
-
 > <u>**[力扣第 235 题](https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/)**</u>
 
 ## 题目

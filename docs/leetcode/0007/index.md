@@ -1,6 +1,4 @@
 # 0007：整数反转（★）
-
-
 > <u>**[力扣第 7 题](https://leetcode.cn/problems/reverse-integer/)**</u>
 
 ## 题目
@@ -89,5 +87,4 @@ class Solution:
         return res if -2**31<=res<2**31 else 0
 ```
 43 ms
-
 

@@ -1,6 +1,4 @@
 # 0203：移除链表元素
-
-
 > <u>**[力扣第 203 题](https://leetcode.cn/problems/remove-linked-list-elements/)**</u>
 
 ## 题目
@@ -65,7 +63,6 @@ class Solution:
         return dum.next
 ```
 76 ms
-
 
 
 

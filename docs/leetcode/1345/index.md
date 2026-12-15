@@ -1,6 +1,4 @@
 # 1345：跳跃游戏 IV（1809 分）
-
-
 > <u>**[力扣第 19 场双周赛第 4 题](https://leetcode.cn/problems/jump-game-iv/)**</u>
 
 ## 题目

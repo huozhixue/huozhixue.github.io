@@ -1,6 +1,4 @@
 # 0432：全 O(1) 的数据结构（★★）
-
-
 > <u>**[力扣第 432 题](https://leetcode.cn/problems/all-oone-data-structure/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0862：和至少为 K 的最短子数组（2306 分）
-
-
 > <u>**[力扣第 91 场周赛第 4 题](https://leetcode.cn/problems/shortest-subarray-with-sum-at-least-k/)**</u>
 
 ## 题目
@@ -81,4 +79,3 @@ class Solution:
         return res if res<inf else -1
 ```
 239 ms
-

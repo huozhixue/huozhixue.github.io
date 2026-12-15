@@ -1,6 +1,4 @@
 # 0047：全排列 II（★）
-
-
 > <u>**[力扣第 47 题](https://leetcode.cn/problems/permutations-ii/)**</u>
 
 ## 题目
@@ -97,4 +95,3 @@ class Solution:
         return res
 ```
 7 ms
-

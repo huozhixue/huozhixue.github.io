@@ -1,6 +1,4 @@
 # 银河特急 银河☆地铁
-
-
 > <u>**[银河特急 银河☆地铁](https://agm.lat/subject/545328)**</u>，又名：銀河特急 ミルキー☆サブウェイ、银河特急 Milky✩Subway、Ginga Tokkyuu Milky☆Subway
 
 ## 简介
@@ -53,6 +51,5 @@
 {{< media auto="mad/ginga_tokkyuu" >}}
 
 -->
-
 
 

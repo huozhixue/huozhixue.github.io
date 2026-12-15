@@ -1,6 +1,4 @@
 # 3526：范围异或查询与子数组反转（★★）
-
-
 > <u>**[力扣第 3526 题](https://leetcode.cn/problems/range-xor-queries-with-subarray-reversals/)**</u>
 
 ## 题目

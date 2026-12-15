@@ -1,6 +1,4 @@
 # 3018：可处理的最大删除操作数 I（★★）
-
-
 > <u>**[力扣第 3018 题](https://leetcode.cn/problems/maximum-number-of-removal-queries-that-can-be-processed-i/)**</u>
 
 ## 题目
@@ -108,5 +106,4 @@ class Solution:
         return max(sub[-1] for sub in f)
 ```
 3458 ms
-
 

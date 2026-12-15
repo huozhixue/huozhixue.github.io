@@ -1,6 +1,4 @@
 # 0210：课程表 II（★）
-
-
 > <u>**[力扣第 210 题](https://leetcode.cn/problems/course-schedule-ii/)**</u>
 
 ## 题目
@@ -90,4 +88,3 @@ class Solution:
         return res if len(res)==n else []
 ```
 37 ms
-

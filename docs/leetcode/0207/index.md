@@ -1,6 +1,4 @@
 # 0207：课程表（★）
-
-
 > <u>**[力扣第 207 题](https://leetcode.cn/problems/course-schedule/)**</u>
 
 ## 题目
@@ -80,5 +78,4 @@ class Solution:
         return sum(ind)==0
 ```
 41 ms
-
 

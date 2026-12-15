@@ -1,6 +1,4 @@
 # 三叶草
-
-
 > <u>**[三叶草](https://agm.lat/subject/18575)**</u>，又名：CLOVER
 
 ## 简介
@@ -44,4 +42,3 @@
 
 {{< media  "BV1ks411Z7Ut"
 "【冷番向】笼中之鸟【CLOVER】"  >}}
-

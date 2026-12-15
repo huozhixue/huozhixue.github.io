@@ -1,6 +1,4 @@
 # 0166：分数到小数（★）
-
-
 > <u>**[力扣第 166 题](https://leetcode.cn/problems/fraction-to-recurring-decimal/)**</u>
 
 ## 题目
@@ -86,4 +84,3 @@ class Solution:
 ## *附加
 
 还可以利用数论知识直接计算循环节： [计算出1/1000000007的循环节](https://zhuanlan.zhihu.com/p/427502323)
-

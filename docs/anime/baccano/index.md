@@ -1,6 +1,4 @@
 # 永生之酒
-
-
 > <u>**[永生之酒](https://agm.lat/subject/965)**</u>，又名：BACCANO! -バッカーノ!-、BACCANO!
 
 ## 简介
@@ -48,6 +46,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[永生之酒](https://agm.lat/subject/965)| 2007-07-26 | 16 | [bilibili](https://www.bilibili.com/bangumi/play/ep25302)  |
-
 
 

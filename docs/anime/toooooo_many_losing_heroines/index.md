@@ -1,6 +1,4 @@
 # 败犬女主太多了！
-
-
 > <u>**[败犬女主太多了！](https://agm.lat/subject/464376)**</u>，又名：負けヒロインが多すぎる！、败北女角太多了！、Make Heroine ga Oosugiru!、Toooooo Many Losing Heroines!
 
 ## 简介
@@ -86,6 +84,5 @@
 {{< media auto="mad/toooooo_many_losing_heroines!" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 灰与幻想的格林姆迦尔
-
-
 > <u>**[灰与幻想的格林姆迦尔](https://agm.lat/subject/148726)**</u>，又名：灰と幻想のグリムガル、Hai to Gensou no Grimgar、Grimgar: Ashes and Illusions
 
 ## 简介
@@ -62,6 +60,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[灰与幻想的格林姆迦尔](https://agm.lat/subject/148726)| 2016-01-10 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep218458)  |
-
 
 

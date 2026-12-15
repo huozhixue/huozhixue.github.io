@@ -1,6 +1,4 @@
 # 回忆中的玛妮
-
-
 > <u>**[回忆中的玛妮](https://agm.lat/subject/90367)**</u>，又名：思い出のマーニー、记忆中的玛妮、When Marnie Was There
 
 ## 简介

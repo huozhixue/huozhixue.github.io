@@ -1,6 +1,4 @@
 # 回忆三部曲
-
-
 > <u>**[回忆三部曲](https://agm.lat/subject/3627)**</u>，又名：MEMORIES、メモリーズ
 
 ## 简介
@@ -51,6 +49,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[回忆三部曲](https://agm.lat/subject/3627)| 1995-12-23 | 01:53:25 | [bilibili](https://www.bilibili.com/video/BV1tb411p75c/)  |
-
 
 

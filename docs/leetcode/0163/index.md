@@ -1,6 +1,4 @@
 # 0163：缺失的区间
-
-
 > <u>**[力扣第 163 题](https://leetcode.cn/problems/missing-ranges/)**</u>
 
 ## 题目
@@ -33,5 +31,4 @@ def findMissingRanges(self, nums: List[int], lower: int, upper: int) -> List[str
     return res
 ```
 32 ms
-
 

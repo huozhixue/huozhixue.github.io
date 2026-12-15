@@ -1,6 +1,4 @@
 # 关于
-
-
 Ian 的个人博客（[github](https://huozhixue.github.io/about/) | [netlify](https://huozhixue.netlify.app/about/) | [dpdns](https://huozhixue.dpdns.org/about/) ），专注于 [动画](/anime/)、[MAD](/anime/?tag=MAD)、[游戏](/game/)、 [力扣](/leetcode/)。
 
 
@@ -12,7 +10,6 @@ Ian 的个人博客（[github](https://huozhixue.github.io/about/) | [netlify](h
 ### 今日MAD
 
 {{< media auto="mad/00"   >}}
-
 
 
 

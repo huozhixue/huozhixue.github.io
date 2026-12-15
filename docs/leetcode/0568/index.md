@@ -1,6 +1,4 @@
 # 0568：最大休假天数（★★）
-
-
 > <u>**[力扣第 568 题](https://leetcode.cn/problems/maximum-vacation-days/)**</u>
 
 ## 题目

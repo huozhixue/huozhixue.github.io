@@ -1,6 +1,4 @@
 # 3515：带权树中的最短路径（2312 分）
-
-
 > <u>**[力扣第 154 场双周赛第 4 题](https://leetcode.cn/problems/shortest-path-in-a-weighted-tree/)**</u>
 
 ## 题目

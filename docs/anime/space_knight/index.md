@@ -1,6 +1,4 @@
 # 宇宙骑士BLADE
-
-
 > <u>**[宇宙骑士BLADE](https://agm.lat/subject/2481)**</u>，又名：宇宙の騎士テッカマンブレード、Uchū no Kishi Tekkaman Burēdo、Space Knight Tekkaman Blade、宇宙骑士利刃
 
 ## 简介
@@ -43,7 +41,6 @@
 |     | 系列名       | 首播时间       | 话数/时长 | 观看地址                                                                                                            |
 | :-- | :-------- | :--------- | :---- | :-------------------------------------------------------------------------------------------------------------- |
 | 1   |[宇宙骑士BLADE](https://agm.lat/subject/2481)| 1992-02-18 | 49    | [bilibili](https://www.bilibili.com/video/BV1uW411j7su)、[keke1](https://www.keke1.app/play/26171-4-216325.html) |
-
 
 
 

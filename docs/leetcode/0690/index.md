@@ -1,6 +1,4 @@
 # 0690：员工的重要性（★）
-
-
 > <u>**[力扣第 690 题](https://leetcode.cn/problems/employee-importance/)**</u>
 
 ## 题目

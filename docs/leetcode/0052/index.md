@@ -1,6 +1,4 @@
 # 0052：N 皇后 II（★★）
-
-
 > <u>**[力扣第 52 题](https://leetcode.cn/problems/n-queens-ii/)**</u>
 
 ## 题目

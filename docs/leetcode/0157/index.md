@@ -1,6 +1,4 @@
 # 0157：用 Read4 读取 N 个字符
-
-
 > <u>**[力扣第 157 题](https://leetcode.cn/problems/read-n-characters-given-read4/)**</u>
 
 ## 题目
@@ -109,5 +107,4 @@ def read(self, buf, n):
     return min(i, n)
 ```
 24 ms
-
 

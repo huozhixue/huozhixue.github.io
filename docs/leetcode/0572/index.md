@@ -1,6 +1,4 @@
 # 0572：另一棵树的子树
-
-
 > <u>**[力扣第 572 题](https://leetcode.cn/problems/subtree-of-another-tree/)**</u>
 
 ## 题目
@@ -65,4 +63,3 @@ class Solution:
         return dfs(subRoot) in dfs(root)
 ```
 60 ms
-

@@ -1,6 +1,4 @@
 # 0561：数组拆分
-
-
 > <u>**[力扣第 561 题](https://leetcode.cn/problems/array-partition/)**</u>
 
 ## 题目
@@ -65,4 +63,3 @@ class Solution:
 ```
 
 61 ms
-

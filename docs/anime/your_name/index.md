@@ -1,6 +1,4 @@
 # 你的名字。
-
-
 > <u>**[你的名字。](https://agm.lat/subject/160209)**</u>，又名：君の名は。、Kimi no Na wa.、Your Name.
 
 ## 简介

@@ -1,6 +1,4 @@
 # 0813：最大平均值和的分组（1936 分）
-
-
 > <u>**[力扣第 813 题](https://leetcode.cn/problems/largest-sum-of-averages/)**</u>
 
 ## 题目
@@ -67,6 +65,5 @@ def largestSumOfAverages(self, nums: List[int], k: int) -> float:
     return dfs(n, k)
 ```
 232 ms
-
 
 

@@ -1,6 +1,4 @@
 # 0564：寻找最近的回文数（★★）
-
-
 > <u>**[力扣第 564 题](https://leetcode.cn/problems/find-the-closest-palindrome/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ class Solution:
         return min([a,b,c],key=lambda x:abs(int(x)-int(n)) or inf)
 ```
 38 ms
-

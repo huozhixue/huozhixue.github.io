@@ -1,6 +1,4 @@
 # 你看起来很好吃
-
-
 > <u>**[你看起来很好吃](https://agm.lat/subject/13014)**</u>，又名：おまえうまそうだな、你好像很美味啊、You Are Umasou
 
 ## 简介
@@ -39,6 +37,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[你看起来很好吃](https://agm.lat/subject/13014)| 2010-10-16 | 1 | [bilibili](https://www.bilibili.com/video/BV1ds411x7La)  |
-
 
 

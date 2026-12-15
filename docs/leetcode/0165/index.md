@@ -1,6 +1,4 @@
 # 0165：比较版本号（★）
-
-
 > <u>**[力扣第 165 题](https://leetcode.cn/problems/compare-version-numbers/)**</u>
 
 ## 题目
@@ -89,4 +87,3 @@ class Solution:
         return 0
 ```
 42 ms
-

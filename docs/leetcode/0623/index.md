@@ -1,6 +1,4 @@
 # 0623：在二叉树中增加一行（★）
-
-
 > <u>**[力扣第 623 题](https://leetcode.cn/problems/add-one-row-to-tree/)**</u>
 
 ## 题目
@@ -72,4 +70,3 @@ def addOneRow(self, root: TreeNode, val: int, depth: int) -> TreeNode:
 ```
 
 44 ms
-

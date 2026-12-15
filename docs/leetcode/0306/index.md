@@ -1,6 +1,4 @@
 # 0306：累加数（★）
-
-
 > <u>**[力扣第 306 题](https://leetcode.cn/problems/additive-number/)**</u>
 
 ## 题目

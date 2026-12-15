@@ -1,6 +1,4 @@
 # 无神世界的神明活动
-
-
 > <u>**[无神世界的神明活动](https://agm.lat/subject/377607)**</u>，又名：神無き世界のカミサマ活動、在无神的世界进行信仰传播、Kaminaki Sekai no Kamisama Katsudou
 
 ## 简介
@@ -67,6 +65,5 @@
 {{< media auto="mad/kaminaki_sekai_no_kamisama_katsudou" >}}
 
 -->
-
 
 

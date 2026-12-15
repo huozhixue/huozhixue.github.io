@@ -1,6 +1,4 @@
 # 2005 年终盘点
-
-
 > **2005 动画年终盘点**
 
 {{< media "BV1QQ4y147JW&p=11-BV1QQ4y147JW&p=12-BV1QQ4y147JW&p=6-BV1QQ4y147JW&p=10"
@@ -39,4 +37,3 @@
 | 10-22 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/b3fb43166d224f4a20a43457a7ad87529822720e7b66" referrerpolicy="no-referrer" alt=""> [虫师](/anime/mushishi)                          | 26    | [bilibili](https://www.bilibili.com/bangumi/play/ep30872) |
 | 11-01 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_47_7b_3393_n3v0V.webp" referrerpolicy="no-referrer" alt=""> [I''s Pure](/anime/i_s_pure)                                              | 6     | [keke1](https://www.keke1.app/play/25055-4-202345.html)   |
 | 12-17 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_02_24_4843_ol9aY.webp" referrerpolicy="no-referrer" alt=""> [圣斗士星矢](/anime/saint_seiya) 冥界篇 前章                                        | 6     | [keke1](https://www.keke1.app/play/40821-4-382129.html)   |
-

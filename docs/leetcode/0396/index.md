@@ -1,6 +1,4 @@
 # 0396：旋转函数（★）
-
-
 > <u>**[力扣第 396 题](https://leetcode.cn/problems/rotate-function/)**</u>
 
 ## 题目
@@ -71,5 +69,4 @@ class Solution:
         return res
 ```
 227 ms
-
 

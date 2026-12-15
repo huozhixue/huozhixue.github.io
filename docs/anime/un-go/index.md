@@ -1,6 +1,4 @@
 # UN-GO
-
-
 > <u>**[UN-GO](https://agm.lat/subject/18636)**</u>，又名：因果日记、安吾、アンゴ
 
 ## 简介
@@ -56,6 +54,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[UN-GO](https://agm.lat/subject/18636)| 2011-10-13 | 11 | [bilibili](https://www.bilibili.com/bangumi/play/ep397238)  |
-
 
 

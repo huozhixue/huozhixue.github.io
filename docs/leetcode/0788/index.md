@@ -1,6 +1,4 @@
 # 0788：旋转数字（1396 分）
-
-
 > <u>**[力扣第 788 题](https://leetcode.cn/problems/rotated-digits/)**</u>
 
 ## 题目
@@ -65,5 +63,4 @@ def rotatedDigits(self, n: int) -> int:
     return dfs(0, False, True)
 ```
 36 ms
-
 

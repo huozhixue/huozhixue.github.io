@@ -1,6 +1,4 @@
 # 2002：两个回文子序列长度的最大乘积（1869 分）
-
-
 > <u>**[力扣第 258 场周赛第 3 题](https://leetcode.cn/problems/maximum-product-of-the-length-of-two-palindromic-subsequences/)**</u>
 
 ## 题目
@@ -89,4 +87,3 @@ def maxProduct(self, s: str) -> int:
     return res
 ```
 时间复杂度 $O(N^2*2^N)$，364 ms
-

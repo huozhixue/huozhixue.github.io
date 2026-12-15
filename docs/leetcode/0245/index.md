@@ -1,6 +1,4 @@
 # 0245：最短单词距离 III（★）
-
-
 > <u>**[力扣第 245 题](https://leetcode.cn/problems/shortest-word-distance-iii/)**</u>
 
 ## 题目

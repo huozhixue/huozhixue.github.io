@@ -1,6 +1,4 @@
 # 0880：索引处的解码字符串（2010 分）
-
-
 > <u>**[力扣第 96 场周赛第 3 题](https://leetcode.cn/problems/decoded-string-at-index/)**</u>
 
 ## 题目
@@ -92,4 +90,3 @@ def decodeAtIndex(self, S: str, K: int) -> str:
 ```
 
 40 ms
-

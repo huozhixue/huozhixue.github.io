@@ -1,6 +1,4 @@
 # 0305：岛屿数量 II（★★）
-
-
 > <u>**[力扣第 305 题](https://leetcode.cn/problems/number-of-islands-ii/)**</u>
 
 ## 题目
@@ -98,4 +96,3 @@ class Solution:
         return res
 ```
 66 ms
-

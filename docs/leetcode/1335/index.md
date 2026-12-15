@@ -1,6 +1,4 @@
 # 1335：工作计划的最低难度（2034 分）
-
-
 > <u>**[力扣第 173 场周赛第 4 题](https://leetcode.cn/problems/minimum-difficulty-of-a-job-schedule/)**</u>
 
 ## 题目
@@ -121,4 +119,3 @@ class Solution:
         return f[-1] if f[-1]<inf else -1
 ```
 7 ms
-

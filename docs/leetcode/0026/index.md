@@ -1,6 +1,4 @@
 # 0026：删除有序数组中的重复项
-
-
 > <u>**[力扣第 26 题](https://leetcode.cn/problems/remove-duplicates-from-sorted-array/)**</u>
 
 ## 题目

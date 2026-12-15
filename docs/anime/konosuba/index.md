@@ -1,6 +1,4 @@
 # 为美好的世界献上祝福！
-
-
 > <u>**[为美好的世界献上祝福！](https://agm.lat/subject/135275)**</u>，又名：この素晴らしい世界に祝福を！、Kono Subarashii Sekai ni Shukufuku o!、祝福这个美好的世界！、このすば
 
 ## 简介
@@ -68,4 +66,3 @@
 {{< media "https://music.163.com/#/album?id=34589087"
 "TV动画《为美好的世界献上祝福》原声集"
 "music" >}}
-

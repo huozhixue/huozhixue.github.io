@@ -1,6 +1,4 @@
 # 0682：棒球比赛
-
-
 > <u>**[力扣第 682 题](https://leetcode.cn/problems/baseball-game/)**</u>
 
 ## 题目
@@ -97,4 +95,3 @@ class Solution:
 ```
 
 57 ms
-

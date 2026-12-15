@@ -1,6 +1,4 @@
 # 凸变英雄
-
-
 > <u>**[凸变英雄](https://agm.lat/subject/192247)**</u>，又名：TO BE HERO、凸变英雄 BABA、TO BE HERO BABA、突变英雄
 
 ## 简介
@@ -44,6 +42,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[凸变英雄](https://agm.lat/subject/192247)| 2016-10-04 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep96718)  |
 | 2 |[凸变英雄 LEAF](https://agm.lat/subject/206924)| 2018-04-14 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss22087)  |
-
 
 

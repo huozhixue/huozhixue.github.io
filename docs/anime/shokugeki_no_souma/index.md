@@ -1,6 +1,4 @@
 # 食戟之灵
-
-
 > <u>**[食戟之灵](https://agm.lat/subject/116461)**</u>，又名：食戟のソーマ、Shokugeki no Souma
 
 ## 简介

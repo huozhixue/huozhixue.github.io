@@ -1,6 +1,4 @@
 # 0782：变为棋盘（2429 分）
-
-
 > <u>**[力扣第 782 题](https://leetcode.cn/problems/transform-to-chessboard/)**</u>
 
 ## 题目

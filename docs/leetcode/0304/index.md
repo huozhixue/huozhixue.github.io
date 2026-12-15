@@ -1,6 +1,4 @@
 # 0304：二维区域和检索 - 矩阵不可变（★）
-
-
 > <u>**[力扣第 304 题](https://leetcode.cn/problems/range-sum-query-2d-immutable/)**</u>
 
 ## 题目
@@ -80,4 +78,3 @@ class NumMatrix:
         return self.P[row2+1][col2+1]-self.P[row1][col2+1]-self.P[row2+1][col1]+self.P[row1][col1]
 ```
 355 ms
-

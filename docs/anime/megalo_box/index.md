@@ -1,6 +1,4 @@
 # MEGALO BOX
-
-
 > <u>**[MEGALO BOX](https://agm.lat/subject/227718)**</u>，又名：メガロボクス、装甲重拳
 
 ## 简介

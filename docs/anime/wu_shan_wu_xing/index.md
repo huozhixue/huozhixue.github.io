@@ -1,6 +1,4 @@
 # 雾山五行
-
-
 > <u>**[雾山五行](https://agm.lat/subject/305515)**</u>，又名：雾山五行 灼源神火篇、Fog hills of five elements
 
 ## 简介

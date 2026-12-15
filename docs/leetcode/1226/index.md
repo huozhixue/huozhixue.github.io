@@ -1,6 +1,4 @@
 # 1226：哲学家进餐（★）
-
-
 > <u>**[力扣第 1226 题](https://leetcode.cn/problems/the-dining-philosophers/)**</u>
 
 ## 题目
@@ -95,4 +93,3 @@ class DiningPhilosophers:
         self.limit.release()
 ```
 76 ms
-

@@ -1,6 +1,4 @@
 # 0376：摆动序列（★）
-
-
 > <u>**[力扣第 376 题](https://leetcode.cn/problems/wiggle-subsequence/)**</u>
 
 ## 题目
@@ -121,5 +119,4 @@ class Solution:
         return sum(i in [0, n-1] or (A[i]-A[i-1])*(A[i]-A[i+1])>0 for i in range(n))
 ```
 38 ms
-
 

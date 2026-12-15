@@ -1,6 +1,4 @@
 # 0132：分割回文串 II（★★）
-
-
 > <u>**[力扣第 132 题](https://leetcode.cn/problems/palindrome-partitioning-ii/)**</u>
 
 ## 题目

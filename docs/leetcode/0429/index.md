@@ -1,6 +1,4 @@
 # 0429：N 叉树的层序遍历（★）
-
-
 > <u>**[力扣第 429 题](https://leetcode.cn/problems/n-ary-tree-level-order-traversal/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ class Solution:
 ```
 
 52 ms
-

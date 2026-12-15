@@ -1,6 +1,4 @@
 # 东之伊甸
-
-
 > <u>**[东之伊甸](https://agm.lat/subject/1451)**</u>，又名：東のエデン、Eden of The East
 
 ## 简介
@@ -64,6 +62,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[东之伊甸](https://agm.lat/subject/1451)| 2009-04-09 | 11 | [bilibili](https://www.bilibili.com/bangumi/play/ss2674)  |
-
 
 

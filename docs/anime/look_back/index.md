@@ -1,6 +1,4 @@
 # 蓦然回首
-
-
 > <u>**[蓦然回首](https://agm.lat/subject/480441)**</u>，又名：ルックバック、Look Back、Look Back -驀然回首-
 
 ## 简介
@@ -69,6 +67,5 @@
 {{< media auto="mad/look_back" >}}
 
 -->
-
 
 

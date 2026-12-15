@@ -1,6 +1,4 @@
 # 0499：迷宫 III（★★）
-
-
 > <u>**[力扣第 499 题](https://leetcode.cn/problems/the-maze-iii/)**</u>
 
 ## 题目

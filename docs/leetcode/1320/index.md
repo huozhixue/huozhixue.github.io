@@ -1,6 +1,4 @@
 # 1320：二指输入的的最小距离（2027 分）
-
-
 > <u>**[力扣第 171 场周赛第 4 题](https://leetcode.cn/problems/minimum-distance-to-type-a-word-using-two-fingers/)**</u>
 
 ## 题目
@@ -114,4 +112,3 @@ class Solution:
         return min(f)
 ```
 47 ms
-

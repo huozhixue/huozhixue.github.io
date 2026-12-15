@@ -1,6 +1,4 @@
 # 0594：最长和谐子序列
-
-
 > <u>**[力扣第 594 题](https://leetcode.cn/problems/longest-harmonious-subsequence/)**</u>
 
 ## 题目
@@ -61,4 +59,3 @@ class Solution:
         return max(ct[x]+ct[x+1] if x+1 in ct else 0 for x in ct)
 ```
 258 ms
-

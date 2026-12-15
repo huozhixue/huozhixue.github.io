@@ -1,6 +1,4 @@
 # 3753：范围内总波动值 II（2296 分）
-
-
 > <u>**[力扣第 170 场双周赛第 4 题](https://leetcode.cn/problems/total-waviness-of-numbers-in-range-ii/)**</u>
 
 ## 题目
@@ -144,4 +142,3 @@ class Solution:
         return cal(str(num2))-cal(str(num1-1))
 ```
 23 ms
-

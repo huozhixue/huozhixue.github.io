@@ -1,6 +1,4 @@
 # 0444：序列重建（★）
-
-
 > <u>**[力扣第 444 题](https://leetcode.cn/problems/sequence-reconstruction/)**</u>
 
 ## 题目

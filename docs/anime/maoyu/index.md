@@ -1,6 +1,4 @@
 # 魔王勇者
-
-
 > <u>**[魔王勇者](https://agm.lat/subject/43197)**</u>，又名：まおゆう魔王勇者、Maoyuu Maou Yuusha、Maoyu: Archenemy &amp; Hero
 
 ## 简介

@@ -1,6 +1,4 @@
 # 火球
-
-
 > <u>**[火球](https://agm.lat/subject/3515)**</u>，又名：ファイアボール、Fireball
 
 ## 简介
@@ -29,6 +27,5 @@
 | 2   | [火球 魅力之章](https://agm.lat/subject/14996)  | 2011-04-04 | 13    | [bilibili](https://www.bilibili.com/bangumi/play/ss2885)  |
 | 3   | [火球 幽默之章](https://agm.lat/subject/223134) | 2017-10-06 | 3     | [bilibili](https://www.bilibili.com/bangumi/play/ss20603) |
 | 4   | [火球最终章](https://agm.lat/subject/316612)   | 2020-11-08 | 10    | [bilibili](https://www.bilibili.com/video/BV1d44y1479t/)  |
-
 
 

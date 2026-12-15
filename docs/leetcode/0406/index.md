@@ -1,6 +1,4 @@
 # 0406：根据身高重建队列（★）
-
-
 > <u>**[力扣第 406 题](https://leetcode.cn/problems/queue-reconstruction-by-height/)**</u>
 
 ## 题目
@@ -103,4 +101,3 @@ class Solution:
         return [[h,k] for x,h,k in sl[1:-1]]
 ```
 42 ms
-

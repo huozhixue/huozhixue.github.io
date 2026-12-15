@@ -1,6 +1,4 @@
 # 0828：统计子串中的唯一字符（2034 分）
-
-
 > <u>**[力扣第 83 场周赛第 4 题](https://leetcode.cn/problems/count-unique-characters-of-all-substrings-of-a-given-string/)**</u>
 
 ## 题目
@@ -76,4 +74,3 @@ class Solution:
         return res
 ```
 141 ms
-

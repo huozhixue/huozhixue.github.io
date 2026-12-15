@@ -1,6 +1,4 @@
 # 0119：杨辉三角 II
-
-
 > <u>**[力扣第 119 题](https://leetcode.cn/problems/pascals-triangle-ii/)**</u>
 
 ## 题目
@@ -87,7 +85,6 @@ class Solution:
         return res
 ```
 31 ms
-
 
 
 

@@ -1,6 +1,4 @@
 # 七大罪
-
-
 > <u>**[七大罪](https://agm.lat/subject/101820)**</u>，又名：七つの大罪、The Seven Deadly Sins、七宗罪、七之大罪、七原罪
 
 ## 简介
@@ -57,6 +55,5 @@
 | :-- | :-------- | :--------- | :---- | :--------------------------------------------------------- |
 | 1   |[七大罪](https://agm.lat/subject/101820)| 2014-10-05 | 24    | [keke1](https://www.keke1.app/play/22314-4-167299.html)    |
 | 2   |[七大罪 戒律的复活](https://agm.lat/subject/192978)| 2018-01-06 | 24    | [bilibili](https://www.bilibili.com/bangumi/play/ep173378) |
-
 
 

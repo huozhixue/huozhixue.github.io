@@ -1,6 +1,4 @@
 # 0517：超级洗衣机（★★）
-
-
 > <u>**[力扣第 517 题](https://leetcode.cn/problems/super-washing-machines/)**</u>
 
 ## 题目

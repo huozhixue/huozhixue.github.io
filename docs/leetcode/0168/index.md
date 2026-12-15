@@ -1,6 +1,4 @@
 # 0168：Excel表列名称
-
-
 > <u>**[力扣第 168 题](https://leetcode.cn/problems/excel-sheet-column-title/)**</u>
 
 ## 题目
@@ -80,4 +78,3 @@ class Solution:
         return res
 ```
 37 ms
-

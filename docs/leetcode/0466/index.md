@@ -1,6 +1,4 @@
 # 0466：统计重复个数（★★）
-
-
 > <u>**[力扣第 466 题](https://leetcode.cn/problems/count-the-repetitions/)**</u>
 
 ## 题目

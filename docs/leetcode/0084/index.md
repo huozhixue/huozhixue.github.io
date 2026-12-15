@@ -1,6 +1,4 @@
 # 0084：柱状图中最大的矩形（★★）
-
-
 > <u>**[力扣第 84 题](https://leetcode.cn/problems/largest-rectangle-in-histogram/)**</u>
 
 ## 题目

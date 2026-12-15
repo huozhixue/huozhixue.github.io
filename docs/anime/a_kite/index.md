@@ -1,6 +1,4 @@
 # 风筝
-
-
 > <u>**[风筝](https://agm.lat/subject/25469)**</u>，又名：A KITE、A kaito、ア カイト、Kite、纸鸢
 
 ## 简介

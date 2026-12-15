@@ -1,6 +1,4 @@
 # 3454：分割正方形 II（2671 分）
-
-
 > <u>**[力扣第 150 场双周赛第 3 题](https://leetcode.cn/problems/separate-squares-ii/)**</u>
 
 ## 题目
@@ -188,4 +186,3 @@ class Solution:
                 return y2-(t*2-s)/2/w
 ```
 4765 ms
-

@@ -1,6 +1,4 @@
 # 2313：二叉树中得到结果所需的最少翻转次数（★★）
-
-
 > <u>**[力扣第 2313 题](https://leetcode.cn/problems/minimum-flips-in-binary-tree-to-get-result/)**</u>
 
 ## 题目

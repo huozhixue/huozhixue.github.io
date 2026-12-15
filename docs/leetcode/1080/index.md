@@ -1,6 +1,4 @@
 # 1080：根到叶路径上的不足节点（1804 分）
-
-
 > <u>**[力扣第 140 场周赛第 3 题](https://leetcode.cn/problems/insufficient-nodes-in-root-to-leaf-paths/)**</u>
 
 ## 题目

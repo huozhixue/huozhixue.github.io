@@ -1,6 +1,4 @@
 # 0698：划分为k个相等的子集（★）
-
-
 > <u>**[力扣第 698 题](https://leetcode.cn/problems/partition-to-k-equal-sum-subsets/)**</u>
 
 ## 题目
@@ -64,4 +62,3 @@ class Solution:
         return f[-1] == 0
 ```
 1281 ms
-

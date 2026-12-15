@@ -1,6 +1,4 @@
 # 0252：会议室
-
-
 > <u>**[力扣第 252 题](https://leetcode.cn/problems/meeting-rooms/)**</u>
 
 ## 题目

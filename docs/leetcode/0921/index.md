@@ -1,6 +1,4 @@
 # 0921：使括号有效的最少添加（1242 分）
-
-
 > <u>**[力扣第 106 场周赛第 2 题](https://leetcode.cn/problems/minimum-add-to-make-parentheses-valid/)**</u>
 
 ## 题目
@@ -69,4 +67,3 @@ def minAddToMakeValid(self, s: str) -> int:
     return ans + size
 ```
 24 ms
-

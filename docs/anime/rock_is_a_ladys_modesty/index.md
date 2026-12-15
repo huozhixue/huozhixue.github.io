@@ -1,6 +1,4 @@
 # 摇滚乃是淑女的爱好
-
-
 > <u>**[摇滚乃是淑女的爱好](https://agm.lat/subject/504678)**</u>，又名：ロックは淑女の嗜みでして、摇滚乐是淑女的嗜好、摇滚乃淑女之嗜好、搖滾樂是淑女的嗜好、Rock wa Lady no Tashinami deshite、Rock Is a Lady's Modesty
 
 ## 简介
@@ -84,6 +82,5 @@
 {{< media auto="mad/rock_is_a_lady's_modesty" >}}
 
 -->
-
 
 

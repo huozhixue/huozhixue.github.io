@@ -1,6 +1,4 @@
 # 0675：为高尔夫比赛砍树（★★）
-
-
 > <u>**[力扣第 675 题](https://leetcode.cn/problems/cut-off-trees-for-golf-event/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 我女友与青梅竹马的惨烈修罗场
-
-
 > <u>**[我女友与青梅竹马的惨烈修罗场](https://agm.lat/subject/43557)**</u>，又名：俺の彼女と幼なじみが修羅場すぎる、Ore no Kanojo to Osananajimi ga Shuraba Sugiru、Oreshura、俺修羅、夾在我女友和青梅竹馬間的各種修羅場
 
 ## 简介
@@ -61,6 +59,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[我女友与青梅竹马的惨烈修罗场](https://agm.lat/subject/43557)| 2013-01-05 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep65400)  |
-
 
 

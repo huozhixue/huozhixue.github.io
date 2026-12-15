@@ -1,6 +1,4 @@
 # 龙珠
-
-
 > <u>**[龙珠](https://agm.lat/subject/9565)**</u>，又名：ドラゴンボール、DRAGON BALL、七龙珠
 
 ## 简介
@@ -58,4 +56,3 @@
 
 {{< media  "BV124411F7UF-BV1px411A7AT-BV1HW41147oY"
 "龙珠GT剪辑 - 渐渐被你吸引,龙珠定格动画-弗利萨VS超级赛亚人DragonBall Stop Motion,【误解向】孙悟空&布尔玛 ｢AMV｣"  >}}
-

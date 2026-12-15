@@ -1,6 +1,4 @@
 # 航海王：粉丝来信
-
-
 > <u>**[航海王：粉丝来信](https://agm.lat/subject/518519)**</u>，又名：ONE PIECE FAN LETTER、航海王特别篇：粉丝来信、海贼王 粉丝来信、航海王 FAN LETTER
 
 ## 简介
@@ -66,6 +64,5 @@
 {{< media auto="mad/one_piece_fan_letter" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 0046：全排列（★）
-
-
 > <u>**[力扣第 46 题](https://leetcode.cn/problems/permutations/)**</u>
 
 ## 题目
@@ -88,4 +86,3 @@ class Solution:
         return res
 ```
 40 ms
-

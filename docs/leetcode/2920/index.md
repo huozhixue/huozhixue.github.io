@@ -1,6 +1,4 @@
 # 2920：收集所有金币可获得的最大积分（2350 分）
-
-
 > <u>**[力扣第 369 场周赛第 4 题](https://leetcode.cn/problems/maximum-points-after-collecting-coins-from-all-nodes/)**</u>
 
 ## 题目

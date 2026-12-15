@@ -1,6 +1,4 @@
 # G线上的魔王
-
-
 > <u>**[G弦上的魔王](https://agm.lat/subject/1385)**</u>，又名：G線上の魔王、G线上的魔王、ジーせんじょうのまおう、G-senjou no Maou、The Devil on G-string
 
 ## 简介

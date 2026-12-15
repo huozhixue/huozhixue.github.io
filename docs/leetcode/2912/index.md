@@ -1,6 +1,4 @@
 # 2912：在网格上移动到目的地的方法数（★★）
-
-
 > <u>**[力扣第 2912 题](https://leetcode.cn/problems/number-of-ways-to-reach-destination-in-the-grid/)**</u>
 
 ## 题目

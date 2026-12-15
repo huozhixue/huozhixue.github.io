@@ -1,6 +1,4 @@
 # 狼的孩子雨和雪
-
-
 > <u>**[狼的孩子雨和雪](https://agm.lat/subject/28440)**</u>，又名：おおかみこどもの雨と雪、狼之子雨和雪、狼之子的雨与雪、Okami kodomo no ame to yuki、The Wolf Children Ame and Yuki
 
 ## 简介

@@ -1,6 +1,4 @@
 # 怪盗圣少女
-
-
 > <u>**[怪盗圣少女](https://agm.lat/subject/11132)**</u>，又名：怪盗セイント・テール、圣少女、怪盗St. Tail
 
 ## 简介
@@ -52,6 +50,5 @@
 {{< media auto="mad/saint_tail" >}}
 
 -->
-
 
 

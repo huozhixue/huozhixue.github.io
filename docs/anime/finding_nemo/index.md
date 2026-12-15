@@ -1,6 +1,4 @@
 # 海底总动员
-
-
 > <u>**[海底总动员](https://agm.lat/subject/25075)**</u>，又名：Finding Nemo、Finding Nemo 3D、海底总动员3D、寻找尼莫、海底奇兵
 
 ## 简介
@@ -21,7 +19,6 @@
 | :-- | :----------- | :--------- | :---- | :-------------------------------------------------------- |
 | 1   |[海底总动员](https://agm.lat/subject/25075)| 2003-05-30 | 100m  | [bilibili](https://www.bilibili.com/video/BV1BF411N7xD)   |
 | 2   |[海底总动员2：多莉去哪儿](https://agm.lat/subject/131779)| 2016-06-17 | 93m   | [keke1](https://www.keke1.app/play/181847-31-446330.html) |
-
 
 
 

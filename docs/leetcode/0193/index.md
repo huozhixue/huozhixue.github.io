@@ -1,6 +1,4 @@
 # 0193：有效电话号码
-
-
 > <u>**[力扣第 193 题](https://leetcode.cn/problems/valid-phone-numbers/)**</u>
 
 ## 题目
@@ -45,6 +43,5 @@
 grep -P '^(\d{3}-|\(\d{3}\) )\d{3}-\d{4}$' file.txt
 ```
 8 ms
-
 
 

@@ -1,6 +1,4 @@
 # 后 BERT 时代小结
-
-
 2018年10月，Google 发布 BERT 模型，然后 BERT 横扫了 NLP 的各个任务：
 文本分类、序列标注、文本摘要、信息检索、问答系统、阅读理解等等。
 
@@ -132,6 +130,5 @@ BERT 的发展之快其实已超出很多人的想象，然而往前看，NLP �
 11.ALBERT: A Lite BERT for Self-supervised Learning of Language Representations, Zhenzhong Lan, ICLR 2020. 
 
 12.DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter, Victor Sanh, 2019.
-
 
 

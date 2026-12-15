@@ -1,6 +1,4 @@
 # 2105：给植物浇水 II（1507 分）
-
-
 > <u>**[力扣第 271 场周赛第 3 题](https://leetcode.cn/problems/watering-plants-ii/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 1223：掷骰子模拟（2008 分）
-
-
 > <u>**[力扣第 158 场周赛第 3 题](https://leetcode.cn/problems/dice-roll-simulation/)**</u>
 
 ## 题目

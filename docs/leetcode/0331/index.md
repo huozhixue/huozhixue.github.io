@@ -1,6 +1,4 @@
 # 0331：验证二叉树的前序序列化（★）
-
-
 > <u>**[力扣第 331 题](https://leetcode.cn/problems/verify-preorder-serialization-of-a-binary-tree/)**</u>
 
 ## 题目
@@ -78,4 +76,3 @@ class Solution:
         return sk==['#']
 ```
 33 ms
-

@@ -1,6 +1,4 @@
 # 1263：推箱子（2297 分）
-
-
 > <u>**[力扣第 163 场周赛第 4 题](https://leetcode.cn/problems/minimum-moves-to-move-a-box-to-their-target-location/)**</u>
 
 ## 题目
@@ -117,4 +115,3 @@ class Solution:
         return -1
 ```
 288 ms
-

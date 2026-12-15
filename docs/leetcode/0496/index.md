@@ -1,6 +1,4 @@
 # 0496：下一个更大元素 I
-
-
 > <u>**[力扣第 496 题](https://leetcode.cn/problems/next-greater-element-i/)**</u>
 
 ## 题目

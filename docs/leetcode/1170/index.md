@@ -1,6 +1,4 @@
 # 1170：比较字符串最小字母出现频次（1431 分）
-
-
 > <u>**[力扣第 151 场周赛第 2 题](https://leetcode.cn/problems/compare-strings-by-frequency-of-the-smallest-character/)**</u>
 
 ## 题目
@@ -66,4 +64,3 @@ def numSmallerByFrequency(self, queries: List[str], words: List[str]) -> List[in
     return res
 ```
 36 ms
-

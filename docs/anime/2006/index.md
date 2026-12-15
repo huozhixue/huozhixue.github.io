@@ -1,6 +1,4 @@
 # 2006 年终盘点
-
-
 > **2006 动画年终盘点**
 
 {{< media "BV1xy421z7QW&p=16-BV1xy421z7QW&p=17"
@@ -49,4 +47,3 @@
 | 12-08 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/14ce36d3d539b600ac9a8030e250352ac75cb7e5" referrerpolicy="no-referrer" alt=""> [灼眼的夏娜](/anime/shakugan_no_shana) 恋爱和温泉校外学习           | 1        | [bilibili](https://www.bilibili.com/bangumi/play/ss1607)  |
 | 12-15 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_02_24_4843_ol9aY.webp" referrerpolicy="no-referrer" alt=""> [圣斗士星矢](/anime/saint_seiya) 冥界篇 后章                                           | 6        | [keke1](https://www.keke1.app/detail/40822.html)          |
 | 12-23 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/e7cd7b899e510fb370e422acde33c895d1430c0f" referrerpolicy="no-referrer" alt=""> [恶童](/anime/tekkon_kinkurîto)                         | 1        | [bilibili](https://www.bilibili.com/video/BV1ZW411y7M8)   |
-

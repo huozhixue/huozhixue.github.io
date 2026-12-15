@@ -1,6 +1,4 @@
 # 0679：24 点游戏（★★）
-
-
 > <u>**[力扣第 679 题](https://leetcode.cn/problems/24-game/)**</u>
 
 ## 题目

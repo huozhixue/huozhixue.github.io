@@ -1,6 +1,4 @@
 # 0449：序列化和反序列化二叉搜索树（★）
-
-
 > <u>**[力扣第 449 题](https://leetcode.cn/problems/serialize-and-deserialize-bst/)**</u>
 
 ## 题目
@@ -83,5 +81,4 @@ class Codec:
         return dfs(inf)
 ```
 50 ms
-
 

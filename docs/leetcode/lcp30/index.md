@@ -1,6 +1,4 @@
 # LCP 30：魔塔游戏（★）
-
-
 > <u>**[力扣第 lcp 30 题](https://leetcode.cn/problems/p0NxJO/)**</u>
 
 ## 题目

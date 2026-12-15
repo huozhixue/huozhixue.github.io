@@ -1,6 +1,4 @@
 # 0261：以图判树（★）
-
-
 > <u>**[力扣第 261 题](https://leetcode.cn/problems/graph-valid-tree/)**</u>
 
 ## 题目

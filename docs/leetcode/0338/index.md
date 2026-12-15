@@ -1,6 +1,4 @@
 # 0338：比特位计数
-
-
 > <u>**[力扣第 338 题](https://leetcode.cn/problems/counting-bits/)**</u>
 
 ## 题目
@@ -78,4 +76,3 @@ class Solution:
         return res
 ```
 42 ms
-

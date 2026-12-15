@@ -1,6 +1,4 @@
 # 碧蓝之海
-
-
 > <u>**[碧蓝之海](https://agm.lat/subject/235130)**</u>，又名：ぐらんぶる、GRAND BLUE
 
 ## 简介
@@ -66,7 +64,6 @@
 | :-- | :---------------------------------------- | :--------- | :---- | :--------------------------------------------------------- |
 | 1   | [碧蓝之海](https://agm.lat/subject/235130)     | 2018-07-13 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss24581)  |
 | 2   | [碧蓝之海 第二季](https://agm.lat/subject/515880) | 2025-07-07 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss102891) |
-
 
 
 

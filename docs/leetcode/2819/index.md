@@ -1,6 +1,4 @@
 # 2819：购买巧克力后的最小相对损失（★★）
-
-
 > <u>**[力扣第 2819 题](https://leetcode.cn/problems/minimum-relative-loss-after-buying-chocolates/)**</u>
 
 ## 题目
@@ -94,5 +92,4 @@ class Solution:
         return [cal(k,m) for k,m in queries]
 ```
 2023 ms
-
 

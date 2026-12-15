@@ -1,6 +1,4 @@
 # 0700：二叉搜索树中的搜索
-
-
 > <u>**[力扣第 700 题](https://leetcode.cn/problems/search-in-a-binary-search-tree/)**</u>
 
 ## 题目
@@ -62,4 +60,3 @@ def searchBST(self, root: TreeNode, val: int) -> TreeNode:
 ```
 
 84 ms
-

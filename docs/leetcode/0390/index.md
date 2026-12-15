@@ -1,6 +1,4 @@
 # 0390：消除游戏（★）
-
-
 > <u>**[力扣第 390 题](https://leetcode.cn/problems/elimination-game/)**</u>
 
 ## 题目

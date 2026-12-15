@@ -1,6 +1,4 @@
 # 2022 年终盘点
-
-
 > **2022 动画年终盘点**
 
 {{< media BV1uk4y177Pw 
@@ -52,4 +50,3 @@
 | 10-08 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_e2_e7_328609_2EHLJ.webp" referrerpolicy="no-referrer" alt=""> [孤独摇滚！](/anime/bocchi_the_rock)                                                       | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ep693247)          |
 | 10-11 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_26_b4_321885_92uzU.webp" referrerpolicy="no-referrer" alt=""> [链锯人](/anime/chainsaw)                                                                | 12    | [kkys01](https://www.kkys01.com/play/24238-32-728314.html)          |
 | 11-11 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_d9_03_362577_Ku9z8.webp" referrerpolicy="no-referrer" alt=""> [铃芽之旅](/anime/suzume_no_tojimari)                                                     | 121分钟 | [bilibili](https://www.bilibili.com/bangumi/play/ss45005)           |
-

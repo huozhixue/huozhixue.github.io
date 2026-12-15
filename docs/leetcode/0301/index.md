@@ -1,6 +1,4 @@
 # 0301：删除无效的括号（★★）
-
-
 > <u>**[力扣第 301 题](https://leetcode.cn/problems/remove-invalid-parentheses/)**</u>
 
 ## 题目
@@ -71,4 +69,3 @@ class Solution:
         return res
 ```
 154 ms
-

@@ -1,6 +1,4 @@
 # 2714：找到 K 次跨越的最短路径（★★）
-
-
 > <u>**[力扣第 2714 题](https://leetcode.cn/problems/find-shortest-path-with-k-hops/)**</u>
 
 ## 题目
@@ -126,4 +124,3 @@ class Solution:
                     heappush(pq,(w,v,i+1))
 ```
 104 ms
-

@@ -1,6 +1,4 @@
 # 西蒙
-
-
 > <u>**[西蒙](https://agm.lat/subject/3755)**</u>，又名：シムーン、Simoun
 
 ## 简介

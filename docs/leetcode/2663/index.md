@@ -1,6 +1,4 @@
 # 2663：字典序最小的美丽字符串（2415 分）
-
-
 > <u>**[力扣第 343 场周赛第 4 题](https://leetcode.cn/problems/lexicographically-smallest-beautiful-string/)**</u>
 
 ## 题目

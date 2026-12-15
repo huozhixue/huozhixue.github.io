@@ -1,6 +1,4 @@
 # 草莓棉花糖
-
-
 > <u>**[草莓棉花糖](https://agm.lat/subject/284)**</u>，又名：苺ましまろ、Ichigo Mashimaro、Strawberry Marshmallow、莓乱扔
 
 ## 简介

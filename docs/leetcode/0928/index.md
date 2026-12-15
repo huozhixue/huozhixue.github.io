@@ -1,6 +1,4 @@
 # 0928：尽量减少恶意软件的传播 II（1985 分）
-
-
 > <u>**[力扣第 107 场周赛第 4 题](https://leetcode.cn/problems/minimize-malware-spread-ii/)**</u>
 
 ## 题目

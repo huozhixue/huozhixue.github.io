@@ -1,6 +1,4 @@
 # 0668：乘法表中第k小的数（★★）
-
-
 > <u>**[力扣第 668 题](https://leetcode.cn/problems/kth-smallest-number-in-multiplication-table/)**</u>
 
 ## 题目

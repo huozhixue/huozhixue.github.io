@@ -1,6 +1,4 @@
 # 2814：避免淹死并到达目的地的最短时间（★★）
-
-
 > <u>**[力扣第 2814 题](https://leetcode.cn/problems/minimum-time-takes-to-reach-destination-without-drowning/)**</u>
 
 ## 题目

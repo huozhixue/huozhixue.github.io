@@ -1,6 +1,4 @@
 # 奇诺之旅
-
-
 > <u>**[奇诺之旅](https://agm.lat/subject/1948)**</u>，又名：キノの旅 -the Beautiful World-、Kino no Tabi、キノの旅
 
 ## 简介
@@ -49,7 +47,6 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[奇诺之旅](https://agm.lat/subject/1948)| 2003-04-08 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ss33327)  |
-
 
 
 

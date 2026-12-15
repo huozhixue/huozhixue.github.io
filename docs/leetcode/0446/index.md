@@ -1,6 +1,4 @@
 # 0446：等差数列划分 II - 子序列（★★）
-
-
 > <u>**[力扣第 446 题](https://leetcode.cn/problems/arithmetic-slices-ii-subsequence/)**</u>
 
 ## 题目
@@ -108,5 +106,4 @@ class Solution:
         return res
 ```
 826 ms
-
 

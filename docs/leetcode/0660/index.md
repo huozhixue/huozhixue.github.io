@@ -1,6 +1,4 @@
 # 0660：移除 9（★★）
-
-
 > <u>**[力扣第 660 题](https://leetcode.cn/problems/remove-9/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 野良神
-
-
 > <u>**[野良神](https://agm.lat/subject/82572)**</u>，又名：ノラガミ、Noragami、流浪神差
 
 ## 简介

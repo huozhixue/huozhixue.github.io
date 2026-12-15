@@ -1,6 +1,4 @@
 # 0493：翻转对（★★）
-
-
 > <u>**[力扣第 493 题](https://leetcode.cn/problems/reverse-pairs/)**</u>
 
 ## 题目

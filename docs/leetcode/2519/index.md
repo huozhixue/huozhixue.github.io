@@ -1,6 +1,4 @@
 # 2519：统计 K-Big 索引的数量（★★）
-
-
 > <u>**[力扣第 2519 题](https://leetcode.cn/problems/count-the-number-of-k-big-indices/)**</u>
 
 ## 题目

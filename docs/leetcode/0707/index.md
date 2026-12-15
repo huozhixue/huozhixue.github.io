@@ -1,6 +1,4 @@
 # 0707：设计链表（★）
-
-
 > <u>**[力扣第 707 题](https://leetcode.cn/problems/design-linked-list/)**</u>
 
 ## 题目
@@ -110,4 +108,3 @@ class MyLinkedList:
         self.size -= 1
 ```
 216 ms
-

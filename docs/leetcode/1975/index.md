@@ -1,6 +1,4 @@
 # 1975：最大方阵和（1648 分）
-
-
 > <u>**[力扣第 59 场双周赛第 2 题](https://leetcode.cn/problems/maximum-matrix-sum/)**</u>
 
 ## 题目
@@ -65,4 +63,3 @@ class Solution:
         return sum(A)-min(A)*2
 ```
 49 ms
-

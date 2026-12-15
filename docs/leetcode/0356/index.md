@@ -1,6 +1,4 @@
 # 0356：直线镜像（★）
-
-
 > <u>**[力扣第 356 题](https://leetcode.cn/problems/line-reflection/)**</u>
 
 ## 题目
@@ -58,6 +56,5 @@ def isReflected(self, points: List[List[int]]) -> bool:
     return all((s-x, y) in vis for x, y in vis)
 ```
 40 ms
-
 
 

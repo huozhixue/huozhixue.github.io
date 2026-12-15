@@ -1,6 +1,4 @@
 # 2921：价格递增的最大利润三元组 II（★★）
-
-
 > <u>**[力扣第 2921 题](https://leetcode.cn/problems/maximum-profitable-triplets-with-increasing-prices-ii/)**</u>
 
 ## 题目
@@ -126,4 +124,3 @@ class Solution:
         return max(-1,max(f))
 ```
 851 ms
-

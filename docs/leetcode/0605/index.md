@@ -1,6 +1,4 @@
 # 0605：种花问题
-
-
 > <u>**[力扣第 605 题](https://leetcode.cn/problems/can-place-flowers/)**</u>
 
 ## 题目

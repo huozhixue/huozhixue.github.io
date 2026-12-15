@@ -1,6 +1,4 @@
 # 西游记之大圣归来
-
-
 > <u>**[西游记之大圣归来](https://agm.lat/subject/123281)**</u>，又名：Monkey King: Hero is Back、CUG: King of Heroes、大圣归来、猴王
 
 ## 简介
@@ -33,6 +31,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[西游记之大圣归来](https://agm.lat/subject/123281)| 2015-07-10 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ep116206)  |
-
 
 

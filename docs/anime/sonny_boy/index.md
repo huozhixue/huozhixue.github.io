@@ -1,6 +1,4 @@
 # 漂流少年
-
-
 > <u>**[漂流少年](https://agm.lat/subject/332649)**</u>，又名：Sonny Boy -サニーボーイ-
 
 ## 简介
@@ -64,5 +62,4 @@
 ## MAD
 
 {{< media auto="mad/sonny_boy" >}}
-
 

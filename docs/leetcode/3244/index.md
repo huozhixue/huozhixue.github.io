@@ -1,6 +1,4 @@
 # 3244：新增道路查询后的最短距离 II（2270 分）
-
-
 > <u>**[力扣第 409 场周赛第 3 题](https://leetcode.cn/problems/shortest-distance-after-road-addition-queries-ii/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 1301：最大得分的路径数目（1853 分）
-
-
 > <u>**[力扣第 16 场双周赛第 4 题](https://leetcode.cn/problems/number-of-paths-with-max-score/)**</u>
 
 ## 题目

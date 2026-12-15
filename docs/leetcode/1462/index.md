@@ -1,6 +1,4 @@
 # 1462：课程表 IV（1692 分）
-
-
 > <u>**[力扣第 27 场双周赛第 3 题](https://leetcode.cn/problems/course-schedule-iv/)**</u>
 
 ## 题目
@@ -87,5 +85,4 @@ def checkIfPrerequisite(self, numCourses: int, prerequisites: List[List[int]], q
     return [u in dfs(v) for u, v in queries]
 ```
 108 ms
-
 

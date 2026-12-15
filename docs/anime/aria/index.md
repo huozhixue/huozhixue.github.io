@@ -1,6 +1,4 @@
 # 水星领航员
-
-
 > <u>**[水星领航员](https://agm.lat/subject/531)**</u>，又名：ARIA The ANIMATION、アリア The ANIMATION
 
 ## 简介

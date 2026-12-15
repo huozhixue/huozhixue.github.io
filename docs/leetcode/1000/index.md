@@ -1,6 +1,4 @@
 # 1000：合并石头的最低成本（2422 分）
-
-
 > <u>**[力扣第 126 场周赛第 4 题](https://leetcode.cn/problems/minimum-cost-to-merge-stones/)**</u>
 
 ## 题目
@@ -119,4 +117,3 @@ class Solution:
         return f[0][-1]
 ```
 7 ms
-

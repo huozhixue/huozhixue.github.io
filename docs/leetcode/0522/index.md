@@ -1,6 +1,4 @@
 # 0522：最长特殊序列 II（★）
-
-
 > <u>**[力扣第 522 题](https://leetcode.cn/problems/longest-uncommon-subsequence-ii/)**</u>
 
 ## 题目

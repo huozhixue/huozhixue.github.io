@@ -1,6 +1,4 @@
 # 1255：得分最高的单词集合（1881 分）
-
-
 > <u>**[力扣第 162 场周赛第 4 题](https://leetcode.cn/problems/maximum-score-words-formed-by-letters/)**</u>
 
 ## 题目

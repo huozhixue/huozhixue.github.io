@@ -1,6 +1,4 @@
 # 0573：松鼠模拟（★）
-
-
 > <u>**[力扣第 573 题](https://leetcode.cn/problems/squirrel-simulation/)**</u>
 
 ## 题目

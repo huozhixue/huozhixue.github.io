@@ -1,6 +1,4 @@
 # 穿越时空的少女
-
-
 > <u>**[穿越时空的少女](https://agm.lat/subject/242)**</u>，又名：時をかける少女、跳躍吧！時空少女、Toki o Kakeru Shōjo、The Girl Who Leapt Through Time
 
 ## 简介

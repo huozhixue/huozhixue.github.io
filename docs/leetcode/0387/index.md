@@ -1,6 +1,4 @@
 # 0387：字符串中的第一个唯一字符
-
-
 > <u>**[力扣第 387 题](https://leetcode.cn/problems/first-unique-character-in-a-string/)**</u>
 
 ## 题目
@@ -61,5 +59,4 @@ class Solution:
         return -1
 ```
 88 ms
-
 

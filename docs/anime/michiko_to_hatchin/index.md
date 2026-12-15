@@ -1,6 +1,4 @@
 # 道子与哈金
-
-
 > <u>**[道子与哈金](https://agm.lat/subject/919)**</u>，又名：ミチコとハッチン、Michiko to Hatchin、Michiko to Hatchin、道子与小花
 
 ## 简介
@@ -51,6 +49,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[道子与哈金](https://agm.lat/subject/919)| 2008-10-15 | 22 | [bilibili](https://www.bilibili.com/bangumi/play/ep84290?)  |
-
 
 

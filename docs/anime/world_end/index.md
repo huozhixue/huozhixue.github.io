@@ -1,6 +1,4 @@
 # 末日时在做什么？有没有空？可以来拯救吗？
-
-
 > <u>**[末日时在做什么？有没有空？可以来拯救吗？](https://agm.lat/subject/185943)**</u>，又名：終末なにしてますか？ 忙しいですか？ 救ってもらっていいですか？、Shuumatsu Nani Shitemasuka? Isogashii Desuka? Sukutte Moratte Ii Desuka?、World End: What Do You Do at the End of the World? Are You Busy? Will You Save Us?、末日三问、すかすか
 
 ## 简介

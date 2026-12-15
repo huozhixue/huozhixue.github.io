@@ -1,6 +1,4 @@
 # 2961：双模幂运算（1450 分）
-
-
 > <u>**[力扣第 375 场周赛第 2 题](https://leetcode.cn/problems/double-modular-exponentiation/)**</u>
 
 ## 题目

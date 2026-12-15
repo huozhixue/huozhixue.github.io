@@ -1,6 +1,4 @@
 # 0256：粉刷房子（★）
-
-
 > <u>**[力扣第 256 题](https://leetcode.cn/problems/paint-house/)**</u>
 
 ## 题目

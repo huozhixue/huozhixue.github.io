@@ -1,6 +1,4 @@
 # 0334：递增的三元子序列（★）
-
-
 > <u>**[力扣第 334 题](https://leetcode.cn/problems/increasing-triplet-subsequence/)**</u>
 
 ## 题目
@@ -76,5 +74,4 @@ class Solution:
         return False
 ```
 84 ms
-
 

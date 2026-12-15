@@ -1,6 +1,4 @@
 # 铃芽之旅
-
-
 > <u>**[铃芽之旅](https://agm.lat/subject/362577)**</u>，又名：すずめの戸締まり、铃芽户缔、铃芽的门锁、Suzume no Tojimari
 
 ## 简介
@@ -90,6 +88,5 @@
 {{< media auto="mad/suzume_no_tojimari" >}}
 
 -->
-
 
 

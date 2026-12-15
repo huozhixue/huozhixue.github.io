@@ -1,6 +1,4 @@
 # 2708：一个小组的最大实力值（1502 分）
-
-
 > <u>**[力扣第 105 场双周赛第 3 题](https://leetcode.cn/problems/maximum-strength-of-a-group/)**</u>
 
 ## 题目
@@ -54,4 +52,3 @@ class Solution:
         return ma
 ```
 48 ms
-

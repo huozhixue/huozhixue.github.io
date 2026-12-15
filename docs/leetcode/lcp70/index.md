@@ -1,6 +1,4 @@
 # LCP 70：沙地治理（★★）
-
-
 > <u>**[力扣第 lcp 70 题](https://leetcode.cn/problems/XxZZjK/)**</u>
 
 ## 题目
@@ -109,6 +107,5 @@ class Solution:
         return res
 ```
 124 ms
-
 
 

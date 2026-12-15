@@ -1,6 +1,4 @@
 # 言叶之庭
-
-
 > <u>**[言叶之庭](https://agm.lat/subject/58949)**</u>，又名：言の葉の庭、言语之庭、kotonohanoniwa、The Garden of Words
 
 ## 简介

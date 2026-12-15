@@ -1,6 +1,4 @@
 # 1096：花括号展开 II（2348 分）
-
-
 > <u>**[力扣第 142 场周赛第 4 题](https://leetcode.cn/problems/brace-expansion-ii/)**</u>
 
 ## 题目

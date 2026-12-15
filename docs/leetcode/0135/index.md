@@ -1,6 +1,4 @@
 # 0135：分发糖果（★★）
-
-
 > <u>**[力扣第 135 题](https://leetcode.cn/problems/candy/)**</u>
 
 ## 题目
@@ -75,4 +73,3 @@ class Solution:
         return sum(max(l,r) for l,r in zip(L,R))
 ```
 66 ms
-

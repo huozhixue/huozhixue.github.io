@@ -1,6 +1,4 @@
 # 0222：完全二叉树的节点个数
-
-
 > <u>**[力扣第 222 题](https://leetcode.cn/problems/count-complete-tree-nodes/)**</u>
 
 ## 题目

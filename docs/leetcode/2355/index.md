@@ -1,6 +1,4 @@
 # 2355：你能拿走的最大图书数量（★★）
-
-
 > <u>**[力扣第 2355 题](https://leetcode.cn/problems/maximum-number-of-books-you-can-take/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 尸鬼
-
-
 > <u>**[尸鬼](https://agm.lat/subject/5653)**</u>，又名：屍鬼、shiki
 
 ## 简介

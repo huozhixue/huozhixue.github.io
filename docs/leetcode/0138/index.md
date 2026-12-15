@@ -1,6 +1,4 @@
 # 0138：随机链表的复制（★）
-
-
 > <u>**[力扣第 138 题](https://leetcode.cn/problems/copy-list-with-random-pointer/)**</u>
 
 ## 题目
@@ -121,4 +119,3 @@ class Solution:
         return dum.next
 ```
 32 ms
-

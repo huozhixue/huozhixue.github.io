@@ -1,6 +1,4 @@
 # 0565：数组嵌套（★）
-
-
 > <u>**[力扣第 565 题](https://leetcode.cn/problems/array-nesting/)**</u>
 
 ## 题目

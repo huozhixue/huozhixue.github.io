@@ -1,6 +1,4 @@
 # 0257：二叉树的所有路径
-
-
 > <u>**[力扣第 257 题](https://leetcode.cn/problems/binary-tree-paths/)**</u>
 
 ## 题目

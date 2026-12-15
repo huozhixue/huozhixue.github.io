@@ -1,6 +1,4 @@
 # 0071：简化路径（★）
-
-
 > <u>**[力扣第 71 题](https://leetcode.cn/problems/simplify-path/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0310：最小高度树（★）
-
-
 > <u>**[力扣第 310 题](https://leetcode.cn/problems/minimum-height-trees/)**</u>
 
 ## 题目

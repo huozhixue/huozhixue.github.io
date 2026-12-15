@@ -1,6 +1,4 @@
 # 0515：在每个树行中找最大值（★）
-
-
 > <u>**[力扣第 515 题](https://leetcode.cn/problems/find-largest-value-in-each-tree-row/)**</u>
 
 ## 题目

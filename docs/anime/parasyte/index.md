@@ -1,6 +1,4 @@
 # 寄生兽 生命的准则
-
-
 > <u>**[寄生兽 生命的准则](https://agm.lat/subject/88433)**</u>，又名：寄生獣 セイの格率、Kiseijuu: Sei no Kakuritsu、Parasyte: The Maxim
 
 ## 简介

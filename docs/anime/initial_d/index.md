@@ -1,6 +1,4 @@
 # 头文字D
-
-
 > <u>**[头文字D](https://agm.lat/subject/8290)**</u>，又名：頭文字D、头文字D 第一部、頭文字D First Stage、Initial D First Stage、頭文字〈イニシャル〉D FIRST STAGE
 
 ## 简介

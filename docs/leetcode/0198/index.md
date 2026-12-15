@@ -1,6 +1,4 @@
 # 0198：打家劫舍（★）
-
-
 > <u>**[力扣第 198 题](https://leetcode.cn/problems/house-robber/)**</u>
 
 ## 题目
@@ -70,6 +68,5 @@ class Solution:
         return b
 ```
 40 ms
-
 
 

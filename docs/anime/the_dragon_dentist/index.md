@@ -1,6 +1,4 @@
 # 龙的牙医
-
-
 > <u>**[龙的牙医](https://agm.lat/subject/191056)**</u>，又名：龍の歯医者、Ryuu no Haisha、龙之牙医、The Dragon Dentist
 
 ## 简介
@@ -59,6 +57,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[龙的牙医](https://agm.lat/subject/191056)| 2017-02-18 | 01:32:00 | [bilibili](https://www.bilibili.com/bangumi/play/ep102039)  |
-
 
 

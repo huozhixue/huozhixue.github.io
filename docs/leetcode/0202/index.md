@@ -1,6 +1,4 @@
 # 0202：快乐数
-
-
 > <u>**[力扣第 202 题](https://leetcode.cn/problems/happy-number/)**</u>
 
 ## 题目
@@ -77,7 +75,6 @@ class Solution:
         return n == 1
 ```
 35 ms
-
 
 
 

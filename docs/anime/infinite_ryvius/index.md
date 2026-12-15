@@ -1,6 +1,4 @@
 # 无限的未知
-
-
 > <u>**[无限的未知](https://agm.lat/subject/1937)**</u>，又名：無限のリヴァイアス、Infinite Ryvius、Mugen no Ryvius、无限的利维亚斯、Mugen no Rivaiasu
 
 ## 简介

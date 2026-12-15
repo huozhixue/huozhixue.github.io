@@ -1,6 +1,4 @@
 # 1163：按字典序排在最后的子串（1864 分）
-
-
 > <u>**[力扣第 150 场周赛第 4 题](https://leetcode.cn/problems/last-substring-in-lexicographical-order/)**</u>
 
 ## 题目

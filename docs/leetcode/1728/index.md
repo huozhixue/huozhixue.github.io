@@ -1,6 +1,4 @@
 # 1728：猫和老鼠 II（2849 分）
-
-
 > <u>**[力扣第 224 场周赛第 4 题](https://leetcode.cn/problems/cat-and-mouse-ii/)**</u>
 
 ## 题目

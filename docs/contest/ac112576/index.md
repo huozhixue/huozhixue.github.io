@@ -1,6 +1,4 @@
 # 牛客周赛 Round 100
-
-
 > <u>**[牛客周赛 Round 100](https://ac.nowcoder.com/acm/contest/112576)**</u>
 
 ## G. 小红的双排列期望（hard）
@@ -44,5 +42,4 @@ print(res)
 # f[j]*p = 1+f[j-1]-(1-p)*f[j-2]
 ```
 212 ms
-
 

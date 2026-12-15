@@ -1,6 +1,4 @@
 # 铁臂阿童木
-
-
 > <u>**[铁臂阿童木](https://agm.lat/subject/28287)**</u>，又名：鉄腕アトム、鉄腕アトム (1980)、小戰士、Astro Boy (1980)
 
 ## 简介
@@ -42,6 +40,5 @@
 | 1 |[铁臂阿童木](https://agm.lat/subject/28287)| 1980-10-01 | 52 | [bilibili](https://www.bilibili.com/bangumi/play/ss2449)  |
 | 2 |[铁臂阿童木](https://agm.lat/subject/28288)| 2003-04-06 | 50 | [bilibili](https://www.bilibili.com/bangumi/play/ss2450)  |
 | 3 |[阿童木起源](https://agm.lat/subject/184059)| 2017-04-15 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ss5979)  |
-
 
 

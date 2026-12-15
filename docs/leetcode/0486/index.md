@@ -1,6 +1,4 @@
 # 0486：预测赢家（★）
-
-
 > <u>**[力扣第 486 题](https://leetcode.cn/problems/predict-the-winner/)**</u>
 
 ## 题目

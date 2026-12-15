@@ -1,6 +1,4 @@
 # 萌菌物语
-
-
 > <u>**[萌菌物语](https://agm.lat/subject/3012)**</u>，又名：もやしもん、农大物语、豆芽小文、TALES OF AGRICULTURE
 
 ## 简介
@@ -49,6 +47,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[萌菌物语](https://agm.lat/subject/3012)| 2007-10-11 | 11 | [bilibili](https://www.bilibili.com/bangumi/play/ss3405)  |
 | 2 |[萌菌物语 Returns](https://agm.lat/subject/37449)| 2012-07-05 | 11 | [bilibili](https://www.bilibili.com/bangumi/play/ss1687)  |
-
 
 

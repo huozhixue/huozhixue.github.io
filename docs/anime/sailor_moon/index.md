@@ -1,6 +1,4 @@
 # 美少女战士
-
-
 > <u>**[美少女战士](https://agm.lat/subject/1510)**</u>，又名：美少女戦士セーラームーン、Sailor Moon
 
 ## 简介
@@ -75,6 +73,5 @@
 {{< media auto="mad/sailor_moon" >}}
 
 -->
-
 
 

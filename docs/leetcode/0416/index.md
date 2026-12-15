@@ -1,6 +1,4 @@
 # 0416：分割等和子集（★）
-
-
 > <u>**[力扣第 416 题](https://leetcode.cn/problems/partition-equal-subset-sum/)**</u>
 
 ## 题目
@@ -105,4 +103,3 @@ class Solution:
         return bool(st&1<<s)
 ```
 37 ms
-

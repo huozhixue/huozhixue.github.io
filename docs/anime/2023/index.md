@@ -1,6 +1,4 @@
 # 2023 年终盘点
-
-
 > **2023 动画年终盘点**
 
 {{< media BV166421Z7qR 
@@ -47,4 +45,3 @@
 | 10-15 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_db_e4_93377_TEzAK.webp" referrerpolicy="no-referrer" alt=""> [瑞克和莫蒂](/anime/rick_and_morty) 第七季                       | 10    | [keke1](https://www.keke1.app/play/196400-4-517346.html)    |
 | 11-04 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_78_c9_55770_HsJfh.webp" referrerpolicy="no-referrer" alt=""> [进击的巨人](/anime/shingeki_no_kyojin) 最终季 完结篇 后篇            | 85m   | [keke1](https://www.keke1.app/play/214026-4-523770.html)    |
 | 12-05 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_c4_dd_328514_83G3j.webp" referrerpolicy="no-referrer" alt=""> [枕刀歌](/anime/zhen_dao_ge) 之将军卸印                         | 14    | [bilibili](https://www.bilibili.com/bangumi/play/ss76347)   |
-

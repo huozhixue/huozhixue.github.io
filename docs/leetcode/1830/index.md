@@ -1,6 +1,4 @@
 # 1830：使字符串有序的最少操作次数（2620 分）
-
-
 > <u>**[力扣第 50 场双周赛第 4 题](https://leetcode.cn/problems/minimum-number-of-operations-to-make-string-sorted/)**</u>
 
 ## 题目

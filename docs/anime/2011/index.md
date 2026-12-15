@@ -1,6 +1,4 @@
 # 2011 年终盘点
-
-
 > **2011 动画年终盘点**
 
 {{< media "BV1FTLbzKEaz&p=11-BV1FTLbzKEaz&p=18"
@@ -77,4 +75,3 @@
 | 10-30 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/_placeholder.webp" referrerpolicy="no-referrer" alt=""> [星游记](/anime/rainbow_sea)                                                                         | 26      | [keke1](https://www.keke1.app/play/26456-4-221989.html)    |
 | 11-18 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_a1_93_36067_GWJRZ.webp" referrerpolicy="no-referrer" alt=""> [快乐的大脚](/anime/happy_feet) 2                                                     | 1       | [keke1](https://www.keke1.app/play/2039-4-8392.html)       |
 | 12-03 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_48_9d_1424_q8FMQ.webp" referrerpolicy="no-referrer" alt=""> [轻音少女](/anime/k-on) 剧场版                                                           | 1       | [bilibili](https://www.bilibili.com/bangumi/play/ss1175)   |
-

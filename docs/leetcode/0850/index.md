@@ -1,6 +1,4 @@
 # 0850：矩形面积 II（2235 分）
-
-
 > <u>**[力扣第 88 场周赛第 4 题](https://leetcode.cn/problems/rectangle-area-ii/)**</u>
 
 ## 题目
@@ -159,6 +157,5 @@ class Solution:
         return res
 ```
 19 ms
-
 
 

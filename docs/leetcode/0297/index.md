@@ -1,6 +1,4 @@
 # 0297：二叉树的序列化与反序列化（★★）
-
-
 > <u>**[力扣第 297 题](https://leetcode.cn/problems/serialize-and-deserialize-binary-tree/)**</u>
 
 ## 题目
@@ -113,4 +111,3 @@ class Codec:
         return dfs()
 ```
 82 ms
-

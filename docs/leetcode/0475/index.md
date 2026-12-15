@@ -1,6 +1,4 @@
 # 0475：供暖器（★）
-
-
 > <u>**[力扣第 475 题](https://leetcode.cn/problems/heaters/)**</u>
 
 ## 题目
@@ -70,4 +68,3 @@ class Solution:
         return res
 ```
 115 ms
-

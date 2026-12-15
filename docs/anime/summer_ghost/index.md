@@ -1,6 +1,4 @@
 # 夏日幽灵
-
-
 > <u>**[夏日幽灵](https://agm.lat/subject/328674)**</u>，又名：サマーゴースト、夏日幻魂、Summer Ghost
 
 ## 简介
@@ -45,6 +43,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[夏日幽灵](https://agm.lat/subject/328674)| 2021-11-12 | 1 | [bilibili](https://www.bilibili.com/bangumi/play/ss41484)  |
-
 
 

@@ -1,6 +1,4 @@
 # 0278：第一个错误的版本
-
-
 > <u>**[力扣第 278 题](https://leetcode.cn/problems/first-bad-version/)**</u>
 
 ## 题目
@@ -58,4 +56,3 @@ class Solution:
         return bisect_left(range(n),True,1,n,key=isBadVersion)
 ```
 40 ms
-

@@ -1,6 +1,4 @@
 # 0056：合并区间（★）
-
-
 > <u>**[力扣第 56 题](https://leetcode.cn/problems/merge-intervals/)**</u>
 
 ## 题目

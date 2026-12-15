@@ -1,6 +1,4 @@
 # OVERLORD
-
-
 > <u>**[OVERLORD](https://agm.lat/subject/112146)**</u>，又名：オーバーロード、不死者之王
 
 ## 简介
@@ -63,6 +61,5 @@
 | 2   |[OVERLORD II](https://agm.lat/subject/211027)| 2018-01-09 | 13    | [bilibili](https://www.bilibili.com/bangumi/play/ep173248) |
 | 3   |[OVERLORD III](https://agm.lat/subject/242170)| 2018-07-10 | 13    | [bilibili](https://www.bilibili.com/bangumi/play/ep232532) |
 | 4   |[OVERLORD IV](https://agm.lat/subject/335389)| 2022-07-05 | 13    | [keke1](https://www.keke1.app/play/21441-4-150543.html)    |
-
 
 

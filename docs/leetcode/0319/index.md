@@ -1,6 +1,4 @@
 # 0319：灯泡开关（★）
-
-
 > <u>**[力扣第 319 题](https://leetcode.cn/problems/bulb-switcher/)**</u>
 
 ## 题目
@@ -75,4 +73,3 @@ class Solution:
         return isqrt(n)
 ```
 32 ms
-

@@ -1,6 +1,4 @@
 # 怪化猫
-
-
 > <u>**[物怪](https://agm.lat/subject/2496)**</u>，又名：モノノ怪、怪化猫、Mononoke
 
 ## 简介

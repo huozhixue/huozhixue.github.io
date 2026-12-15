@@ -1,6 +1,4 @@
 # 0131：分割回文串（★）
-
-
 > <u>**[力扣第 131 题](https://leetcode.cn/problems/palindrome-partitioning/)**</u>
 
 ## 题目
@@ -60,5 +58,4 @@ class Solution:
         return dfs(s)
 ```
 92 ms
-
 

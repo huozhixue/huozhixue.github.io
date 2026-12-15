@@ -1,6 +1,4 @@
 # 0353：贪吃蛇（★）
-
-
 > <u>**[力扣第 353 题](https://leetcode.cn/problems/design-snake-game/)**</u>
 
 ## 题目
@@ -94,6 +92,5 @@ class SnakeGame:
         return self.score
 ```
 196 ms
-
 
 

@@ -1,6 +1,4 @@
-# AIR
-
- 
+# AIR 
 > <u>**[AIR](https://agm.lat/subject/234)**</u>，又名：青空、翼人、千年之夏
 
 ## 简介

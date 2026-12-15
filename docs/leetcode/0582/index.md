@@ -1,6 +1,4 @@
 # 0582：杀掉进程（★）
-
-
 > <u>**[力扣第 582 题](https://leetcode.cn/problems/kill-process/)**</u>
 
 ## 题目

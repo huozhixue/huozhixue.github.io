@@ -1,6 +1,4 @@
 # 0528：按权重随机选择（★）
-
-
 > <u>**[力扣第 528 题](https://leetcode.cn/problems/random-pick-with-weight/)**</u>
 
 ## 题目

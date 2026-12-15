@@ -1,6 +1,4 @@
 # 0960：删列造序 III（2246 分）
-
-
 > <u>**[力扣第 115 场周赛第 4 题](https://leetcode.cn/problems/delete-columns-to-make-sorted-iii/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 只有我不存在的城市
-
-
 > <u>**[只有我不存在的城市](https://agm.lat/subject/137722)**</u>，又名：僕だけがいない街、Boku dake ga Inai Machi、Erased、只有我不在的街道、仆街
 
 ## 简介
@@ -59,6 +57,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[只有我不存在的城市](https://agm.lat/subject/137722)| 2016-01-07 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep323056)  |
-
 
 

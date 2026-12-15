@@ -1,6 +1,4 @@
 # 0094：二叉树的中序遍历
-
-
 > <u>**[力扣第 94 题](https://leetcode.cn/problems/binary-tree-inorder-traversal/)**</u>
 
 ## 题目
@@ -80,4 +78,3 @@ class Solution:
         return res
 ```
 37 ms
-

@@ -1,6 +1,4 @@
 # 0384：打乱数组（★）
-
-
 > <u>**[力扣第 384 题](https://leetcode.cn/problems/shuffle-an-array/)**</u>
 
 ## 题目
@@ -92,4 +90,3 @@ class Solution:
         return self.A
 ```
 91 ms
-

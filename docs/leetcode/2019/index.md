@@ -1,6 +1,4 @@
 # 2019：解出数学表达式的学生分数（2583 分）
-
-
 > <u>**[力扣第 260 场周赛第 4 题](https://leetcode.cn/problems/the-score-of-students-solving-math-expression/)**</u>
 
 ## 题目

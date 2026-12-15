@@ -1,6 +1,4 @@
 # 我自己；你自己
-
-
 > <u>**[我自己；你自己](https://agm.lat/subject/306)**</u>，又名：Myself ; Yourself、Myself;Yourself、マイセルフ ユアセルフ
 
 ## 简介

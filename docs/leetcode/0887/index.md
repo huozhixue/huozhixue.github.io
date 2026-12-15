@@ -1,6 +1,4 @@
 # 0887：鸡蛋掉落（2376 分）
-
-
 > <u>**[力扣第 97 场周赛第 4 题](https://leetcode.cn/problems/super-egg-drop/)**</u>
 
 ## 题目

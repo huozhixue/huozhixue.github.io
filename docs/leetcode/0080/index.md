@@ -1,6 +1,4 @@
 # 0080：删除有序数组中的重复项 II（★）
-
-
 > <u>**[力扣第 80 题](https://leetcode.cn/problems/remove-duplicates-from-sorted-array-ii/)**</u>
 
 ## 题目

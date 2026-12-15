@@ -1,6 +1,4 @@
 # 0454：四数相加 II（★）
-
-
 > <u>**[力扣第 454 题](https://leetcode.cn/problems/4sum-ii/)**</u>
 
 ## 题目
@@ -64,5 +62,4 @@ class Solution:
         return sum(ct[-x-y] for x in nums3 for y in nums4)
 ```
 360 ms
-
 

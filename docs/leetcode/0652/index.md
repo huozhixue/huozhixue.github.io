@@ -1,6 +1,4 @@
 # 0652：寻找重复的子树（★）
-
-
 > <u>**[力扣第 652 题](https://leetcode.cn/problems/find-duplicate-subtrees/)**</u>
 
 ## 题目
@@ -78,4 +76,3 @@ def findDuplicateSubtrees(self, root: TreeNode) -> List[TreeNode]:
 
 80 ms
  
-

@@ -1,6 +1,4 @@
 # 0042：接雨水（★★）
-
-
 > <u>**[力扣第 42 题](https://leetcode.cn/problems/trapping-rain-water/)**</u>
 
 ## 题目

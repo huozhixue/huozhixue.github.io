@@ -1,6 +1,4 @@
 # 库拉乌 幻之记忆
-
-
 > <u>**[库拉乌 幻之记忆](https://agm.lat/subject/4140)**</u>，又名：KURAU Phantom Memory、庫拉烏 幻之記憶、クラウ ファントムメモリー
 
 ## 简介
@@ -66,5 +64,4 @@ rynax给女孩起名为クリスマス（Christmas），两人相互陪伴下开
 {{< media "https://music.163.com/#/album?id=80989-https://music.163.com/#/album?id=80971"
 "TV动画《库拉乌-幻之记忆》原声带1,TV动画《库拉乌-幻之记忆》原声带2"
 "music" >}}
-
 

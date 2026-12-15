@@ -1,6 +1,4 @@
 # 0136：只出现一次的数字
-
-
 > <u>**[力扣第 136 题](https://leetcode.cn/problems/single-number/)**</u>
 
 ## 题目
@@ -74,4 +72,3 @@ class Solution:
         return reduce(xor,nums)
 ```
 40 ms
-

@@ -1,6 +1,4 @@
 # 超能勇士
-
-
 > <u>**[超能勇士：变形金刚](https://agm.lat/subject/25716)**</u>，又名：Beast Wars: Transformers、野兽之战：变形金刚、百变金钢(台)、特种变形勇士(港)、ビーストウォーズ 超生命体トランスフォーマー
 
 ## 简介
@@ -31,6 +29,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[超能勇士](https://agm.lat/subject/25716)| 1996-09-16 | 52 | [bilibili](https://www.bilibili.com/video/BV1rx411q7M8)  |
 | 2 |[猛兽侠](https://agm.lat/subject/32215)| 1999-09-18 | 26 | [bilibili](https://www.bilibili.com/video/BV1rx411q7M8?p=53)  |
-
 
 

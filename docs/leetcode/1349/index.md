@@ -1,6 +1,4 @@
 # 1349：参加考试的最大学生数（2385 分）
-
-
 > <u>**[力扣第 175 场周赛第 4 题](https://leetcode.cn/problems/maximum-students-taking-exam/)**</u>
 
 ## 题目

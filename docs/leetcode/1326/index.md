@@ -1,6 +1,4 @@
 # 1326：灌溉花园的最少水龙头数目（1885 分）
-
-
 > <u>**[力扣第 172 场周赛第 4 题](https://leetcode.cn/problems/minimum-number-of-taps-to-open-to-water-a-garden/)**</u>
 
 ## 题目

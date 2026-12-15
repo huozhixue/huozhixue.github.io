@@ -1,6 +1,4 @@
 # 0504：七进制数
-
-
 > <u>**[力扣第 504 题](https://leetcode.cn/problems/base-7/)**</u>
 
 ## 题目
@@ -53,6 +51,5 @@ class Solution:
         return sign+res or '0'
 ```
 36 ms
-
 
 

@@ -1,6 +1,4 @@
 # 神样DOLLS
-
-
 > <u>**[神样DOLLS](https://agm.lat/subject/12333)**</u>，又名：神様ドォルズ
 
 ## 简介

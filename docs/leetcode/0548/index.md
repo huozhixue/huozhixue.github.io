@@ -1,6 +1,4 @@
 # 0548：将数组分割成和相等的子数组（★★）
-
-
 > <u>**[力扣第 548 题](https://leetcode.cn/problems/split-array-with-equal-sum/)**</u>
 
 ## 题目

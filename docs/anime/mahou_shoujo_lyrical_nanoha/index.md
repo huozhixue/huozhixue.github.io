@@ -1,6 +1,4 @@
 # 魔法少女奈叶
-
-
 > <u>**[魔法少女奈叶](https://agm.lat/subject/1262)**</u>，又名：魔法少女リリカルなのは、魔法少女奈叶 无印
 
 ## 简介
@@ -60,4 +58,3 @@
 ## MAD
 
 {{< media  auto="mad/mahou_shoujo_lyrical_nanoha"  >}}
-

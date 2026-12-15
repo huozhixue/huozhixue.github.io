@@ -1,6 +1,4 @@
 # 0478：在圆内随机生成点（★）
-
-
 > <u>**[力扣第 478 题](https://leetcode.cn/problems/generate-random-point-in-a-circle/)**</u>
 
 ## 题目
@@ -67,5 +65,4 @@ class Solution:
 ```
 
 131 ms
-
 

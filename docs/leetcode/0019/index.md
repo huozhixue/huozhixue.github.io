@@ -1,6 +1,4 @@
 # 0019：删除链表的倒数第 N 个结点（★）
-
-
 > <u>**[力扣第 19 题](https://leetcode.cn/problems/remove-nth-node-from-end-of-list/)**</u>
 
 ## 题目

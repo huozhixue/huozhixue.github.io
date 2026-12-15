@@ -1,6 +1,4 @@
 # 0407：接雨水 II（★★）
-
-
 > <u>**[力扣第 407 题](https://leetcode.cn/problems/trapping-rain-water-ii/)**</u>
 
 ## 题目
@@ -124,4 +122,3 @@ class Solution:
         return res
 ```
 168 ms
-

@@ -1,6 +1,4 @@
 # 1143：最长公共子序列（★）
-
-
 > <u>**[力扣第 1143 题](https://leetcode.cn/problems/longest-common-subsequence/)**</u>
 
 ## 题目
@@ -107,4 +105,3 @@ def longestCommonSubsequence(self, text1: str, text2: str) -> int:
 ```
 
 384 ms
-

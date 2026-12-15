@@ -1,6 +1,4 @@
 # 酷爱电影的庞波小姐
-
-
 > <u>**[酷爱电影的庞波小姐](https://agm.lat/subject/223563)**</u>，又名：映画大好きポンポさん、一日，在片場打雜的我，俾老細叫去做導演、Pompo, la magia del cine、Eiga Daisuki Pompo-san、最喜欢电影的彭波小姐、POMPO: THE CINEPHILE、POMPO: THE CINÉPHILE
 
 ## 简介
@@ -73,6 +71,5 @@
 {{< media auto="mad/eiga_daisuki_pompo-san" >}}
 
 -->
-
 
 

@@ -1,6 +1,4 @@
 # 2088：统计农场中肥沃金字塔的数目（2104 分）
-
-
 > <u>**[力扣第 66 场双周赛第 4 题](https://leetcode.cn/problems/count-fertile-pyramids-in-a-land/)**</u>
 
 ## 题目

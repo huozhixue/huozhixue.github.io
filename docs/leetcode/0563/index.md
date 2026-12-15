@@ -1,6 +1,4 @@
 # 0563：二叉树的坡度
-
-
 > <u>**[力扣第 563 题](https://leetcode.cn/problems/binary-tree-tilt/)**</u>
 
 ## 题目
@@ -81,4 +79,3 @@ class Solution:
 ```
 
 59 ms
-

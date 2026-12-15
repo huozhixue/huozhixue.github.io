@@ -1,6 +1,4 @@
 # 魔卡少女樱
-
-
 > <u>**[魔卡少女樱](https://agm.lat/subject/1940)**</u>，又名：カードキャプターさくら、Cardcaptor Sakura、百变小樱魔术卡、库洛魔法使、百变小樱、百变小樱Magic咭
 
 ## 简介

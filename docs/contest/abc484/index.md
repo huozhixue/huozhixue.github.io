@@ -1,6 +1,4 @@
 # AtCoder Beginner Contest 484
-
-
 > <u>**[AtCoder Beginner Contest 484](https://atcoder.jp/contests/abc484)**</u>
 
 
@@ -176,5 +174,4 @@ print(res)
 
 ```
 351 ms
-
 

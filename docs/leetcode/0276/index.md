@@ -1,6 +1,4 @@
 # 0276：栅栏涂色（★）
-
-
 > <u>**[力扣第 276 题](https://leetcode.cn/problems/paint-fence/)**</u>
 
 ## 题目
@@ -80,4 +78,3 @@ def numWays(self, n: int, k: int) -> int:
     return int(sum(dp))
 ```
 96 ms
-

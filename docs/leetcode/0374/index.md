@@ -1,6 +1,4 @@
 # 0374：猜数字大小
-
-
 > <u>**[力扣第 374 题](https://leetcode.cn/problems/guess-number-higher-or-lower/)**</u>
 
 ## 题目
@@ -72,4 +70,3 @@ class Solution:
         return bisect_left(range(n),True,key=lambda i:guess(i)<=0)
 ```
 28 ms
-

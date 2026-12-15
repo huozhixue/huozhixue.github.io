@@ -1,6 +1,4 @@
 # 3406：从盒子中找出字典序最大的字符串 II（★★）
-
-
 > <u>**[力扣第 3406 题](https://leetcode.cn/problems/find-the-lexicographically-largest-string-from-the-box-ii/)**</u>
 
 ## 题目

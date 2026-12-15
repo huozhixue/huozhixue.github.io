@@ -1,6 +1,4 @@
 # 0357：统计各位数字都不同的数字个数（★）
-
-
 > <u>**[力扣第 357 题](https://leetcode.cn/problems/count-numbers-with-unique-digits/)**</u>
 
 ## 题目
@@ -58,4 +56,3 @@ class Solution:
         return 1+9*sum(perm(9, k) for k in range(n))
 ```
 36 ms
-

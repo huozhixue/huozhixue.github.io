@@ -1,6 +1,4 @@
 # 0286：墙与门（★）
-
-
 > <u>**[力扣第 286 题](https://leetcode.cn/problems/walls-and-gates/)**</u>
 
 ## 题目

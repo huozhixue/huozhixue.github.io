@@ -1,6 +1,4 @@
 # 0348：设计井字棋（★）
-
-
 > <u>**[力扣第 348 题](https://leetcode.cn/problems/design-tic-tac-toe/)**</u>
 
 ## 题目
@@ -95,6 +93,5 @@ class TicTacToe:
         return 0
 ```
 92 ms
-
 
 

@@ -1,6 +1,4 @@
 # 佐罗的传说
-
-
 > <u>**[佐罗的传说](https://agm.lat/subject/10965)**</u>，又名：快傑ゾロ、The Legend of Zorro、Kaiketsu Zorro、黑龍俠影、蒙面俠蘇洛傳
 
 ## 简介
@@ -37,6 +35,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[佐罗的传说](https://agm.lat/subject/10965)| 1996-04-05 | 52 | [bilibili](https://www.bilibili.com/bangumi/play/ss2296)  |
-
 
 

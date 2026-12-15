@@ -1,6 +1,4 @@
 # 2009 年终盘点
-
-
 > **2009 动画年终盘点**
 
 {{< media "BV1is41117j5&p=5-BV1NBSqYjEqz&p=1-BV1NBSqYjEqz&p=7-BV1NBSqYjEqz&p=10"
@@ -50,4 +48,3 @@
 | 10-23 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/14ce36d3d539b600ac9a8030e250352ac75cb7e5" referrerpolicy="no-referrer" alt=""> [灼眼的夏娜](/anime/shakugan_no_shana) S             | 4        | [bilibili](https://www.bilibili.com/bangumi/play/ss1605)                         |
 | 11-21 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d6883927679ca5c27d1ed21b24e5" referrerpolicy="no-referrer" alt=""> [新子与千年魔法](/anime/mai-mai_miracle)               | 1        | [bilibili](https://www.bilibili.com/bangumi/play/ep424537)                       |
 | 12-29 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_e6_9c_10613_sqlb3.webp" referrerpolicy="no-referrer" alt=""> [快要坏掉的八音盒](/anime/kowarekake)                                         | 1        | [bilibili](https://www.bilibili.com/video/BV1ib411H7zh)                          |
-

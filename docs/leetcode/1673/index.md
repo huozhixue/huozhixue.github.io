@@ -1,6 +1,4 @@
 # 1673：找出最具竞争力的子序列（1802 分）
-
-
 > <u>**[力扣第 217 场周赛第 2 题](https://leetcode.cn/problems/find-the-most-competitive-subsequence/)**</u>
 
 ## 题目
@@ -62,5 +60,4 @@ def mostCompetitive(self, nums: List[int], k: int) -> List[int]:
 ```
 
 276 ms
-
 

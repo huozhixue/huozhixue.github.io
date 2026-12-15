@@ -1,6 +1,4 @@
 # 3636：查询超过阈值频率最高元素（2451 分）
-
-
 > <u>**[力扣第 162 场双周赛第 4 题](https://leetcode.cn/problems/threshold-majority-queries/)**</u>
 
 ## 题目

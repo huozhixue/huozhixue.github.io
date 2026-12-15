@@ -1,6 +1,4 @@
 # 「C」
-
-
 > <u>**[「C」](https://agm.lat/subject/10844)**</u>，又名：C、シー、「C」THE MONEY OF SOUL AND POSSIBILITY CONTROL、金钱掌控、钱·未来式
 
 ## 简介
@@ -56,6 +54,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[「C」](https://agm.lat/subject/10844)| 2011-04-14 | 11 | [bilibili](https://www.bilibili.com/bangumi/play/ep15512)  |
-
 
 

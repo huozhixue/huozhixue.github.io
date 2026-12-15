@@ -1,6 +1,4 @@
 # 0031：下一个排列（★）
-
-
 > <u>**[力扣第 31 题](https://leetcode.cn/problems/next-permutation/)**</u>
 
 ## 题目

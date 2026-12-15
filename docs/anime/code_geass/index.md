@@ -1,6 +1,4 @@
 # Code Geass 反叛的鲁路修
-
-
 > <u>**[Code Geass 反叛的鲁路修](https://agm.lat/subject/793)**</u>，又名：コードギアス 反逆のルルーシュ、叛逆的鲁路修、Code Geass: Hangyaku no Lelouch、叛逆的勒鲁什、叛逆的鲁鲁修、コードギアス 反逆のルルーシュ、Code Geass: Lelouch of the Rebellion、叛逆的勒路什
 
 ## 简介

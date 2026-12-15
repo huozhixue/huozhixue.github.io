@@ -1,6 +1,4 @@
 # 最终幻想系列
-
-
 > <u>**[最终幻想](https://agm.lat/subject/13522)**</u>，又名：ファイナルファンタジー、最终幻想1、FINAL FANTASY
 
 ## 简介
@@ -56,4 +54,3 @@
 
 {{< media  "BV1E94y1o7fm-BV18x411F7q4"
 "PS4【最终幻想9HD】主题歌 「Melodies Of Life」MV（画质修复4K）,【治愈系】最终幻想7MV"  >}}
-

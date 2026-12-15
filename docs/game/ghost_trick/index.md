@@ -1,6 +1,4 @@
 # 幽灵诡计
-
-
 > <u>**[幽灵诡计](https://agm.lat/subject/4723)**</u>，又名：ゴーストトリック、幽灵戏法、幽靈偵探、幽灵欺诈、Ghost Trick: Phantom Detective
 
 ## 简介
@@ -40,5 +38,4 @@ NDS推理AVG游戏《幽灵欺诈》是由《逆转裁判》系列的制作者�
 {{< media "https://music.163.com/#/album?id=494452"
 "NDS游戏《幽灵诡计》原声集"
 "music">}}
-
 

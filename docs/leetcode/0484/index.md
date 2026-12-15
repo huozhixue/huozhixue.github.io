@@ -1,6 +1,4 @@
 # 0484：寻找排列（★）
-
-
 > <u>**[力扣第 484 题](https://leetcode.cn/problems/find-permutation/)**</u>
 
 ## 题目

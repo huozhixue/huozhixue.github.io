@@ -1,6 +1,4 @@
 # 天书奇谭
-
-
 > <u>**[天书奇谭](https://agm.lat/subject/36186)**</u>，又名：The Legend of Sealed Book
 
 ## 简介
@@ -41,6 +39,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[天书奇谭](https://agm.lat/subject/36186)| 1983-01-01 | 01:40:37 | [bilibili](https://www.bilibili.com/bangumi/play/ep446571)  |
-
 
 

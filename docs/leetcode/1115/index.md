@@ -1,6 +1,4 @@
 # 1115：交替打印 FooBar（★）
-
-
 > <u>**[力扣第 1115 题](https://leetcode.cn/problems/print-foobar-alternately/)**</u>
 
 ## 题目
@@ -93,4 +91,3 @@ class FooBar:
             self.lock1.release()
 ```
 56 ms
-

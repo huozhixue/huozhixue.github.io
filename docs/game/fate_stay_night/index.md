@@ -1,6 +1,4 @@
 # Fate/stay night
-
-
 > <u>**[Fate/stay night](https://agm.lat/subject/935)**</u>，又名：FSN、命运守护夜、フェイト/ステイナイト
 
 ## 简介

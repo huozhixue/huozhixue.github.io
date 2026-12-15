@@ -1,6 +1,4 @@
 # 0829：连续整数求和（1694 分）
-
-
 > <u>**[力扣第 83 场周赛第 3 题](https://leetcode.cn/problems/consecutive-numbers-sum/)**</u>
 
 ## 题目
@@ -61,4 +59,3 @@ class Solution:
         return res
 ```
 56 ms
-

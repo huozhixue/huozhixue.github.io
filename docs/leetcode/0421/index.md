@@ -1,6 +1,4 @@
 # 0421：数组中两个数的最大异或值（★）
-
-
 > <u>**[力扣第 421 题](https://leetcode.cn/problems/maximum-xor-of-two-numbers-in-an-array/)**</u>
 
 ## 题目
@@ -121,7 +119,6 @@ class Solution:
         return res
 ```
 3025 ms
-
 
 
 

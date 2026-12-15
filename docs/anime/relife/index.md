@@ -1,6 +1,4 @@
 # ReLIFE
-
-
 > <u>**[ReLIFE](https://agm.lat/subject/126173)**</u>，又名：リライフ、ReLIFE 重返17歲、ReLIFE 重返17岁、重生计划
 
 ## 简介
@@ -55,6 +53,5 @@
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[ReLIFE](https://agm.lat/subject/126173)| 2016-07-01 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep328172)  |
 | 2 |[ReLIFE 完结篇](https://agm.lat/subject/213816)| 2018-03-21 | 4 | [bilibili](https://www.bilibili.com/bangumi/play/ss23884)  |
-
 
 

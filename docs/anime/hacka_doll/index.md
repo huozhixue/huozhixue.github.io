@@ -1,6 +1,4 @@
 # 骇客娃娃
-
-
 > <u>**[骇客娃娃](https://agm.lat/subject/132754)**</u>，又名：ハッカドール THE・あにめ～しょん、Hacka Doll、Hacka Doll: The Animation
 
 ## 简介
@@ -54,6 +52,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[骇客娃娃](https://agm.lat/subject/132754)| 2015-10-02 | 13 | [bilibili](https://www.bilibili.com/bangumi/play/ep70859)  |
-
 
 

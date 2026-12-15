@@ -1,6 +1,4 @@
 # 科学小飞侠Crowds
-
-
 > <u>**[科学小飞侠Crowds](https://agm.lat/subject/69494)**</u>，又名：ガッチャマン クラウズ、科学忍者队Crowds、铠甲飞鹰侠Crowds、GATCHAMAN Crowds
 
 ## 简介

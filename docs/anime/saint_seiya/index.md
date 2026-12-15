@@ -1,6 +1,4 @@
 # 圣斗士星矢
-
-
 > <u>**[圣斗士星矢](https://agm.lat/subject/4843)**</u>，又名：聖闘士星矢、Saint Seiya、圣斗士
 
 ## 简介
@@ -54,6 +52,5 @@
 {{< media auto="mad/saint_seiya" >}}
 
 -->
-
 
 

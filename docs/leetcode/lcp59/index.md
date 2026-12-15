@@ -1,6 +1,4 @@
 # LCP 59：搭桥过河（★★）
-
-
 > <u>**[力扣第 lcp 59 题](https://leetcode.cn/problems/NfY1m5/)**</u>
 
 ## 题目
@@ -79,6 +77,5 @@ class Solution:
         return res
 ```
 1879 ms
-
 
 

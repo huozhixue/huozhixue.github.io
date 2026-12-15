@@ -1,6 +1,4 @@
 # 天国大魔境
-
-
 > <u>**[天国大魔境](https://agm.lat/subject/404804)**</u>，又名：Tengoku Daimakyou、Heavenly Delusion
 
 ## 简介
@@ -89,6 +87,5 @@
 {{< media auto="mad/tengoku_daimakyou" >}}
 
 -->
-
 
 

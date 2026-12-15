@@ -1,6 +1,4 @@
 # 去月球
-
-
 > <u>**[去月球](https://agm.lat/subject/29340)**</u>，又名：To the Moon
 
 ## 简介
@@ -48,5 +46,4 @@
 ## MAD
 
 {{< media "BV1VN4y1u7Rw" "一个游戏而已，你怎么哭成这样？" >}}
-
 

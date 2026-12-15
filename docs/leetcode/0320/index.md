@@ -1,6 +1,4 @@
 # 0320：列举单词的全部缩写（★）
-
-
 > <u>**[力扣第 320 题](https://leetcode.cn/problems/generalized-abbreviation/)**</u>
 
 ## 题目
@@ -77,6 +75,5 @@ def generateAbbreviations(self, word: str) -> List[str]:
     return [gen(st) for st in range(1<<n)]
 ```
 204 ms
-
 
 

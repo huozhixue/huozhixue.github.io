@@ -1,6 +1,4 @@
 # 瑞克和莫蒂
-
-
 > <u>**[瑞克和莫蒂 第一季](https://agm.lat/subject/93377)**</u>，又名：Rick and Morty Season 1、瑞克与莫蒂 第一季、瑞奇和莫迪 第一季、R&amp;M  Season 1
 
 ## 简介

@@ -1,6 +1,4 @@
 # 2008 年终盘点
-
-
 > **2008 动画年终盘点**
 
 {{< media "BV1Lx4y1473x&p=14-BV1Lx4y1473x&p=16"
@@ -53,4 +51,3 @@
 | 10-15 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/bgm/cover/thumb/pic_cover_l_3e_89_919_2yj4O.webp" referrerpolicy="no-referrer" alt=""> [道子与哈金](/anime/michiko_to_hatchin)                                   | 22       | [bilibili](https://www.bilibili.com/bangumi/play/ep84290?) |
 | 12-20 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/50da81cb39dbb6fd6f1e49a30c24ab18962b37e9" referrerpolicy="no-referrer" alt=""> [空之境界](/anime/kara_no_kyoukai) 剧场版  第六章 忘却录音 | 1        | [bilibili](https://www.bilibili.com/video/BV12s41177nC)    |
 | 12-30 | <img class="lazyload anime-thumb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="https://bkimg.cdn.bcebos.com/pic/9f2f070828381f30ffd54410a1014c086f06f0bf" referrerpolicy="no-referrer" alt=""> [东方同人](/anime/touhou_project) 东方梦想夏乡         | 00:20:30 | [bilibili](https://www.bilibili.com/video/BV1Cv411B7go)    |
-

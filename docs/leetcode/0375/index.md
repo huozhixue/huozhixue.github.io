@@ -1,6 +1,4 @@
 # 0375：猜数字大小 II（★）
-
-
 > <u>**[力扣第 375 题](https://leetcode.cn/problems/guess-number-higher-or-lower-ii/)**</u>
 
 ## 题目
@@ -98,5 +96,4 @@ class Solution:
         return f[1][n]
 ```
 1158 ms
-
 

@@ -1,6 +1,4 @@
 # Codeforces Round 1135 (Div. 2)
-
-
 > <u>**[Codeforces Round 1135 (Div. 2)](https://codeforces.com/contest/2285)**</u>
 
 

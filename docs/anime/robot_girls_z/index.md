@@ -1,6 +1,4 @@
 # 机器人少女Z
-
-
 > <u>**[机器人少女Z](https://agm.lat/subject/79350)**</u>，又名：ロボットガールズZ、Robot Girls Z
 
 ## 简介
@@ -42,6 +40,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[机器人少女Z](https://agm.lat/subject/79350)| 2014-01-04 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep83260)  |
-
 
 

@@ -1,6 +1,4 @@
 # 1081：不同字符的最小子序列（2184 分）
-
-
 > <u>**[力扣第 140 场周赛第 4 题](https://leetcode.cn/problems/smallest-subsequence-of-distinct-characters/)**</u>
 
 ## 题目
@@ -60,4 +58,3 @@ def smallestSubsequence(self, s: str) -> str:
 ```
 
 40 ms
-

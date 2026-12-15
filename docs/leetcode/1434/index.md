@@ -1,6 +1,4 @@
 # 1434：每个人戴不同帽子的方案数（2273 分）
-
-
 > <u>**[力扣第 25 场双周赛第 4 题](https://leetcode.cn/problems/number-of-ways-to-wear-different-hats-to-each-other/)**</u>
 
 ## 题目

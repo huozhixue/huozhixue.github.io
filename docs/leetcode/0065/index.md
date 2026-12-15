@@ -1,6 +1,4 @@
 # 0065：有效数字（★★）
-
-
 > <u>**[力扣第 65 题](https://leetcode.cn/problems/valid-number/)**</u>
 
 ## 题目
@@ -96,4 +94,3 @@ class Solution:
         return bool(re.match('[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$',s))
 ```
 38 ms
-

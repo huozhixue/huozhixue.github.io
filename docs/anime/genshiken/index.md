@@ -1,6 +1,4 @@
 # 现视研
-
-
 > <u>**[现视研](https://agm.lat/subject/928)**</u>，又名：げんしけん、THE SOCIETY FOR THE STUDY OF MODERN VISUAL CULTURE
 
 ## 简介
@@ -51,6 +49,5 @@
 | :-- | :--- | :--------- | :---- | :-------------------------------------------------------- |
 | 1   |[现视研](https://agm.lat/subject/928)| 2004-10-10 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ss517)   |
 | 2   |[现视研2](https://agm.lat/subject/1219)| 2007-10-09 | 12    | [keke1](https://www.keke1.app/play/149656-12-548683.html) |
-
 
 

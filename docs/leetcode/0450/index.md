@@ -1,6 +1,4 @@
 # 0450：删除二叉搜索树中的节点（★）
-
-
 > <u>**[力扣第 450 题](https://leetcode.cn/problems/delete-node-in-a-bst/)**</u>
 
 ## 题目
@@ -95,5 +93,4 @@ class Solution:
         return dfs(root,key)
 ```
 55 ms
-
 

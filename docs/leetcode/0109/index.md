@@ -1,6 +1,4 @@
 # 0109：有序链表转换二叉搜索树（★）
-
-
 > <u>**[力扣第 109 题](https://leetcode.cn/problems/convert-sorted-list-to-binary-search-tree/)**</u>
 
 ## 题目
@@ -62,5 +60,4 @@ class Solution:
         return dfs(0,len(A)-1)
 ```
 49 ms
-
 

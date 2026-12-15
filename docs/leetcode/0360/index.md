@@ -1,6 +1,4 @@
 # 0360：有序转化数组（★）
-
-
 > <u>**[力扣第 360 题](https://leetcode.cn/problems/sort-transformed-array/)**</u>
 
 ## 题目
@@ -53,4 +51,3 @@ def sortTransformedArray(self, nums: List[int], a: int, b: int, c: int) -> List[
     return sorted(a*x*x+b*x+c for x in nums)
 ```
 24 ms
-

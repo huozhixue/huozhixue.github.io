@@ -1,6 +1,4 @@
 # 0205：同构字符串
-
-
 > <u>**[力扣第 205 题](https://leetcode.cn/problems/isomorphic-strings/)**</u>
 
 ## 题目
@@ -84,5 +82,4 @@ class Solution:
         return len(set(zip(s,t)))==len(set(s))==len(set(t))
 ```
 41 ms
-
 

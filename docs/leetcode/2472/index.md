@@ -1,6 +1,4 @@
 # 2472：不重叠回文子字符串的最大数目（2013 分）
-
-
 > <u>**[力扣第 319 场周赛第 4 题](https://leetcode.cn/problems/maximum-number-of-non-overlapping-palindrome-substrings/)**</u>
 
 ## 题目

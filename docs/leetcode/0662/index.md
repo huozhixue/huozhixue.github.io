@@ -1,6 +1,4 @@
 # 0662：二叉树最大宽度（★）
-
-
 > <u>**[力扣第 662 题](https://leetcode.cn/problems/maximum-width-of-binary-tree/)**</u>
 
 ## 题目
@@ -74,4 +72,3 @@ def widthOfBinaryTree(self, root: TreeNode) -> int:
 ```
 52 ms
  
-

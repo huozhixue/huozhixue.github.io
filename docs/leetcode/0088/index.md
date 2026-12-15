@@ -1,6 +1,4 @@
 # 0088：合并两个有序数组
-
-
 > <u>**[力扣第 88 题](https://leetcode.cn/problems/merge-sorted-array/)**</u>
 
 ## 题目
@@ -89,5 +87,4 @@ class Solution:
                 j -= 1
 ```
 35 ms
-
 

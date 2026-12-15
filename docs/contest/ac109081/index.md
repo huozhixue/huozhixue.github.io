@@ -1,6 +1,4 @@
 # 牛客练习赛138
-
-
 > <u>**[牛客练习赛138](https://ac.nowcoder.com/acm/contest/109081)**</u>
 
 ## F. 奇素数回路

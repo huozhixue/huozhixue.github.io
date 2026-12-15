@@ -1,6 +1,4 @@
 # 0727：最小窗口子序列（★★）
-
-
 > <u>**[力扣第 727 题](https://leetcode.cn/problems/minimum-window-subsequence/)**</u>
 
 ## 题目
@@ -61,4 +59,3 @@ class Solution:
                         res = (i,j)
         return s1[res[0]:res[1]+1] if res[1]<inf else ''
 ```
-

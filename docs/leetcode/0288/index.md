@@ -1,6 +1,4 @@
 # 0288：单词的唯一缩写（★）
-
-
 > <u>**[力扣第 288 题](https://leetcode.cn/problems/unique-word-abbreviation/)**</u>
 
 ## 题目

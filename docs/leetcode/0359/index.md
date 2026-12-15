@@ -1,6 +1,4 @@
 # 0359：日志速率限制器
-
-
 > <u>**[力扣第 359 题](https://leetcode.cn/problems/logger-rate-limiter/)**</u>
 
 ## 题目
@@ -69,4 +67,3 @@ class Logger:
         return True
 ```
 116 ms
-

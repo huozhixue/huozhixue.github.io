@@ -1,6 +1,4 @@
 # 0199：二叉树的右视图（★）
-
-
 > <u>**[力扣第 199 题](https://leetcode.cn/problems/binary-tree-right-side-view/)**</u>
 
 ## 题目
@@ -63,6 +61,5 @@ class Solution:
         return res
 ```
 28 ms
-
 
 

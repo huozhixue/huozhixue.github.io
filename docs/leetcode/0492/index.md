@@ -1,6 +1,4 @@
 # 0492：构造矩形
-
-
 > <u>**[力扣第 492 题](https://leetcode.cn/problems/construct-the-rectangle/)**</u>
 
 ## 题目

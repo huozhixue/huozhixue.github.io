@@ -1,6 +1,4 @@
 # Punch Line
-
-
 > <u>**[Punch Line](https://agm.lat/subject/118782)**</u>，又名：パンチライン、妙语
 
 ## 简介
@@ -54,6 +52,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[Punch Line](https://agm.lat/subject/118782)| 2015-04-09 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep63513)  |
-
 
 

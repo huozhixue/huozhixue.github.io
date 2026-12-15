@@ -1,6 +1,4 @@
 # Re：从零开始的异世界生活
-
-
 > <u>**[Re：从零开始的异世界生活](https://agm.lat/subject/140001)**</u>，又名：Re:ゼロから始める異世界生活、Re:Zero kara Hajimeru Isekai Seikatsu、rezero、Re0、Re: Life a Different World from Zero
 
 ## 简介

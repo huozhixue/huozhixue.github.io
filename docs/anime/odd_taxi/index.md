@@ -1,6 +1,4 @@
 # 奇巧计程车
-
-
 > <u>**[奇巧计程车](https://agm.lat/subject/325285)**</u>，又名：オッドタクシー、Odd Taxi、奇巧出租车、ODDTAXI
 
 ## 简介

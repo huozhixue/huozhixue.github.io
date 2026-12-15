@@ -1,6 +1,4 @@
 # 0982：按位与为零的三元组（2084 分）
-
-
 > <u>**[力扣第 121 场周赛第 4 题](https://leetcode.cn/problems/triples-with-bitwise-and-equal-to-zero/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # island
-
-
 > <u>**[ISLAND](https://agm.lat/subject/150191)**</u>，又名：アイランド
 
 ## 简介
@@ -49,6 +47,5 @@
 {{< media auto="mad/island" >}}
 
 -->
-
 
 

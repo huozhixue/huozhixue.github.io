@@ -1,6 +1,4 @@
 # 0272：最接近的二叉搜索树值 II（★★）
-
-
 > <u>**[力扣第 272 题](https://leetcode.cn/problems/closest-binary-search-tree-value-ii/)**</u>
 
 ## 题目
@@ -60,4 +58,3 @@ class Solution:
         return nsmallest(k,A,key=lambda x: abs(x-target))
 ```
 4 ms
-

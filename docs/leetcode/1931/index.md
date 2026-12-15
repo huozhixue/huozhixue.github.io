@@ -1,6 +1,4 @@
 # 1931：用三种不同颜色为网格涂色（2170 分）
-
-
 > <u>**[力扣第 249 场周赛第 3 题](https://leetcode.cn/problems/painting-a-grid-with-three-different-colors/)**</u>
 
 ## 题目

@@ -1,6 +1,4 @@
 # 0289：生命游戏（★）
-
-
 > <u>**[力扣第 289 题](https://leetcode.cn/problems/game-of-life/)**</u>
 
 ## 题目
@@ -89,4 +87,3 @@ class Solution:
             board[i][j] //= 2
 ```
 41 ms
-

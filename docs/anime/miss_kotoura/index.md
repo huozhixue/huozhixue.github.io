@@ -1,6 +1,4 @@
 # 琴浦小姐
-
-
 > <u>**[琴浦小姐](https://agm.lat/subject/48034)**</u>，又名：琴浦さん、Kotoura-San、琴浦桑
 
 ## 简介
@@ -45,6 +43,5 @@
 |     |   系列名   |   首播时间  | 话数/时长  | 观看地址 |
 |:---  |:------    |:----      |:---       |:---  |
 | 1 |[琴浦小姐](https://agm.lat/subject/48034)| 2013-01-10 | 12 | [bilibili](https://www.bilibili.com/bangumi/play/ep7875)  |
-
 
 

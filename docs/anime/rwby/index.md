@@ -1,6 +1,4 @@
 # RWBY
-
-
 > <u>**[RWBY预告片](https://agm.lat/subject/57995)**</u>，又名：RWBY Trailers、红白黑黄 预告片、RWBY Trailer
 
 ## 简介

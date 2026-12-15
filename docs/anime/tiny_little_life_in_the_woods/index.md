@@ -1,6 +1,4 @@
 # 妖精森林的小不点
-
-
 > <u>**[妖精森林的小不点](https://agm.lat/subject/221726)**</u>，又名：ハクメイとミコチ、白明和御子地、哈库梅伊与蜜珂析、薄明与美东风、Tiny little life in the woods、Hakumei &amp; Mikochi
 
 ## 简介

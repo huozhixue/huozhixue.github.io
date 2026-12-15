@@ -1,6 +1,4 @@
 # 龙王的工作！
-
-
 > <u>**[龙王的工作！](https://agm.lat/subject/219658)**</u>，又名：りゅうおうのおしごと！、Ryuuou no Oshigoto!、The Ryuo`s Work Is Never Done!
 
 ## 简介

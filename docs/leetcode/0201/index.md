@@ -1,6 +1,4 @@
 # 0201：数字范围按位与（★）
-
-
 > <u>**[力扣第 201 题](https://leetcode.cn/problems/bitwise-and-of-numbers-range/)**</u>
 
 ## 题目
@@ -62,7 +60,6 @@ class Solution:
         return right
 ```
 46 ms
-
 
 
 

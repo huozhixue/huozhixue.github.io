@@ -1,6 +1,4 @@
 # 0521：最长特殊序列 Ⅰ
-
-
 > <u>**[力扣第 521 题](https://leetcode.cn/problems/longest-uncommon-subsequence-i/)**</u>
 
 ## 题目
