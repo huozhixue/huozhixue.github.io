@@ -70,6 +70,9 @@
 
 ## 分析
 
+### #1
+
+分类讨论
 - 令 0/1 分别代表灯泡打开/关闭状态，并假设 4 个开关的状态分别是 a/b/c/d
 - 可以得到每个灯泡的状态：
 	- a^c^d, a^b, a^c, a^b^d, a^c, a^b, a^c^d, ....
@@ -81,10 +84,6 @@
 	- 若刚好开关三次，可以基于开关两次的所有状态，按压开关1，得到除 011 的所有状态，而 011 可以通过按压开关 2/3/4 得到，所以能得到所有状态
 	- 若刚好开关三次以上，可以基于开关三次的所有状态，一直按压开关1，得到所有状态
 - 再特判下 n<3 的情况即可
-
-
-## 解答
-
 ```python
 class Solution:
     def flipLights(self, n: int, presses: int) -> int:
@@ -95,6 +94,34 @@ class Solution:
         if n==2:
             return 3+(presses>1)
         return 4 if presses==1 else 7 if presses==2 else 8
+```
+0 ms
+
+### #2
+
+更通用的做法：
+- 显然只用考虑前 6 个灯泡的状态
+- 同一个操作两次就抵消了，假设有效的操作集合为 u，若 len(u)<=presses 且和 presses 奇偶性一致，就是可以达到的
+- 遍历所有有效的操作集合，计算得到的状态集合个数即可
+- 操作可以用位运算模拟
+
+## 解答
+
+```python
+class Solution:
+    def flipLights(self, n: int, presses: int) -> int:
+        mask = (1<<min(n,6))-1
+        op = [x&mask for x in [0b111111,0b101010,0b010101,0b001001]]
+        vis = set()
+        for u in range(1<<4):
+            k = u.bit_count()
+            if k<=presses and k&1==presses&1:
+                s = 0
+                for j in range(4):
+                    if u>>j&1:
+                        s ^= op[j]
+                vis.add(s)
+        return len(vis)
 ```
 0 ms
 
