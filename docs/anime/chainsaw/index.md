@@ -79,8 +79,8 @@
 
 ## MAD
 
-{{< media "BV18rzyB6EDa" 
-"藤本树江郎才尽前的走马灯罢了" >}}
+{{< media "BV18rzyB6EDa-BV1zGNH6GEon" 
+"藤本树江郎才尽前的走马灯罢了,【蕾塞篇/MAD】永別了人類，全都給我炸飛吧" >}}
 
 
 

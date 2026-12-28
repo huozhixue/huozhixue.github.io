@@ -73,3 +73,9 @@
 {{< media "https://music.163.com/#/album?id=493321"
 "TV动画《吊带袜天使》原声集" 
 "music" >}}
+
+
+## MAD
+
+{{< media "BV1bhsozREmp"
+"颈动脉中喷涌而出的 「我爱你」💥IRIS OUT" >}}

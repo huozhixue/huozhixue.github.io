@@ -56,11 +56,8 @@
 | 1   | [金牌得主](https://agm.lat/subject/430699)     | 2025-01-04 | 13    | [bilibili](https://www.bilibili.com/bangumi/play/ss76133) |
 | 2   | [金牌得主 第二季](https://agm.lat/subject/548818) | 2026-01-24 | 9     | [bilibili](https://www.bilibili.com/video/BV1dfzSBYEWX)   |
 
-<!--
+
 ## MAD
 
-{{< media auto="mad/medalist" >}}
-
--->
-
-
+{{< media "BV1CWGpzEEN3-BV1fh4ezVEAB-BV1HXRxBLEnn"
+"【静止系/金牌得主】夜晓,【静止系MAD/冈崎依瑠花】人鱼之歌,无题" >}}

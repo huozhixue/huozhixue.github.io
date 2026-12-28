@@ -69,18 +69,11 @@
 | :-- | :-------------------------------------- | :--------- | :---- | :---------------------------------------------------------- |
 | 1   | [相反的你和我](https://agm.lat/subject/525565) | 2026-01-11 | 12    | [bilibili](https://www.bilibili.com/bangumi/play/ep2687638) |
 
-<!--
 
-## 配乐
-
-{{< media ""
-""
-"music">}}
 
 ## MAD
 
-{{< media auto="mad/you_and_i_are_polar_opposites" >}}
-
--->
+{{< media "BV1TLgJ6cEpb" 
+"【平东/剧情MAD】没有你日子很黑白，原来这样就是恋爱。" >}}
 
 

@@ -110,18 +110,11 @@
 | :-- | :------------------------------------------------- | :--------- | :---- | :------------------------------------------------------ |
 | 1   | [Fate/strange Fake](https://agm.lat/subject/443831) | 2026-01-03 | 13    | [bilibili](https://www.bilibili.com/video/BV1RZwyzuECa) |
 
-<!--
-
-## 配乐
-
-{{< media ""
-""
-"music">}}
 
 ## MAD
 
-{{< media auto="mad/fate_strange_fake" >}}
+{{< media "BV1GQXUB4Egv"
+"“尽情高歌吧，在这场充斥虚假的圣杯战争之中！”「FSF/MAD」" >}}
 
--->
 
 

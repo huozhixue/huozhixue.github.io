@@ -62,18 +62,11 @@
 | :-- | :--------------------------------------- | :--------- | :---- | :---------------------------------------------------------- |
 | 1   | [FX战士久留美](https://agm.lat/subject/622288) | 2026-10-01 | 12    | [bilibili](https://search.bilibili.com/all?keyword=FX战士久留美) |
 
-<!--
 
-## 配乐
-
-{{< media ""
-""
-"music">}}
 
 ## MAD
 
-{{< media auto="mad/fx_fighter_kurumi-chan" >}}
-
--->
+{{< media "BV1Q5JS6yE9T-BV1Pwsp6qEbo"
+"⚡️获利少年亡⚡️,术式反转久留美 【泛式】" >}}
 
 
