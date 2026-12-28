@@ -30,7 +30,7 @@
         "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https:\/\/huozhixue.github.io\/leetcode\/0936\/"
-        },"image": ["https:\/\/huozhixue.github.io\/img\/social-preview.png"],"genre": "leetcode","wordcount":  977 ,
+        },"image": ["https:\/\/huozhixue.github.io\/img\/social-preview.png"],"genre": "leetcode","wordcount":  1663 ,
         "url": "https:\/\/huozhixue.github.io\/leetcode\/0936\/","datePublished": "2018-11-04T10:00:00+08:00","dateModified": "2018-11-04T10:00:00+08:00","license": "This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.","publisher": {
             "@type": "Organization",
             "name": "xxxx","logo": "https:\/\/huozhixue.github.io\/img\/avatar.png"},"author": {
@@ -186,8 +186,8 @@
             <div class="toc-content" id="toc-content-auto"></div>
         </div><article class="page single"><h1 class="single-title animated flipInX">0936：戳印序列（2583 分）</h1><div class="post-meta">
             <div class="post-meta-line"><span class="post-author"><a href="/about/" title="Author" rel=" author" class="author"><i class="fas fa-user-circle fa-fw"></i>Ian</a></span></div>
-            <div class="post-meta-line"><i class="far fa-calendar-alt fa-fw"></i>&nbsp;<time datetime="2018-11-04">2018-11-04</time>&nbsp;<i class="fas fa-pencil-alt fa-fw"></i>&nbsp;约 977 字&nbsp;
-                <i class="far fa-clock fa-fw"></i>&nbsp;预计阅读 2 分钟&nbsp;
+            <div class="post-meta-line"><i class="far fa-calendar-alt fa-fw"></i>&nbsp;<time datetime="2018-11-04">2018-11-04</time>&nbsp;<i class="fas fa-pencil-alt fa-fw"></i>&nbsp;约 1663 字&nbsp;
+                <i class="far fa-clock fa-fw"></i>&nbsp;预计阅读 4 分钟&nbsp;
             </div>
         </div><div class="details toc" id="toc-static"  kept="">
                 <div class="details-summary toc-title">
@@ -197,8 +197,12 @@
                 <div class="details-content toc-content" id="toc-content-static"><nav id="TableOfContents">
   <ul>
     <li><a href="#题目">题目</a></li>
-    <li><a href="#分析">分析</a></li>
-    <li><a href="#解答">解答</a></li>
+    <li><a href="#分析">分析</a>
+      <ul>
+        <li><a href="#1-逆向拓扑排序">#1 逆向拓扑排序</a></li>
+        <li><a href="#2-dp--位运算">#2 dp + 位运算</a></li>
+      </ul>
+    </li>
   </ul>
 </nav></div>
             </div><div class="content" id="content"><blockquote>
@@ -227,6 +231,7 @@
 <li><code>stamp</code> 和 <code>target</code> 只包含小写字母。</li>
 </ol>
 <h2 id="分析">分析</h2>
+<h3 id="1-逆向拓扑排序">#1 逆向拓扑排序</h3>
 <ul>
 <li>显然最后一次印章必然和 stamp 完全匹配，考虑逆向推导
 <ul>
@@ -253,7 +258,6 @@
 </ul>
 </li>
 </ul>
-<h2 id="解答">解答</h2>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt"> 1
@@ -304,7 +308,104 @@
 </span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="n">res</span><span class="p">[::</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">if</span> <span class="nb">all</span><span class="p">(</span><span class="n">a</span><span class="o">==</span><span class="mi">0</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">deg</span><span class="p">)</span> <span class="k">else</span> <span class="p">[]</span>
 </span></span></code></pre></td></tr></table>
 </div>
-</div><p>71 ms</p>
+</div><p>时间 $O(NM)$，58 ms</p>
+<h3 id="2-dp--位运算">#2 dp + 位运算</h3>
+<ul>
+<li>仍在逆向视角下做，但改为记录所有可能「活跃」的擦除窗口：
+<ul>
+<li>令 $m = len(stamp)$，用 <code>ok[c]</code> 记录字符 <code>c</code> 在 <code>stamp</code> 中出现的位置：<code>ok[c]</code> 第 <code>k</code> 位为 1 当且仅当 <code>stamp[k] == c</code></li>
+<li>令 <code>f[i]</code> 的第 <code>j</code> 位（$0 \le j &lt; m$）为 1 表示：扫描到 <code>target[i]</code> 时，存在一个起点为 <code>s = i - j</code> 的活跃窗口，它从偏移 <code>j</code> 开始与 <code>target</code> 匹配（即 <code>target[i] == stamp[j]</code>），而其左侧 <code>[s, i-1]</code> 要么已与 <code>stamp[0..j-1]</code> 匹配、要么已被更早的窗口擦成 <code>'?'</code></li>
+</ul>
+</li>
+<li>转移只需按 <code>f[i-1]</code> 的第 <code>m-1</code> 位（窗口已完整匹配）是否就绪分两种情况：
+<ul>
+<li>若 <code>f[i-1]</code> 第 <code>m-1</code> 位为 1，说明窗口 <code>[i-m, i-1]</code> 已完整匹配 <code>stamp</code>，可以整段擦成 <code>'?'</code>；此后新窗口起点可在 <code>[i-m+1, i]</code> 内任取，只需满足 <code>target[i] == stamp[i-s]</code>，故 <code>f[i] = ok[t[i]]</code></li>
+<li>否则沿用上一步的窗口（起点不变，偏移 <code>j-1 \to j</code>），或新开一个起点为 <code>i</code> 的窗口（<code>j = 0</code>）；再用 <code>ok[t[i]]</code> 过滤掉 <code>target[i] != stamp[j]</code> 的位，即 <code>f[i] = (f[i-1] &lt;&lt; 1 | 1) &amp; ok[t[i]]</code></li>
+</ul>
+</li>
+<li>若某一步 <code>f[i] == 0</code> 则无解；最后还要求 <code>f[n-1]</code> 第 <code>m-1</code> 位为 1（最后一个窗口必须覆盖到 <code>target</code> 末尾，起点为 <code>n-m</code>）</li>
+<li>回溯构造答案：从 <code>(i, j) = (n-1, m-1)</code> 倒推，当前窗口起点即为 <code>s = i - j</code>
+<ul>
+<li><code>f[i-1]</code> 第 <code>m-1</code> 位为 1：当前窗口是整段擦除后新开的，记录起点 <code>s</code> 到 <code>L</code>，转到 <code>i-1</code> 处的完整窗口 <code>(i-1, m-1)</code></li>
+<li><code>j == 0</code>：当前窗口新开于 <code>i</code>，记录 <code>i</code> 到 <code>R</code>，由 <code>f[i-1]</code> 的最高位跳到前一个窗口</li>
+<li>否则是同一窗口向左延伸，<code>i -= 1, j -= 1</code></li>
+</ul>
+</li>
+<li>返回 <code>L + R[::-1]</code> 即为一组合法的正向盖印顺序</li>
+</ul>
+<div class="highlight"><div class="chroma">
+<table class="lntable"><tr><td class="lntd">
+<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
+</span><span class="lnt"> 2
+</span><span class="lnt"> 3
+</span><span class="lnt"> 4
+</span><span class="lnt"> 5
+</span><span class="lnt"> 6
+</span><span class="lnt"> 7
+</span><span class="lnt"> 8
+</span><span class="lnt"> 9
+</span><span class="lnt">10
+</span><span class="lnt">11
+</span><span class="lnt">12
+</span><span class="lnt">13
+</span><span class="lnt">14
+</span><span class="lnt">15
+</span><span class="lnt">16
+</span><span class="lnt">17
+</span><span class="lnt">18
+</span><span class="lnt">19
+</span><span class="lnt">20
+</span><span class="lnt">21
+</span><span class="lnt">22
+</span><span class="lnt">23
+</span><span class="lnt">24
+</span><span class="lnt">25
+</span><span class="lnt">26
+</span><span class="lnt">27
+</span><span class="lnt">28
+</span><span class="lnt">29
+</span><span class="lnt">30
+</span><span class="lnt">31
+</span><span class="lnt">32
+</span><span class="lnt">33
+</span></code></pre></td>
+<td class="lntd">
+<pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Solution</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="k">def</span> <span class="nf">movesToStamp</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">stamp</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">target</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="nb">int</span><span class="p">]:</span>
+</span></span><span class="line"><span class="cl">        <span class="n">s</span> <span class="o">=</span> <span class="p">[</span><span class="nb">ord</span><span class="p">(</span><span class="n">c</span><span class="p">)</span><span class="o">-</span><span class="nb">ord</span><span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">stamp</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">        <span class="n">t</span> <span class="o">=</span> <span class="p">[</span><span class="nb">ord</span><span class="p">(</span><span class="n">c</span><span class="p">)</span><span class="o">-</span><span class="nb">ord</span><span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">target</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">        <span class="n">m</span><span class="p">,</span><span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">),</span><span class="nb">len</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">ok</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">*</span><span class="mi">26</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="n">i</span><span class="p">,</span><span class="n">a</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">            <span class="n">ok</span><span class="p">[</span><span class="n">a</span><span class="p">]</span> <span class="o">|=</span> <span class="mi">1</span><span class="o">&lt;&lt;</span><span class="n">i</span>
+</span></span><span class="line"><span class="cl">        <span class="n">f</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">*</span><span class="p">(</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="n">i</span><span class="p">,</span><span class="n">a</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">            <span class="k">if</span> <span class="n">f</span><span class="p">[</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">&gt;&gt;</span><span class="p">(</span><span class="n">m</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">&amp;</span><span class="mi">1</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">f</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">ok</span><span class="p">[</span><span class="n">a</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">            <span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">f</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">f</span><span class="p">[</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">&lt;&lt;</span><span class="mi">1</span><span class="o">|</span><span class="mi">1</span><span class="p">)</span><span class="o">&amp;</span><span class="n">ok</span><span class="p">[</span><span class="n">a</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">            <span class="k">if</span> <span class="ow">not</span> <span class="n">f</span><span class="p">[</span><span class="n">i</span><span class="p">]:</span>
+</span></span><span class="line"><span class="cl">                <span class="k">return</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="ow">not</span> <span class="n">f</span><span class="p">[</span><span class="n">n</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">&gt;&gt;</span><span class="p">(</span><span class="n">m</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">&amp;</span><span class="mi">1</span> <span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="k">return</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">        <span class="n">L</span> <span class="o">=</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">        <span class="n">R</span> <span class="o">=</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">        <span class="n">i</span><span class="p">,</span><span class="n">j</span> <span class="o">=</span> <span class="n">n</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="n">m</span><span class="o">-</span><span class="mi">1</span>
+</span></span><span class="line"><span class="cl">        <span class="k">while</span> <span class="n">i</span><span class="o">&gt;=</span><span class="mi">0</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">x</span> <span class="o">=</span> <span class="n">f</span><span class="p">[</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">            <span class="k">if</span> <span class="n">x</span><span class="o">&gt;&gt;</span><span class="p">(</span><span class="n">m</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">&amp;</span><span class="mi">1</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">L</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span><span class="o">-</span><span class="n">j</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="n">i</span><span class="p">,</span><span class="n">j</span> <span class="o">=</span> <span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="n">m</span><span class="o">-</span><span class="mi">1</span>
+</span></span><span class="line"><span class="cl">            <span class="k">elif</span> <span class="n">j</span><span class="o">==</span><span class="mi">0</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">R</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">                <span class="n">j</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span><span class="o">-</span><span class="mi">1</span>
+</span></span><span class="line"><span class="cl">                <span class="n">i</span> <span class="o">-=</span> <span class="mi">1</span>
+</span></span><span class="line"><span class="cl">            <span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">i</span><span class="p">,</span> <span class="n">j</span> <span class="o">=</span> <span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="n">j</span><span class="o">-</span><span class="mi">1</span>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="n">L</span><span class="o">+</span><span class="n">R</span><span class="p">[::</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>时间 $O\left( \frac{MN}{w} \right)$，6 ms</p>
 </div><div class="post-footer" id="post-footer">
     <div class="post-info">
         <div class="post-info-line">
@@ -324,7 +425,7 @@
     </div>
 
     <div class="post-info-more">
-        <section class="post-tags"><i class="fas fa-tags fa-fw"></i>&nbsp;<a href="/leetcode/?tag=%E5%9B%B0%E9%9A%BE">困难</a>,&nbsp;<a href="/leetcode/?tag=%E6%A0%88">栈</a>,&nbsp;<a href="/leetcode/?tag=%E8%B4%AA%E5%BF%83">贪心</a>,&nbsp;<a href="/leetcode/?tag=%E9%98%9F%E5%88%97">队列</a>,&nbsp;<a href="/leetcode/?tag=%E5%AD%97%E7%AC%A6%E4%B8%B2">字符串</a>,&nbsp;<a href="/leetcode/?tag=%E9%80%86%E5%90%91%E6%80%9D%E7%BB%B4">逆向思维</a></section>
+        <section class="post-tags"><i class="fas fa-tags fa-fw"></i>&nbsp;<a href="/leetcode/?tag=%E5%9B%B0%E9%9A%BE">困难</a>,&nbsp;<a href="/leetcode/?tag=%E6%A0%88">栈</a>,&nbsp;<a href="/leetcode/?tag=%E8%B4%AA%E5%BF%83">贪心</a>,&nbsp;<a href="/leetcode/?tag=%E9%98%9F%E5%88%97">队列</a>,&nbsp;<a href="/leetcode/?tag=%E5%AD%97%E7%AC%A6%E4%B8%B2">字符串</a>,&nbsp;<a href="/leetcode/?tag=%E9%80%86%E5%90%91%E6%80%9D%E7%BB%B4">逆向思维</a>,&nbsp;<a href="/leetcode/?tag=dp">dp</a>,&nbsp;<a href="/leetcode/?tag=%E4%BD%8D%E8%BF%90%E7%AE%97">位运算</a></section>
         <section>
             <span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
         </section>

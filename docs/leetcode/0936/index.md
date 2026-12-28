@@ -46,6 +46,8 @@
 
 ## 分析
 
+### #1 逆向拓扑排序
+
 - 显然最后一次印章必然和 stamp 完全匹配，考虑逆向推导
 	- 先将 target 中和 stamp 完全匹配的子数组都替换为 '?'
 	- 接着，假如 target 的某个子数组除了 '?' 部分，都和 stamp 匹配，那么也都可以替换为 '?'
@@ -61,9 +63,6 @@
 	- 这个过程非常类似拓扑排序，只是节点不直接相连，而是通过下标 x 的中介
 	- 建图时，记录每个下标 x 产生贡献的节点列表即可
 	- 注意下标 x 遍历后，要清除 x 的列表，因为贡献已减去了
-
-## 解答
-
 
 ```python
 class Solution:
@@ -89,4 +88,56 @@ class Solution:
                 g[x].clear()
         return res[::-1] if all(a==0 for a in deg) else []
 ```
-71 ms
+时间 $O(NM)$，58 ms
+
+### #2 dp + 位运算
+
+- 仍在逆向视角下做，但改为记录所有可能「活跃」的擦除窗口：
+	- 令 $m = len(stamp)$，用 `ok[c]` 记录字符 `c` 在 `stamp` 中出现的位置：`ok[c]` 第 `k` 位为 1 当且仅当 `stamp[k] == c`
+	- 令 `f[i]` 的第 `j` 位（$0 \le j < m$）为 1 表示：扫描到 `target[i]` 时，存在一个起点为 `s = i - j` 的活跃窗口，它从偏移 `j` 开始与 `target` 匹配（即 `target[i] == stamp[j]`），而其左侧 `[s, i-1]` 要么已与 `stamp[0..j-1]` 匹配、要么已被更早的窗口擦成 `'?'`
+- 转移只需按 `f[i-1]` 的第 `m-1` 位（窗口已完整匹配）是否就绪分两种情况：
+	- 若 `f[i-1]` 第 `m-1` 位为 1，说明窗口 `[i-m, i-1]` 已完整匹配 `stamp`，可以整段擦成 `'?'`；此后新窗口起点可在 `[i-m+1, i]` 内任取，只需满足 `target[i] == stamp[i-s]`，故 `f[i] = ok[t[i]]`
+	- 否则沿用上一步的窗口（起点不变，偏移 `j-1 \to j`），或新开一个起点为 `i` 的窗口（`j = 0`）；再用 `ok[t[i]]` 过滤掉 `target[i] != stamp[j]` 的位，即 `f[i] = (f[i-1] << 1 | 1) & ok[t[i]]`
+- 若某一步 `f[i] == 0` 则无解；最后还要求 `f[n-1]` 第 `m-1` 位为 1（最后一个窗口必须覆盖到 `target` 末尾，起点为 `n-m`）
+- 回溯构造答案：从 `(i, j) = (n-1, m-1)` 倒推，当前窗口起点即为 `s = i - j`
+	- `f[i-1]` 第 `m-1` 位为 1：当前窗口是整段擦除后新开的，记录起点 `s` 到 `L`，转到 `i-1` 处的完整窗口 `(i-1, m-1)`
+	- `j == 0`：当前窗口新开于 `i`，记录 `i` 到 `R`，由 `f[i-1]` 的最高位跳到前一个窗口
+	- 否则是同一窗口向左延伸，`i -= 1, j -= 1`
+- 返回 `L + R[::-1]` 即为一组合法的正向盖印顺序
+
+```python
+class Solution:
+    def movesToStamp(self, stamp: str, target: str) -> List[int]:
+        s = [ord(c)-ord('a') for c in stamp]
+        t = [ord(c)-ord('a') for c in target]
+        m,n = len(s),len(t)
+        ok = [0]*26
+        for i,a in enumerate(s):
+            ok[a] |= 1<<i
+        f = [0]*(n+1)
+        for i,a in enumerate(t):
+            if f[i-1]>>(m-1)&1:
+                f[i] = ok[a]
+            else:
+                f[i] = (f[i-1]<<1|1)&ok[a]
+            if not f[i]:
+                return []
+        if not f[n-1]>>(m-1)&1 :
+            return []
+        L = []
+        R = []
+        i,j = n-1,m-1
+        while i>=0:
+            x = f[i-1]
+            if x>>(m-1)&1:
+                L.append(i-j)
+                i,j = i-1,m-1
+            elif j==0:
+                R.append(i)
+                j = x.bit_length()-1
+                i -= 1
+            else:
+                i, j = i-1,j-1
+        return L+R[::-1]
+```
+时间 $O\left( \frac{MN}{w} \right)$，6 ms
