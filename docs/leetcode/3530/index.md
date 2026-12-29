@@ -1,0 +1,165 @@
+# 3530：有向无环图中合法拓扑排序的最大利润（2352 分）
+> <u>**[力扣第 155 场双周赛第 4 题](https://leetcode.cn/problems/maximum-profit-from-valid-topological-order-in-dag/)**</u>
+
+## 题目
+
+<p>给你一个由 <code>n</code> 个节点组成的<strong>有向无环图（DAG）</strong>，节点编号从 <code>0</code> 到 <code>n - 1</code>，通过二维数组 <code>edges</code> 表示，其中 <code>edges[i] = [u<sub>i</sub>, v<sub>i</sub>]</code> 表示一条从节点 <code>u<sub>i</sub></code> 指向节点 <code>v<sub>i</sub></code> 的有向边。每个节点都有一个对应的 <strong>得分 </strong>，由数组 <code>score</code> 给出，其中 <code>score[i]</code> 表示节点 <code>i</code> 的得分。</p>
+
+<p>你需要以 <strong>有效的拓扑排序 </strong>顺序处理这些节点。每个节点在处理顺序中被分配一个编号从 <strong>1</strong> 开始的位置。</p>
+
+<p>将每个节点的得分乘以其在拓扑排序中的位置，然后求和，得到的值称为 <strong>利润</strong>。</p>
+
+<p>请返回在所有合法拓扑排序中可获得的 <strong>最大利润 </strong>。</p>
+
+<p><strong>拓扑排序 </strong>是一个对 DAG 中所有节点的线性排序，使得每条有向边 <code>u → v</code> 中，节点 <code>u</code> 都出现在 <code>v</code> 之前。</p>
+
+
+
+<p><strong class="example">示例 1：</strong></p>
+
+<div class="example-block">
+<p><strong>输入：</strong> <span class="example-io">n = 2, edges = [[0,1]], score = [2,3]</span></p>
+
+<p><strong>输出：</strong> <span class="example-io">8</span></p>
+
+<p><strong>解释：</strong></p>
+
+<p><img src="https://pic.leetcode.cn/1745660258-BXXGjv-screenshot-2025-03-11-at-021131.png" style="width: 200px; height: 89px;" /></p>
+
+<p>节点 1 依赖于节点 0，因此一个合法顺序是 <code>[0, 1]</code>。</p>
+
+<table style="border: 1px solid black;">
+<thead>
+<tr>
+<th style="border: 1px solid black;">节点</th>
+<th style="border: 1px solid black;">处理顺序</th>
+<th style="border: 1px solid black;">得分</th>
+<th style="border: 1px solid black;">乘数</th>
+<th style="border: 1px solid black;">利润计算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid black;">0</td>
+<td style="border: 1px solid black;">第 1 个</td>
+<td style="border: 1px solid black;">2</td>
+<td style="border: 1px solid black;">1</td>
+<td style="border: 1px solid black;">2 × 1 = 2</td>
+</tr>
+<tr>
+<td style="border: 1px solid black;">1</td>
+<td style="border: 1px solid black;">第 2 个</td>
+<td style="border: 1px solid black;">3</td>
+<td style="border: 1px solid black;">2</td>
+<td style="border: 1px solid black;">3 × 2 = 6</td>
+</tr>
+</tbody>
+</table>
+
+<p>所有合法拓扑排序中可获得的最大总利润是 <code>2 + 6 = 8</code>。</p>
+</div>
+
+<p><strong class="example">示例 2：</strong></p>
+
+<div class="example-block">
+<p><strong>输入：</strong> <span class="example-io">n = 3, edges = [[0,1],[0,2]], score = [1,6,3]</span></p>
+
+<p><strong>输出：</strong> <span class="example-io">25</span></p>
+
+<p><strong>解释：</strong></p>
+
+<p><img alt="" src="https://pic.leetcode.cn/1745660268-mJrEKY-screenshot-2025-03-11-at-023558.png" style="width: 200px; height: 124px;" /></p>
+
+<p>节点 1 和 2 都依赖于节点 0，因此最优的合法顺序是 <code>[0, 2, 1]</code>。</p>
+
+<table style="border: 1px solid black;">
+<thead>
+<tr>
+<th style="border: 1px solid black;">节点</th>
+<th style="border: 1px solid black;">处理顺序</th>
+<th style="border: 1px solid black;">得分</th>
+<th style="border: 1px solid black;">乘数</th>
+<th style="border: 1px solid black;">利润计算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid black;">0</td>
+<td style="border: 1px solid black;">第 1 个</td>
+<td style="border: 1px solid black;">1</td>
+<td style="border: 1px solid black;">1</td>
+<td style="border: 1px solid black;">1 × 1 = 1</td>
+</tr>
+<tr>
+<td style="border: 1px solid black;">2</td>
+<td style="border: 1px solid black;">第 2 个</td>
+<td style="border: 1px solid black;">3</td>
+<td style="border: 1px solid black;">2</td>
+<td style="border: 1px solid black;">3 × 2 = 6</td>
+</tr>
+<tr>
+<td style="border: 1px solid black;">1</td>
+<td style="border: 1px solid black;">第 3 个</td>
+<td style="border: 1px solid black;">6</td>
+<td style="border: 1px solid black;">3</td>
+<td style="border: 1px solid black;">6 × 3 = 18</td>
+</tr>
+</tbody>
+</table>
+
+<p>所有合法拓扑排序中可获得的最大总利润是 <code>1 + 6 + 18 = 25</code>。</p>
+</div>
+
+
+
+<p><strong>提示：</strong></p>
+
+<ul>
+<li><code>1 &lt;= n == score.length &lt;= 22</code></li>
+<li><code>1 &lt;= score[i] &lt;= 10<sup>5</sup></code></li>
+<li><code>0 &lt;= edges.length &lt;= n * (n - 1) / 2</code></li>
+<li><code>edges[i] == [u<sub>i</sub>, v<sub>i</sub>]</code> 表示一条从 <code>u<sub>i</sub></code> 到 <code>v<sub>i</sub></code> 的有向边。</li>
+<li><code>0 &lt;= u<sub>i</sub>, v<sub>i</sub> &lt; n</code></li>
+<li><code>u<sub>i</sub> != v<sub>i</sub></code></li>
+<li>输入图 <strong>保证 </strong>是一个 <strong>DAG</strong>。</li>
+<li>不存在重复的边。</li>
+</ul>
+
+
+
+
+## 分析
+
+- 类似 {{< lc  1494 >}}，考虑按集合状态递归
+- 设当前状态 u，从剩下的课程中选一个有效课程，递归即可
+- 为了判断是否有效，预处理所有课程的先修课集合 D，u|D[i]=u 即代表有效
+
+## 解答
+
+```python []
+class Solution:
+    def maxProfit(self, n: int, edges: List[List[int]], score: List[int]) -> int:
+        if not edges:
+            score.sort()
+            return sum(i*a for i,a in enumerate(score,1))
+
+        n = len(score)
+        D = [0]*n
+        for u,v in edges:
+            D[v] |= 1<<u
+
+        @cache
+        def dfs(u):
+            if u==(1<<n)-1:
+                return 0
+            k = u.bit_count()+1
+            res = 0
+            for i,w in enumerate(score):
+                if not u>>i&1 and u|D[i]==u:
+                    res = max(res,dfs(u|1<<i)+k*w)
+            return res
+        return dfs(0)
+```
+180 ms
+
+

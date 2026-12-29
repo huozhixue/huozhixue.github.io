@@ -103,10 +103,17 @@ print(res if res<inf else -1)
 
 ## [G - Line of 8 Colors](https://atcoder.jp/contests/abc490/tasks/abc490_g)
 
-- 固定颜色从左到右的排列。同色不交叉最优：颜色 `c` 的 `nc` 人按坐标升序排在 `[lc, lc+nc-1]`，令 `y[c][j] = X[c][j]-j`，代价为 `Σ|y[c][j]-lc|`
-- 设 `Pc` 为前面颜色的总人数，`uc = lc-Pc`，则区间不重叠等价于 `u1 ≤ u2 ≤ ... ≤ uK`，即 L1 损失下的保序回归（PAV）
-- PAV：每个颜色先作为一个块入栈，若栈顶两块中位数（偶数取较大者）逆序就合并。由于 `y[c]` 单调不减，块内所有值来自至多 8 条有序数组，用值二分求上中位数、前缀和求代价，均 `O(K log N)`
-- 颜色数 `K ≤ 8`，DFS 枚举 `K!` 种排列并回滚栈；前处理 `O(N log N)`，总复杂度 `O(N log N + K!·K log N log X)`
+- 固定颜色从左到右的排列
+	- 同色不交叉最优，故每个人的最终相对位置就确定了
+	- 将每个人的坐标减去相对位置，问题即转化为将同种颜色的放到同一个坐标，并保证不同颜色的坐标符合给定的排列顺序
+- 把每种颜色的集合看作一块，按给定的排列顺序入栈
+	- 若栈顶两块的中位数逆序了，最优的方案是将它们拉到同一个位置，因此可以将它们合并，重新计算中位数
+- 如果所有排列都暴力转化坐标+合并数组，时间不允许
+	- 考虑不实际转化，而是记录颜色块的偏移量
+	- 计算多个颜色块合并后的中位数，可以采用二分，因为每个颜色块都是有序的，注意偏移量即可
+	- 计算出中位数后，再根据前缀和计算把合并块内所有人拉到中位数的代价即可
+- 注意到顺序固定的多个颜色块，其中位数和代价是确定的（不考虑全局偏移量），可以用记忆化加速，注意保存的不是全局偏移量，栈中两块比较时要去掉偏移量的影响
+
 
 ```python []
 import sys
@@ -120,68 +127,64 @@ def LII(): return list(map(int,input().split()))
 def LSII(): return [int(x)-1 for x in input().split()]
 fmin = lambda x,y: x if x<y else y
 fmax = lambda x,y: x if x>y else y
+from functools import cache
 
+inf = 10**16
 n = II()
-by = {}
+B = [[] for _ in range(8)]
 for _ in range(n):
     x,c = LII()
-    by.setdefault(c,[]).append(x)
-cs = sorted(by)
-K = len(cs)
-Y,PS,N,smed,scost = [],[],[],[],[]
-for c in cs:
-    v = sorted(by[c]); m = len(v)
-    y = [v[j]-j for j in range(m)]
-    ps = [0]
-    for a in y: ps.append(ps[-1]+a)
-    med = y[m//2]
-    cost = med*(m//2) - ps[m//2] + (ps[m]-ps[m//2]) - med*(m-m//2)
-    Y.append(y); PS.append(ps); N.append(m)
-    smed.append(med); scost.append(cost)
+    B[c-1].append(x)
+B = [A for A in B if A]
+PS = []
+for A in B:
+    A.sort()
+    p = [0]
+    for i in range(len(A)):
+        A[i] -= i 
+        p.append(p[-1]+A[i])
+    PS.append(p)
 
-INF = 10**30
-ans = INF
-P = [0]*(K+1)
-perm = [0]*K
-used = [False]*K
+@cache
+def cal(v):
+    l,r = inf,-inf
+    D = [0]
+    for id in v:
+        A = B[id]
+        l,r = min(l,A[0]-D[-1]),max(r,A[-1]-D[-1])
+        D.append(D[-1]+len(A))
+    x = l
+    while l<=r:
+        mid = (l+r)//2
+        s = 0
+        for id,dt in zip(v,D):
+            s += bisect_right(B[id],mid+dt)
+        if s>=(D[-1]+1)//2:
+            x = mid
+            r = mid-1
+        else:
+            l = mid+1
+    w = 0
+    for id,dt in zip(v,D):
+        y = x+dt
+        p = PS[id]
+        pos = bisect_right(B[id],y)
+        w += y*pos-p[pos]
+        w += p[-1]-p[pos]-y*(len(p)-1-pos)
+    return x,w
 
-def merge(l,m,r,ml,mr):
-    arr = [(Y[perm[j]], P[j], N[perm[j]], PS[perm[j]]) for j in range(l,r+1)]
-    k = sum(t[2] for t in arr)//2
-    lo,hi = (ml,mr) if ml < mr else (mr,ml)
-    while lo < hi:
-        mid = (lo+hi)//2
-        cnt = 0
-        for a,sh,_,_ in arr:
-            cnt += bisect_right(a, mid+sh)
-        if cnt >= k+1: hi = mid
-        else: lo = mid+1
-    med = lo
-    cost = 0
-    for a,sh,m,ps in arr:
-        v = med+sh
-        c = bisect_right(a, v)
-        s = ps[m]; sl = ps[c]
-        cost += v*c - sl + (s-sl) - v*(m-c)
-    return (l,r,med,cost)
-
-def dfs(k,tot,st):
-    global ans
-    if k == K:
-        ans = fmin(ans, sum(b[3] for b in st))
-        return
-    for c in range(K):
-        if used[c]: continue
-        used[c] = True
-        perm[k] = c
-        P[k+1] = tot + N[c]
-        ns = st + [(k,k,smed[c]-tot,scost[c])]
-        while len(ns) >= 2 and ns[-2][2] > ns[-1][2]:
-            b2 = ns.pop(); b1 = ns.pop()
-            ns.append(merge(b1[0], b1[1], b2[1], b1[2], b2[2]))
-        dfs(k+1, P[k+1], ns)
-        used[c] = False
-
-dfs(0,0,[])
-print(ans)
+res = inf
+for ids in permutations(range(len(B))):
+    sk = []
+    for id in ids:
+        v,sz = (id,),len(B[id])
+        mid,w = cal(v)
+        while sk and sk[-1][1]>mid-sk[-1][2]:
+            v2,sz2,_,_ = sk.pop()
+            v,sz = v2+v,sz2+sz
+            mid,w = cal(v)
+        sk.append((v,sz,mid,w))
+    res = min(res,sum(a[-1] for a in sk))
+print(res)
 ```
+2600 ms
