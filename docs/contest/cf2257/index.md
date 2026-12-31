@@ -1,6 +1,5 @@
 # Codeforces Round 1117 (Div. 2)
-> <u>**|[Codeforces Round 1117 (Div. 2)](https://codeforces.com/contest/2257)|
-> |---|**</u>
+> <u>**[Codeforces Round 1117 (Div. 2)](https://codeforces.com/contest/2257)**</u>
 
 
 ## D. Bermuda Rectangle
